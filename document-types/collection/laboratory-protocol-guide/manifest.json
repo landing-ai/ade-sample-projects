@@ -14,35 +14,35 @@
       "clearance_note": "A vendor's own application guide, published on its website as a free resource. Downloaded by script directly from the publisher's domain. PDF metadata cleared. The example-image pages carry published data credits naming the scientists who supplied the micrographs; these are professional attributions in the publisher's own document, kept as printed and not featured. Contact details are the company's corporate addresses and phone lines."
     }
   },
-  "feature_page": 8,
+  "feature_page": 14,
   "fields": [
     {
-      "path": "troubleshooting[1].problem",
-      "label": "Problem",
+      "path": "staining_examples[3].title",
+      "label": "Example",
       "occurrence": 0
     },
     {
-      "path": "troubleshooting[1].reason",
-      "label": "Reason (row 2)",
+      "path": "staining_examples[3].cells",
+      "label": "Cells",
       "occurrence": 0
     },
     {
-      "path": "troubleshooting[1].solution",
-      "label": "Solution (row 2)",
+      "path": "staining_examples[3].stains[0].reagent",
+      "label": "Red stain reagent",
       "occurrence": 0
     },
     {
-      "path": "troubleshooting[5].reason",
-      "label": "Reason (row 6)",
+      "path": "staining_examples[3].stains[1].target",
+      "label": "Green stain marks",
       "occurrence": 0
     },
     {
-      "path": "troubleshooting[5].solution",
-      "label": "Solution (row 6)",
+      "path": "staining_examples[3].stains[1].reagent",
+      "label": "Green stain reagent",
       "occurrence": 0
     }
   ],
-  "notes": "No feature page or fields were requested; chosen here. Page 8 (Troubleshooting) features the High Background table: its heading and two complete reason/solution rows, insufficient blocking and not enough washing, both of which tie back to protocol steps described earlier in the guide. The two ruled troubleshooting tables ground cell by cell; every reason and solution resolves to its own cell (occurrence 0 is pinned because each also grounds, OFF, to its table's heading). The protocol-step pages were not featured: page 4's fixation and permeabilization text parsed as figure blocks, so values there box the whole column, and the protocol_steps array came back out of document order.",
+  "notes": "Features page 14, the gallery of stained samples, by request: the HUVEC example, with its cells and what the red and green channels mark and were stained with. The schema gained staining_examples in December 2026 to cover the gallery pages (13 to 15), which it had not described; the extraction was re-run on the existing dpt-3-pro-20261111 and dpt-3-verity-20261125 parses. The HUVEC example is featured because every one of its fields boxes its own words on both models. Vessel names are not featured: Verity misreads the superscripts in them (e.g. 'µ-Slide [ 0.4 Luer') and their ranges land on the product logo. Page 8 (the High Background troubleshooting table) was featured before; its reasons and solutions still ground cell by cell.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",
@@ -60,7 +60,7 @@
       "pages": 16,
       "service_tier": "standard",
       "parse_credits": 18.6,
-      "extract_credits": 15.5
+      "extract_credits": 18.5
     },
     {
       "parse_model": "dpt-3-verity-20261111",
@@ -78,7 +78,7 @@
       "pages": 16,
       "service_tier": "standard",
       "parse_credits": 5.3,
-      "extract_credits": 12.2
+      "extract_credits": 15.0
     }
   ]
 }

@@ -11,7 +11,7 @@ micrographs.
 | | |
 |---|---|
 | Pages | 16 |
-| Fields in the extraction schema | 19 |
+| Fields in the extraction schema | 28 |
 
 Both models ran at standard tier through the jobs API, and both extractions used
 `extract-20261111`.
@@ -66,15 +66,15 @@ six.
 |---|---|---|
 | Snapshot | `extract-20261111` | `extract-20261111` |
 | Output | [`runs/dpt-3-verity-20261125/extract-20261111/`](runs/dpt-3-verity-20261125/extract-20261111/) | [`runs/dpt-3-pro-20261111/extract-20261111/`](runs/dpt-3-pro-20261111/extract-20261111/) |
-| Processed (UTC) | 2026-12-21 21:28 | 2026-12-21 20:49 |
+| Processed (UTC) | 2026-12-21 23:44 | 2026-12-21 23:42 |
 | Region | US | US |
 
 ### Extract accuracy
 
 | | Verity markdown | Pro markdown |
 |---|---|---|
-| Fields requested | 19 | 19 |
-| Non-null fields returned | 13 | 19 |
+| Fields requested | 28 | 28 |
+| Non-null fields returned | 22 | 28 |
 | Accuracy | To come | To come |
 
 ### Extract speed
@@ -84,17 +84,17 @@ server load, so treat small differences between models as noise.
 
 | | Verity markdown | Pro markdown |
 |---|---|---|
-| Total | 111.5 s | 86.5 s |
-| Per schema field (19) | 5.87 s | 4.55 s |
-| Per value returned | 1.28 s | 0.82 s |
+| Total | 100.3 s | 133.0 s |
+| Per schema field (28) | 3.58 s | 4.75 s |
+| Per value returned | 0.64 s | 0.76 s |
 
 ### Extract cost
 
 | | Verity markdown | Pro markdown |
 |---|---|---|
-| Total | 12.2 credits | 15.5 credits |
-| Per schema field (19) | 0.642 credits | 0.816 credits |
-| Per value returned | 0.140 credits | 0.146 credits |
+| Total | 15.0 credits | 18.5 credits |
+| Per schema field (28) | 0.536 credits | 0.661 credits |
+| Per value returned | 0.096 credits | 0.106 credits |
 
 ## Origin
 

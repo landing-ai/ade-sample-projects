@@ -10,11 +10,17 @@
       "description": "Company that published the guide, as named in the manufacturer block on the back page"
     },
     "document_code": {
-      "type": ["string", "null"],
+      "type": [
+        "string",
+        "null"
+      ],
       "description": "The literature or document number printed on the back page, e.g. 'FL_AG_039'"
     },
     "version": {
-      "type": ["string", "null"],
+      "type": [
+        "string",
+        "null"
+      ],
       "description": "Version and date printed beside the document code, as printed, e.g. 'V 1.0 2019/09'"
     },
     "protocol_steps": {
@@ -30,26 +36,42 @@
           "reagents": {
             "type": "array",
             "description": "Reagents or solutions the guide names for this step, each with its concentration if one is given, e.g. '4% formalin solution (in PBS, pH 7.4)'",
-            "items": { "type": "string" }
+            "items": {
+              "type": "string"
+            }
           },
           "incubation_time": {
-            "type": ["string", "null"],
+            "type": [
+              "string",
+              "null"
+            ],
             "description": "How long the step's incubation lasts, as stated, e.g. '10 minutes' or '30 minutes up to one hour'; null if the guide gives none"
           },
           "temperature": {
-            "type": ["string", "null"],
+            "type": [
+              "string",
+              "null"
+            ],
             "description": "Incubation temperature as stated, e.g. 'room temperature'; null if none is given"
           },
           "wash_after": {
-            "type": ["string", "null"],
+            "type": [
+              "string",
+              "null"
+            ],
             "description": "The wash the guide prescribes after this step, as stated, e.g. '3x for 5 minutes in a washing solution'; null if none"
           },
           "key_caution": {
-            "type": ["string", "null"],
+            "type": [
+              "string",
+              "null"
+            ],
             "description": "The single most important warning or condition the guide gives for this step, in one sentence"
           }
         },
-        "required": ["step_name"]
+        "required": [
+          "step_name"
+        ]
       }
     },
     "troubleshooting": {
@@ -71,7 +93,11 @@
             "description": "The Solution column, as printed"
           }
         },
-        "required": ["problem", "reason", "solution"]
+        "required": [
+          "problem",
+          "reason",
+          "solution"
+        ]
       }
     },
     "vessel_comparison": {
@@ -80,16 +106,127 @@
       "items": {
         "type": "object",
         "properties": {
-          "vessel_type": { "type": "string", "description": "Column heading, e.g. 'Channel Slides'" },
-          "bottom_material": { "type": ["string", "null"], "description": "Bottom material row" },
-          "additional_coverslips_required": { "type": ["string", "null"], "description": "Additional coverslips required? row, as printed" },
-          "microscope_type": { "type": ["string", "null"], "description": "Microscope type row" },
-          "mounting_medium": { "type": ["string", "null"], "description": "Mounting medium row" },
-          "sample_storage": { "type": ["string", "null"], "description": "Sample storage row" }
+          "vessel_type": {
+            "type": "string",
+            "description": "Column heading, e.g. 'Channel Slides'"
+          },
+          "bottom_material": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Bottom material row"
+          },
+          "additional_coverslips_required": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Additional coverslips required? row, as printed"
+          },
+          "microscope_type": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Microscope type row"
+          },
+          "mounting_medium": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Mounting medium row"
+          },
+          "sample_storage": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Sample storage row"
+          }
         },
-        "required": ["vessel_type"]
+        "required": [
+          "vessel_type"
+        ]
+      }
+    },
+    "staining_examples": {
+      "type": "array",
+      "description": "One entry per example image in the guide's gallery of stained samples, each headed by a title such as 'Rat Hippocampal Neuron and Astrocyte Staining', in the order printed",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "description": "The example's heading, as printed"
+          },
+          "cells": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The cells or tissue imaged, as named in the description, e.g. 'Human umbilical vein endothelial cells (HUVECs)'"
+          },
+          "culture_conditions": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "How the cells were cultured, if stated, e.g. 'under flow conditions'; null otherwise"
+          },
+          "vessel": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The ibidi vessel the cells were cultured in, as named in the description"
+          },
+          "imaging": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The microscopy method, objective or immersion, if stated, e.g. 'Confocal microscopy'; null otherwise"
+          },
+          "stains": {
+            "type": "array",
+            "description": "Each color named in the description and what it marks, in the order given",
+            "items": {
+              "type": "object",
+              "properties": {
+                "color": {
+                  "type": "string",
+                  "description": "The color as printed, e.g. 'Red'"
+                },
+                "target": {
+                  "type": "string",
+                  "description": "What that color marks, e.g. 'actin cytoskeleton' or 'Synapsin 1'"
+                },
+                "reagent": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "The antibody, dye or conjugate named for it, e.g. 'Cy5-conjugated antibody' or 'DAPI'; null if none is named"
+                }
+              }
+            }
+          },
+          "data_credit": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The 'Data by' credit, without the words 'Data by'"
+          }
+        }
       }
     }
   },
-  "required": ["guide_title", "protocol_steps", "troubleshooting"]
+  "required": [
+    "guide_title",
+    "protocol_steps",
+    "troubleshooting"
+  ]
 }
