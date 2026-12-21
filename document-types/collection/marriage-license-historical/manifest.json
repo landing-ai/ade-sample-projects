@@ -38,13 +38,13 @@
       "large_box": "Pro boxes handwriting by line, not by word: the box spans the handwritten name and the printed line below it"
     },
     {
-      "path": "marriage_return.officiant_title",
-      "label": "Officiant (handwritten)",
+      "path": "affidavit.sworn_date",
+      "label": "Sworn (handwritten)",
       "occurrence": 0,
-      "large_box": "Pro boxes the handwritten marriage return as one region, so the title's box covers the whole return"
+      "large_box": "Pro boxes the handwritten signature block as one region, so the date's box covers the whole block"
     }
   ],
-  "notes": "The request asked for the photograph to be used as is; it was, unredacted, under the historical-record and public-figure exemptions with the evidence in clearance_note. No feature page or fields were requested. The overlay follows the license from issue to return: its number, the two people named in the sworn affidavit, the probate judge who granted it, and the officiant's line in the marriage return. Named individuals are featured because they are the substance of a marriage license and here they are a president and first lady, both long deceased. The dates ground OFF only because the schema normalizes them to YYYY-MM-DD. Changed in December 2026: two handwritten values are featured again because dpt-3-pro-20261111 reads them correctly, Helen L Herron in the affidavit and 'Minister of the Gospel' in the marriage return; their boxes are large because Pro boxes handwriting by line or region, and each says so in large_box. The other handwritten names are still not featured because they are misread (the applicant as \"William A Saft\", the return's spouses as \"William H. Watt\" and \"Helen L. Harrn\", the officiant as \"A. Blige\"), and the judge and deputy clerk parse only as [signature]. The license number, 165, is also handwritten.",
+  "notes": "The request asked for the photograph to be used as is; it was, unredacted, under the historical-record and public-figure exemptions with the evidence in clearance_note. No feature page or fields were requested. The overlay follows the license from issue to return: its number, the two people named in the sworn affidavit, the probate judge who granted it, and the officiant's line in the marriage return. Named individuals are featured because they are the substance of a marriage license and here they are a president and first lady, both long deceased. Changed in December 2026: two handwritten values are featured again because dpt-3-pro-20261111 reads them correctly: Helen L Herron in the affidavit, and the date it was sworn, 19 June 1886 (normalized to 1886-06-19). Their boxes are large because Pro boxes handwriting by line or region, and each says so in large_box. The marriage return's date is not featured: its range stops at 'A.D. 18' and its box lands on 'MARRIED, on the'. 'Minister of the Gospel' is also read correctly but boxes the whole return. The other handwritten names are still not featured because they are misread (the applicant as \"William A Saft\", the return's spouses as \"William H. Watt\" and \"Helen L. Harrn\", the officiant as \"A. Blige\"), and the judge and deputy clerk parse only as [signature]. The license number, 165, is also handwritten.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",
