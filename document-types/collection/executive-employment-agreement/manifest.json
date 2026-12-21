@@ -27,10 +27,8 @@
       "occurrence": 0
     },
     {
-      "path": "compensation.base_salary",
-      "label": "Base salary",
-      "occurrence": 0,
-      "large_box": "Grounded to the clause that states it; the box spans the clause"
+      "path": "compensation.pay_frequency",
+      "label": "Pay frequency"
     },
     {
       "path": "compensation.annual_increase_percent",
@@ -38,13 +36,11 @@
       "occurrence": 0
     },
     {
-      "path": "compensation.longevity_payments[2].amount",
-      "label": "Longevity payment",
-      "occurrence": 0,
-      "large_box": "Grounded to the clause that states it; the box spans the clause"
+      "path": "compensation.base_salary_period",
+      "label": "Salary period"
     }
   ],
-  "notes": "Page 2 carries the commercial core of the contract: the five-year term, the first-year base salary, the 4.0% annual increase and the longevity schedule, so one overlay reads as the deal itself. The request suggested exactly this page and these terms. Base salary and the annual increase are pinned to their second occurrence, the numeric forms ($235,553.00 and 4.0%), because the first occurrence grounds to the spelled-out salary line, which does not contain the figure. Of the three longevity payments the $7,500 one is featured, since its grounded line carries the amount and its effective date together. No personal name is featured, by design: the role is enough to tell the story.",
+  "notes": "Page 2 carries the commercial core of the contract: the five-year term, how and over what period the salary is paid, and the 4.0% annual increase. No personal name is featured, by design: the role is enough to tell the story. Base salary and the $7,500 longevity payment were featured until December 2026; on dpt-3-pro-20261111 both ground to the whole clause that states them, so their boxes covered most of the paragraph, and they were replaced by the pay frequency and the salary period.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",
