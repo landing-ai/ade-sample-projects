@@ -1,0 +1,568 @@
+{
+  "extraction": {
+    "company_info": {
+      "email": "torontosales@aeblake.ca",
+      "gstin": null,
+      "pan": null,
+      "phone": "+1-416-431-0440",
+      "representative": "Perry Chan OR Jeff Kang",
+      "supplier_address": "A.E. Blake Sales Ltd., 100 Consilium Place, Suite 200, Scarborough, ON M1H 3E3",
+      "supplier_name": "A.E. Blake Sales Ltd."
+    },
+    "customer_info": {
+      "customer_email": "ap@nelsonindust.com",
+      "sold_to_address": "1155 Squires Beach Road, PICKERING, Ontario, Canada L1W 3T9",
+      "sold_to_name": "NELSON INDUSTRIAL FABRICATORS"
+    },
+    "invoice_info": {
+      "invoice_date": "2022-01-24",
+      "invoice_date_raw": "Jan 24 2022",
+      "invoice_number": "138277",
+      "order_date": "2022-01-19",
+      "po_number": "P.067967",
+      "status": null
+    },
+    "line_items": [
+      {
+        "amount": 734.27,
+        "description": "HD Graphite Canvas 6\"x 50yds 50 yards/roll",
+        "line_number": "30",
+        "price": null,
+        "quantity": 1,
+        "sku": "110947",
+        "total": 734.27,
+        "unit_price": 734.27
+      },
+      {
+        "amount": 1369.0,
+        "description": "3M 777F RBC Belt 6\"x202\" 60YF 10belts/case (+/-10%)",
+        "line_number": "40",
+        "price": null,
+        "quantity": 20,
+        "sku": "102044",
+        "total": 1369.0,
+        "unit_price": 68.45
+      },
+      {
+        "amount": 639.8,
+        "description": "3M 777F RBC Belt 6\"x202\" 80YF 10belts/case (+/-10%)",
+        "line_number": "50",
+        "price": null,
+        "quantity": 10,
+        "sku": "102046",
+        "total": 639.8,
+        "unit_price": 63.98
+      }
+    ],
+    "order_details": {
+      "payment_terms": "Net 30 Days",
+      "ship_date": "2022-01-24",
+      "ship_via": "UPS 3rd Party 139 2X5",
+      "tracking_number": "1078685"
+    },
+    "totals_summary": {
+      "currency": "CAD",
+      "handling_fee": null,
+      "shipping": null,
+      "subtotal": 2743.07,
+      "tax": 356.6,
+      "total_due": 3099.67,
+      "total_due_raw": "$ 3,099.67 CAD"
+    }
+  },
+  "extraction_metadata": {
+    "company_info": {
+      "email": {
+        "ranges": [
+          {
+            "end": 200,
+            "start": 177
+          }
+        ],
+        "value": "torontosales@aeblake.ca"
+      },
+      "gstin": {
+        "ranges": null,
+        "value": null
+      },
+      "pan": {
+        "ranges": null,
+        "value": null
+      },
+      "phone": {
+        "ranges": null,
+        "value": "+1-416-431-0440"
+      },
+      "representative": {
+        "ranges": [
+          {
+            "end": 979,
+            "start": 956
+          }
+        ],
+        "value": "Perry Chan OR Jeff Kang"
+      },
+      "supplier_address": {
+        "ranges": [
+          {
+            "end": 85,
+            "start": 64
+          },
+          {
+            "end": 105,
+            "start": 86
+          },
+          {
+            "end": 115,
+            "start": 106
+          },
+          {
+            "end": 131,
+            "start": 116
+          },
+          {
+            "end": 139,
+            "start": 132
+          }
+        ],
+        "value": "A.E. Blake Sales Ltd., 100 Consilium Place, Suite 200, Scarborough, ON M1H 3E3"
+      },
+      "supplier_name": {
+        "ranges": [
+          {
+            "end": 85,
+            "start": 64
+          }
+        ],
+        "value": "A.E. Blake Sales Ltd."
+      }
+    },
+    "customer_info": {
+      "customer_email": {
+        "ranges": [
+          {
+            "end": 349,
+            "start": 330
+          }
+        ],
+        "value": "ap@nelsonindust.com"
+      },
+      "sold_to_address": {
+        "ranges": [
+          {
+            "end": 295,
+            "start": 266
+          },
+          {
+            "end": 319,
+            "start": 296
+          },
+          {
+            "end": 349,
+            "start": 320
+          },
+          {
+            "end": 376,
+            "start": 350
+          },
+          {
+            "end": 384,
+            "start": 377
+          }
+        ],
+        "value": "1155 Squires Beach Road, PICKERING, Ontario, Canada L1W 3T9"
+      },
+      "sold_to_name": {
+        "ranges": [
+          {
+            "end": 295,
+            "start": 266
+          }
+        ],
+        "value": "NELSON INDUSTRIAL FABRICATORS"
+      }
+    },
+    "invoice_info": {
+      "invoice_date": {
+        "ranges": [
+          {
+            "end": 245,
+            "start": 228
+          }
+        ],
+        "value": "2022-01-24"
+      },
+      "invoice_date_raw": {
+        "ranges": [
+          {
+            "end": 245,
+            "start": 234
+          }
+        ],
+        "value": "Jan 24 2022"
+      },
+      "invoice_number": {
+        "ranges": [
+          {
+            "end": 227,
+            "start": 221
+          }
+        ],
+        "value": "138277"
+      },
+      "order_date": {
+        "ranges": [
+          {
+            "end": 740,
+            "start": 729
+          }
+        ],
+        "value": "2022-01-19"
+      },
+      "po_number": {
+        "ranges": [
+          {
+            "end": 720,
+            "start": 712
+          }
+        ],
+        "value": "P.067967"
+      },
+      "status": {
+        "ranges": null,
+        "value": null
+      }
+    },
+    "line_items": [
+      {
+        "amount": {
+          "ranges": [
+            {
+              "end": 1320,
+              "start": 1314
+            }
+          ],
+          "value": 734.27
+        },
+        "description": {
+          "ranges": [
+            {
+              "end": 1265,
+              "start": 1223
+            }
+          ],
+          "value": "HD Graphite Canvas 6\"x 50yds 50 yards/roll"
+        },
+        "line_number": {
+          "ranges": [
+            {
+              "end": 1199,
+              "start": 1197
+            }
+          ],
+          "value": "30"
+        },
+        "price": {
+          "ranges": null,
+          "value": null
+        },
+        "quantity": {
+          "ranges": [
+            {
+              "end": 1275,
+              "start": 1274
+            }
+          ],
+          "value": 1
+        },
+        "sku": {
+          "ranges": [
+            {
+              "end": 1214,
+              "start": 1208
+            }
+          ],
+          "value": "110947"
+        },
+        "total": {
+          "ranges": [
+            {
+              "end": 1320,
+              "start": 1314
+            }
+          ],
+          "value": 734.27
+        },
+        "unit_price": {
+          "ranges": [
+            {
+              "end": 1291,
+              "start": 1285
+            }
+          ],
+          "value": 734.27
+        }
+      },
+      {
+        "amount": {
+          "ranges": [
+            {
+              "end": 1472,
+              "start": 1463
+            }
+          ],
+          "value": 1369.0
+        },
+        "description": {
+          "ranges": [
+            {
+              "end": 1415,
+              "start": 1364
+            }
+          ],
+          "value": "3M 777F RBC Belt 6\"x202\" 60YF 10belts/case (+/-10%)"
+        },
+        "line_number": {
+          "ranges": [
+            {
+              "end": 1340,
+              "start": 1338
+            }
+          ],
+          "value": "40"
+        },
+        "price": {
+          "ranges": null,
+          "value": null
+        },
+        "quantity": {
+          "ranges": [
+            {
+              "end": 1426,
+              "start": 1424
+            }
+          ],
+          "value": 20
+        },
+        "sku": {
+          "ranges": [
+            {
+              "end": 1355,
+              "start": 1349
+            }
+          ],
+          "value": "102044"
+        },
+        "total": {
+          "ranges": [
+            {
+              "end": 1472,
+              "start": 1463
+            }
+          ],
+          "value": 1369.0
+        },
+        "unit_price": {
+          "ranges": [
+            {
+              "end": 1441,
+              "start": 1436
+            }
+          ],
+          "value": 68.45
+        }
+      },
+      {
+        "amount": {
+          "ranges": [
+            {
+              "end": 1621,
+              "start": 1616
+            }
+          ],
+          "value": 639.8
+        },
+        "description": {
+          "ranges": [
+            {
+              "end": 1567,
+              "start": 1516
+            }
+          ],
+          "value": "3M 777F RBC Belt 6\"x202\" 80YF 10belts/case (+/-10%)"
+        },
+        "line_number": {
+          "ranges": [
+            {
+              "end": 1492,
+              "start": 1490
+            }
+          ],
+          "value": "50"
+        },
+        "price": {
+          "ranges": null,
+          "value": null
+        },
+        "quantity": {
+          "ranges": [
+            {
+              "end": 1578,
+              "start": 1576
+            }
+          ],
+          "value": 10
+        },
+        "sku": {
+          "ranges": [
+            {
+              "end": 1507,
+              "start": 1501
+            }
+          ],
+          "value": "102046"
+        },
+        "total": {
+          "ranges": [
+            {
+              "end": 1621,
+              "start": 1616
+            }
+          ],
+          "value": 639.8
+        },
+        "unit_price": {
+          "ranges": [
+            {
+              "end": 1593,
+              "start": 1588
+            }
+          ],
+          "value": 63.98
+        }
+      }
+    ],
+    "order_details": {
+      "payment_terms": {
+        "ranges": [
+          {
+            "end": 947,
+            "start": 936
+          }
+        ],
+        "value": "Net 30 Days"
+      },
+      "ship_date": {
+        "ranges": [
+          {
+            "end": 1765,
+            "start": 1719
+          }
+        ],
+        "value": "2022-01-24"
+      },
+      "ship_via": {
+        "ranges": [
+          {
+            "end": 1045,
+            "start": 1024
+          }
+        ],
+        "value": "UPS 3rd Party 139 2X5"
+      },
+      "tracking_number": {
+        "ranges": [
+          {
+            "end": 2168,
+            "start": 2161
+          }
+        ],
+        "value": "1078685"
+      }
+    },
+    "totals_summary": {
+      "currency": {
+        "ranges": [
+          {
+            "end": 2018,
+            "start": 2015
+          }
+        ],
+        "value": "CAD"
+      },
+      "handling_fee": {
+        "ranges": null,
+        "value": null
+      },
+      "shipping": {
+        "ranges": null,
+        "value": null
+      },
+      "subtotal": {
+        "ranges": [
+          {
+            "end": 1819,
+            "start": 1809
+          }
+        ],
+        "value": 2743.07
+      },
+      "tax": {
+        "ranges": [
+          {
+            "end": 1904,
+            "start": 1899
+          }
+        ],
+        "value": 356.6
+      },
+      "total_due": {
+        "ranges": [
+          {
+            "end": 2018,
+            "start": 2004
+          }
+        ],
+        "value": 3099.67
+      },
+      "total_due_raw": {
+        "ranges": [
+          {
+            "end": 2018,
+            "start": 2004
+          }
+        ],
+        "value": "$ 3,099.67 CAD"
+      }
+    }
+  },
+  "markdown": "[logo: LES VENTES A.E. BLAKE A.E. BLAKE SALES Invoice Facture]\n\nA.E. Blake Sales Ltd.\n100 Consilium Place\nSuite 200\nScarborough, ON\nM1H 3E3\n\nTel. 416 431 0440\nFax. 416 431 0450\ntorontosales@aeblake.ca\nwww.aeblake.ca\n\nNO: 138277\nDATE: Jan 24 2022\n\nVendu à - Sold To\n\nNELSON INDUSTRIAL FABRICATORS\n1155 Squires Beach Road\nInvoices: ap@nelsonindust.com\nPICKERING, Ontario, Canada\nL1W 3T9\n\nLivré à - Ship To\n\nNELSON INDUSTRIAL FABRICATORS\n1155 Squires Beach Road\nInvoices: ap@nelsonindust.com\nPICKERING, Ontario, Canada\nL1W 3T9\n\n<table><tr><td>COMPTE CLIENT/ CUSTOMER ACCOUNT</td><td>BON D'ACHAT CLIENT/ CUSTOMER PO</td><td>DATE COMMANDÉ/ ORDER DATE</td><td>COMMANDE AEB/ AEB ORDER</td></tr><tr><td>10101978</td><td>P.067967</td><td>Jan 19 2022</td><td>50002892</td></tr></table>\n\n<table><tr><td>TERMES/ TERMS</td><td>REPRÉSENTANT/ REPRESENTATIVE</td><td>CONDITIONS D'EXPÉDITION/ SHIPPING TERMS</td><td>LIVRÉ PAR/ SHIP VIA</td></tr><tr><td>Net 30 Days</td><td>Perry Chan OR Jeff Kang</td><td>Prepaid on orders over $600</td><td>UPS 3rd Party 139 2X5</td></tr></table>\n\n<table><tr><td>#</td><td>ITEM</td><td>DESCRIPTION</td><td>QTÉ/QTY</td><td>PRIX/PRICE</td><td>U/M</td><td>EXTENSION</td></tr><tr><td>30</td><td>110947</td><td>HD Graphite Canvas 6\"x 50yds 50 yards/roll</td><td>1</td><td>$734.27</td><td>Each</td><td>$734.27</td></tr><tr><td>40</td><td>102044</td><td>3M 777F RBC Belt 6\"x202\" 60YF 10belts/case (+/-10%)</td><td>20</td><td>$68.45</td><td>Each</td><td>$1,369.00</td></tr><tr><td>50</td><td>102046</td><td>3M 777F RBC Belt 6\"x202\" 80YF 10belts/case (+/-10%)</td><td>10</td><td>$63.98</td><td>Each</td><td>$639.80</td></tr></table>\n\nCourrier / Carrier: JD SMITH\n\nBon d'emballage / Packing Slip: 50002892-10659\nDate D'expédition / Shipping Date: Jan 24 2022\n\n<table><tr><td></td><td>S. Total:</td><td>$ 2,743.07</td></tr><tr><td>http://www.aeblake.ca/en/terms.php</td><td>13% HST:</td><td>$ 356.60</td></tr><tr><td>Merci - - - Thank you Votre contact - Your contact: DRAKE</td><td>Total:</td><td>$ 3,099.67 CAD</td></tr></table>\n\nNo. T.P.S. - G.S.T. No. : R100064716 No. T.V.Q. - Q.S.T. No. : M1000098741TQ0001JT\n\nPage 1/1\n\nMontréal - Toronto\n\nWaybill: 1078685\n\n<!-- doc_id=parse-01mad80z2s2bjt5t20jdc4bvj3 -->",
+  "metadata": {
+    "job_id": "extract-01mad814kmek1mtn98vnkybkry",
+    "version": null,
+    "model_version": "extract-20261111",
+    "duration_ms": 36166,
+    "doc_id": "parse-01mad80z2s2bjt5t20jdc4bvj3",
+    "credit_usage": 0.0,
+    "billing": {
+      "service_tier": "standard",
+      "total_credits": 2.0,
+      "input_markdown_chars": null,
+      "output_extraction_chars": null
+    },
+    "input_markdown_chars": 2218,
+    "output_extraction_chars": 1480,
+    "range_units": "unicode_codepoints",
+    "openapi_spec": "https://api.ade.landing.ai/openapi.json",
+    "filename": "inline_markdown.md",
+    "org_id": "u3z0u1hn4acl"
+  },
+  "output_ref": null,
+  "schema_violation_error": "The value at 'company_info.gstin' was not found in the document, so null was returned. Since the schema requires a non-null value, verify that the document indeed doesn't contain this data, and if so, update the schema to allow null by adding 'null' to the field's type (e.g., type: ['string', 'null']) or by setting nullable: true.",
+  "warnings": [
+    {
+      "code": "nonconformant_output",
+      "msg": "The value at 'company_info.gstin' was not found in the document, so null was returned. Since the schema requires a non-null value, verify that the document indeed doesn't contain this data, and if so, update the schema to allow null by adding 'null' to the field's type (e.g., type: ['string', 'null']) or by setting nullable: true."
+    }
+  ]
+}

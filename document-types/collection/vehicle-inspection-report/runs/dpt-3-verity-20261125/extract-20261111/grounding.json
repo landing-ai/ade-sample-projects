@@ -1,0 +1,108 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 3,
+  "preview_pages": [
+    1,
+    2,
+    3
+  ],
+  "fields": [
+    {
+      "path": "vehicle.manufacturer",
+      "label": "Manufacturer",
+      "value": "BMW",
+      "page": 1,
+      "box": {
+        "xmin": 0.24315,
+        "ymin": 0.35946,
+        "xmax": 0.27234,
+        "ymax": 0.36611
+      },
+      "range": {
+        "end": 459,
+        "start": 456
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "vehicle-manufacturer.png"
+    },
+    {
+      "path": "vehicle.model",
+      "label": "Model",
+      "value": "X6",
+      "page": 1,
+      "box": {
+        "xmin": 0.24284,
+        "ymin": 0.37281,
+        "xmax": 0.25652,
+        "ymax": 0.38003
+      },
+      "range": {
+        "end": 511,
+        "start": 509
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "vehicle-model.png"
+    },
+    {
+      "path": "vehicle.model_year",
+      "label": "Model year",
+      "value": 2013,
+      "page": 1,
+      "box": {
+        "xmin": 0.24298,
+        "ymin": 0.40055,
+        "xmax": 0.26724,
+        "ymax": 0.40749
+      },
+      "range": {
+        "end": 667,
+        "start": 663
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "vehicle-model_year.png"
+    },
+    {
+      "path": "vehicle.odometer_km",
+      "label": "Odometer (km)",
+      "value": 143723,
+      "page": 1,
+      "box": {
+        "xmin": 0.24311,
+        "ymin": 0.41404,
+        "xmax": 0.3053,
+        "ymax": 0.42205
+      },
+      "range": {
+        "end": 753,
+        "start": 743
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "vehicle-odometer_km.png"
+    },
+    {
+      "path": "component_ratings[12].condition",
+      "label": "Vehicle body condition",
+      "value": "As Expected",
+      "page": 1,
+      "box": {
+        "xmin": 0.41502,
+        "ymin": 0.67587,
+        "xmax": 0.47513,
+        "ymax": 0.6835
+      },
+      "range": {
+        "end": 2767,
+        "start": 2756
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "component_ratings-12-condition.png"
+    }
+  ]
+}

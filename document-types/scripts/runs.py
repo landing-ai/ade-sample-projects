@@ -176,6 +176,21 @@ def is_current(run: Run) -> bool:
             and run.extract_model == EXTRACT_MODEL)
 
 
+# A featured box larger than this share of the page has usually fallen back to a whole
+# block, figure or card rather than the value. A manifest field that is meant to box
+# something that large (a chart, a stamp, an ID card with no word boxes) says why in
+# "large_box".
+MAX_BOX_AREA = 0.03
+
+
+def box_area(box: dict) -> float:
+    return (box["xmax"] - box["xmin"]) * (box["ymax"] - box["ymin"])
+
+
+def oversized(spec: dict, box: dict) -> bool:
+    return box_area(box) > MAX_BOX_AREA and not spec.get("large_box")
+
+
 def occurrence_for(spec: dict, run: Run) -> int:
     """Which of a field's ranges to box. "occurrence" is a number, or, when two parse
     models report a value's appearances in a different order, a map from parse model

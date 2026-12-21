@@ -1,18 +1,35 @@
 TEST DOCUMENT
 
 CO/AGY    13   / 94        T#    526326759
-B#    73944
+                                B#    73944
 
 FLORIDA VEHICLE REGISTRATION
 
-<table>
-<tr><td>PLATE</td><td>429MAI</td><td colspan="5">DECAL **00019601** Expires **Midnight Thu 1/1/2015**</td><td colspan="2"></td><td></td></tr>
-<tr><td>YR/MK<br>VIN<br>Plate Type</td><td>2005/CHEV<br>1POLKTESTPR<br>RGR</td><td>BODY<br>NT123<br>NET WT</td><td>4D<br><br>4500</td><td>COLOR<br>TITLE</td><td>BLU<br>100020689</td><td>Reg. Tax<br>Init. Reg.<br>County Fee</td><td>68.15<br>3.00</td><td>Class Code<br>Tax Months<br>Back Tax Mos</td><td>1<br>12</td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td>Mail Fee</td><td></td><td>Credit Class</td><td></td></tr>
-<tr><td>DL/FEID</td><td>S101074959542</td><td></td><td></td><td></td><td></td><td>Sales Tax</td><td></td><td>Credit Months</td><td></td></tr>
-<tr><td>Date Issued</td><td>11/5/2013</td><td>Plate Issued</td><td>1/22/2013</td><td></td><td></td><td>Voluntary Fees</td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td>Grand Total</td><td>71.15</td><td></td><td></td></tr>
-</table>
+- **PLATE**: 429MAI
+- **DECAL**: 00019601
+- **Expires**: Midnight Thu 1/1/2015
+- **YR/MK**: 2005/CHEV
+- **BODY**: 4D
+- **COLOR**: BLU
+- **Reg. Tax**: 68.15
+- **Class Code**: 1
+- **VIN**: 1POLKTESTPRINT123
+- **TITLE**: 100020689
+- **Init. Reg.**: [blank]
+- **Tax Months**: 12
+- **Plate Type**: RGR
+- **NET WT**: 4500
+- **County Fee**: 3.00
+- **Back Tax Mos**: [blank]
+- **Mail Fee**: [blank]
+- **Credit Class**: [blank]
+- **DL/FEID**: S101074959542
+- **Sales Tax**: [blank]
+- **Credit Months**: [blank]
+- **Date Issued**: 11/5/2013
+- **Plate Issued**: 1/22/2013
+- **Voluntary Fees**: [blank]
+- **Grand Total**: 71.15
 
 SAMPLE SAMPLE, SAMMY D SAMPLE JR
 2900 NEIL KIRKMAN BLDG
@@ -30,4 +47,4 @@ TALLAHASSEE, FL  32399-0001
 
 RGR - FLORIDA REGULAR
 
-<!-- doc_id=parse-01m7rz9j6br0ymtqbfkdj4xwvj -->
+<!-- doc_id=parse-01mad6pen8nsefk54x34fsnrd3 -->

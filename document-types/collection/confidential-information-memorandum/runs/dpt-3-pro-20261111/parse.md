@@ -2,14 +2,20 @@ CONFIDENTIAL INFORMATION MEMORANDUM
 
 # CONFIDENTIAL INFORMATION MEMORANDUM
 
-PTL Holdings Limited, PTL Services (Equipment) Limited, CSL Services (Industrial)
-Limited, & 9263357 Canada Inc.
+PTL Holdings Limited, PTL Services (Equipment) Limited, CSL Services (Industrial) Limited, & 9263357 Canada Inc.
 
 MAY 2018
 
-<figure type="PHOTOGRAPH"><description>Photograph of a roadside construction site at dusk beside a calm body of water. A yellow Volvo excavator with a black arm sits on a graded gravel platform, next to a small orange-and-yellow vibratory roller. On the right, a yellow dump truck with an orange bed is parked at the edge of the work area. The gravel fill slopes down to a retaining wall of large grey boulders at the lower left, with a corrugated metal culvert pipe embedded in the rocks. A paved road with a white guardrail runs along the upper left, with a white building and evergreen trees on the slopes. Distant hills and a pale sunset sky fill the background.</description></figure>
+<figure type="PHOTOGRAPH">
+VOLVO
 
-<figure type="PHOTOGRAPH"><description>Aerial photograph of a mining or drilling site in a rugged, forested landscape of rolling hills and low mountains under a pale blue sky. A gravel access road runs along the left edge and curves toward a cleared, dusty work area in the center. The site holds a long, low gray-roofed building near the top center, numerous parked trucks, drilling rigs, equipment, white storage tanks, and scattered vehicles and machinery arranged across the cleared ground. A rocky exposed cut face rises on the right side of the clearing. Dense green conifer forest surrounds the site, with a small lake visible to the right and light green meadows in the foreground. A small logo watermark appears in the lower right corner.</description></figure>
+<description>Photograph of a roadside construction site at dusk, with a gravel fill pad built up above a rock-armoured slope. A black and yellow VOLVO excavator works on the pad, a small yellow roller sits beside it, and an orange dump truck is at the right edge. A corrugated metal culvert pipe sits in the rock at lower left. Water and hills show behind the site, and a guardrailed road runs at upper left.</description>
+</figure>
+
+<figure type="PHOTOGRAPH">
+
+<description>Photograph of an aerial view of a drilling and exploration site in rolling, forested terrain with bare rock outcrops and small ponds. A gravel pad holds parked trucks, drill rigs, equipment and a long low building, with an excavated rock face at its right edge. A gravel access road runs along the left side. A small logo sits in the lower right corner, too small to read.</description>
+</figure>
 
 BDO Canada Limited is an affiliate of BDO Canada LLP. BDO Canada LLP, a Canadian limited partnership is a member of BDO International Limited, A UK Company limited by guarantees and forms part of the international BDO network of independent member firms.
 
@@ -17,7 +23,7 @@ BDO Canada Limited is an affiliate of BDO Canada LLP. BDO Canada LLP, a Canadian
 
 CONFIDENTIAL INFORMATION MEMORANDUM
 
-## NOTICE
+**NOTICE**
 
 This Confidential Information Memorandum has been prepared by BDO Canada Limited, solely in its capacity as Receiver of the PTL Group (as defined herein), from information obtained from the PTL Group, its officers and directors and other sources, all of which have not been independently verified by the Receiver.
 
@@ -30,13 +36,13 @@ May 2018
 - **To**: ALL PROSPECTIVE PURCHASERS
 - **Re**: PTL Holdings Limited, PTL Services (Equipment) Limited, CSL Services (Industrial)<br>Limited, & 9263357 Canada Inc.
 
-BDO Canada Limited (hereinafter referred to as the “**Receiver**”), in its capacity as Court-appointed Receiver of PTL Holdings Limited, PTL Services (Equipment) Limited, CSL Services (Industrial) Limited, & 9263357 Canada Inc., (together the "**Companies**" or “**PTL Group**”) encloses herewith a Confidential Information Memorandum with respect to the properties, assets and undertakings of the Companies.
+BDO Canada Limited (hereinafter referred to as the "**Receiver**"), in its capacity as Court-appointed Receiver of PTL Holdings Limited, PTL Services (Equipment) Limited, CSL Services (Industrial) Limited, & 9263357 Canada Inc., (together the "**Companies**" or "**PTL Group**") encloses herewith a Confidential Information Memorandum with respect to the properties, assets and undertakings of the Companies.
 
-The Receiver was appointed pursuant to an Order of the Supreme Court of Newfoundland and Labrador in Bankruptcy and Insolvency (the **“Court”**) dated May 11, 2018 (the **“Receivership Order”**). The Receivership Order authorizes the Receiver to, among other things, market any or all of the assets and operations (collectively, the **“Assets”**) of PTL Group, including advertising and soliciting offers and negotiating such terms and conditions of sale as the Receiver, in its discretion, may deem appropriate, which sale process the Receiver outlines herein (the **“Sale Process”**). The Sale Process developed by the Receiver is outlined herein and attached hereto as **Appendix “A”**.
+The Receiver was appointed pursuant to an Order of the Supreme Court of Newfoundland and Labrador in Bankruptcy and Insolvency (the **"Court"**) dated May 11, 2018 (the **"Receivership Order"**). The Receivership Order authorizes the Receiver to, among other things, market any or all of the assets and operations (collectively, the **"Assets"**) of PTL Group, including advertising and soliciting offers and negotiating such terms and conditions of sale as the Receiver, in its discretion, may deem appropriate, which sale process the Receiver outlines herein (the **"Sale Process"**). The Sale Process developed by the Receiver is outlined herein and attached hereto as **Appendix "A"**.
 
-Prospective purchasers (“**Bidders**”) are invited to submit offers for the purchase of the Assets of the Companies. The PTL Group provides Site and equipment services, garage and repair services, yard storage space (20 secure acres of level laydown area including 3,200 sq. foot indoor storage), rock and aggregate supply (with permits for 6 Quarries) in addition to civil construction and engineering services.
+Prospective purchasers ("**Bidders**") are invited to submit offers for the purchase of the Assets of the Companies. The PTL Group provides Site and equipment services, garage and repair services, yard storage space (20 secure acres of level laydown area including 3,200 sq. foot indoor storage), rock and aggregate supply (with permits for 6 Quarries) in addition to civil construction and engineering services.
 
-This Confidential Information Memorandum is provided to Bidders subject to the terms and conditions of a Confidentiality and Non-Disclosure Agreement (**"NDA"**) and is not to be used by any other person without the express written consent of the Receiver.
+This Confidential Information Memorandum is provided to Bidders subject to the terms and conditions of a Confidentiality and Non-Disclosure Agreement ("**NDA**") and is not to be used by any other person without the express written consent of the Receiver.
 
 The deadline for the submission of binding offers is **2:00 p.m. (NDT) on Thursday, June 14, 2018**, in accordance with the Sale Process. The Sale Process should not be construed as a sale by tender. For greater certainty, offers will be considered on an individual basis by the Receiver, as and when received and nothing contained herein prevents the Receiver from accepting an offer prior to June 14, 2018. The highest or any offer may not necessarily be accepted. The Receiver's acceptance of an offer made pursuant to the Sale Process will be conditional upon the Receiver obtaining the approval of the Court.
 
@@ -51,9 +57,9 @@ Yours very truly,
 
 <!-- PAGE BREAK -->
 
-## Disclaimer and Notice of Confidentiality
+# Disclaimer and Notice of Confidentiality
 
-This Confidential Information Memorandum (the **“CIM”** or **“Memorandum”**) has been prepared by BDO Canada Limited, solely in its capacity as Receiver of the PTL Group, from information obtained from the Companies and other sources, all of which has not been independently verified by the Receiver (the **“Information”**).
+This Confidential Information Memorandum (the **"CIM"** or **"Memorandum"**) has been prepared by BDO Canada Limited, solely in its capacity as Receiver of the PTL Group, from information obtained from the Companies and other sources, all of which has not been independently verified by the Receiver (the **"Information"**).
 
 This Memorandum is being provided to Bidders, pursuant to the Sale Process for reference purposes only and to assist them in conducting their evaluation of the Assets and the PTL Group. By receiving this Memorandum or other information concerning the Sale Process and the PTL Group, each Bidder accepts and acknowledges that:
 
@@ -112,18 +118,18 @@ Fax: 905-555-0123
 
 <table>
 <tr><td>Table of Contents</td><td></td></tr>
-<tr><td>EXECUTIVE SUMMARY ...................................................................................................................</td><td>1</td></tr>
+<tr><td>EXECUTIVE SUMMARY ........................................................................................................</td><td>1</td></tr>
 <tr><td>INVESTMENT OPPORTUNITY ...................................................................................................</td><td>2</td></tr>
 <tr><td>Diversified Rental Fleet ...................................................................................................</td><td>3</td></tr>
-<tr><td>Experienced Management Team and Talented Labour Force ...................................................</td><td>4</td></tr>
+<tr><td>Experienced Management Team and Talented Labour Force ...................................................................</td><td>4</td></tr>
 <tr><td>Sustained profitability ...................................................................................................</td><td>4</td></tr>
-<tr><td>Future Growth Opportunities ...</td><td>5</td></tr>
-<tr><td>FINANCIAL OVERVIEW ...</td><td>5</td></tr>
-<tr><td>Projected Financial Results – Income Statement ...</td><td>5</td></tr>
-<tr><td>Projected financial results - Balance Sheet...</td><td>6</td></tr>
-<tr><td>SALE PROCESS SUMMARY...</td><td>8</td></tr>
-<tr><td>APPENDIX A ...</td><td>9</td></tr>
-<tr><td>Sale Process ...</td><td>9</td></tr>
+<tr><td>Future Growth Opportunities ...........................................................................................................................</td><td>5</td></tr>
+<tr><td>FINANCIAL OVERVIEW ...........................................................................................................................</td><td>5</td></tr>
+<tr><td>Projected Financial Results - Income Statement ...........................................................................................................</td><td>5</td></tr>
+<tr><td>Projected financial results - Balance Sheet...........................................................................................................</td><td>6</td></tr>
+<tr><td>SALE PROCESS SUMMARY.............................................................................................................................</td><td>8</td></tr>
+<tr><td>APPENDIX A ...........................................................................................................................</td><td>9</td></tr>
+<tr><td>Sale Process .................................................................................................................................</td><td>9</td></tr>
 </table>
 
 [logo: BDO]
@@ -138,17 +144,15 @@ CONFIDENTIAL INFORMATION MEMORANDUM
 
 ## Sale Process
 
-BDO Canada Limited was appointed Receiver over the Companies on May 11, 2018 pursuant to the Receivership Order issued by the Supreme Court of Newfoundland and Labrador. The business operations and/or Assets of the PTL Group are being offered for sale pursuant to the Receivership Order. As outlined in the Sale Process attached hereto as **Appendix A**, the Receiver is accepting offers using a template asset purchase agreement (the “**APA**”), which is included in the Receiver’s Data Room. **<u>All binding offers must be submitted using the APA accompanied by a blackline to the template APA (a “Binding APA”).</u>** A Binding APA together with the Deposit (as defined in the Sale Process) must be received by the Receiver by no later than 2:00 p.m. (NDT) on June14, 2018.
+BDO Canada Limited was appointed Receiver over the Companies on May 11, 2018 pursuant to the Receivership Order issued by the Supreme Court of Newfoundland and Labrador. The business operations and/or Assets of the PTL Group are being offered for sale pursuant to the Receivership Order. As outlined in the Sale Process attached hereto as **Appendix A**, the Receiver is accepting offers using a template asset purchase agreement (the "**APA**"), which is included in the Receiver's Data Room. **<u>All binding offers must be submitted using the APA accompanied by a blackline to the template APA (a "Binding APA").</u>** A Binding APA together with the Deposit (as defined in the Sale Process) must be received by the Receiver by no later than 2:00 p.m. (NDT) on June14, 2018.
 
 ## Investment Highlights
 
-<table>
-<tr><td>1</td><td>Strategically located</td></tr>
-<tr><td>2</td><td>Diversified rental fleet</td></tr>
-<tr><td>3</td><td>Experienced management team and talented labour force</td></tr>
-<tr><td>4</td><td>Sustained profitability</td></tr>
-<tr><td>5</td><td>Future growth opportunities</td></tr>
-</table>
+- **1**: Strategically located
+- **2**: Diversified rental fleet
+- **3**: Experienced management team and talented<br>labour force
+- **4**: Sustained profitability
+- **5**: Future growth opportunities
 
 The PTL Group was founded over 40 years ago and has a well-established track record generating positive financial returns from its facility maintenance, equipment supply and rental business. PTL Group primarily services the construction, resource and industrial sectors in NL.
 
@@ -156,20 +160,32 @@ The Company provides site and equipment services, garage and repair services, ya
 
 Located in Southern Harbour NL, the PTL Group is strategically situated near major customer sites including the Bull Arm Construction Site, Come by Chance Oil Refinery, Long Harbour Processing Facility, the Newfoundland Transshipment Facility and Husky Energy's gravity based construction project. The Companies compliment of ~70 full time unionized employees whose extensive experience in a variety of fields deliver services in a reliable and cost-efficient manner.
 
-**Historical and Forecast Financial Performance**
+<figure type="CHART">
+Historical and Forecast Financial Performance
+Revenue by Product / Service
 
-- **Revenue**: $16.1 (2013A), $15.1 (2014A), $13.8 (2015A), $16.8 (2016A), $14.9 (2017E), $17.1 (2018F)
-- **Normalized EBITDA**: $1.9 (2013A), $2.8 (2014A), $2.3 (2015A), $2.3 (2016A), $0.9 (2017E), $2.0 (2018F)
-- **EBITDA Margin**: 12.0% (2013A), 18.8% (2014A), 15.7% (2015A), 13.6% (2016A), 6.2% (2017E), 11.4% (2018F)
+<table>
+<tr><td></td><td>Revenue</td><td>Normalized EBITDA</td><td>EBITDA Margin</td></tr>
+<tr><td>2013A</td><td>$16.1</td><td>$1.9</td><td>12.0%</td></tr>
+<tr><td>2014A</td><td>$15.1</td><td>$2.8</td><td>18.8%</td></tr>
+<tr><td>2015A</td><td>$13.8</td><td>$2.3</td><td>16.7%</td></tr>
+<tr><td>2016A</td><td>$16.8</td><td>$2.3</td><td>13.6%</td></tr>
+<tr><td>2017E</td><td>$14.9</td><td>$0.9</td><td>6.2%</td></tr>
+<tr><td>2018F</td><td>$17.1</td><td>$2.0</td><td>11.4%</td></tr>
+</table>
 
-**Revenue by Product / Service** (2017E)
+<table>
+<tr><td></td><td>2017E</td></tr>
+<tr><td>Equipment rental</td><td>40.3%</td></tr>
+<tr><td>Quarry aggregate and sand sales</td><td>4.3%</td></tr>
+<tr><td>Construction & Project Support Services</td><td>40.4%</td></tr>
+<tr><td>Garage sales</td><td>1.7%</td></tr>
+<tr><td>Site services & labour support</td><td>13.3%</td></tr>
+<tr><td>Other</td><td>0.1%</td></tr>
+</table>
 
-- Equipment rental: 40.3%
-- Quarry aggregate and sand sales: 4.3%
-- Construction & Project Support Services: 40.4%
-- Garage sales: 1.7%
-- Site services & labour support: 13.3%
-- Other: 0.1%
+<description>Two-panel chart. Left: grouped bar chart of Revenue (black) and Normalized EBITDA (grey) with a yellow EBITDA Margin line across 2013A-2018F; the margin values are printed beside the line points. Right: pie chart of 2017E revenue by product/service, clockwise from the top, with percentages printed beside each slice. The 2016A revenue label is partly obscured by the bar top.</description>
+</figure>
 
 Figures sourced from the Companies' records.
 
@@ -189,25 +205,39 @@ CONFIDENTIAL INFORMATION MEMORANDUM
 
 The PTL Group operates in the Province of Newfoundland and Labrador ("NL"), with the majority of work conducted on the island of NL located in Southern Harbour, the Companies have a geographic advantage to service key industrial, construction, and oil & gas customers at:
 
-* Argentia: 86km away – Location of Husky Energy's graving dock construction site for a planned Concrete Gravity Structure;
-
-* Bull Arm: 10 km away – Atlantic Canada's largest industrial fabrication site supporting the offshore oil and gas industry;
-
-* Come By Chance: 7 km away – Location of oil refinery owned by NARL Refining LP;
-
-* Long Harbour: 34 km away – Location of the Vale processing plant for the Voisey's Bay nickel mine; and
-
-* Whiffen Head: 15 km away – Location of the transshipment facility for NL's offshore oil production
+* Argentia: 86km away - Location of Husky Energy's graving dock construction site for a planned Concrete Gravity Structure;
+* Bull Arm: 10 km away - Atlantic Canada's largest industrial fabrication site supporting the offshore oil and gas industry;
+* Come By Chance: 7 km away - Location of oil refinery owned by NARL Refining LP;
+* Long Harbour: 34 km away - Location of the Vale processing plant for the Voisey's Bay nickel mine; and
+* Whiffen Head: 15 km away - Location of the transshipment facility for NL's offshore oil production
 
 The PTL Group holds the rights to six quarries located adjacent to Southern Harbour, which can supply up to eight types of aggregate including glacial till not otherwise readily accessible in the region.
 
-<figure type="DIAGRAM">Atlantic Canada
+<figure type="DIAGRAM">
+Atlantic Canada
 Southern Harbour, Newfoundland
+NEW BRUNSWICK
+PRINCE EDWARD ISLAND
+NOVA SCOTIA
+Google
+20 & 21-23 Marine Drive
+48 Alexander Gilbert Road
+Argentia
+Bull Arm
+Come By Chance
+Long Harbour
+Whiffen Head
+Quarry (7118104)
+Quarries (7116305, 7118181 7116407, 7119376, 7119076)
 
+<description>Map figure with two panels. Left panel is a satellite view of Atlantic Canada with one yellow star on the eastern coast of Newfoundland. Right panel is a street-style map of Southern Harbour, Newfoundland, with star markers: yellow numbered stars (1, 2) near the north end for the Marine Drive and Alexander Gilbert Road sites, blue stars for Argentia, Bull Arm, Come By Chance, Long Harbour and Whiffen Head, and red stars for the quarry sites. The legend at right pairs each star colour and number with its site name.</description>
+</figure>
 
-<description>Two side-by-side map panels with a legend on the right. The left panel is a satellite view of Atlantic Canada showing New Brunswick, Prince Edward Island, and Nova Scotia, with a large yellow star on the eastern Newfoundland peninsula labeled Atlantic Canada. The right panel is a street-style map of Southern Harbour, Newfoundland, with numbered and colored star markers clustered in the upper left (yellow numbered stars 1 and 2 representing 20 &amp; 21-23 Marine Drive and 48 Alexander Gilbert Road, blue stars for Argentia, Bull Arm, Come By Chance, Long Harbour, and Whiffen Head, and red stars for Quarry (7118104) and Quarries (7116305, 7118181, 7116407, 7119376, 7119076)). A single blue star lies in the center-south area and another blue star lies at the bottom center. The legend lists each marker with its matching star icon: yellow 1 - 20 &amp; 21-23 Marine Drive; yellow 2 - 48 Alexander Gilbert Road; blue stars - Argentia, Bull Arm, Come By Chance, Long Harbour, Whiffen Head; red stars - Quarry (7118104) and Quarries (7116305, 7118181, 7116407, 7119376, 7119076).</description></figure>
+<figure type="PHOTOGRAPH">
+PTI (×3)
 
-<figure type="PHOTOGRAPH"><description>Outdoor photograph of a industrial facility with a paved gray parking lot in the foreground. Two light gray/white modular prefabricated units sit on low flatbed trailers on the left side. Behind them is a long, tan/beige metal-clad building with multiple roll-up garage doors, some open. Signage reading "PTS" appears on the left and right ends of the building's facade, with a small blue sign near the center. Several vehicles, including a white pickup truck and a dark car, are parked near the right side. A forested, hilly slope with dense evergreen trees rises in the background under an overcast gray sky.</description></figure>
+<description>Photograph of an industrial yard with a beige warehouse building. Two light grey modular units sit on trailers in the foreground, with roll-up garage doors along the building and a forested hillside behind. Vehicles are parked at the right under an overcast sky.</description>
+</figure>
 
 ## Repair Facility
 
@@ -223,62 +253,58 @@ CONFIDENTIAL INFORMATION MEMORANDUM
 
 ▶ PAGE 3
 
-- **A – 20 Marine Drive**
+- **A - 20 Marine Drive**
   - 3.3-acre level lay down area
   - Secure storage in locked containers
-- **B – 21-23 Marine Drive**
+- **B - 21-23 Marine Drive**
   - 10.83 acres total
   - Fenced and secured yard
   - Repair facility
   - Level laydown area
-- **C – Quarry 7188104**
+- **C - Quarry 7188104**
   - Permit re-issued 21 July 2017
-- **D– 48 Alexander Gilbert Road**
+- **D- 48 Alexander Gilbert Road**
   - 31.82 acre level lay down area
   - Strategically located in Come by Chance adjacent to the NARL Refinery (a key customer) and five additional PTL quarries
 
-<figure type="PHOTOGRAPH">20 Marine Drive
+<figure type="PHOTOGRAPH">
+20 Marine Drive
 
+<description>Photograph of a gravel lot under an overcast sky, with a pile of brown material on the right and a few small buildings and a blue container in the background. The caption "20 Marine Drive" sits below the photo.</description>
+</figure>
 
-<description>A square photograph of an open gravel lot under an overcast grey sky. On the left, a small white and blue structure or container sits near a red-and-white vehicle or trailer in the distance. A large mound of brown earth or gravel rises on the right side, with a dark tree line and low buildings along the horizon in the background.</description></figure>
+<figure type="PHOTOGRAPH">
+21-23 Marine Drive
 
-<figure type="PHOTOGRAPH">21-23 Marine Drive
+<description>Photograph of a gravel or shingle beach under an overcast sky, with a low green hill and a few small buildings along the far shoreline at right. The caption "21-23 Marine Drive" is printed beneath the photo.</description>
+</figure>
 
+<figure type="PHOTOGRAPH">
+48 Alexander Gilbert
 
-<description>A low-resolution photograph of a flat, gray gravel or pebble beach in the foreground under an overcast sky. Behind the beach, a dark green grassy hill rises across the middle of the frame, with a row of dark structures and two small white buildings or sheds along the right side at the base of the hill.</description></figure>
-
-<figure type="PHOTOGRAPH">48 Alexander Gilbert
-
-
-<description>A photograph of a flat, open gravel lot under an overcast pale sky. A paved road runs diagonally from the left edge toward the middle distance, bordered by dry tan grass and scrub on the left. Distant low hills and a line of bare shrubs and trees sit near the horizon on the right. The ground is mottled grey gravel with scattered debris, and the scene is muted in color.</description></figure>
+<description>Photograph of a flat gravel lot under an overcast sky, with dry brown grass along the left edge, a paved strip running into the distance, and low hills on the horizon.</description>
+</figure>
 
 ## Diversified Rental Fleet
 
 PTL Group's equipment is serviced and maintained using the Companies resources and infrastructure in Southern Harbour. An itemized listing of the PTL Group owned and leased equipment is included in the Data Room.
 
-[icon: boom truck] 10 | Boom trucks
+<figure type="ILLUSTRATION">
+10 | Boom trucks
+10 | Dump trucks
+2 | Excavators
+3 | Loaders
+11 | Tractor Trailers
+2 | Backhoes
+5 | Cranes
+100 | Highbed / lowbed trailers
+10 | Service trucks
+5 | Drop deck trailer
+4 | Flatbed trucks
+2 | Rollers
 
-[icon: dump truck] 10 | Dump trucks
-
-[icon: excavator] 2 | Excavators
-
-[icon: loader] 3 | Loaders
-
-[icon: tractor trailer] 11 | Tractor Trailers
-
-[icon: backhoe] 2 | Backhoes
-
-[icon: crane] 5 | Cranes
-
-[icon: highbed trailer] 100 | Highbed / lowbed trailers
-
-[icon: service truck] 10 | Service trucks
-
-[icon: drop deck trailer] 5 | Drop deck trailer
-
-[icon: flatbed truck] 4 | Flatbed trucks
-
-[icon: roller] 2 | Rollers
+<description>Icon legend of heavy vehicle types. Each black silhouette icon sits to the left of its printed count and label, arranged in four rows of three.</description>
+</figure>
 
 [logo: BDO]
 
@@ -299,7 +325,7 @@ PTL also employs 70+ full-time unionized employees from a variety of trades (car
 The Companies historical operating results from Fiscal 2013 to 2017 are illustrated below. Top line revenue averaged $15.3M over the period with robust gross margins approaching 27% on average. The Companies benefits from recurring revenue streams through equipment rentals, garage sales and site services & labour support. Operating results in 2017 were negatively affected by losses sustained on stranded receivables owed from Talon Energy Services Inc. (an entity controlled by the former shareholder group). Management have implemented practice changes to avoid similar issues arising in the future. The Companies began 2018 with $8.9 million (52%) of its fiscal revenue budget secured by firm contracts. Fiscal 2018 secured contracts are forecast to produce gross margins of 22.2% or $2.0 million.
 
 <table>
-<tr><td>Income Statement CAD (in thousands)</td><td>2013R<sup>1</sup></td><td>2014R<sup>1</sup></td><td>2015A<sup>2</sup></td><td>2016A<sup>2</sup></td><td>2017E<sup>3</sup></td></tr>
+<tr><td>Income Statement<br>CAD (in thousands)</td><td>2013R<sup>1</sup></td><td>2014R<sup>1</sup></td><td>2015A<sup>2</sup></td><td>2016A<sup>2</sup></td><td>2017E<sup>3</sup></td></tr>
 <tr><td>Revenue</td><td>16,145</td><td>15,140</td><td>13,751</td><td>16,572</td><td>14,867</td></tr>
 <tr><td>COGS</td><td>11,201</td><td>10,052</td><td>9,568</td><td>12,401</td><td>12,401</td></tr>
 <tr><td>Gross Margin</td><td>4,944</td><td>5,088</td><td>4,183</td><td>4,171</td><td>2,466</td></tr>
@@ -312,9 +338,7 @@ The Companies historical operating results from Fiscal 2013 to 2017 are illustra
 </table>
 
 <sup>(1)</sup> Reviewed financial statements
-
 <sup>(2)</sup> Audited financial statements
-
 <sup>(3)</sup> Actual internal financial results prior to audit.
 
 [logo: BDO]
@@ -325,13 +349,13 @@ CONFIDENTIAL INFORMATION MEMORANDUM
 
 ▶ PAGE 5
 
-## Future Growth Opportunities
+# Future Growth Opportunities
 
 Management has experience bidding, securing and profitably executing ancillary scoped services not traditionally performed by the PTL Group including:
 
 * Piping, mechanical and structural construction;
 * Electrical and instrumentation construction;
-* Custom fabrication – structural, piping, including exotic materials;
+* Custom fabrication - structural, piping, including exotic materials;
 * Module fabrication and assembly including subsea structures;
 * Commissioning services;
 * Painting and specialty coatings; and
@@ -348,13 +372,13 @@ Note to Reader: Revenue from Future Growth Opportunities has not been included w
 The PTL Group prepared forecast income statements for Fiscal 2018 through 2020 compared to the trailing five-year historical average (including Fiscal 2017) which are illustrated below. The Companies detailed financial model is available for review as part of the Confidential Information in the Data Room.
 
 <table>
-<tr><td>Income Statement CAD (in Thousands)</td><td>Trailing 5 Year Average</td><td>2018F<sup>1</sup></td><td>2019F<sup>1</sup></td><td>2020F<sup>1</sup></td></tr>
+<tr><td>Income Statement<br>CAD (in Thousands)</td><td>Trailing 5 Year Average</td><td>2018F<sup>1</sup></td><td>2019F<sup>1</sup></td><td>2020F<sup>1</sup></td></tr>
 <tr><td>Revenue</td><td>$15,295</td><td>$17,146</td><td>$18,003</td><td>$18,903</td></tr>
 <tr><td>COGS</td><td>11,124</td><td>13,515</td><td>14,186</td><td>14,896</td></tr>
-<tr><td>Gross Margin</td><td>4,171</td><td>3,631</td><td>3,817</td><td>4,007</td></tr>
+<tr><td>Gross Margin</td><td>4,171</td><td>3,631</td><td>3 ,817</td><td>4 ,007</td></tr>
 <tr><td>Gross Margin %</td><td>27.3%</td><td>21.2%</td><td>21.2%</td><td>21.2%</td></tr>
-<tr><td>Operating costs</td><td>2,118</td><td>1,672</td><td>1,723</td><td>1,774</td></tr>
-<tr><td>Normalized EBITDA</td><td>$2,052</td><td>$1,959</td><td>$2,094</td><td>$2,233</td></tr>
+<tr><td>Operating costs</td><td>2,118</td><td>1,672</td><td>1 ,723</td><td>1 ,774</td></tr>
+<tr><td>Normalized EBITDA</td><td>$2,052</td><td>$1,959</td><td>$2 ,094</td><td>$2 ,233</td></tr>
 <tr><td>EBITDA Margin</td><td>13.4%</td><td>11.4%</td><td>11.6%</td><td>11.8%</td></tr>
 </table>
 
@@ -368,11 +392,19 @@ CONFIDENTIAL INFORMATION MEMORANDUM
 
 ▶ PAGE 6
 
-<figure type="CHART">2018F - Revenue by Product/Service
+<figure type="CHART">
+2018F - Revenue by Product/Service
 
+<table>
+<tr><td>Site services & labour support</td><td>~31%</td></tr>
+<tr><td>Construction & Project Support Services</td><td>~44%</td></tr>
+<tr><td>Garage Sales</td><td>~2%</td></tr>
+<tr><td>Equipment Rental</td><td>~22%</td></tr>
+<tr><td>Other</td><td>~1%</td></tr>
+</table>
 
-<description>Pie chart titled '2018F - Revenue by Product/Service' showing approximate revenue share by category. Slices, clockwise from top: Site services & labour support (dark grey, about 31%), Construction & Project Support Services (red, largest slice, about 43%), Garage Sales (teal, about 2%), Equipment Rental (light grey, about 23%), and Other (orange, a very thin slice, about 1%). Legend is on the right in the same order.</description>
-<table><tr><th>Product/Service</th><th>Approximate Share (%)</th></tr><tr><td>Site services &amp; labour support</td><td>31</td></tr><tr><td>Construction &amp; Project Support Services</td><td>43</td></tr><tr><td>Garage Sales</td><td>2</td></tr><tr><td>Equipment Rental</td><td>23</td></tr><tr><td>Other</td><td>1</td></tr></table></figure>
+<description>Pie chart with five slices, clockwise from the top: dark grey, red, teal, light grey, orange. No values are printed; the percentages are estimated from slice angles. The Other slice is a sliver.</description>
+</figure>
 
 The Companies primary income statement assumptions are as follows:
 
@@ -382,12 +414,12 @@ The Companies primary income statement assumptions are as follows:
 
 * Operating costs in 2018 are generally consistent with historical results less certain minor cost-cutting initiatives, which have been undertaken by management. Operating costs in 2019 and 2020 reflect 3% increases over prior year levels.
 
-# Projected financial results – Balance Sheet
+# Projected financial results - Balance Sheet
 
 The Companies quarterly forecast balance sheets for Fiscal 2018 and 2019 are shown below.
 
 <table>
-<tr><td>Balance Sheet<br>CAD (in thousands)</td><td>2018F<sup>1</sup><br>Q1</td><td>2018F<sup>1</sup><br>Q2</td><td>2018F<sup>1</sup><br>Q3</td><td>2018F<sup>1</sup><br>Q4</td><td>2019F<sup>1</sup><br>Q1</td><td>2019F<sup>1</sup><br>Q2</td><td>2019F<sup>1</sup><br>Q3</td><td>2019F<sup>1</sup><br>Q4</td></tr>
+<tr><td>Balance Sheet<br>CAD (in thousands)</td><td>2018F<sup>1</sup><br>Q1</td><td>2018F<sup>1</sup><br>Q2</td><td>2018F<sup>1</sup> Q3</td><td>2018F<sup>1</sup> Q4</td><td>2019F<sup>1</sup> Q1</td><td>2019F<sup>1</sup> Q2</td><td>2019F<sup>1</sup> Q3</td><td>2019F<sup>1</sup> Q4</td></tr>
 <tr><td>Cash</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
 <tr><td>Inventory</td><td>450</td><td>450</td><td>450</td><td>450</td><td>450</td><td>450</td><td>450</td><td>450</td></tr>
 <tr><td>Accounts Receivable</td><td>2,333</td><td>1,600</td><td>2,682</td><td>2,706</td><td>2,331</td><td>1,663</td><td>2,800</td><td>2,825</td></tr>
@@ -450,9 +482,9 @@ CONFIDENTIAL INFORMATION MEMORANDUM
 
 In accordance with the Sale Process, interested parties that have executed an NDA will be provided with access to a data room, which contains additional Information. The Data Room also includes the form of APA.
 
-**<u>All binding offers must be submitted using the template APA accompanied by a blackline to the template APA.</u>**
+__**All binding offers must be submitted using the template APA accompanied by a blackline to the template APA.**__
 
-Bidders are required to submit their binding offers and Deposit (as defined below) to the Receiver to 300 Kenmount Road, Suite 200, St. John's NL A1B 3R2, **<u>by 2:00 p.m. NDT on June 14, 2018</u>**. A copy of the binding offer and blackline to the template APA should be submitted to the Receiver by e-mail to <u>jo@example.com and ja@example.com .</u> For greater certainty, nothing contained herein prevents the Receiver from accepting an offer prior to June 14, 2018.
+Bidders are required to submit their binding offers and Deposit (as defined below) to the Receiver to 300 Kenmount Road, Suite 200, St. John's NL A1B 3R2, **by 2:00 p.m. NDT on June 14, 2018**. A copy of the binding offer and blackline to the template APA should be submitted to the Receiver by e-mail to <u>jo@example.com and ja@example.com .</u> For greater certainty, nothing contained herein prevents the Receiver from accepting an offer prior to June 14, 2018.
 
 The Receiver will respond to any reasonable requests for additional information from a Qualified Bidder (as defined in the Sale Process) provided such information is available and reasonably accessible. All additional information requests must be made to the Receiver in writing either by letter or email after such Bidder is a Qualified Bidder. Any additional information that is provided to a Qualified Bidder will be made available in the Data Room.
 
@@ -476,15 +508,15 @@ CONFIDENTIAL INFORMATION MEMORANDUM
 
 ## Sale Process
 
-Set forth below is the sale process (the **“Sale Process”**) to be employed with respect to the proposed sale of all or substantially all of the business, undertakings, and assets (the **“Assets”**) of PTL Holdings Limited, PTL Services (Equipment) Limited, CSL Services (Industrial) Limited, & 9263357 Canada Inc., (together the "**Companies**" or **“PTL Group”**).
+Set forth below is the sale process (the **"Sale Process"**) to be employed with respect to the proposed sale of all or substantially all of the business, undertakings, and assets (the **"Assets"**) of PTL Holdings Limited, PTL Services (Equipment) Limited, CSL Services (Industrial) Limited, & 9263357 Canada Inc., (together the "**Companies**" or **"PTL Group"**).
 
-On May 11, 2018, the Supreme Court of Newfoundland and Labrador in Bankruptcy and Insolvency (the “**Court**”) issued an order (the “**Receivership Order**”) appointing BDO Canada Limited as the receiver (in such capacity the “**Receiver**”) of all of the Assets of the Companies.
+On May 11, 2018, the Supreme Court of Newfoundland and Labrador in Bankruptcy and Insolvency (the "Court") issued an order (the "**Receivership Order**") appointing BDO Canada Limited as the receiver (in such capacity the "Receiver") of all of the Assets of the Companies.
 
 Pursuant to the Receivership Order, the Receiver is authorized to market, advertise and solicit offers in respect of the sale, in whole or in part, of the Assets.
 
 Notwithstanding anything contained herein, the Receiver shall have the right to enter into an exclusive transaction for the sale of the Assets, or any portion thereof, outside of the Sale Process prior to the selection of a Successful Bidder (as defined herein).
 
-## Timeline
+# Timeline
 
 The following table sets out the key milestones under the Sale Process:
 
@@ -497,11 +529,11 @@ The following table sets out the key milestones under the Sale Process:
 
 Subject to the terms contained herein and any order of the Court, the dates set out in the Sale Process may be extended by the Receiver, in its sole discretion, acting reasonably, all with a view of maximizing the value of the Assets.
 
-## Sale Process
+**Sale Process**
 
 The Sale Process set forth herein describes, among other things: (i) the Assets available for sale, (ii) the manner in which prospective bidders may gain access to or continue to have access to due diligence materials concerning the Assets, (iii) the manner in which bidders can be characterized to be a Qualified Bidder (as defined herein), (iv) the timing of delivering a Binding APA (as defined herein), (v) the manner in which bids are to be received and negotiated, (vi) the ultimate selection of any Successful Bidder (as defined herein) and the process leading up to that selection, and (vii) the approval thereof by the Court.
 
-## Assets To Be Sold
+**Assets To Be Sold**
 
 The Receiver, in accordance with this Sale Process, is offering for sale, in one or more transactions, the Assets of the PTL Group, including, but not limited to real property, machinery & equipment, accounts receivable and intellectual property. The Assets will be outlined in the template APA and Data Room. The Receiver reserves the right to remove certain assets available for sale pursuant to the Sale Process prior to the Binding APA Deadline (as defined below).
 
@@ -513,11 +545,11 @@ CONFIDENTIAL INFORMATION MEMORANDUM
 
 ▶ PAGE 10
 
-**“As Is, Where Is”**
+**"As Is, Where Is"**
 
-The sale of the Assets will be on an “as is, where is” basis, without representations or warranties of any kind, nature or description by the Receiver, or any of their respective directors, officers, partners, employees, agents, advisors or estates, except to the extent as may be set forth in a Binding APA (as defined herein), and approved by the Court. By submitting a bid, each Potential Bidder (as defined herein) shall be deemed to acknowledge and represent that it has had an opportunity to conduct any and all due diligence regarding the Assets prior to making its bid, that it has relied solely upon its own independent review, investigation and/or inspection of any documents and/or the Assets in making its bid, and that it did not rely upon any written or oral statements, representations, warranties, or guarantees, express, implied, statutory or otherwise, regarding the Assets or the completeness of any information provided in connection therewith, except as expressly stated in this Sale Process or as set forth in a Binding APA and approved by the Court.
+The sale of the Assets will be on an "as is, where is" basis, without representations or warranties of any kind, nature or description by the Receiver, or any of their respective directors, officers, partners, employees, agents, advisors or estates, except to the extent as may be set forth in a Binding APA (as defined herein), and approved by the Court. By submitting a bid, each Potential Bidder (as defined herein) shall be deemed to acknowledge and represent that it has had an opportunity to conduct any and all due diligence regarding the Assets prior to making its bid, that it has relied solely upon its own independent review, investigation and/or inspection of any documents and/or the Assets in making its bid, and that it did not rely upon any written or oral statements, representations, warranties, or guarantees, express, implied, statutory or otherwise, regarding the Assets or the completeness of any information provided in connection therewith, except as expressly stated in this Sale Process or as set forth in a Binding APA and approved by the Court.
 
-**Free Of Any And All Claims And Interests**
+## Free Of Any And All Claims And Interests
 
 Except as may otherwise be provided in the Successful Bidder's Binding APA, all of the rights, title and interests of the PTL Group in and to the Assets, or any portion thereof, will be sold free and clear of all liens and claims (which may be defined in an Approval and Vesting Order (as defined herein)), subject to any permitted encumbrances (which may be defined in an Approval and Vesting Order), pursuant to an order by the Court approving the sale of the Assets, or a portion thereof, and vesting in the Successful Bidder all of PTL Group's rights, title and interests in and to such Assets, or a portion thereof, by way of an approval and vesting order (the **"Approval and Vesting Order"**). For greater certainty, such liens and claims are to attach to the net proceeds of the sale of such Assets following the granting of the Approval and Vesting Order.
 
@@ -525,13 +557,13 @@ Except as may otherwise be provided in the Successful Bidder's Binding APA, all 
 
 The Receiver shall publish notice of this Sale Process: (i) on the websites [www.allnewfoundlandlabrador.com](http://www.allnewfoundlandlabrador.com) and www.allnovascotia.comor (ii) in other publications considered appropriate by the Receiver.
 
-## Solicitation of Interest
+**Solicitation of Interest**
 
-The Receiver will prepare an initial offering summary (the “**Teaser Letter**”) notifying any known or potential prospective purchasers of the existence of the Sale Process and inviting prospective purchasers to express their interest in making an offer for the Assets pursuant to the terms of the Sale Process.
+The Receiver will prepare an initial offering summary (the "**Teaser Letter**") notifying any known or potential prospective purchasers of the existence of the Sale Process and inviting prospective purchasers to express their interest in making an offer for the Assets pursuant to the terms of the Sale Process.
 
 **Participation Requirements**
 
-Unless otherwise ordered by the Court or as otherwise determined by the Receiver, each person who wishes to participate in the Sale Process (a **“Potential Bidder”**) must deliver to the Receiver, an executed confidential and non-disclosure agreement (**“NDA”**), prior to the distribution of any confidential information by the Receiver.
+Unless otherwise ordered by the Court or as otherwise determined by the Receiver, each person who wishes to participate in the Sale Process (a **"Potential Bidder"**) must deliver to the Receiver, an executed confidential and non-disclosure agreement (**"NDA"**), prior to the distribution of any confidential information by the Receiver.
 
 If it is determined by the Receiver, in its reasonable business judgment, that a Potential Bidder: (i) has a <u>bona fide</u> interest in an acquisition of the Assets; and (ii) has delivered the NDA, then such Potential Bidder will be deemed by the Receiver to be a "Qualified Bidder".
 
@@ -543,27 +575,27 @@ CONFIDENTIAL INFORMATION MEMORANDUM
 
 ▶ PAGE 11
 
-## Due Diligence
+# Due Diligence
 
-The Receiver, in its reasonable business judgment, and subject to competitive and other business considerations, may give each “Qualified Bidder”, such access to due diligence materials and information relating to the Assets as the Receiver deems appropriate. Due diligence access may include access to an electronic data room (a **“Data Room”**), on-site inspections, and other matters which a “Qualified Bidder” may reasonably request and as to which the Receiver, in its reasonable business judgment, may agree. The Receiver may designate a representative to coordinate all reasonable requests for additional information and due diligence access from “Qualified Bidders” and the manner in which such requests must be communicated. Neither the Receiver nor any of its affiliates (or any of its respective representatives) will be obligated to furnish any information relating to the Assets to any person, in its discretion. The Receiver makes no representation or warranty as to the information to be provided through this due diligence process or otherwise, except as may be set forth in a Binding APA with the Successful Bidder.
+The Receiver, in its reasonable business judgment, and subject to competitive and other business considerations, may give each "Qualified Bidder", such access to due diligence materials and information relating to the Assets as the Receiver deems appropriate. Due diligence access may include access to an electronic data room (a **"Data Room"**), on-site inspections, and other matters which a "Qualified Bidder" may reasonably request and as to which the Receiver, in its reasonable business judgment, may agree. The Receiver may designate a representative to coordinate all reasonable requests for additional information and due diligence access from "Qualified Bidders" and the manner in which such requests must be communicated. Neither the Receiver nor any of its affiliates (or any of its respective representatives) will be obligated to furnish any information relating to the Assets to any person, in its discretion. The Receiver makes no representation or warranty as to the information to be provided through this due diligence process or otherwise, except as may be set forth in a Binding APA with the Successful Bidder.
 
 ## Binding APA Deadline
 
-A Qualified Bidder that desires to make a bid shall deliver written copies of its bid, in the form of the template APA located in the Data Room together with a blackline outlining all changes made to the APA (a **“Binding APA”**), to the Receiver so as to be received by the Receiver no later than June 14, 2018 at 2:00 p.m. NDT (as may be extended as set out below, the **“Binding APA Deadline”**). The Deposit (outlined below) is to be delivered to the Receiver by no later than the Binding APA Deadline.
+A Qualified Bidder that desires to make a bid shall deliver written copies of its bid, in the form of the template APA located in the Data Room together with a blackline outlining all changes made to the APA (a **"Binding APA"**), to the Receiver so as to be received by the Receiver no later than June 14, 2018 at 2:00 p.m. NDT (as may be extended as set out below, the **"Binding APA Deadline"**). The Deposit (outlined below) is to be delivered to the Receiver by no later than the Binding APA Deadline.
 
 The Receiver, may extend the Binding APA Deadline, once or successively, but is not obligated to do so. If the Binding APA Deadline is extended, the Receiver will promptly notify all Qualified Bidders.
 
 # Qualified APA
 
-A Binding APA will be considered a qualified APA only if the Binding APA is submitted by a Qualified Bidder and complies with all of the following (a **“Qualified APA”**):
+A Binding APA will be considered a qualified APA only if the Binding APA is submitted by a Qualified Bidder and complies with all of the following (a **"Qualified APA"**):
 
 (a) the bid (either individually or in combination with other bids that make up one Qualified APA) is an offer to purchase some or all of the Assets on terms and conditions reasonably acceptable to the Receiver and delivered to the Receiver prior to the Binding APA Deadline;
 
-(b) it is duly authorized and executed, and includes a purchase price, and purchase price allocation, for the Assets expressed in Canadian dollars (the **“Purchase Price”**), together with all exhibits, schedules and all applicable ancillary agreements thereto;
+(b) it is duly authorized and executed, and includes a purchase price, and purchase price allocation, for the Assets expressed in Canadian dollars (the **"Purchase Price"**), together with all exhibits, schedules and all applicable ancillary agreements thereto;
 
-(c) includes a letter stating that the Qualified Bidder’s offer is irrevocable and open for acceptance until the Successful APA (as defined herein) is selected by the Receiver;
+(c) includes a letter stating that the Qualified Bidder's offer is irrevocable and open for acceptance until the Successful APA (as defined herein) is selected by the Receiver;
 
-(d) it includes written evidence of a firm, irrevocable commitment for financing or other evidence of ability to consummate the proposed transaction, that will allow the Receiver to make a reasonable determination as to the Qualified Bidder’s financial and other capabilities to consummate the proposed sale transaction and pay the Purchase Price;
+(d) it includes written evidence of a firm, irrevocable commitment for financing or other evidence of ability to consummate the proposed transaction, that will allow the Receiver to make a reasonable determination as to the Qualified Bidder's financial and other capabilities to consummate the proposed sale transaction and pay the Purchase Price;
 
 (e) not be conditional on: (i) the outcome of unperformed due diligence by the Qualified Bidder, and/or (ii) obtaining financing;
 
@@ -577,15 +609,15 @@ CONFIDENTIAL INFORMATION MEMORANDUM
 
 ▶ PAGE 12
 
-- **(g)** it includes evidence, in form and substance reasonably satisfactory to the Receiver, of authorization and approval from the Qualified Bidder's board of directors (or comparable governing body) with respect to the submission, execution and delivery of the Qualified APA submitted by the Qualified Bidder;
+**(g)** it includes evidence, in form and substance reasonably satisfactory to the Receiver, of authorization and approval from the Qualified Bidder's board of directors (or comparable governing body) with respect to the submission, execution and delivery of the Qualified APA submitted by the Qualified Bidder;
 
-- **(h)** provides a deposit by wire transfer or by certified cheque or bank draft drawn on a Canadian Schedule 1 financial institution payable to the Receiver in the amount of not less than 15% of the Purchase Price offered by the Qualified Bidder (the **"Deposit"**);
+**(h)** provides a deposit by wire transfer or by certified cheque or bank draft drawn on a Canadian Schedule 1 financial institution payable to the Receiver in the amount of not less than 15% of the Purchase Price offered by the Qualified Bidder (the **"Deposit"**);
 
-- **(i)** it is received by the Receiver by the Binding APA Deadline;
+**(i)** it is received by the Receiver by the Binding APA Deadline;
 
-- **(j)** includes acknowledgments and representations of the Qualified Bidder that: (i) it has had an opportunity to conduct any and all due diligence regarding the Assets and the PTL Group prior to making its bid, (ii) it has relied solely upon its own independent review, investigation and/or inspection of any documents and/or the Assets in making its bid, and (iii) it did not rely upon any written or oral statements, representations, warranties, or guarantees whatsoever, whether express, implied, statutory or otherwise, regarding the Assets or the completeness of any information provided in connection therewith; and,
+**(j)** includes acknowledgments and representations of the Qualified Bidder that: (i) it has had an opportunity to conduct any and all due diligence regarding the Assets and the PTL Group prior to making its bid, (ii) it has relied solely upon its own independent review, investigation and/or inspection of any documents and/or the Assets in making its bid, and (iii) it did not rely upon any written or oral statements, representations, warranties, or guarantees whatsoever, whether express, implied, statutory or otherwise, regarding the Assets or the completeness of any information provided in connection therewith; and,
 
-- **(k)** the bid contemplates closing the transaction set out therein within 7 business days of the Approval and Vesting Order (the **"Closing Date"**).
+**(k)** the bid contemplates closing the transaction set out therein within 7 business days of the Approval and Vesting Order (the **"Closing Date"**).
 
 The Receiver may determine whether to entertain bids for the Assets that do not conform to one or more of the requirements specified herein and deem such bids to be a Qualified APA.
 
@@ -601,7 +633,7 @@ Each Qualified Bidder shall comply with all reasonable requests for additional i
 
 ## Selection of Successful APA
 
-The Receiver will review and evaluate each Binding APA. Each Binding APA may be negotiated by the Receiver and the applicable Qualified Bidder submitting the Binding APA (the **“Unconditional Bidder”**), and may be amended, modified or varied to improve such Binding APA, and as a result of such negotiations, the Receiver may: (i) identify the highest or otherwise best offer for the Assets (the **“Successful APA”**, and the Unconditional Bidder making such Successful APA, the **“Successful Bidder”**), or (ii) in the event no Successful Bidder is declared, reject each Binding APA and may ask any Unconditional Bidder to resubmit a revised Binding APA. The determination of a Successful APA by the Receiver, shall be subject to approval by the Court.
+The Receiver will review and evaluate each Binding APA. Each Binding APA may be negotiated by the Receiver and the applicable Qualified Bidder submitting the Binding APA (the **"Unconditional Bidder"**), and may be amended, modified or varied to improve such Binding APA, and as a result of such negotiations, the Receiver may: (i) identify the highest or otherwise best offer for the Assets (the **"Successful APA"**, and the Unconditional Bidder making such Successful APA, the **"Successful Bidder"**), or (ii) in the event no Successful Bidder is declared, reject each Binding APA and may ask any Unconditional Bidder to resubmit a revised Binding APA. The determination of a Successful APA by the Receiver, shall be subject to approval by the Court.
 
 Notwithstanding the foregoing, a Binding APA may not be withdrawn, modified or amended without the written consent of the Receiver prior to the Successful APA being determined. Any such withdrawal, modification or amendment made without the written consent of the Receiver prior to the Successful APA being determined shall result in the forfeiture of such Unconditional Bidder's deposit as liquidated damages and not as a penalty.
 
@@ -619,7 +651,7 @@ The Receiver shall have no obligation to select a Successful APA, and it reserve
 
 **Sale Approval Application Hearing**
 
-The application for an order of the Court approving any Successful APA (the **“Sale Approval Application”**) shall be sought and include, among other things, the request for the approval from the Court to consummate the Successful APA subject to the terms herein. The Sale Approval Application shall be heard on a date determined by the Receiver.
+The application for an order of the Court approving any Successful APA (the "**Sale Approval Application**") shall be sought and include, among other things, the request for the approval from the Court to consummate the Successful APA subject to the terms herein. The Sale Approval Application shall be heard on a date determined by the Receiver.
 
 All of the Binding APAs other than the Successful APA, if any, shall be deemed rejected by the Receiver on and as of the date of closing of the transaction contemplated by the Successful APA.
 
@@ -627,16 +659,16 @@ All of the Binding APAs other than the Successful APA, if any, shall be deemed r
 
 The Receiver may: (a) determine which Binding APA, if any, is the highest or otherwise best offer; (b) reject at any time before the issuance and entry of an order approving a Binding APA, any bid that is (i) inadequate or insufficient, (ii) not in conformity with the requirements of the Sale Process or any order of the Court, or (iii) contrary to the best interests of the receivership estate, and (c) may modify the Sale Process or impose additional terms and conditions on the sale of the Assets.
 
-## Miscellaneous
+# Miscellaneous
 
 This Sale Process is solely for the benefit of the Receiver and nothing contained in the Receivership Order or this Sale Process shall create any rights in any other person or bidder (including, without limitation, rights as third party beneficiaries or otherwise).
 
 Except as provided in the Receivership Order and Sale Process, the Court shall retain jurisdiction to hear and determine all matters arising from or relating to the implementation of the Sale Process.
 
-## Limitation of Liability
+**Limitation of Liability**
 
 The Receiver shall not have any liability whatsoever to any person or party, including, without limitation, any Potential Bidder, the PTL Group, or any creditor or other stakeholder, for any act or omission related to the Sale Process. By submitting a bid, each Potential Bidder shall be deemed to have agreed that it has no claim against the Receiver for any reason whatsoever.
 
 [logo: BDO]
 
-<!-- doc_id=parse-01m7rv6ngnq4bjds3rj9xm4zsy -->
+<!-- doc_id=parse-01mad4v6rse5p8yr6at5cszze1 -->

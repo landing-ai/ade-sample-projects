@@ -1,11 +1,8 @@
 [logo: TRAVELERS]
 
-<figure type="ILLUSTRATION">SelectOne+®
+[logo: SelectOne+]
 
-
-<description>A gray logo on a white background reading "SelectOne+" in bold sans-serif lettering, with a plus sign after the word and a small registered trademark symbol (®) in the upper right. The text is centered horizontally and vertically in the image.</description></figure>
-
-**Investment Advisers and Funds Declarations**
+# Investment Advisers and Funds Declarations
 
 - **POLICY NO.**: 106678970
 
@@ -13,7 +10,7 @@
 **Hartford, Connecticut**
 (A Stock Insurance Company, herein called the Company)
 
-**THE LIABILITY COVERAGES ARE WRITTEN ON A CLAIMS-MADE BASIS AND ONLY COVER CLAIMS MADE AGAINST INSUREDS DURING THE POLICY PERIOD, OR APPLICABLE EXTENDED REPORTING PERIOD. THE LIMITS OF LIABILITY AVAILABLE TO PAY SETTLEMENTS OR JUDGMENTS ARE REDUCED AND MAY BE EXHAUSTED BY DEFENSE EXPENSES, AND DEFENSE EXPENSES ARE APPLIED AGAINST THE RETENTION. THE COMPANY HAS NO DUTY TO DEFEND ANY CLAIM.**
+THE LIABILITY COVERAGES ARE WRITTEN ON A CLAIMS-MADE BASIS AND ONLY COVER CLAIMS MADE AGAINST INSUREDS DURING THE POLICY PERIOD, OR APPLICABLE EXTENDED REPORTING PERIOD. THE LIMITS OF LIABILITY AVAILABLE TO PAY SETTLEMENTS OR JUDGMENTS ARE REDUCED AND MAY BE EXHAUSTED BY DEFENSE EXPENSES, AND DEFENSE EXPENSES ARE APPLIED AGAINST THE RETENTION. THE COMPANY HAS NO DUTY TO DEFEND ANY CLAIM.
 
 **ITEM 1**
 **NAMED INSURED / INSURANCE REPRESENTATIVE**
@@ -22,7 +19,9 @@ MONTEAGLE FUNDS
 
 - **D/B/A**: [blank]
 
-- **Principal Address**: 2506 WINFORD AVENUE<br>NASHVILLE, TN 37211
+Principal Address:
+2506 WINFORD AVENUE
+NASHVILLE, TN 37211
 
 **ITEM 2**
 **POLICY PERIOD**
@@ -58,10 +57,11 @@ For questions related to claim reporting or handling, please call 1-800-842-8496
 **ITEM 4**
 **COVERAGES INCLUDED IN THIS POLICY**
 
-- **Liability Coverage(s)**: Mutual Fund Liability
+- **Liability Coverage(s)**:
+  Mutual Fund Liability
 
-**ITEM 5
-COVERAGE DETAILS**
+**ITEM 5**
+**COVERAGE DETAILS**
 
 **MUTUAL FUND LIABILITY**
 
@@ -74,24 +74,24 @@ COVERAGE DETAILS**
 - **Supplemental Independent Director Personal Indemnification Limit of Liability**: Not Applicable for all **Claims** under Insuring Agreement C
 
 - **Retention**: [blank]
-- **$75,000**: for each **Claim**
+- $75,000 for each **Claim**
 
 - **Prior or Pending Proceeding Date**: March 16, 1998
 
 **ITEM 6**
 **PREMIUM FOR THE POLICY PERIOD FOR ALL COVERAGES**
 
-$14,366.00 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Policy Premium for all purchased Coverages listed in ITEM 4
+$14,366.00 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Policy Premium for all purchased Coverages listed in ITEM 4
 
 **ITEM 7**
 **EXTENDED REPORTING PERIOD FOR LIABILITY COVERAGES**
 
-- **Additional Premium Percentage**: 125 %<br>- **Additional Months**: 12
+- **Additional Premium Percentage**: 125 %<br>**Additional Months**: 12
 
 **ITEM 8**
 **SHARED LIMIT OF LIABILITY / LIMIT OF INSURANCE**
 
-Not Applicable for all **Claims** under the following **Shared Coverages**:
+- Not Applicable for all **Claims** under the following **Shared Coverages**:
 
 **ITEM 9**
 **FORMS ATTACHED AT ISSUANCE FOR ALL COVERAGES**
@@ -106,7 +106,6 @@ Page 2 of 3
 <!-- PAGE BREAK -->
 
 **PRODUCER INFORMATION:**
-
 CBS INSURANCE LLP
 3005 SOUTH TREADAWAY
 ABILENE, TX 79602
@@ -118,12 +117,12 @@ IN WITNESS WHEREOF, the Company has caused this policy to be signed by its autho
 President
 
 [signature]
-
 Corporate Secretary
 
 IV-15001 Rev. 02-22
 © 2022 The Travelers Indemnity Company. All rights reserved.
 
+---
 Page 3 of 3
 
 <!-- PAGE BREAK -->
@@ -142,19 +141,21 @@ If aggregate insured losses attributable to *Certified Acts Of Terrorism* exceed
 
 *TRIA* means the federal Terrorism Risk Insurance Act of 2002 as amended.
 
-- **Issuing Company**: **Travelers Casualty and Surety Company of America**
-- **Policy Number**: **106678970**
+Issuing Company: **Travelers Casualty and Surety Company of America**
+Policy Number: **106678970**
 
 AFE-19029 Rev. 07-19
 © 2019 The Travelers Indemnity Company. All rights reserved.
 
+---
 Page 1 of 1
 
 <!-- PAGE BREAK -->
 
 This endorsement modifies any Coverage Part or Coverage Form included in this Policy that is subject to the federal Terrorism Risk Insurance Act of 2002 as amended.
 
-**Federal Terrorism Risk Insurance Act Disclosure Endorsement**
+**Federal Terrorism Risk Insurance Act
+Disclosure Endorsement**
 
 The federal Terrorism Risk Insurance Act of 2002 as amended ("TRIA"), establishes a program under which the Federal Government may partially reimburse "Insured Losses" (as defined in TRIA) caused by "Acts Of Terrorism" (as defined in TRIA). Act Of Terrorism is defined in Section 102(1) of TRIA to mean any act that is certified by the Secretary of the Treasury - in consultation with the Secretary of Homeland Security and the Attorney General of the United States - to be an act of terrorism; to be a violent act or an act that is dangerous to human life, property, or infrastructure; to have resulted in damage within the United States, or outside the United States in the case of certain air carriers or vessels or the premises of a United States Mission; and to have been committed by an individual or individuals as part of an effort to coerce the civilian population of the United States or to influence the policy or affect the conduct of the United States Government by coercion.
 
@@ -175,13 +176,13 @@ Page 1 of 1
 
 [logo: TRAVELERS]
 
-***Investment Advisers and Funds***
-***General Terms and Conditions***
+# Investment Advisers and Funds
 
-***THIS IS A CLAIMS MADE COVERAGE WITH DEFENSE EXPENSES INCLUDED***
-***IN THE LIMIT OF LIABILITY. PLEASE READ THE POLICY CAREFULLY.***
+## General Terms and Conditions
 
-***CONSIDERATION CLAUSE***
+***THIS IS A CLAIMS MADE COVERAGE WITH DEFENSE EXPENSES INCLUDED IN THE LIMIT OF LIABILITY. PLEASE READ THE POLICY CAREFULLY.***
+
+**_CONSIDERATION CLAUSE_**
 
 IN CONSIDERATION of the payment of the premium, in reliance on the statements in the **Application**, subject to the Declarations, and pursuant to all the terms, conditions, exclusions, and limitations of this **Liability Policy**, the Company and the **Insureds** agree as follows:
 
@@ -220,49 +221,28 @@ Page 1 of 11
 
 <!-- PAGE BREAK -->
 
-J. ***Hedge Fund*** means:
-
-   1. a pooled investment vehicle, other than a **Private Equity Fund**, that is exempt from registration under the Investment Company Act of 1940, and: (i) is named as such in by endorsement to this **Liability Policy**; (ii) qualifies for coverage under this **Liability Policy** pursuant to III. CONDITIONS, Q. CREATION, SPONSORSHIP, AND ACQUISITION OF FUNDS; or (iii) exists to invest proportionately on the same terms (*pari passu*) with a **Hedge Fund** described in (i) or (ii); or
-
-   2. an investment holding company that is owned and controlled by a pooled investment vehicle described in 1 that is created for the sole purpose of making investments on its behalf.
-
-K. ***Insured*** has the meaning set forth in the applicable **Liability Coverage**.
-
-L. ***Insured Organization*** has the meaning set forth in the applicable **Liability Coverage**.
-
-M. ***Insured Person*** has the meaning set forth in the applicable **Liability Coverage**.
-
-N. ***Investment Adviser*** means an entity as defined in the Investment Advisers Act of 1940 § 202(a)(11) that is: (i) named in ITEM 1 of the Declarations; or (ii) named as such by endorsement to this **Liability Policy**.
-
-O. ***Liability Coverage*** means, individually or collectively, the Liability Coverage(s) purchased, as indicated in ITEM 4 of the Declarations.
-
-P. ***Liability Policy*** means collectively the Declarations, **Application**, General Terms and Conditions, each purchased **Liability Coverage**, and attached endorsements, which constitute the entire agreement between the Company and the **Insured**.
-
-Q. ***Loss*** has the meaning set forth in the applicable **Liability Coverage**.
-
-R. ***Mutual Fund*** means an investment company or trust registered under the Investment Company Act of 1940, including series or portfolios of such investment company or trust, that: (i) is named as such by endorsement to this **Liability Policy**; or (ii) qualifies for coverage under the **Liability Policy** pursuant to III. CONDITIONS, Q. CREATION, SPONSORSHIP, AND ACQUISITION OF FUNDS.
-
-S. ***Named Insured*** means the entity named in ITEM 1 of the Declarations.
-
-T. ***Operating Documents*** mean bylaws, charters, operating agreements, partnership agreements, board resolutions, or amendments to such documents, including functional and foreign equivalents.
-
-U. ***Outside Entity*** has the meaning set forth in the applicable **Liability Coverage**.
-
-V. ***Outside Position*** has the meaning set forth in the applicable **Liability Coverage**.
-
-W. ***Policy Period*** means the period from the Inception Date to the Expiration Date set forth in ITEM 2 of the Declarations, subject to prior termination in accordance with III. CONDITIONS, T. TERMINATION OF POLICY.
-
-X. ***Pollutant*** means: (i) a solid, liquid, gaseous, or thermal irritant or contaminant; (ii) an electric, magnetic, or electromagnetic field; (iii) an odor or noise; or (iv) the actual or alleged presence, or actual, alleged, or threatened dispersal, of asbestos, asbestos fibers, or products containing asbestos; and includes materials to be recycled, reconditioned, or reclaimed.
-
-Y. ***Portfolio Company*** means an entity in which a **Fund**, whether directly or through an investment vehicle, acquires or maintains a debt, equity, or convertible security interest as part of such **Fund's** portfolio.
-
-Z. ***Private Equity Firm*** means a partnership or entity that manages one or more **Private Equity Funds** and is: (i) named in ITEM 1 of the Declarations; or (ii) named as such by endorsement to this **Liability Policy**.
-
-AA. ***Private Equity Fund*** means an investment vehicle that is exempt from registration under the Investment Company Act of 1940, and: (i) is named as such by endorsement to this **Liability Policy**; (ii) qualifies for coverage under this **Liability Policy** pursuant to III. CONDITIONS, Q. CREATION, SPONSORSHIP, AND ACQUISITION OF FUNDS; or (iii) exists to invest proportionately on the same terms (*pari passu*) with a **Private Equity Fund** described in (i) or (ii).
-
-BB. ***Related Wrongful Acts*** mean all **Wrongful Acts** that have as a common nexus a fact, circumstance, situation, event, transaction, cause, or a series of related facts, circumstances, situations, events, transactions, or causes; all **Related Wrongful Acts** are a single **Wrongful Act** for the purposes of this **Liability Policy**, which will be deemed to have occurred at the time the first of such **Wrongful Acts** occurred.
-
-CC. ***Shared Coverages*** mean the coverages set forth in ITEM 8 of the Declarations.
+* **J.** ***Hedge Fund*** means:
+  1. a pooled investment vehicle, other than a **Private Equity Fund**, that is exempt from registration under the Investment Company Act of 1940, and: (i) is named as such in by endorsement to this **Liability Policy**; (ii) qualifies for coverage under this **Liability Policy** pursuant to III. CONDITIONS, Q. CREATION, SPONSORSHIP, AND ACQUISITION OF FUNDS; or (iii) exists to invest proportionately on the same terms (*pari passu*) with a **Hedge Fund** described in (i) or (ii); or
+  2. an investment holding company that is owned and controlled by a pooled investment vehicle described in 1 that is created for the sole purpose of making investments on its behalf.
+* **K.** ***Insured*** has the meaning set forth in the applicable **Liability Coverage**.
+* **L.** ***Insured Organization*** has the meaning set forth in the applicable **Liability Coverage**.
+* **M.** ***Insured Person*** has the meaning set forth in the applicable **Liability Coverage**.
+* **N.** ***Investment Adviser*** means an entity as defined in the Investment Advisers Act of 1940 § 202(a)(11) that is: (i) named in ITEM 1 of the Declarations; or (ii) named as such by endorsement to this **Liability Policy**.
+* **O.** ***Liability Coverage*** means, individually or collectively, the Liability Coverage(s) purchased, as indicated in ITEM 4 of the Declarations.
+* **P.** ***Liability Policy*** means collectively the Declarations, **Application**, General Terms and Conditions, each purchased **Liability Coverage**, and attached endorsements, which constitute the entire agreement between the Company and the **Insured**.
+* **Q.** ***Loss*** has the meaning set forth in the applicable **Liability Coverage**.
+* **R.** ***Mutual Fund*** means an investment company or trust registered under the Investment Company Act of 1940, including series or portfolios of such investment company or trust, that: (i) is named as such by endorsement to this **Liability Policy**; or (ii) qualifies for coverage under the **Liability Policy** pursuant to III. CONDITIONS, Q. CREATION, SPONSORSHIP, AND ACQUISITION OF FUNDS.
+* **S.** ***Named Insured*** means the entity named in ITEM 1 of the Declarations.
+* **T.** ***Operating Documents*** mean bylaws, charters, operating agreements, partnership agreements, board resolutions, or amendments to such documents, including functional and foreign equivalents.
+* **U.** ***Outside Entity*** has the meaning set forth in the applicable **Liability Coverage**.
+* **V.** ***Outside Position*** has the meaning set forth in the applicable **Liability Coverage**.
+* **W.** ***Policy Period*** means the period from the Inception Date to the Expiration Date set forth in ITEM 2 of the Declarations, subject to prior termination in accordance with III. CONDITIONS, T. TERMINATION OF POLICY.
+* **X.** ***Pollutant*** means: (i) a solid, liquid, gaseous, or thermal irritant or contaminant; (ii) an electric, magnetic, or electromagnetic field; (iii) an odor or noise; or (iv) the actual or alleged presence, or actual, alleged, or threatened dispersal, of asbestos, asbestos fibers, or products containing asbestos; and includes materials to be recycled, reconditioned, or reclaimed.
+* **Y.** ***Portfolio Company*** means an entity in which a **Fund**, whether directly or through an investment vehicle, acquires or maintains a debt, equity, or convertible security interest as part of such **Fund's** portfolio.
+* **Z.** ***Private Equity Firm*** means a partnership or entity that manages one or more **Private Equity Funds** and is: (i) named in ITEM 1 of the Declarations; or (ii) named as such by endorsement to this **Liability Policy**.
+* **AA.** ***Private Equity Fund*** means an investment vehicle that is exempt from registration under the Investment Company Act of 1940, and: (i) is named as such by endorsement to this **Liability Policy**; (ii) qualifies for coverage under this **Liability Policy** pursuant to III. CONDITIONS, Q. CREATION, SPONSORSHIP, AND ACQUISITION OF FUNDS; or (iii) exists to invest proportionately on the same terms (*pari passu*) with a **Private Equity Fund** described in (i) or (ii).
+* **BB.** ***Related Wrongful Acts*** mean all **Wrongful Acts** that have as a common nexus a fact, circumstance, situation, event, transaction, cause, or a series of related facts, circumstances, situations, events, transactions, or causes; all **Related Wrongful Acts** are a single **Wrongful Act** for the purposes of this **Liability Policy**, which will be deemed to have occurred at the time the first of such **Wrongful Acts** occurred.
+* **CC.** ***Shared Coverages*** mean the coverages set forth in ITEM 8 of the Declarations.
 
 IV-16001 Ed. 01-16
 © 2016 The Travelers Indemnity Company. All rights reserved.
@@ -271,27 +251,27 @@ Page 2 of 11
 
 <!-- PAGE BREAK -->
 
-**DD.** ***Shared Limit*** means the Company's maximum liability for all **Claims** for all **Shared Coverages** set forth in ITEM 8 of the Declarations.
+- **DD.** ***Shared Limit*** means the Company's maximum liability for all **Claims** for all **Shared Coverages** set forth in ITEM 8 of the Declarations.
 
-**EE.** ***Spouse*** means a natural person who is a legal spouse, party to a civil union, or otherwise qualifies as a domestic partner under the provisions of an applicable domestic or foreign law or regulation, or under the provisions of a formal program established by the **Insured Organization**.
+- **EE.** ***Spouse*** means a natural person who is a legal spouse, party to a civil union, or otherwise qualifies as a domestic partner under the provisions of an applicable domestic or foreign law or regulation, or under the provisions of a formal program established by the **Insured Organization**.
 
-**FF.** ***Subsidiary*** means an entity in which the **Named Insured** directly or indirectly owns more than 50% of the outstanding voting securities representing the present right to vote for the election or appointment of directors, trustees, members of the board of managers, or functional or foreign equivalents, or, in the case of a non-profit entity, over which the **Named Insured** exercises management control: (i) as of the Inception Date set forth in ITEM 2 of the Declarations; or (ii) subject to III. CONDITIONS, P. CREATION, ACQUISITION, OR CESSATION OF SUBSIDIARIES.
+- **FF.** ***Subsidiary*** means an entity in which the **Named Insured** directly or indirectly owns more than 50% of the outstanding voting securities representing the present right to vote for the election or appointment of directors, trustees, members of the board of managers, or functional or foreign equivalents, or, in the case of a non-profit entity, over which the **Named Insured** exercises management control: (i) as of the Inception Date set forth in ITEM 2 of the Declarations; or (ii) subject to III. CONDITIONS, P. CREATION, ACQUISITION, OR CESSATION OF SUBSIDIARIES.
 
-**Subsidiary** does not mean a **Fund**, **General Partner**, **Portfolio Company**, **Affiliated Non-Insured Fund**, or entity in which an **Affiliated Non-Insured Fund** holds a debt, equity, or convertible security interest.
+  **Subsidiary** does not mean a **Fund**, **General Partner**, **Portfolio Company**, **Affiliated Non-Insured Fund**, or entity in which an **Affiliated Non-Insured Fund** holds a debt, equity, or convertible security interest.
 
-**GG.** ***Whistleblower Activity*** means activity protected by the Sarbanes-Oxley Act of 2002 § 806, Dodd-Frank Wall Street Reform and Consumer Protection Act of 2010 § 922, or similar domestic or foreign law.
+- **GG.** ***Whistleblower Activity*** means activity protected by the Sarbanes-Oxley Act of 2002 § 806, Dodd-Frank Wall Street Reform and Consumer Protection Act of 2010 § 922, or similar domestic or foreign law.
 
-**HH.** ***Wrongful Act*** has the meaning set forth in the applicable **Liability Coverage**.
+- **HH.** ***Wrongful Act*** has the meaning set forth in the applicable **Liability Coverage**.
 
-## *III. CONDITIONS*
+### *III. CONDITIONS*
 
 **A. ESTATES, LEGAL REPRESENTATIVES, AND SPOUSAL LIABILITY COVERAGE**
 
 1. Subject to the applicable Insuring Agreement, this **Liability Policy** will afford coverage for a **Claim** for the **Wrongful Acts** of an **Insured Person** made against:
 
-   a. an estate, heir, legal representative, or assignee of the **Insured Person** in the event of death, incapacity, insolvency, or bankruptcy of such **Insured Person**; or
+  a. an estate, heir, legal representative, or assignee of the **Insured Person** in the event of death, incapacity, insolvency, or bankruptcy of such **Insured Person**; or
 
-   b. such **Insured Person's Spouse** solely because of his or her legal status as a **Spouse**, or because of such **Spouse's** ownership interest in property that the claimant seeks as recovery for such **Claim**.
+  b. such **Insured Person's Spouse** solely because of his or her legal status as a **Spouse**, or because of such **Spouse's** ownership interest in property that the claimant seeks as recovery for such **Claim**.
 
 2. **Loss** that such estate, heir, legal representative, assignee, or **Spouse** is legally obligated to pay for such **Claim** will be treated as **Loss** that the **Insured Person** is legally obligated to pay for a **Claim** made against him or her.
 
@@ -324,19 +304,19 @@ Page 3 of 11
 
 1. Liability Coverage Limits of Liability
 
-   a. The Limits of Liability set forth in ITEM 5 of the Declarations for each applicable **Liability Coverage** are the maximum amounts the Company will pay under this **Liability Policy** for all **Loss**, including **Defense Expenses** under each applicable **Liability Coverage**, regardless of the number of **Claims** or **Insureds**, and regardless of when payment is made by the Company, or when an **Insured's** legal obligation with regard to a **Claim** arises or is established.
+ a. The Limits of Liability set forth in ITEM 5 of the Declarations for each applicable **Liability Coverage** are the maximum amounts the Company will pay under this **Liability Policy** for all **Loss**, including **Defense Expenses** under each applicable **Liability Coverage**, regardless of the number of **Claims** or **Insureds**, and regardless of when payment is made by the Company, or when an **Insured's** legal obligation with regard to a **Claim** arises or is established.
 
-   b. In the event that a **Claim** triggers more than one **Liability Coverage**, the Company's maximum liability for all **Loss**, including **Defense Expenses**, for such **Claim** will not exceed the largest of the remaining applicable Limits of Liability for the applicable **Liability Coverages**.
+ b. In the event that a **Claim** triggers more than one **Liability Coverage**, the Company's maximum liability for all **Loss**, including **Defense Expenses**, for such **Claim** will not exceed the largest of the remaining applicable Limits of Liability for the applicable **Liability Coverages**.
 
-   c. If **Loss** arising from a single **Claim** is covered under more than one **Liability Coverage**, the applicable Limits of Liability for such **Liability Coverages** will apply separately to each part of such **Loss**, provided that the Company's maximum liability for such **Loss** will not exceed the amount of the largest applicable Limit of Liability, which will be the maximum amount applicable to all **Loss** arising from such **Claim**.
+ c. If **Loss** arising from a single **Claim** is covered under more than one **Liability Coverage**, the applicable Limits of Liability for such **Liability Coverages** will apply separately to each part of such **Loss**, provided that the Company's maximum liability for such **Loss** will not exceed the amount of the largest applicable Limit of Liability, which will be the maximum amount applicable to all **Loss** arising from such **Claim**.
 
-   d. Payment of **Defense Expenses** will reduce and may exhaust all applicable Limits of Liability.
+ d. Payment of **Defense Expenses** will reduce and may exhaust all applicable Limits of Liability.
 
-   e. In no event will the Company be obligated to make a payment for **Loss**, including **Defense Expenses**, with regard to a **Claim** after the applicable Limit(s) of Liability has been exhausted by payment or tender of payment of **Loss**.
+ e. In no event will the Company be obligated to make a payment for **Loss**, including **Defense Expenses**, with regard to a **Claim** after the applicable Limit(s) of Liability has been exhausted by payment or tender of payment of **Loss**.
 
-   f. If a **Liability Coverage's** Limit of Liability is exhausted by the payment of covered amounts, the premium for such **Liability Coverage** is considered fully earned and all obligations of the Company under such **Liability Coverage** are completely fulfilled and exhausted.
+ f. If a **Liability Coverage's** Limit of Liability is exhausted by the payment of covered amounts, the premium for such **Liability Coverage** is considered fully earned and all obligations of the Company under such **Liability Coverage** are completely fulfilled and exhausted.
 
-2. **Shared Limit**
+2. Shared Limit
 
   a. If ITEM 8 of the Declarations indicates a **Shared Limit** has been elected, then the Company's maximum liability for all **Loss**, including **Defense Expenses**, for all **Claims** under all **Shared Coverages** will not exceed the **Shared Limit**.
 
@@ -350,7 +330,7 @@ Page 3 of 11
 
   f. The Limit of Liability for any applicable Extended Reporting Period for a **Shared Coverage** is part of, and not in addition to, the **Shared Limit**. The purchase of an Extended Reporting Period will not increase or reinstate the **Shared Limit**.
 
-**D. RETENTION**
+### **D. RETENTION**
 
 1. The Company's liability with respect to **Loss** for each **Claim** applies only to the portion of **Loss** that is excess of the applicable Retention set forth in ITEM 5 of the Declarations. Such Retention will be borne by the **Insured Organization** at its own risk, and in satisfaction of **Loss**.
 
@@ -358,6 +338,8 @@ Page 3 of 11
 
 IV-16001 Ed. 01-16
 © 2016 The Travelers Indemnity Company. All rights reserved.
+
+---
 
 Page 4 of 11
 
@@ -403,21 +385,21 @@ Page 5 of 11
 
 Regardless of whether **Loss** for a **Claim** against an **Insured Person** is actually indemnified, the applicable Retention set forth in ITEM 5 of the Declarations will apply to **Loss** that the **Insured Organization** or **Outside Entity** is legally permitted to indemnify, unless such **Insured Organization** or **Outside Entity** fails to provide indemnification solely because of its **Financial Insolvency**.
 
-**I. ADVANCEMENT OF LOSS WITHIN RETENTION**
+## I. ADVANCEMENT OF LOSS WITHIN RETENTION
 
 1. If the **Insured Organization** is legally permitted, but refuses or fails to advance **Defense Expenses** or indemnify an **Insured Person** for **Loss** within the applicable Retention, then the Company will advance such amounts on behalf of the **Insured Person** until either the **Insured Organization** agrees to pay such amounts, or the Retention has been satisfied. Such advancement of **Loss** is subject to the following:
 
-  a. advancement of **Loss** will reduce and may exhaust the Limits of Liability set forth in Item 5 of the Declarations;
+   a. advancement of **Loss** will reduce and may exhaust the Limits of Liability set forth in Item 5 of the Declarations;
 
-  b. advancement of **Loss** does not waive or modify the provisions set forth in III. CONDITIONS, H. PRESUMPTIVE INDEMNIFICATION; and
+   b. advancement of **Loss** does not waive or modify the provisions set forth in III. CONDITIONS, H. PRESUMPTIVE INDEMNIFICATION; and
 
-  c. the Company will be subrogated to the **Insured Person's** rights of recovery against the **Insured Organization** for any amounts it owes to the **Insured Person** that the Company has advanced pursuant to this Condition.
+   c. the Company will be subrogated to the **Insured Person's** rights of recovery against the **Insured Organization** for any amounts it owes to the **Insured Person** that the Company has advanced pursuant to this Condition.
 
 2. The **Insured Organization's** or **Outside Entity's** failure to indemnify an **Insured Person** occurs when the **Insured Organization** or **Outside Entity** has neither paid **Loss** on behalf of the **Insured Person**, nor acknowledged its obligation to do so, within 60 days of the **Insured Person's** written demand to the **Insured Organization** for such indemnification payment.
 
 3. Advancement of **Loss** by the Company pursuant to this Condition does not relieve the **Insured Organization** or **Outside Entity** of its obligation to provide indemnification to such **Insured Person**, or the **Insured Organization's** obligation to satisfy the applicable Retention on behalf of such **Insured Person**.
 
-### J. ALLOCATION
+**J. ALLOCATION**
 
 1. If an **Insured** covered for a **Claim** under this **Liability Policy** either: (i) incurs **Loss** jointly with others, including an **Insured** who is not covered for such **Claim** under this **Liability Policy**, or (ii) incurs both **Loss** covered by this **Liability Policy** and loss not covered by this **Liability Policy** because the **Claim** includes both covered and uncovered matters, then the **Insured** and the Company will use their best efforts to allocate such amount between **Loss** and uncovered loss based upon the relative legal and financial exposures of the parties to covered and uncovered matters.
 2. For that part of **Loss** consisting of **Defense Expenses**, if the parties agree on an allocation of **Defense Expenses**, then the Company, on a current basis and prior to disposition of the **Claim**, will advance **Defense Expenses** allocated to **Loss**. If there is no agreement on the allocation of **Defense Expenses**, the Company, on a current basis and prior to disposition of the **Claim**, will advance **Defense Expenses** that the Company believes are covered under this **Liability Policy** until a different allocation is negotiated, arbitrated, or judicially determined.
@@ -453,21 +435,21 @@ Page 6 of 11
 
 3. The **Insured** agrees to execute and deliver instruments and papers, and do whatever else is necessary, to secure the Company's subrogation rights, and agrees to do nothing to prejudice such rights.
 
-## N. RECOVERIES
+**N. RECOVERIES**
 
 1. All recoveries from third parties for payments made under this **Liability Policy** will be applied, after the deduction of costs and expenses incurred in obtaining such recovery, in the following order of priority:
 
-  a. first, to the **Insured**, to reimburse the **Insured** for **Loss** paid that would have been covered by this **Liability Policy**, but for the fact that such **Loss** is in excess of the applicable Limits of Liability set forth in **ITEM 5** of the Declarations;
+  a. first, to the **Insured**, to reimburse the **Insured** for **Loss** paid that would have been covered by this **Liability Policy**, but for the fact that such **Loss** is in excess of the applicable Limits of Liability set forth in ITEM 5 of the Declarations;
 
-  b. second, to the **Company**, to reimburse the **Company** for amounts paid under this **Liability Policy**; provided the **Company** will reinstate the applicable Limits of Liability set forth in **ITEM 5** of the Declarations to the extent of such recovery, less any recovery costs incurred by the **Company**; and
+  b. second, to the **Company**, to reimburse the **Company** for amounts paid under this **Liability Policy**; provided the **Company** will reinstate the applicable Limits of Liability set forth in ITEM 5 of the Declarations to the extent of such recovery, less any recovery costs incurred by the **Company**; and
 
-  c. third, to the **Insured**, in satisfaction of any applicable Retention.
+  c. third, to the **Insured**, in satisfaction of any applicable **Retention**.
 
 2. Pursuant to N.1.b, if the recovery reimburses **Loss** paid under two or more **Liability Coverages**, the **Company** will reinstate the Limit of Liability for each of those **Liability Coverages** in proportion to how the **Loss** was allocated among those **Liability Coverages** in the underlying **Claim**.
 
 3. Recoveries do not include any recovery from insurance, suretyship, reinsurance, security, or indemnity taken for the Company's benefit.
 
-4. The Company assumes no duty to seek a recovery of any amounts paid under this **Liability Policy**.
+4. The **Company** assumes no duty to seek a recovery of any amounts paid under this **Liability Policy**.
 
 IV-16001 Ed. 01-16
 © 2016 The Travelers Indemnity Company. All rights reserved.
@@ -476,7 +458,7 @@ Page 7 of 11
 
 <!-- PAGE BREAK -->
 
-## O. CHANGE OF CONTROL
+**O. CHANGE OF CONTROL**
 
 1. If during the **Policy Period**:
 
@@ -490,7 +472,7 @@ Page 7 of 11
 
 3. Upon receipt of such notice and information and at the **Named Insured's** request, the Company will provide the **Named Insured** with a quotation for a six-year (or shorter period as may be negotiated) extension of coverage from such merger, consolidation, or acquisition. Any such coverage extension will be conditioned upon the **Named Insured** completing the following within 60 days after receipt of such quotation: (i) providing written notice to the Company of the election of such coverage extension; (ii) paying additional premium required by the Company, which is deemed fully earned upon inception of such coverage extension; and (iii) accepting any additional terms, conditions, exclusions, or limitations required by the Company. If the **Named Insured** elects such coverage extension, then it is not entitled to elect coverage under III. CONDITIONS, B. EXTENDED REPORTING PERIOD.
 
-## P. CREATION, ACQUISITION, OR CESSATION OF SUBSIDIARIES
+**P. CREATION, ACQUISITION, OR CESSATION OF SUBSIDIARIES**
 
 1. If during the **Policy Period**, an **Insured Organization** that is an **Investment Adviser** or **Private Equity Firm**: (i) creates or acquires a **Subsidiary**; or acquires an entity, other than a **Portfolio Company**, **Affiliated Non-Insured Fund**, or **Fund**, by such entity's merger into or consolidation with an **Insured Organization**, and the **Insured Organization** is the surviving entity; and (ii) the total assets, gross annual fees, and assets under management of such **Subsidiary** or entity are each less than 25% of the total assets, gross annual fees, and assets under management of the **Insured Organization**, respectively, as reflected in financial statements as of the inception of the **Policy Period**, then such **Subsidiary** or entity and its **Insured Persons** will be covered automatically for **Claims** under the applicable **Liability Coverage**, but only with respect to **Wrongful Acts** occurring after such creation or acquisition; coverage for a **Subsidiary** is limited to the **Subsidiary's Wrongful Acts** at the time it was a **Subsidiary**.
 
@@ -509,10 +491,10 @@ Page 8 of 11
 
 <!-- PAGE BREAK -->
 
-2. If during the **Policy Period**, an **Investment Adviser** acquires control of a **Mutual Fund** or **Hedge Fund**, and the assets of such **Mutual Fund** or **Hedge Fund** are less than 25% of the total assets for all **Mutual Funds**, **Hedge Funds**, and **Affiliated Non-Insured Funds** managed by the **Investment Adviser**, as reflected in its financial statements as of the inception of the **Policy Period**, then such **Mutual Fund** or **Hedge Fund** and its **Insured Persons** will be automatically covered for **Claims** under the applicable **Liability Coverage**, but only with respect to **Wrongful Acts** occurring after acquiring such control.
-3. If during the **Policy Period**, an **Investment Adviser** acquires control of a **Mutual Fund** or **Hedge Fund**, that does not meet the requirements of Q.2, then such **Mutual Fund** or **Hedge Fund** and its **Insured Persons** will be automatically covered for **Claims** under the applicable **Liability Coverage** for the lesser of the remainder of the **Policy Period** or 60 days, but only with respect to **Wrongful Acts** occurring after the acquisition of such **Mutual Fund** or **Hedge Fund**. If additional coverage is sought, the **Named Insured** must provide written notice of the acquisition to the Company within 60 days of such acquisition, and provide any additional information the Company may request. Upon receipt of such notice and information, the Company may, within its discretion, provide the **Named Insured** a quotation for additional coverage for such **Mutual Fund** or **Hedge Fund** under the applicable **Liability Coverage**. If the **Named Insured** fails to pay any additional premium, or fails to agree to any additional coverage terms, conditions, exclusions, or limitation set forth in the quotation, no additional coverage will be provided.
-4. If during the **Policy Period**, a **Private Equity Firm** creates or sponsors a new **Private Equity Fund** that has: (i) an initial targeted committed capital equal to 50% or less of the total committed capital of all **Private Equity Funds** and **Affiliated Non-Insured Funds** managed by the **Private Equity Firm**, as reflected in financial statements as of the inception of the **Policy Period**; and (ii) an investment strategy that does not differ substantially from that of all other **Private Equity Funds**, then such new **Private Equity Fund** and its **Insured Persons** will be automatically covered for **Claims** under the applicable **Liability Coverage**, but only with respect to **Wrongful Acts** occurring after such creation or sponsorship.
-5. If during the **Policy Period**, a **Private Equity Firm** creates or sponsors a new **Private Equity Fund** that does not meet the requirements of Q.4, then such **Private Equity Fund** and its **Insured Persons** will be automatically covered for **Claims** under the applicable **Liability Coverage** for the lesser of the remainder of the **Policy Period** or 60 days, but only with respect to **Wrongful Acts** occurring after the creation or sponsorship of such **Private Equity Fund**. If additional coverage is sought, the **Named Insured** must provide written notice of the creation or sponsorship to the Company within 60 days of such creation or sponsorship, and promptly provide any additional information the Company may request. Upon receipt of such notice and information, the Company may, within its discretion, provide the **Named Insured** a quotation for additional coverage for such **Private Equity Fund** under the applicable **Liability Coverage**. If the **Named Insured** fails to pay any additional premium, or fails to agree to any additional coverage terms, conditions, exclusions, or limitation set forth in the quotation, no additional coverage will be provided.
+2. If during the Policy Period, an Investment Adviser acquires control of a Mutual Fund or Hedge Fund, and the assets of such Mutual Fund or Hedge Fund are less than 25% of the total assets for all Mutual Funds, Hedge Funds, and Affiliated Non-Insured Funds managed by the Investment Adviser, as reflected in its financial statements as of the inception of the Policy Period, then such Mutual Fund or Hedge Fund and its Insured Persons will be automatically covered for Claims under the applicable Liability Coverage, but only with respect to Wrongful Acts occurring after acquiring such control.
+3. If during the Policy Period, an Investment Adviser acquires control of a Mutual Fund or Hedge Fund, that does not meet the requirements of Q.2, then such Mutual Fund or Hedge Fund and its Insured Persons will be automatically covered for Claims under the applicable Liability Coverage for the lesser of the remainder of the Policy Period or 60 days, but only with respect to Wrongful Acts occurring after the acquisition of such Mutual Fund or Hedge Fund. If additional coverage is sought, the Named Insured must provide written notice of the acquisition to the Company within 60 days of such acquisition, and provide any additional information the Company may request. Upon receipt of such notice and information, the Company may, within its discretion, provide the Named Insured a quotation for additional coverage for such Mutual Fund or Hedge Fund under the applicable Liability Coverage. If the Named Insured fails to pay any additional premium, or fails to agree to any additional coverage terms, conditions, exclusions, or limitation set forth in the quotation, no additional coverage will be provided.
+4. If during the Policy Period, a Private Equity Firm creates or sponsors a new Private Equity Fund that has: (i) an initial targeted committed capital equal to 50% or less of the total committed capital of all Private Equity Funds and Affiliated Non-Insured Funds managed by the Private Equity Firm, as reflected in financial statements as of the inception of the Policy Period; and (ii) an investment strategy that does not differ substantially from that of all other Private Equity Funds, then such new Private Equity Fund and its Insured Persons will be automatically covered for Claims under the applicable Liability Coverage, but only with respect to Wrongful Acts occurring after such creation or sponsorship.
+5. If during the Policy Period, a Private Equity Firm creates or sponsors a new Private Equity Fund that does not meet the requirements of Q.4, then such Private Equity Fund and its Insured Persons will be automatically covered for Claims under the applicable Liability Coverage for the lesser of the remainder of the Policy Period or 60 days, but only with respect to Wrongful Acts occurring after the creation or sponsorship of such Private Equity Fund. If additional coverage is sought, the Named Insured must provide written notice of the creation or sponsorship to the Company within 60 days of such creation or sponsorship, and promptly provide any additional information the Company may request. Upon receipt of such notice and information, the Company may, within its discretion, provide the Named Insured a quotation for additional coverage for such Private Equity Fund under the applicable Liability Coverage. If the Named Insured fails to pay any additional premium, or fails to agree to any additional coverage terms, conditions, exclusions, or limitation set forth in the quotation, no additional coverage will be provided.
 
 **R. CESSATION OF FUNDS**
 
@@ -522,7 +504,7 @@ Page 8 of 11
 
 3. If a **Hedge Fund** or **Private Equity Fund** ceases to qualify as a private fund under the Investment Company Act of 1940 §§ 3(c)(1) or 3(c)(7), then coverage will continue for such entity, but only for **Claims for Wrongful Acts** that occurred wholly during the time that the entity was a **Hedge Fund** or **Private Equity Fund**.
 
-**S. REPRESENTATIONS**
+## **S. REPRESENTATIONS**
 
 1. In consideration of issuing this **Liability Policy**, the Company has relied upon the statements and representations in the **Application**.
 
@@ -536,11 +518,15 @@ Page 9 of 11
 <!-- PAGE BREAK -->
 
 3. With respect to all statements and representations contained in the **Application**, knowledge possessed by an **Insured** will not be imputed to another **Insured Person**.
+
 4. The Company will not, under any circumstance, rescind this **Liability Policy** with respect to an **Insured**.
+
 5. The **Insured** agrees that if statements or representations in the **Application** are untrue or inaccurate, and materially affect either the acceptance of the risk or the hazard assumed by the Company, no coverage will be afforded under this **Policy** for a **Claim** arising out of such statements or representations with respect to the following:
+
    a. an **Insured Person** who had knowledge of the information not truthfully or accurately disclosed in the **Application**;
 
    b. the **Insured Organization** to the extent it indemnifies an **Insured Person** referenced in S.5.a; and
+
    c. the **Insured Organization**, if an **Executive Officer** had knowledge of the information that was not truthfully or accurately disclosed in the **Application**,
 
 whether or not the **Insured** knew of such untruthful or inaccurate disclosure in the **Application**.
@@ -587,9 +573,7 @@ If during the **Policy Period**, the Company is required, by law or by the insur
 **Y. ACTION AGAINST THE COMPANY**
 
 1. No action will lie against the Company unless there has been full compliance with all of the terms of this **Liability Policy**.
-
 2. No person or organization has a right under this **Liability Policy** to join the Company as a party to an action against an **Insured** to determine such **Insured's** liability, nor may the Company be impleaded by an **Insured** or its legal representative.
-
 3. Bankruptcy or insolvency of an **Insured** or its estate does not relieve the Company of its obligations hereunder.
 
 **Z. HEADINGS**
@@ -617,7 +601,7 @@ The following is added to section II. DEFINITIONS:
 
 **Mutual Fund** also means an entity specified below.
 
-**<u>Specified Entity</u>**
+<u>Specified Entity</u>
 
 Monteagle Fixed Income Fund
 
@@ -646,7 +630,7 @@ Page 1 of 1
 
 **THIS ENDORSEMENT CHANGES THE POLICY. PLEASE READ IT CAREFULLY.**
 
-## GLOBAL COVERAGE COMPLIANCE ENDORSEMENT
+**GLOBAL COVERAGE COMPLIANCE ENDORSEMENT**
 
 This endorsement changes the following:
 
@@ -674,8 +658,7 @@ This **Liability Policy** will provide coverage, or otherwise will provide any b
 
 Nothing herein contained shall be held to vary, alter, waive, or extend any of the terms, conditions, exclusions, or limitations of the above-mentioned policy, except as expressly stated herein. This endorsement is part of such policy and incorporated therein.
 
-- **Issuing Company**: Travelers Casualty and Surety Company of America
-- **Policy Number**: 106678970
+- **Issuing Company**: Travelers Casualty and Surety Company of America<br>- **Policy Number**: 106678970
 
 IV-19060 Ed. 01-16
 © 2016 The Travelers Indemnity Company. All rights reserved.
@@ -688,7 +671,8 @@ Page 1 of 1
 
 **Mutual Fund Liability Coverage**
 
-**THIS IS A CLAIMS MADE COVERAGE WITH DEFENSE EXPENSES INCLUDED IN THE LIMIT OF LIABILITY. PLEASE READ THE POLICY CAREFULLY.**
+THIS IS A CLAIMS MADE COVERAGE WITH DEFENSE EXPENSES INCLUDED
+IN THE LIMIT OF LIABILITY. PLEASE READ THE POLICY CAREFULLY.
 
 ## I. INSURING AGREEMENTS
 
@@ -704,7 +688,7 @@ The Company will pay on behalf of the **Insured Organization**, **Derivative Inv
 
 If ITEM 5 of the Declarations indicates that Supplemental Independent Director Personal Indemnification Coverage is applicable, the Company will pay on behalf of a **Mutual Fund Independent Director**, **Loss** not indemnified by the **Insured Organization**, that such **Mutual Fund Independent Director** is legally obligated to pay on account of a **Claim** first made against such **Mutual Fund Independent Director** during the **Policy Period**, or any applicable Extended Reporting Period, for a **Wrongful Act** occurring before or during the **Policy Period**, and is excess of any other insurance or indemnification available to such **Mutual Fund Independent Director**.
 
-## *II. DEFINITIONS*
+### *II. DEFINITIONS*
 
 Where appearing in this **Liability Coverage**, in either the singular or plural, words or phrases appearing in bold type have the following meanings:
 
@@ -722,8 +706,6 @@ Where appearing in this **Liability Coverage**, in either the singular or plural
 IVMF-16001 Rev. 07-16
 © 2016 The Travelers Indemnity Company. All rights reserved.
 
----
-
 Page 1 of 6
 
 <!-- PAGE BREAK -->
@@ -735,33 +717,33 @@ for a **Wrongful Act**. A **Claim** will be deemed to have been made when it is 
 
 **Claim** does not include routine examinations, routine inspections, or similar routine reviews or inquiries, industry sweeps, deficiency letters, or general requests for information.
 
-* **B.** *__Defense Expenses__* also mean **Non-Party Witness Expenses**, **Extradition Expenses**, and the necessary costs, charges, expenses, and fees incurred by an **Insured Person** in defending against a demand to repay, return, or refund amounts pursuant to the Dodd-Frank Wall Street Reform and Consumer Protection Act (Dodd-Frank) §954 or the Sarbanes Oxley Act of 2002 (SOX) § 304(a).
+* **B.** ***Defense Expenses*** also mean **Non-Party Witness Expenses**, **Extradition Expenses**, and the necessary costs, charges, expenses, and fees incurred by an **Insured Person** in defending against a demand to repay, return, or refund amounts pursuant to the Dodd-Frank Wall Street Reform and Consumer Protection Act (Dodd-Frank) §954 or the Sarbanes Oxley Act of 2002 (SOX) § 304(a).
 
-Defense Expenses also do not include **Derivative Investigation Expenses**.
+   **Defense Expenses** also do not include **Derivative Investigation Expenses**.
 
-* **C.** *Derivative Investigation Expenses* mean the reasonable and necessary costs, charges, expenses, and fees, including attorney's and expert's fees, incurred in connection with the investigation or evaluation of a **Security Holder Derivative Demand** incurred by the **Insured Organization**, its board of directors, board of trustees, board of managers, functional equivalent board, or any committee of such board.
+* **C.** ***Derivative Investigation Expenses*** mean the reasonable and necessary costs, charges, expenses, and fees, including attorney's and expert's fees, incurred in connection with the investigation or evaluation of a **Security Holder Derivative Demand** incurred by the **Insured Organization**, its board of directors, board of trustees, board of managers, functional equivalent board, or any committee of such board.
 
-Derivative Investigation Expenses do not include regular or overtime wages, salaries, or fees of a **Director or Officer** or **Employee**.
+   **Derivative Investigation Expenses** do not include regular or overtime wages, salaries, or fees of a **Director or Officer** or **Employee**.
 
-* **D.** *Director or Officer* means a natural person who is, was, or becomes a duly elected or appointed **Mutual Fund Independent Director** or other director, officer, trustee, in-house general counsel, principal, general partner, member of the board of managers or management committee, or the functional or foreign equivalent position, of the **Insured Organization**.
+* **D.** ***Director or Officer*** means a natural person who is, was, or becomes a duly elected or appointed **Mutual Fund Independent Director** or other director, officer, trustee, in-house general counsel, principal, general partner, member of the board of managers or management committee, or the functional or foreign equivalent position, of the **Insured Organization**.
 
-* **E.** *Employee* means a natural person who is, was, or becomes an employee of the **Insured Organization**, including a full-time, part-time, or temporary employee.
+* **E.** ***Employee*** means a natural person who is, was, or becomes an employee of the **Insured Organization**, including a full-time, part-time, or temporary employee.
 
-* **F.** *Executive Officer* means a natural person while serving as the chief executive officer, chief financial officer, chief investment officer, chief compliance officer, or in-house general counsel, or the functional or foreign equivalent position of the **Insured Organization**.
+* **F.** ***Executive Officer*** means a natural person while serving as the chief executive officer, chief financial officer, chief investment officer, chief compliance officer, or in-house general counsel, or the functional or foreign equivalent position of the **Insured Organization**.
 
-* **G.** *Extradition* means a formal process by which an **Insured Person** located in a country is surrendered to another country to answer a criminal accusation.
+* **G.** ***Extradition*** means a formal process by which an **Insured Person** located in a country is surrendered to another country to answer a criminal accusation.
 
-* **H.** *Extradition Expenses* mean the reasonable and necessary costs, charges, expenses, and fees, including attorney's and expert's fees, incurred by an **Insured Person** in lawfully opposing, challenging, resisting, or defending against a request for, or an effort to obtain, his or her **Extradition**.
+* **H.** ***Extradition Expenses*** mean the reasonable and necessary costs, charges, expenses, and fees, including attorney's and expert's fees, incurred by an **Insured Person** in lawfully opposing, challenging, resisting, or defending against a request for, or an effort to obtain, his or her **Extradition**.
 
-Extradition Expenses do not include regular or overtime wages, salaries, or fees of an **Insured**.
+   **Extradition Expenses** do not include regular or overtime wages, salaries, or fees of an **Insured**.
 
-* **I.** *Insured* means **Insured Persons** and **Insured Organizations**.
+* **I.** ***Insured*** means **Insured Persons** and **Insured Organizations**.
 
-* **J.** *Insured Organization* means a **Mutual Fund**.
+* **J.** ***Insured Organization*** means a **Mutual Fund**.
 
-* **K.** *Insured Person* means an **Advisory Board Member**, **Director or Officer**, or **Employee**.
+* **K.** ***Insured Person*** means an **Advisory Board Member**, **Director or Officer**, or **Employee**.
 
-* **L.** *Loss* means: (i) **Defense Expenses**; and (ii) damages, judgments, settlements, and prejudgment and postjudgment interest; (iii) **Derivative Investigation Expenses**, that an **Insured** is legally obligated to pay as a result of a **Claim**; and (iv) the reasonable premium or origination fee incurred to secure a loan or bond to comply with the Dodd-Frank § 954(b)(2) or SOX § 304; provided that with respect to the multiple portion of a multiplied damage award, or punitive or exemplary damages, **Loss** only includes such damages to the extent they are insurable under the law of a jurisdiction that is most favorable to the insurability of such damages and has a substantial relationship to the **Insured**, **Claim**, Company, or this **Liability Coverage**.
+* **L.** ***Loss*** means: (i) **Defense Expenses**; and (ii) damages, judgments, settlements, and prejudgment and postjudgment interest; (iii) **Derivative Investigation Expenses**, that an **Insured** is legally obligated to pay as a result of a **Claim**; and (iv) the reasonable premium or origination fee incurred to secure a loan or bond to comply with the Dodd-Frank § 954(b)(2) or SOX § 304; provided that with respect to the multiple portion of a multiplied damage award, or punitive or exemplary damages, **Loss** only includes such damages to the extent they are insurable under the law of a jurisdiction that is most favorable to the insurability of such damages and has a substantial relationship to the **Insured**, **Claim**, Company, or this **Liability Coverage**.
 
 **Loss**, other than **Defense Expenses**, does not include any amount that constitutes:
 
@@ -773,7 +755,6 @@ IVMF-16001 Rev. 07-16
 © 2016 The Travelers Indemnity Company. All rights reserved.
 
 ---
-
 Page 2 of 6
 
 <!-- PAGE BREAK -->
@@ -784,13 +765,13 @@ sales loads; or
 
 **Loss** does not include any amount that an **Insured** is absolved from paying or is allocated to uncovered loss pursuant to the General Terms and Conditions, section III. CONDITIONS, J. ALLOCATION.
 
-**M.** ***Mutual Fund Independent Director*** means a natural person who is, was, or becomes director or trustee of a **Mutual Fund** who is not an “interested person,” as defined in the Investment Company Act of 1940 § 2(a)(19), of such **Mutual Fund**.
+**M.** ***Mutual Fund Independent Director*** means a natural person who is, was, or becomes director or trustee of a **Mutual Fund** who is not an "interested person," as defined in the Investment Company Act of 1940 § 2(a)(19), of such **Mutual Fund**.
 
-**N.** ***Non-Party Witness Request*** means:
-  1. a civil proceeding, including binding arbitration or other formal alternative dispute resolution, against an investment adviser or service provider of a **Mutual Fund**, commenced by the service of a complaint, arbitration petition, or similar pleading;
-  2. a criminal proceeding against an investment adviser or service provider of a **Mutual Fund**, commenced by the return of an indictment or similar legal document;
-  3. an administrative or regulatory proceeding against an investment adviser or service provider of a **Mutual Fund**, commenced by such investment adviser's or service provider's receipt of a notice of filed charges, complaint, or similar legal document; or
-  4. a formal investigation against an investment adviser or service provider of a **Mutual Fund** commenced by the receipt of: (i) a notice of filed charges, investigative order, civil investigative demand, or similar legal document; (ii) a written notice identifying such investment adviser or service provider of a **Mutual Fund** as a target of an enforcement action; or (iii) a Wells Notice from the SEC indicating that it may commence an enforcement action against such investment adviser or service provider of a **Mutual Fund**,
+**N. *Non-Party Witness Request* means:**
+1. a civil proceeding, including binding arbitration or other formal alternative dispute resolution, against an investment adviser or service provider of a **Mutual Fund**, commenced by the service of a complaint, arbitration petition, or similar pleading;
+2. a criminal proceeding against an investment adviser or service provider of a **Mutual Fund**, commenced by the return of an indictment or similar legal document;
+3. an administrative or regulatory proceeding against an investment adviser or service provider of a **Mutual Fund**, commenced by such investment adviser's or service provider's receipt of a notice of filed charges, complaint, or similar legal document; or
+4. a formal investigation against an investment adviser or service provider of a **Mutual Fund** commenced by the receipt of: (i) a notice of filed charges, investigative order, civil investigative demand, or similar legal document; (ii) a written notice identifying such investment adviser or service provider of a **Mutual Fund** as a target of an enforcement action; or (iii) a Wells Notice from the SEC indicating that it may commence an enforcement action against such investment adviser or service provider of a **Mutual Fund**,
 
 that names or identifies a **Mutual Fund Independent Director** as a non-party witness.
 
@@ -803,67 +784,67 @@ that names or identifies a **Mutual Fund Independent Director** as a non-party w
   1. an error, misstatement, misleading statement, act, omission, neglect, or breach of duty, committed or attempted by an **Insured** in its capacity as such; or
   2. a matter claimed against an **Insured Person** solely by reason of his or her status as such.
 
-*III. EXCLUSIONS*
+# III. EXCLUSIONS
 
 **A. EXCLUSIONS APPLICABLE TO ALL LOSS**
 
 **1. BODILY INJURY, PERSONAL INJURY, AND PROPERTY DAMAGE**
 
-  a. The Company will not be liable for **Loss** on account of a **Claim** for: (i) bodily injury, mental anguish, emotional distress, sickness, disease, or death of any person; (ii) false arrest, detention, imprisonment, or malicious prosecution; (iii) wrongful entry, wrongful eviction, invasion of the right of private occupancy; or (iv) discrimination, defamation, libel, slander, disparagement, or a violation of the right to privacy or publicity; provided, this will not apply to **Claims** based upon or arising out of the **Insured's** provision of financial, economic, or investment advice to a customer or client, or management of a **Mutual Fund**.
+a. The Company will not be liable for **Loss** on account of a **Claim** for: (i) bodily injury, mental anguish, emotional distress, sickness, disease, or death of any person; (ii) false arrest, detention, imprisonment, or malicious prosecution; (iii) wrongful entry, wrongful eviction, invasion of the right of private occupancy; or (iv) discrimination, defamation, libel, slander, disparagement, or a violation of the right to privacy or publicity; provided, this will not apply to **Claims** based upon or arising out of the **Insured's** provision of financial, economic, or investment advice to a customer or client, or management of a **Mutual Fund**.
 
-  b. The Company will not be liable for **Loss** on account of a **Claim** for damage to, or destruction of, tangible or intangible property or data, including the loss of the use of such property or data.
-
-IVMF-16001 Rev. 07-16
-© 2016 The Travelers Indemnity Company. All rights reserved.
-
-Page 3 of 6
-
-<!-- PAGE BREAK -->
-
-**2. BROKER/DEALER**
-
-The Company will not be liable for **Loss** on account of a **Claim** based upon or arising out of any activity by an **Insured** as a broker or dealer in securities as defined in the Securities Exchange Act of 1934 §§ 3(a)(4) and 3(a)(5).
-
-**3. CONTRACTUAL LIABILITY**
-
-a. The Company will not be liable for **Loss** on account of a **Claim** for any liability of an **Insured** under an oral or written contract or agreement, regardless of whether such liability is direct or assumed.
-
-b. Exclusion A.3 will not apply to:
-
-  i. the extent that the **Insured Organization** would have been liable in the absence of the contract or agreement; or
-
-  ii. a **Claim** that is brought or maintained by, or on behalf of, a customer or client of the **Insured Organization** alleging a breach of contract or agreement that governs or specifies the **Insured's** provision of professional services.
-
-**4. DISHONEST, CRIMINAL, AND FRAUDULENT ACTS**
-
-a. The Company will not be liable for **Loss** on account of a **Claim** based upon or arising out of any deliberately dishonest, criminal, or fraudulent act or omission, or a willful violation of law, if a final nonappealable adjudication adverse to the **Insured** in any underlying action establishes that such **Insured** committed such act, omission, or willful violation.
-
-b. For purposes of applying Exclusion A.4: (i) no fact pertaining to, or knowledge possessed by, an **Insured Person** will be imputed to another **Insured Person**; and (ii) only facts pertaining to, or knowledge possessed by, an **Executive Officer** will be imputed to the **Insured Organization**.
-
-**5. EMPLOYMENT LAWS**
-
-The Company will not be liable for **Loss** on account of a **Claim** for a violation of: (i) the responsibilities, duties, or obligations under any law concerning Social Security, unemployment insurance, workers' compensation, or disability insurance or any similar domestic or foreign law; or (ii) the Worker Adjustment and Retraining Notification Act (WARN), Occupational Safety and Health Act (OSHA), Consolidated Omnibus Budget Reconciliation Act of 1985 (COBRA), National Labor Relations Act (NLRA), Fair Labor Standards Act (FLSA), or any similar domestic or foreign law.
-
-**6. ERISA**
-
-The Company will not be liable for **Loss** on account of a **Claim** for: (i) a violation of the Employee Retirement Income Security Act of 1974 (ERISA), or similar domestic or foreign law, in connection with an employee benefit plan sponsored by the **Insured Organization** for the benefit of **Employees**; or (ii) an **Insured's** failure or refusal to establish, contribute to, pay for, insure, maintain, provide benefits pursuant to, enroll, or maintain the enrollment of **Employees** or their dependents in any employee benefit plan, fund, or program, including contracts or agreements that are not subject to the provisions of ERISA.
-
-**7. IMPROPER PROFIT**
-
-a. The Company will not be liable for **Loss** on account of a **Claim** based upon or arising out of an **Insured's** acquisition of any profit, remuneration, or financial advantage to which such **Insured** was not legally entitled if a final nonappealable adjudication adverse to the **Insured** in any underlying action establishes that such **Insured** was not legally entitled to such profit, remuneration, or financial advantage.
-
-b. Exclusion A.7 will not apply to **Loss** on account of a **Claim** for violations of the Securities Act of 1933 §§ 11, 12, or 15.
-
-c. For purposes of applying Exclusion A.7: (i) no fact pertaining to, or knowledge possessed by, an **Insured Person** will be imputed to another **Insured Person**; and (ii) only facts pertaining to, or knowledge possessed by, an **Executive Officer** will be imputed to the **Insured Organization**.
-
-**8. INSURED VERSUS INSURED**
-
-a. The Company will not be liable for **Loss** on account of a **Claim** against an **Insured** that is brought or maintained by, or on behalf of, an **Insured** under this **Liability Policy**, or a **Subsidiary**, in any capacity; provided this will not apply to a **Claim** brought and maintained:
+b. The Company will not be liable for **Loss** on account of a **Claim** for damage to, or destruction of, tangible or intangible property or data, including the loss of the use of such property or data.
 
 IVMF-16001 Rev. 07-16
 © 2016 The Travelers Indemnity Company. All rights reserved.
 
 ---
+Page 3 of 6
+
+<!-- PAGE BREAK -->
+
+2. **BROKER/DEALER**
+
+   The Company will not be liable for **Loss** on account of a **Claim** based upon or arising out of any activity by an **Insured** as a broker or dealer in securities as defined in the Securities Exchange Act of 1934 §§ 3(a)(4) and 3(a)(5).
+
+3. **CONTRACTUAL LIABILITY**
+
+   a. The Company will not be liable for **Loss** on account of a **Claim** for any liability of an **Insured** under an oral or written contract or agreement, regardless of whether such liability is direct or assumed.
+
+   b. Exclusion A.3 will not apply to:
+
+      i. the extent that the **Insured Organization** would have been liable in the absence of the contract or agreement; or
+
+      ii. a **Claim** that is brought or maintained by, or on behalf of, a customer or client of the **Insured Organization** alleging a breach of contract or agreement that governs or specifies the **Insured's** provision of professional services.
+
+4. **DISHONEST, CRIMINAL, AND FRAUDULENT ACTS**
+
+   a. The Company will not be liable for **Loss** on account of a **Claim** based upon or arising out of any deliberately dishonest, criminal, or fraudulent act or omission, or a willful violation of law, if a final nonappealable adjudication adverse to the **Insured** in any underlying action establishes that such **Insured** committed such act, omission, or willful violation.
+
+   b. For purposes of applying Exclusion A.4: (i) no fact pertaining to, or knowledge possessed by, an **Insured Person** will be imputed to another **Insured Person**; and (ii) only facts pertaining to, or knowledge possessed by, an **Executive Officer** will be imputed to the **Insured Organization**.
+
+5. **EMPLOYMENT LAWS**
+
+   The Company will not be liable for **Loss** on account of a **Claim** for a violation of: (i) the responsibilities, duties, or obligations under any law concerning Social Security, unemployment insurance, workers' compensation, or disability insurance or any similar domestic or foreign law; or (ii) the Worker Adjustment and Retraining Notification Act (WARN), Occupational Safety and Health Act (OSHA), Consolidated Omnibus Budget Reconciliation Act of 1985 (COBRA), National Labor Relations Act (NLRA), Fair Labor Standards Act (FLSA), or any similar domestic or foreign law.
+
+6. **ERISA**
+
+   The Company will not be liable for **Loss** on account of a **Claim** for: (i) a violation of the Employee Retirement Income Security Act of 1974 (ERISA), or similar domestic or foreign law, in connection with an employee benefit plan sponsored by the **Insured Organization** for the benefit of **Employees**; or (ii) an **Insured's** failure or refusal to establish, contribute to, pay for, insure, maintain, provide benefits pursuant to, enroll, or maintain the enrollment of **Employees** or their dependents in any employee benefit plan, fund, or program, including contracts or agreements that are not subject to the provisions of ERISA.
+
+7. **IMPROPER PROFIT**
+
+   a. The Company will not be liable for **Loss** on account of a **Claim** based upon or arising out of an **Insured's** acquisition of any profit, remuneration, or financial advantage to which such **Insured** was not legally entitled if a final nonappealable adjudication adverse to the **Insured** in any underlying action establishes that such **Insured** was not legally entitled to such profit, remuneration, or financial advantage.
+
+   b. Exclusion A.7 will not apply to **Loss** on account of a **Claim** for violations of the Securities Act of 1933 §§ 11, 12, or 15.
+
+   c. For purposes of applying Exclusion A.7: (i) no fact pertaining to, or knowledge possessed by, an **Insured Person** will be imputed to another **Insured Person**; and (ii) only facts pertaining to, or knowledge possessed by, an **Executive Officer** will be imputed to the **Insured Organization**.
+
+8. **INSURED VERSUS INSURED**
+
+   a. The Company will not be liable for **Loss** on account of a **Claim** against an **Insured** that is brought or maintained by, or on behalf of, an **Insured** under this **Liability Policy**, or a **Subsidiary**, in any capacity; provided this will not apply to a **Claim** brought and maintained:
+
+IVMF-16001 Rev. 07-16
+© 2016 The Travelers Indemnity Company. All rights reserved.
+
 Page 4 of 6
 
 <!-- PAGE BREAK -->
@@ -886,16 +867,17 @@ viii. against a **Mutual Fund Independent Director** and an **Insured Organizati
 
 b. For purposes of Exclusion A.8: an **Insured Person's Whistleblowing Activity** alone will not constitute active solicitation, assistance, or participation.
 
-**9. INVESTMENT BANKING**
+### **9. INVESTMENT BANKING**
 
-- a. The Company will not be liable for **Loss** on account of a **Claim** based upon or arising out of an **Insured's**: (i) investment banking activities, including service as an underwriter, consultant, adviser, or specialist; (ii) advice, recommendations, or services regarding merger, tender offer, proxy contest, acquisition, restructuring, reorganization, recapitalization, divestiture, or similar transaction; or (iii) fairness opinion regarding the valuation of assets or business entities not held by an **Insured** as trustee.
-- b. Exclusion A.9 will not apply to the extent that the activities described in a(i),(ii), or (iii) concern the issuance of shares by a **Mutual Fund**, the restructuring of a **Mutual Fund**, or the voting of shares held by a **Mutual Fund**.
+ a. The Company will not be liable for **Loss** on account of a **Claim** based upon or arising out of an **Insured's**: (i) investment banking activities, including service as an underwriter, consultant, adviser, or specialist; (ii) advice, recommendations, or services regarding merger, tender offer, proxy contest, acquisition, restructuring, reorganization, recapitalization, divestiture, or similar transaction; or (iii) fairness opinion regarding the valuation of assets or business entities not held by an **Insured** as trustee.
+
+ b. Exclusion A.9 will not apply to the extent that the activities described in a(i),(ii), or (iii) concern the issuance of shares by a **Mutual Fund**, the restructuring of a **Mutual Fund**, or the voting of shares held by a **Mutual Fund**.
 
 **10. POLLUTION**
 
 a. The Company will not be liable for **Loss** on account of a **Claim**: (i) for the actual, alleged, or threatened discharge, dispersal, seepage, migration, release, or escape of a **Pollutant**; (ii) for any request, demand, order, or statutory or regulatory requirement that any **Insured** or others test for, monitor, clean up, remove, contain, treat, detoxify, neutralize, or in any way respond to or assess the effects of a **Pollutant**; or (iii) brought by or on behalf of any governmental authority because of testing for, monitoring, cleaning up, removing, containing, treating, detoxifying, neutralizing, or in any way responding to or assessing the effects of a **Pollutant**.
 
-b. Exclusion A.10 will not apply to **Claim** against an **Insured Person** for **Loss** that is not indemnified by the **Insured Organization,** nor will it apply to a **Claim** seeking damages for the diminution in value of an interest in a **Mutual Fund**.
+b. Exclusion A.10 will not apply to **Claim** against an **Insured Person** for **Loss** that is not indemnified by the **Insured Organization**, nor will it apply to a **Claim** seeking damages for the diminution in value of an interest in a **Mutual Fund**.
 
 **11. PRIOR NOTICE**
 
@@ -904,11 +886,12 @@ The Company will not be liable for **Loss** on account of a **Claim** based upon
 IVMF-16001 Rev. 07-16
 © 2016 The Travelers Indemnity Company. All rights reserved.
 
+---
 Page 5 of 6
 
 <!-- PAGE BREAK -->
 
-## **12. PRIOR OR PENDING PROCEEDING**
+**12. PRIOR OR PENDING PROCEEDING**
 
 The Company will not be liable for **Loss** on account of a **Claim** based upon or arising out of any fact, circumstance, situation, event, **Wrongful Act**, or **Related Wrongful Act**, underlying or alleged in a prior or pending civil, criminal, administrative, or regulatory proceeding, including a mediation, arbitration, or other alternative dispute resolution against an **Insured**, as of, or prior to, the applicable Prior or Pending Proceeding Date set forth in ITEM 5 of the Declarations for this **Liability Coverage**.
 
@@ -918,13 +901,13 @@ The Company will not be liable for **Loss** on account of a **Claim** based upon
 
 The Company will not be liable for **Loss**, other than **Defense Expenses**, on account of a **Claim** for the inability of a bank or banking firm, custodian, or broker or dealer in securities or commodities, to make any payment, or the inability of any such entity or person to settle or effect a transaction of any kind.
 
-## IV. CONDITIONS
+**IV. CONDITIONS**
 
-**A. SECURITY HOLDER DERIVATIVE DEMAND INVESTIGATION EXPENSE COVERAGE**
+A. **SECURITY HOLDER DERIVATIVE DEMAND INVESTIGATION EXPENSE COVERAGE**
 
 The Company's maximum liability under Insuring Agreement B for all **Derivative Investigation Expenses** for all **Security Holder Derivative Demands** first made during the **Policy Period** is the Derivative Investigation Expense Limit of Liability as set forth in ITEM 5 of the Declarations, which is part of, and not in addition to, the Mutual Fund Liability Coverage Limit of Liability.
 
-**B. SUPPLEMENTAL INDEPENDENT DIRECTOR PERSONAL INDEMNIFICATION COVERAGE**
+B. **SUPPLEMENTAL INDEPENDENT DIRECTOR PERSONAL INDEMNIFICATION COVERAGE**
 
 1. The Company's maximum liability under Insuring Agreement C for all **Loss** for all **Claims** first made during the **Policy Period** is the Supplemental Personal Indemnification Limit of Liability as set forth in ITEM 5 of the Declarations, which is in addition to, and excess of, the Mutual Fund Liability Coverage Limit of Liability.
 
@@ -934,13 +917,13 @@ The Company's maximum liability under Insuring Agreement B for all **Derivative 
 
 4. This **Liability Coverage** is not subject to the terms or conditions of any other insurance.
 
-**C. ADVISORY BOARD MEMBER COVERAGE**
+C. **ADVISORY BOARD MEMBER COVERAGE**
 
 1. Coverage under this **Liability Policy** is afforded to an **Advisory Board Member**, only to the extent that the **Insured Organization** agrees to indemnify such **Advisory Board Member** pursuant to a written indemnification agreement.
 
 2. Any coverage provided to an **Advisory Board Member** is excess of all other valid and collectible indemnity and insurance otherwise available to such **Advisory Board Member**.
 
-**D. RETENTION - MUTUAL FUND LIABILITY**
+D. **RETENTION - MUTUAL FUND LIABILITY**
 
 The following supplements the General Terms and Conditions, section III. CONDITIONS, D. RETENTION:
 
@@ -950,12 +933,11 @@ IVMF-16001 Rev. 07-16
 © 2016 The Travelers Indemnity Company. All rights reserved.
 
 ---
-
 Page 6 of 6
 
 <!-- PAGE BREAK -->
 
-**THIS ENDORSEMENT CHANGES THE POLICY. PLEASE READ IT CAREFULLY.**
+THIS ENDORSEMENT CHANGES THE POLICY. PLEASE READ IT CAREFULLY.
 
 ## DEFENSE EXPENSES INCLUDE INVESTIGATING AND MONITORING CLAIMS ENDORSEMENT
 
@@ -992,13 +974,13 @@ This endorsement changes the following:
 
 1. The following is added to I. INSURING AGREEMENTS:
 
-**MOCK REGULATORY EXAMINATION**
+   **MOCK REGULATORY EXAMINATION**
 
-The Company will reimburse the **Insured Organization's** premium in an amount constituting half of the costs paid for a **Mock Regulatory Examination** up to the lesser of 10% of the **Liability Policy** premium or $25,000, subject to the Company's receipt and validation of the compliance consulting firm's invoice during the **Policy Period**.
+   The Company will reimburse the **Insured Organization's** premium in an amount constituting half of the costs paid for a **Mock Regulatory Examination** up to the lesser of 10% of the **Liability Policy** premium or $25,000, subject to the Company's receipt and validation of the compliance consulting firm's invoice during the **Policy Period**.
 
 2. The following is added to II. DEFINITIONS:
 
-**Mock Regulatory Examination** means a simulated regulatory compliance examination of an **Insured Organization** performed during the **Policy Period** by a compliance consulting firm that is on the Company's pre-approved panel.
+   **Mock Regulatory Examination** means a simulated regulatory compliance examination of an **Insured Organization** performed during the **Policy Period** by a compliance consulting firm that is on the Company's pre-approved panel.
 
 Nothing herein contained shall be held to vary, alter, waive, or extend any of the terms, conditions, exclusions, or limitations of the above-mentioned policy, except as expressly stated herein. This endorsement is part of such policy and incorporated therein.
 
@@ -1009,4 +991,4 @@ IV-19081 Ed. 04-17
 
 Page 1 of 1
 
-<!-- doc_id=parse-01m7rvq0ckbhvarbezy25vpbhc -->
+<!-- doc_id=parse-01mad527cxbzrxv97zs6kyh16z -->

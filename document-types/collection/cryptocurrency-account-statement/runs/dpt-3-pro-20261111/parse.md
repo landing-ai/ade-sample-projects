@@ -1,26 +1,24 @@
 [logo: BLOCKCHAIR]
 
 info@blockchair.com
-
 https://blockchair.com
+2021-08-25 - 2021-09-04 (Part 1/1)
 
-2021-08-25 — 2021-09-04 (Part 1/1)
-
-WALLET STATEMENT BITCOIN
+WALLET STATEMENT    BITCOIN
 
 <table>
 <tr><td colspan="2">* * * * * * * * * * * * * * * * * * * *</td><td>*</td><td>* *</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>* *</td><td>*</td><td colspan="2">* * *</td><td>*</td><td>* *</td></tr>
 <tr><td colspan="2">* * * * * * * * * * * * * * * * * * * *</td><td>*</td><td>* *</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>*</td><td>* *</td><td>*</td><td colspan="2">* * *</td><td>*</td><td>* *</td></tr>
 <tr><td colspan="18">WALLET ADDRESS: bc1qkn2xfuv3w79awfnqm7m7cegvnp7gnwhw2fafuu</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td colspan="3">STATEMENT PERIOD: 2021-08- <br>- - - - - - - - - - - - - - - -</td><td>25</td><td>–</td><td colspan="4">2021-</td><td colspan="2">-09</td><td colspan="2">-04</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">STATEMENT PERIOD: 2021-08-<br>---</td><td>25</td><td>-</td><td colspan="4">2021-</td><td colspan="2">-09</td><td colspan="2">-04</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>BTC BALANCE SUMMARY:</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>STARTING BALANCE (2021-08-25)</td><td></td><td></td><td colspan="4">...ØØØØØØØØ</td><td>B</td><td>T</td><td>C</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>0.00</td><td></td><td>USD</td></tr>
-<tr><td>ENDING BALANCE (2021-09-04)</td><td></td><td></td><td colspan="4">...0000000000</td><td>B</td><td>T</td><td>C</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2">0.00</td><td>USD</td></tr>
+<tr><td>ENDING BALANCE (2021-09-04)</td><td></td><td></td><td colspan="4">...00000000</td><td>B</td><td>T</td><td>C</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2">0 . 00</td><td>USD</td></tr>
 <tr><td>TOTAL RECEIVED</td><td></td><td></td><td colspan="4">.18467513</td><td colspan="2">BTC</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>TOTAL SENT</td><td></td><td></td><td colspan="4">.18467513</td><td>B</td><td>T</td><td>C</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 </table>
 
-HISTORY OF TRANSACTIONS: 2021-08-25 — 2021-09-04
+HISTORY OF TRANSACTIONS: 2021-08-25 - 2021-09-04
 
 <table>
 <tr><td>#</td><td>TIME</td><td></td><td>AMOUNT (BTC)</td><td>AMOUNT (USD)</td><td>TRANSACTION HASH</td></tr>
@@ -50,8 +48,7 @@ HISTORY OF TRANSACTIONS: 2021-08-25 — 2021-09-04
 
 # NOTE
 
-BTC-USD RATE AT THE TIME OF TRANSACTION.
-OMNI LAYER BALANCES ARE NOT INCLUDED IN THIS REPORT.
+BTC-USD RATE AT THE TIME OF TRANSACTION. OMNI LAYER BALANCES ARE NOT INCLUDED IN THIS REPORT.
 
 # DISCLAIMER
 
@@ -63,4 +60,4 @@ GET THE WALLET STATEMENT FOR YOUR ADDRESS OR XPUB AT: https://blockchair.com/add
 
 Scan to check the validity of the receipt at [Blockchair.com](https://Blockchair.com)
 
-<!-- doc_id=parse-01m7rvk9mz149j4tq94rtfv9e3 -->
+<!-- doc_id=parse-01mad4zf8jt10pfjrd3d1bhy62 -->

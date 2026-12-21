@@ -1,7 +1,4 @@
-<figure type="ILLUSTRATION">Edward Jones
-
-
-<description>A horizontal black-and-white logo on a white background. The text reads "Edward Jones" with "Edward" in a serif typeface and "Jones" in a bold sans-serif typeface, with a small registered trademark symbol (®) at the upper right of "Jones". The wordmark is centered in the image and occupies the middle horizontal band.</description></figure>
+[logo: Edward Jones]
 
 edwardjones.com
 
@@ -24,7 +21,7 @@ JANE DOE
 
 **Financial Advisor**:
 
-PAT EXAMPLE    (000) 000-0000
+PAT EXAMPLE (000) 000-0000
 
 **Edward Jones Account Number:**
 000-00000-0-0
@@ -52,8 +49,7 @@ If you paid account management fees to Edward Jones in 2024, you may be able to 
 **Questions about Understanding your Tax Form?**
 Call Edward Jones at 800-282-0829. Associates are available Monday - Friday, 8 a.m. to 6 p.m. CT.
 
-[qr code]
-**Quickly find answers to common questions** about your tax form by reviewing our Consolidated 1099 Tax Statement guide. Scan the QR Code to the left or visit edwardjones.com/taxformguide.
+[qr code] **Quickly find answers to common questions** about your tax form by reviewing our Consolidated 1099 Tax Statement guide. Scan the QR Code to the left or visit edwardjones.com/taxformguide.
 
 **Questions about preparing your return?**
 Contact your tax professional, call the IRS at 800-829-1040 or visit irs.gov. Edward Jones does not provide tax advice.
@@ -71,10 +67,7 @@ If there are changes to your tax form in an amount of no more than $100 (or $25 
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">Edward Jones
-
-
-<description>A simple black-and-white logo on a white background, centered horizontally. The wordmark reads "Edward Jones" with "Edward" in a serif typeface in regular weight and "Jones" in a bold sans-serif typeface, placed on the same baseline with a small gap between them. A small registered trademark symbol (®) appears at the upper right of "Jones".</description></figure>
+[logo: Edward Jones]
 
 edwardjones.com
 
@@ -83,7 +76,8 @@ Maryland Heights, MO 63043-3042
 
 # 2024 CONSOLIDATED 1099 STATEMENT
 
-- **Recipient's Name**: JANE DOE
+**Recipient's Name:**
+JANE DOE
 
 (Includes 1099-INT, 1099-DIV, 1099-B)
 
@@ -93,8 +87,7 @@ Page 2 of 10
 
 Information as of January 23, 2025
 
-**Edward Jones Account Number:**
-000-00000-0-0
+- **Edward Jones Account Number**: 000-00000-0-0
 
 - **Payer's Identification Number**: 43-1591643
 
@@ -121,32 +114,31 @@ Information as of January 23, 2025
 <tr><td>Box 14</td><td>Tax-Exempt and Tax Credit Bond CUSIP no.</td><td></td></tr>
 </table>
 
-<table>
-<tr><td colspan="3">**1099-DIV Dividends and Distributions -** 2024 Statement for recipient</td></tr>
-<tr><td></td><td></td><td>(Copy B )(OMB NO. 1545-0110)</td></tr>
-<tr><td>Box 1a</td><td>Total Ordinary Dividends</td><td>212.56</td></tr>
-<tr><td>Box 1b</td><td>Qualified Dividends</td><td>166.28</td></tr>
-<tr><td>Box 2a</td><td>Total Capital Gain Distributions</td><td>609.24</td></tr>
-<tr><td>Box 2b</td><td>Unrecap. Sec. 1250 Gain</td><td>0.00</td></tr>
-<tr><td>Box 2c</td><td>Section 1202 Gain</td><td>0.00</td></tr>
-<tr><td>Box 2d</td><td>Collectibles (28%) Gain</td><td>0.00</td></tr>
-<tr><td>Box 2e</td><td>Section 897 ordinary dividends</td><td>0.00</td></tr>
-<tr><td>Box 2f</td><td>Section 897 capital gain</td><td>0.00</td></tr>
-<tr><td>Box 3</td><td>Nondividend Distributions</td><td>0.00</td></tr>
-<tr><td>Box 4</td><td>Federal Income Tax Withheld</td><td>0.00</td></tr>
-<tr><td>Box 5</td><td>Section 199A Dividends</td><td>4.51</td></tr>
-<tr><td>Box 6</td><td>Investment Expenses</td><td>0.00</td></tr>
-<tr><td>Box 7</td><td>Foreign Tax Paid</td><td>2.08</td></tr>
-<tr><td>Box 8</td><td>Foreign Country or U.S.Possesion</td><td></td></tr>
-<tr><td>Box 9</td><td>Cash Liquidation Distributions</td><td>0.00</td></tr>
-<tr><td>Box 10</td><td>Noncash Liquidation Distributions</td><td>0.00</td></tr>
-<tr><td>Box 12</td><td>Exempt-Interest Dividends</td><td>0.00</td></tr>
-<tr><td>Box 13</td><td>Specified Private Activity Bond Interest Dividends</td><td>0.00</td></tr>
-</table>
+**1099-DIV Dividends and Distributions** - 2024 Statement for recipient
+(Copy B )(OMB NO. 1545-0110)
+
+- **Box 1a Total Ordinary Dividends**: 212.56
+- **Box 1b Qualified Dividends**: 166.28
+- **Box 2a Total Capital Gain Distributions**: 609.24
+- **Box 2b Unrecap. Sec. 1250 Gain**: 0.00
+- **Box 2c Section 1202 Gain**: 0.00
+- **Box 2d Collectibles (28%) Gain**: 0.00
+- **Box 2e Section 897 ordinary dividends**: 0.00
+- **Box 2f Section 897 capital gain**: 0.00
+- **Box 3 Nondividend Distributions**: 0.00
+- **Box 4 Federal Income Tax Withheld**: 0.00
+- **Box 5 Section 199A Dividends**: 4.51
+- **Box 6 Investment Expenses**: 0.00
+- **Box 7 Foreign Tax Paid**: 2.08
+- **Box 8 Foreign Country or U.S.Possesion**: [blank]
+- **Box 9 Cash Liquidation Distributions**: 0.00
+- **Box 10 Noncash Liquidation Distributions**: 0.00
+- **Box 12 Exempt-Interest Dividends**: 0.00
+- **Box 13 Specified Private Activity Bond Interest Dividends**: 0.00
 
 <!-- PAGE BREAK -->
 
-[logo: Edward Jones ®]
+[logo: Edward Jones]
 
 edwardjones.com
 
@@ -168,25 +160,25 @@ Information as of January 23, 2025
 
 - **Payer's Identification Number**: 43-1591643
 
-This is important tax information and is being furnished to the Internal Revenue Service (except as indicated). If you are required to file a return, a negligence penalty or other sanction may be imposed on you if this income is taxable and the IRS determines that it has not been reported.
+**This is important tax information and is being furnished to the Internal Revenue Service (except as indicated). If you are required to file a return, a negligence penalty or other sanction may be imposed on you if this income is taxable and the IRS determines that it has not been reported.**
 
-**1099-B Proceeds From Broker and Barter Exchange Transactions - 2024** -  Statement for Recipient                                                            (Copy B) (OMB NO. 1545-0715)
+**1099-B Proceeds From Broker and Barter Exchange Transactions - 2024** -  Statement for Recipient                                                    (Copy B) (OMB NO. 1545-0715)
 
 <table>
-<tr><td colspan="11">**Short-Term Transactions for Which Basis is Reported to the IRS; Report on Form 8949, Part I, with Box A checked.**<br>**Short Term (Box 2)**<br>**Covered (Box 12)**</td></tr>
+<tr><td colspan="11">**Short-Term Transactions for Which Basis is Reported to the IRS; Report on Form 8949, Part I, with Box A checked.**<br>**Short Term (Box 2)<br>Covered (Box 12)**</td></tr>
 <tr><td colspan="11">Description of Property (Box 1a) / CUSIP / Symbol</td></tr>
 <tr><td>Activity Type</td><td>Quantity Sold (Box 1a)</td><td>Date Acquired (Box 1b)</td><td>Date Sold or Disposed (Box 1c)</td><td>Proceeds (Box 1d) Gross Proceeds Reported to the IRS (Box 6) (X)</td><td>Cost or Other Basis (Box 1e)</td><td>Unadjusted Gain/Loss</td><td>Accrued Market Discount (Box 1f)</td><td>Wash Sale Loss Disallowed (Box 1g)</td><td><b>Federal Income Tax Withheld (Box 4)</b></td><td>Loss Not Allowed Based on Amount in Box 1d (Box 7)</td></tr>
 </table>
 
 <table>
 <tr><td colspan="11">AMERICAN CAP INC BUILDER A / 140193103 / CAIBX</td></tr>
-<tr><td>Sale</td><td>2.39100</td><td>Various</td><td>01/24/2024</td><td>157.37</td><td>152.82</td><td>4.55</td><td>0.00</td><td>0.00</td><td>0.00</td><td>☐</td></tr>
-<tr><td>Totals</td><td></td><td></td><td></td><td>157.37</td><td>152.82</td><td>4.55</td><td>0.00</td><td>0.00</td><td>0.00</td><td></td></tr>
+<tr><td>Sale</td><td>2.39100</td><td>Various</td><td>01/24/2024</td><td>157.37</td><td>152.82</td><td>4.55</td><td>0.00</td><td>0.00</td><td>0.00</td><td>[ ]</td></tr>
+<tr><td><b>Totals</b></td><td></td><td></td><td></td><td>157.37</td><td>152.82</td><td>4.55</td><td>0.00</td><td>0.00</td><td>0.00</td><td></td></tr>
 </table>
 
 <!-- PAGE BREAK -->
 
-[logo: Edward Jones]®
+[logo: Edward Jones]
 
 edwardjones.com
 
@@ -232,7 +224,7 @@ Information as of January 23, 2025
 
 <!-- PAGE BREAK -->
 
-[logo: Edward Jones ®]
+[logo: Edward Jones]
 
 edwardjones.com
 
@@ -247,32 +239,28 @@ Page 5 of 10
 
 **FIGURES ARE FINAL**
 
-**Edward Jones Account Number:**
-000-00000-0-0
+- **Edward Jones Account Number**: 000-00000-0-0
 
 Information as of January 23, 2025
 
 - **Payer's Identification Number**: 43-1591643
 
-This is important tax information and is being furnished to the Internal Revenue Service (except as indicated). If you are required to file a return, a negligence penalty or other sanction may be imposed on you if this income is taxable and the IRS determines that it has not been reported.
+**This is important tax information and is being furnished to the Internal Revenue Service (except as indicated). If you are required to file a return, a negligence penalty or other sanction may be imposed on you if this income is taxable and the IRS determines that it has not been reported.**
 
 **1099-B Proceeds From Broker and Barter Exchange Transactions - 2024 -** Statement for Recipient (Copy B) (OMB NO. 1545-0715)
 
 <table>
-<tr><td colspan="11">**Long-Term Transactions for Which Basis is Reported to the IRS; Report on Form 8949, Part II, with Box D checked. (continued)**<br>Long Term (Box 2)<br>Covered (Box 12)</td></tr>
+<tr><td colspan="11">**Long-Term Transactions for Which Basis is Reported to the IRS; Report on Form 8949, Part II, with Box D checked. (continued)**<br>**Long Term (Box 2)**<br>**Covered (Box 12)**</td></tr>
 <tr><td colspan="11">Description of Property (Box 1a) / CUSIP / Symbol</td></tr>
-<tr><td>Activity Type</td><td>Quantity Sold<br>(Box 1a)</td><td>Date Acquired<br>(Box 1b)</td><td>Date Sold or<br>Disposed<br>(Box 1c)</td><td>Proceeds (Box 1d)<br>Gross Proceeds<br>Reported to the IRS<br>(Box 6) (X)</td><td>Cost or Other Basis (Box 1e)</td><td>Unadjusted Gain/Loss</td><td>Accrued Market Discount (Box 1f)</td><td>Wash Sale Loss Disallowed (Box 1g)</td><td>Federal Income Tax Withheld (Box 4)</td><td>Loss Not Allowed Based on Amount in Box 1d (Box 7)</td></tr>
+<tr><td>Activity Type</td><td>Quantity Sold (Box 1a)</td><td>Date Acquired (Box 1b)</td><td>Date Sold or Disposed (Box 1c)</td><td>Proceeds (Box 1d)<br>Gross Proceeds Reported to the IRS (Box 6) (X)</td><td>Cost or Other Basis (Box 1e)</td><td>Unadjusted Gain/Loss</td><td>Accrued Market Discount (Box 1f)</td><td>Wash Sale Loss Disallowed (Box 1g)</td><td>Federal Income Tax Withheld (Box 4)</td><td>Loss Not Allowed Based on Amount in Box 1d (Box 7)</td></tr>
 <tr><td colspan="11">PNC FLNL SERVICE GROUP INC / 693475105 / PNC</td></tr>
 <tr><td>Sale</td><td>25.00000</td><td>09/02/2023</td><td>01/24/2024</td><td>3,675.90</td><td>3,049.25</td><td>626.65</td><td>0.00</td><td>0.00</td><td>0.00</td><td>[ ]</td></tr>
-<tr><td>Totals</td><td></td><td></td><td></td><td>19,708.68</td><td>18,028.64</td><td>1,680.04</td><td>0.00</td><td>0.00</td><td>0.00</td><td></td></tr>
+<tr><td><b>Totals</b></td><td></td><td></td><td></td><td><b>19,708.68</b></td><td>18,028.64</td><td>1,680.04</td><td>0.00</td><td>0.00</td><td>0.00</td><td></td></tr>
 </table>
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">Edward Jones
-
-
-<description>A simple logo on a white background. The text "Edward" is in a black serif typeface on the left, followed by "Jones" in bold black sans-serif lettering on the right, with a small registered trademark symbol (®) at the upper right of "Jones". The wordmark is horizontally centered and occupies the middle of the image.</description></figure>
+[logo: Edward Jones]
 
 edwardjones.com
 
@@ -319,10 +307,7 @@ LT indicates a long-term gain/(loss), ST indicates a short-term gain/(loss), and
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">Edward Jones
-
-
-<description>A black logo on a white background with the wordmark "Edward Jones" centered horizontally. "Edward" is set in a serif typeface in regular weight, and "Jones" is set in a bold sans-serif typeface, with a small registered trademark symbol (®) at the upper right of "Jones".</description></figure>
+[logo: Edward Jones]
 
 edwardjones.com
 
@@ -352,10 +337,7 @@ Select accounts have a default cost basis method (CBM) of average cost for domes
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">Edward Jones
-
-
-<description>A simple black-and-white logo on a white background. The text reads "Edward Jones" with "Edward" in a serif typeface and "Jones" in a bold sans-serif typeface, placed horizontally in the center of the image, with a small registered trademark symbol (®) at the upper right of "Jones".</description></figure>
+[logo: Edward Jones]
 
 edwardjones.com
 
@@ -380,7 +362,7 @@ Information as of January 23, 2025
 **This is not a Form 1099.** It is a summary of the income you received in your account during 2024. For a complete description of each activity, refer to your account statement for that period. If you have any questions, contact your Edward Jones financial advisor.
 
 <table>
-<tr><td>2024<br>Date</td><td>Description</td><td>CUSIP</td><td>Amount<br>in 2024</td></tr>
+<tr><td>2024 Date</td><td>Description</td><td>CUSIP</td><td>Amount in 2024</td></tr>
 <tr><td colspan="4">**Interest Income - Taxable**</td></tr>
 <tr><td>01/31</td><td>INSURED BANK DEPOSIT</td><td>INSDBNK09</td><td>0.02</td></tr>
 <tr><td>02/29</td><td>INSURED BANK DEPOSIT</td><td>INSDBNK09</td><td>0.02</td></tr>
@@ -400,7 +382,7 @@ Information as of January 23, 2025
 <tr><td>09/19</td><td>AMERICAN INVEST CO OF AMER A</td><td>461308108</td><td>7.67</td></tr>
 <tr><td>12/18</td><td>AMERICAN INVEST CO OF AMER A</td><td>461308108</td><td>7.69</td></tr>
 <tr><td>02/05</td><td>PNC FLNL SERVICE GROUP INC</td><td>693475105</td><td>38.75</td></tr>
-<tr><td colspan="2">Total Qualified Dividends (Box 1b 1099-DIV)</td><td></td><td>166.28</td></tr>
+<tr><td colspan="2">**Total Qualified Dividends (Box 1b 1099-DIV)**</td><td></td><td>166.28</td></tr>
 <tr><td>03/12</td><td>AMERICAN INC FUND OF AMER A</td><td>453320103</td><td>7.00</td></tr>
 </table>
 
@@ -411,7 +393,7 @@ Information as of January 23, 2025
 <tr><td>09/17</td><td>AMERICAN INC FUND OF AMER A</td><td>453320103</td><td>7.10</td></tr>
 <tr><td>12/17</td><td>AMERICAN INC FUND OF AMER A</td><td>453320103</td><td>20.61</td></tr>
 <tr><td colspan="2">Total Nonqualified Dividends</td><td></td><td>41.77</td></tr>
-<tr><td colspan="3">**Total Ordinary Dividends (Box 1a on Form 1099-DIV):**</td><td>212.56</td></tr>
+<tr><td colspan="3">Total Ordinary Dividends (Box 1a on Form 1099-DIV):</td><td>212.56</td></tr>
 <tr><td>12/18</td><td>AMERICAN CAP WRLD GRW &amp; INC A</td><td>140543109</td><td>85.50</td></tr>
 <tr><td>12/19</td><td>AMERICAN GROWTH FD OF AMER A</td><td>399874106</td><td>229.33</td></tr>
 <tr><td>12/17</td><td>AMERICAN INC FUND OF AMER A</td><td>453320103</td><td>59.45</td></tr>
@@ -429,10 +411,7 @@ Information as of January 23, 2025
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">Edward Jones
-
-
-<description>A simple black logo on a white background. The word "Edward" is set in a serif typeface in regular weight, followed immediately by "Jones" in a bold, heavy sans-serif typeface. A small registered trademark symbol (®) sits at the upper right of "Jones". The wordmark is horizontally centered and occupies the middle of the canvas.</description></figure>
+[logo: Edward Jones]
 
 edwardjones.com
 
@@ -460,12 +439,12 @@ Information as of January 23, 2025
 <tr><td>06/11</td><td>AMERICAN CAP WRLD GRW &amp; INC A</td><td>140543109</td><td>0.52</td></tr>
 <tr><td>09/17</td><td>AMERICAN CAP WRLD GRW &amp; INC A</td><td>140543109</td><td>0.52</td></tr>
 <tr><td>12/18</td><td>AMERICAN CAP WRLD GRW &amp; INC A</td><td>140543109</td><td>0.53</td></tr>
-<tr><td colspan="3">**Total Foreign Tax Paid (Box 7 1099-DIV)**</td><td>2.08</td></tr>
+<tr><td colspan="3">Total Foreign Tax Paid (Box 7 1099-DIV)</td><td>2.08</td></tr>
 </table>
 
 <!-- PAGE BREAK -->
 
-[logo: Edward Jones ®]
+[logo: Edward Jones]
 
 edwardjones.com
 
@@ -498,12 +477,12 @@ Information as of January 23, 2025
 
 <table>
 <tr><td colspan="7">**Potential State Tax Exclusions from Governmental Obligations**</td><td colspan="2"></td></tr>
-<tr><td>Security Name</td><td>CUSIP</td><td>Income</td><td>Federal Ob Percent of Income</td><td>óbligations Exclusion Amount</td><td>Federal Home Loan Banks Percent of Income</td><td>Federal Home Loan Banks Exclusion Amount</td><td>Federal Farm Credit Banks Percent of Income</td><td>Federal Farm Credit Banks Exclusion Amount</td></tr>
+<tr><td>Security Name</td><td>CUSIP</td><td>Income</td><td>Federal Ob Percent of Income</td><td>ब्लिगेशन Exclusion Amount</td><td>Federal Home Loan Banks Percent of Income</td><td>Exclusion Amount</td><td>Federal Farm Credit Banks Percent of Income</td><td>Exclusion Amount</td></tr>
 <tr><td>AMERICAN CAP WRLD GRW &amp; INC A</td><td>140543109</td><td>$26.29</td><td>5.57000%</td><td>$1.46</td><td></td><td>0.00</td><td></td><td>0.00</td></tr>
 <tr><td>AMERICAN GROWTH FD OF AMER A</td><td>399874106</td><td>$11.14</td><td>14.32000%</td><td>$1.60</td><td></td><td>0.00</td><td></td><td>0.00</td></tr>
 <tr><td>AMERICAN INC FUND OF AMER A</td><td>453320103</td><td>$105.80</td><td>8.40000%</td><td>$8.89</td><td></td><td>0.00</td><td></td><td>0.00</td></tr>
 <tr><td>AMERICAN INVEST CO OF AMER A</td><td>461308108</td><td>$30.58</td><td>4.48000%</td><td>$1.37</td><td></td><td>0.00</td><td></td><td>0.00</td></tr>
-<tr><td>Totals</td><td></td><td></td><td></td><td>$13.32</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Totals</td><td></td><td></td><td></td><td><sup></sup>$13.32</td><td></td><td></td><td></td><td></td></tr>
 <tr><td colspan="4">**Total Income from exempt governmental obligations owned by you indirectly:**</td><td></td><td></td><td></td><td></td><td>$13.32</td></tr>
 </table>
 
@@ -570,12 +549,12 @@ accordance with Regulations section 1.6045-1(n)(5) that you did not want to amor
 
 **FreeFile.** Go to www.irs.gov/FreeFile to see if you qualify for no-cost online federal tax preparation, e-filing, and direct deposit or payment options.
 
-# **Form 1099-DIV**
+**Form 1099-DIV**
 **Box 1a.** Shows total ordinary dividends that are taxable. Include
 
 <!-- PAGE BREAK -->
 
-[logo: Edward Jones]®
+[logo: Edward Jones]
 
 edwardjones.com
 
@@ -624,7 +603,7 @@ section 199A. See the instructions for Form 8995 and Form 8995-A.
 
 **Box 13.** Shows exempt-interest dividends subject to the alternative minimum tax. This amount is included in box 12. See the Instructions for Form 6251
 
-**Boxes 14–16.** State income tax withheld reporting boxes.
+**Boxes 14-16.** State income tax withheld reporting boxes.
 
 **Nominees.** If this form includes amounts belonging to another person, you are considered a nominee recipient. You must file Form 1099-DIV (with a Form 1096) with the IRS for each of the other owners to show their share of the income, and you must furnish a Form 1099-DIV to each. A spouse is not required to file a nominee return to show amounts owned by the other spouse. See the current General Instructions for Certain Information Returns.
 
@@ -652,16 +631,13 @@ FATCA filing requirement. If the FATCA filing requirement box is checked, the pa
 
 **Box 1c.** Shows the trade date of the sale or exchange. For short sales, the date shown is the date the security was delivered to close the short sale. For aggregate reporting in boxes 8 through 11, no entry will be present.
 
-**Box 1d.** Shows the cash proceeds, reduced by any commissions or transfer taxes related to the sale, for transactions involving stocks, debt, commodities, forward contracts, non-Section 1256 option contracts, or securities futures contracts. May show the proceeds from the disposition of your interest(s) in a widely held fixed investment trust. May also show the aggregate amount of cash and the fair market value of any stock or other property received in a reportable change in control or capital structure arising from the corporate transfer of property to a foreign corporation. Losses on forward contracts or non-Section 1256 option contracts are shown in parentheses. This box does not include proceeds from regulated futures contracts or Section 1256 option contracts. Report this amount on Form 8949 or on Schedule D (Form 1040) (whichever is applicable) as explained in the Instructions for Schedule D (Form 1040).
+**Box 1d.** Shows the cash proceeds, reduced by any commissions or transfer taxes related to the sale, for transactions involving stocks, debt, commodities, forward contracts, non-Section 1256 option contracts, or securities futures contracts. May show the proceeds from the disposition of your interest(s) in a widely held fixed investment trust. May also show the aggregate amount of cash and the fair market value of any stock or other property received in a reportable change in control or capital structure arising from the corporate transfer of property to a foreign corporation. Losses on forward contracts or non-Section 1256 option contracts are shown in parentheses. This box does not include proceeds from regulated futures contracts or Section 1256 option contracts. Report this amount on Form 8949 or on Schedule D (Form 1040) (whichever is applicable) as explained in the Instructions for the Instructions for Schedule D (Form 1040).
 
 **Box 1e**. Shows the cost or other basis of securities sold. If the securities were acquired through the exercise of a noncompensatory option granted or acquired on or after January 1, 2014, the basis has been adjusted to reflect your option
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">Edward Jones
-
-
-<description>A horizontal black-and-white logo on a white background. The text "Edward" is set in a serif typeface in regular weight, followed immediately by "Jones" in a bold, sans-serif typeface. A small registered trademark symbol (®) sits at the upper right of "Jones". The logo is centered in the image with generous white space around it.</description></figure>
+[logo: Edward Jones]
 
 edwardjones.com
 
@@ -694,7 +670,7 @@ premium. If the securities were acquired through the exercise of a noncompensato
 
 **Box 10.** Shows the unrealized profit or (loss) on open contracts
 
-held in your account on December 31, 2024. These are considered closed out as of that date. This will become an adjustment reported as unrealized profit or (loss) on open contracts — 12/31/2024 in 2025.
+held in your account on December 31, 2024. These are considered closed out as of that date. This will become an adjustment reported as unrealized profit or (loss) on open contracts - 12/31/2024 in 2025.
 
 **Box 11.** Boxes 8, 9, and 10 are all used to figure the aggregate profit or (loss) on regulated futures, foreign currency, or Section 1256 option contracts for the year. Include this amount on your 2024 Form 6781.
 
@@ -702,10 +678,10 @@ held in your account on December 31, 2024. These are considered closed out as of
 
 **Box 13.** Shows the cash you received, the fair market value of any property or services you received, and the fair market value of any trade credits or scrip credited to your account by a barter exchange. See Pub. 525.
 
-**Boxes 14—16.** Show state(s)/local income tax information.
+**Boxes 14-16.** Show state(s)/local income tax information.
 
 **Future developments**. For the latest information about any developments related to Form 1099-B and its instructions, such as legislation enacted after they were published, go to www.irs.gov/Form1099B.
 
 **FreeFile.** Go to www.irs.gov/FreeFile to see if you qualify for no-cost online federal tax preparation, e-filing, and direct deposit or payment options.
 
-<!-- doc_id=parse-01m7rvat69hyryw3wt37zcmrqa -->
+<!-- doc_id=parse-01mad4vj5fv8zsj8ktyp0qsh0c -->

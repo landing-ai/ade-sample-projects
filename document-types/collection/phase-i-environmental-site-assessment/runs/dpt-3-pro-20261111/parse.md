@@ -1,9 +1,7 @@
 # **Phase I Environmental Site Assessment**
 
 **San Jose Airport Orange Lot**
-
 **Martin Avenue and De La Cruz Boulevard**
-
 **Santa Clara, Santa Clara County, California 95050**
 
 *Prepared for:*
@@ -11,9 +9,7 @@ Norman Y. Mineta San José International Airport
 1701 Airport Blvd. Ste B-1130
 San José, California 95110
 
-- **Date Issued**: June 30, 2025
-
-- **Viability Date**: November 8, 2025
+- **Date Issued**: June 30, 2025<br>- **Viability Date**: November 8, 2025
 
 Prepared By:
 
@@ -28,16 +24,16 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley Horn]
 
 <table>
 <tr><td></td><td colspan="3">1. Contents</td></tr>
-<tr><td>1.</td><td colspan="2">EXECUTIVE SUMMARY ...</td><td>...1</td></tr>
-<tr><td>2.</td><td colspan="2">INTRODUCTION ...</td><td>...4</td></tr>
-<tr><td></td><td>2.1</td><td>Subject Property Overview...</td><td>4</td></tr>
-<tr><td></td><td>2.2</td><td>Purpose and Scope of Services...</td><td>4</td></tr>
-<tr><td></td><td>2.3</td><td>User Reliance...</td><td>5</td></tr>
-<tr><td></td><td>2.4</td><td>Significant Assumptions...</td><td>5</td></tr>
+<tr><td>1.</td><td colspan="2">EXECUTIVE SUMMARY ...</td><td>.1</td></tr>
+<tr><td>2.</td><td colspan="2">INTRODUCTION ...</td><td>.4</td></tr>
+<tr><td></td><td>2.1</td><td>SUBJECT PROPERTY OVERVIEW...</td><td>4</td></tr>
+<tr><td></td><td>2.2</td><td>PURPOSE AND SCOPE OF SERVICES</td><td>4</td></tr>
+<tr><td></td><td>2.3</td><td>USER RELIANCE ...</td><td>5</td></tr>
+<tr><td></td><td>2.4</td><td>SIGNIFICANT ASSUMPTIONS...</td><td>5</td></tr>
 <tr><td></td><td>2.5</td><td>LIMITATIONS, DEVIATIONS, AND SPECIAL TERMS AND CONDITIONS ...</td><td>5</td></tr>
 <tr><td>3.</td><td colspan="2">USER PROVIDED INFORMATION...</td><td>7</td></tr>
 <tr><td></td><td>3.1</td><td>USER QUESTIONNAIRE ...</td><td>7</td></tr>
@@ -53,23 +49,23 @@ June 2025
 <tr><td>5.</td><td colspan="2">RECORDS REVIEW ...</td><td>12</td></tr>
 <tr><td></td><td>5.1</td><td>PHYSICAL SETTING ...</td><td>12</td></tr>
 <tr><td></td><td>5.2</td><td>HISTORICAL RECORDS REVIEW ...</td><td>13</td></tr>
-<tr><td></td><td>5.3</td><td>REGULATORY RECORDS REVIEW ...</td><td>15</td></tr>
-<tr><td></td><td></td><td><sub></sub>5.3.1 FEDERAL AND STATE/TRIBAL DATABASES...</td><td>15</td></tr>
-<tr><td></td><td></td><td>5.4.2 SUBJECT PROPERTY AND OCCUPANT LISTINGS...</td><td>17</td></tr>
-<tr><td></td><td></td><td>5.4.3 ADJOINING AND NEARBY SITES...</td><td>17</td></tr>
-<tr><td></td><td>5.5</td><td>VAPOR EVALUATION...</td><td>27</td></tr>
+<tr><td></td><td>5.3</td><td>REGULATORY RECORDS REVIEW ........................................................................................................</td><td>15</td></tr>
+<tr><td></td><td></td><td><i>5.3.1</i> <i>FEDERAL AND STATE/TRIBAL DATABASES.......................................................................................</i></td><td><i>15</i></td></tr>
+<tr><td></td><td></td><td><i>5.4.2</i> <i>SUBJECT PROPERTY AND OCCUPANT LISTINGS.......................................................................................</i></td><td><i>17</i></td></tr>
+<tr><td></td><td></td><td><i>5.4.3</i> <i>ADJOINING AND NEARBY SITES.......................................................................................</i></td><td><i>17</i></td></tr>
+<tr><td></td><td>5.5</td><td>VAPOR EVALUATION ........................................................................................................</td><td>27</td></tr>
 <tr><td></td><td colspan="2">5.6 ASSESSING DEPARTMENT...</td><td>27</td></tr>
-<tr><td></td><td>5.7</td><td>BUILDING DEPARTMENT...</td><td>27</td></tr>
-<tr><td></td><td>5.8</td><td>FIRE DEPARTMENT...</td><td>28</td></tr>
-<tr><td></td><td>5.9</td><td>HEALTH DEPARTMENT ......................................................................</td><td>28</td></tr>
+<tr><td></td><td>5.7</td><td>BUILDING DEPARTMENT ........................................................................................................</td><td>27</td></tr>
+<tr><td></td><td>5.8</td><td>FIRE DEPARTMENT ........................................................................................................</td><td>28</td></tr>
+<tr><td></td><td>5.9</td><td>HEALTH DEPARTMENT ........................................</td><td>28</td></tr>
 <tr><td></td><td colspan="2">5.10 PRIOR REPORTS...</td><td>28</td></tr>
 <tr><td>6.</td><td colspan="2">INTERVIEWS...</td><td>29</td></tr>
-<tr><td></td><td>6.1</td><td>STATE AND/OR LOCAL AGENCY INQUIRES ...................................................................</td><td>29</td></tr>
+<tr><td></td><td>6.1</td><td>STATE AND/OR LOCAL AGENCY INQUIRES ........................................</td><td>29</td></tr>
 <tr><td>7.</td><td colspan="2">FINDINGS AND OPINIONS...</td><td>31</td></tr>
 <tr><td></td><td colspan="2">7.2: RECOGNIZED ENVIRONMENTAL CONDITIONS (RECs) ...</td><td>31</td></tr>
 </table>
 
-[icon: letter i in teal square]
+[icon: letter i in teal box]
 
 <!-- PAGE BREAK -->
 
@@ -77,7 +73,7 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley-Horn]
 
 <table>
 <tr><td></td><td>7.3: CONTROLLED RECOGNIZED ENVIRONMENTAL CONDITIONS ...</td><td>31</td></tr>
@@ -96,9 +92,9 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley-Horn]
+[logo: Kimley Horn]
 
-# *Appendices*
+*Appendices*
 
 Appendix A: Figures
 
@@ -128,7 +124,7 @@ Appendix M: Public Agency Documents and EDR Building Permit Report
 
 Appendix X: Resumes
 
-iii
+[image: teal rectangle with small white roman numeral iii]
 
 <!-- PAGE BREAK -->
 
@@ -136,10 +132,10 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley Horn]
 
 <table>
-<tr><td colspan="2">LIST OF ACRONYMS</td></tr>
+<tr><td colspan="2">*LIST OF ACRONYMS*</td></tr>
 <tr><td>AAI</td><td>All Appropriate Inquiries</td></tr>
 <tr><td>AOC</td><td>Area of Concern</td></tr>
 <tr><td>AST</td><td>Aboveground storage tank</td></tr>
@@ -173,7 +169,7 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley Horn]
 
 ## 1. EXECUTIVE SUMMARY
 
@@ -214,7 +210,7 @@ June 2025
 
 Kimley-Horn has performed a Phase I Environmental Site Assessment in conformance with the scope and limitations of ASTM Practice E 1527-13 of the subject Site located at 28461 Marguerite Parkway in Mission Viejo, in Orange County, California. Any exceptions to, or deletions from, this practice are described in Section 1.4 of this report.
 
-### Recognized Environmental Conditions
+## Recognized Environmental Conditions
 
 A recognized environmental condition (REC) is defined in the ASTM Standard as the presence or likely presence of a hazardous substances or petroleum products in, on, or at a property: 1) due to release to the environment; 2) under conditions indicative of a release to the environment; or 3) under conditions that pose a material threat of a future release to the environment. Kimley-Horn did not identify any RECs in association with the subject Site.
 
@@ -236,15 +232,15 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley Horn]
 
 was conducted. MTBE was found in groundwater samples taken from the Subject Property. Residual contamination in soil and groundwater remains at the fuel station, and the County determined that the contamination could pose and unacceptable risk under certain site development activities. The release from the Unocal Station has resulted in impact to the Subject Property. The release has been addressed to the satisfaction of the regulatory authorities, however, the release has not been addressed to unrestricted use. Therefore, the Unocal Station is a CREC associated with Subject Property.
 
-## Business Environmental Risks
+## **Business Environmental Risks**
 
 A Business Environmental Risk (BER), as defined in the ASTM Standard, is a risk which can have a material environmental or environmentally-driven impact on the business associated with the use of a commercial site, and which does not require further investigation to the same degree as a REC. Kimley-Horn did not identify areas of potential concern associated with business environmental risks in connection with the subject property during the completion of this Phase I ESA with the exception of the following.
 
-* ***November 2016 Release of Firefighting Foam*** *– an accidental release of firefighting foam occurred at the hangar (Hangar 7) situated south of the Subject Property in November 2016. Six soil borings were advanced in the area of impact around Hangar 7 and are located within the Subject Property. Three borings were in paved areas, and three in landscape areas. From the six borings, three samples were collected at each boring at depths of 1-, 5-, and 1-feet below ground surface. The three borings in paved areas were also used as temporary groundwater wells. None of the soil samples collected contained levels of PFAS above the laboratory reporting limits, except for the 1-foot sample at Borings L14-2, L14-3, and L14-4, which were all below the California Notification Level. PFAS compounds were not found in groundwater samples taken from this area. While a known release of PFAS occurred, sampling data suggests there are no impacts to onsite soils or groundwater. Therefore, the November 2016 release of firefighting foam is not a REC, but is a BER.*
+* **_November 2016 Release of Firefighting Foam_** - _an accidental release of firefighting foam occurred at the hangar (Hangar 7) situated south of the Subject Property in November 2016. Six soil borings were advanced in the area of impact around Hangar 7 and are located within the Subject Property. Three borings were in paved areas, and three in landscape areas. From the six borings, three samples were collected at each boring at depths of 1-, 5-, and 1-feet below ground surface. The three borings in paved areas were also used as temporary groundwater wells. None of the soil samples collected contained levels of PFAS above the laboratory reporting limits, except for the 1-foot sample at Borings L14-2, L14-3, and L14-4, which were all below the California Notification Level. PFAS compounds were not found in groundwater samples taken from this area. While a known release of PFAS occurred, sampling data suggests there are no impacts to onsite soils or groundwater. Therefore, the November 2016 release of firefighting foam is not a REC, but is a BER._
 
 3
 
@@ -254,20 +250,19 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley-Horn]
 
 ## 2. INTRODUCTION
 
 ### 2.1 SUBJECT PROPERTY OVERVIEW
 
-<table>
-<tr><td colspan="2">Table 2.1 Subject Property Overview</td></tr>
-<tr><td>Site Name</td><td>San Jose Airport Orange Lot</td></tr>
-<tr><td>Site Location/Address</td><td>Martin Avenue and De La Cruz Boulevard, Santa Clara, CA 95050</td></tr>
-<tr><td>Land Area</td><td>The Subject Property APN: 230-03-101 consists of a 3.6-acre portion of a larger 41.3-acre parent parcel.</td></tr>
-<tr><td>Legal Description</td><td>The Subject Property APN: 230-03-101 consists of a 3.6-acre portion of a larger 41.3-acre parent parcel.</td></tr>
-<tr><td>Existing Use/Condition</td><td>Subject Property consists of a parking lot and a portion of an aircraft taxiway in the northwest corner of the San Jose Airport.</td></tr>
-</table>
+**Table 2.1 Subject Property Overview**
+
+- **Site Name**: San Jose Airport Orange Lot
+- **Site Location/Address**: Martin Avenue and De La Cruz Boulevard, Santa Clara, CA 95050
+- **Land Area**: The Subject Property APN: 230-03-101 consists of a 3.6-acre portion of a larger 41.3-acre parent parcel.
+- **Legal Description**: The Subject Property APN: 230-03-101 consists of a 3.6-acre portion of a larger 41.3-acre parent parcel.
+- **Existing Use/Condition**: Subject Property consists of a parking lot and a portion of an aircraft taxiway in the northwest corner of the San Jose Airport.
 
 The subject property location is depicted on Figure 1. The subject property and adjoining properties are depicted on the Aerial Map, Figure 2. Figures are included in Appendix A. Photographs of the subject property are included in Appendix B.
 
@@ -289,13 +284,13 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley-Horn]
 
 clarifies that the potential for vapor migration should be addressed as part of a Phase I ESA. This Phase I ESA has considered vapor migration in evaluation of RECs associated with the subject property.
 
 ## 2.3 USER RELIANCE
 
-This Phase I ESA report represents the product of Kimley-Horn's expertise and judgment in the environmental consulting industry. This report is certified to, can be relied upon by, and has been prepared for the exclusive use of the following entities: Kimley-Horn and Associates, Inc., the City of San Jose, Norman Y. Mineta San Jose International Airport, and their respective successors, assigns, affiliates, and subsidiaries. Kimley-Horn acknowledges that these parties may rely on the contents and conclusions presented in this report. Unless stated otherwise in writing, Kimley-Horn makes no other warranty, representation, or extension of reliance upon the findings of this report to any other entity or third party.
+This Phase I ESA report represents the product of Kimley-Horn's expertise and judgment in the environmental consulting industry. This report is certified, can be relied upon by, and has been prepared for the exclusive use of the following entities: Kimley-Horn and Associates, Inc., the City of San Jose, Norman Y. Mineta San Jose International Airport, and their respective successors, assigns, affiliates, and subsidiaries. Kimley-Horn acknowledges that these parties may rely on the contents and conclusions presented in this report. Unless stated otherwise in writing, Kimley-Horn makes no other warranty, representation, or extension of reliance upon the findings of this report to any other entity or third party.
 
 Reliance on the Phase I ESA by the client and all authorized parties will be subject to the terms, conditions and limitations stated in the proposal with Kimley-Horn and Associates, Inc. Standard Provisions and the Phase I ESA report. The limitation of liability defined in the Standard Provisions is the aggregate limit of Kimley-Horn's liability to the client and all relying parties.
 
@@ -321,7 +316,7 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley Horn]
+[logo: Kimley-Horn]
 
 * Title records were not provided during this investigation.
 
@@ -339,7 +334,9 @@ June 2025
 
 [logo: Kimley Horn]
 
-## 3. USER PROVIDED INFORMATION The ASTM Standard defines a User as "the party seeking to use Practice E 1527-21 to complete an environmental site assessment of the subject property. A User may include, without limitation, a potential purchaser of subject property, a potential tenant of subject property, an owner of the subject property, a lender, or a property manager." The User has specific obligations for completing a successful application of this practice as outlined in Section 6 of the ASTM Standard Practice E 1527-21.
+## 3. USER PROVIDED INFORMATION
+
+The ASTM Standard defines a User as "the party seeking to use Practice E 1527-21 to complete an environmental site assessment of the subject property. A User may include, without limitation, a potential purchaser of subject property, a potential tenant of subject property, an owner of the subject property, a lender, or a property manager." The User has specific obligations for completing a successful application of this practice as outlined in Section 6 of the ASTM Standard Practice E 1527-21.
 
 ### 3.1 USER QUESTIONNAIRE
 
@@ -361,20 +358,19 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley Horn]
 
 ## 4. SITE RECONNAISSANCE
 
 Information contained in this section is based on a visual reconnaissance conducted while walking through the subject property and the accessible interior areas of structures, if any, located on the subject property. The subject property and adjoining properties are depicted on the Site Diagram, which is included in Figure 3 of **Appendix A**. Photo documentation of the subject property at the time of the visual reconnaissance is provided in **Appendix B**.
 
-<table>
-<tr><td colspan="2">Table 7.1 - Reconnaissance Information</td></tr>
-<tr><td>EP Field Personnel:</td><td>Jennifer Steen</td></tr>
-<tr><td>Site Reconnaissance Date:</td><td>May 12, 2025</td></tr>
-<tr><td>Weather Conditions:</td><td>Sunny, temperatures in the low to mid 70s (F)</td></tr>
-<tr><td>Escort:</td><td>Kimley-Horn was escorted during the site reconnaissance by Ms. Rachel Lam.</td></tr>
-<tr><td>Limitations:</td><td>A portion of the Subject Property is within the secure area of the airport and is used by heavy equipment accessing the work area for Taxiway V. Kimley-Horn staff elected to observe this portion of the Subject Property from outside the fence line.</td></tr>
-</table>
+**Table 7.1 - Reconnaissance Information**
+
+- **EP Field Personnel**: Jennifer Steen
+- **Site Reconnaissance Date**: May 12, 2025
+- **Weather Conditions**: Sunny, temperatures in the low to mid 70s (F)
+- **Escort**: Kimley-Horn was escorted during the site reconnaissance by Ms. Rachel Lam.
+- **Limitations**: A portion of the Subject Property is within the secure area of the airport and is used by heavy equipment accessing the work area for Taxiway V.<br>Kimley-Horn staff elected to observe this portion of the Subject Property from outside the fence line.
 
 ## 4.1 SITE OBSERVATIONS
 
@@ -401,7 +397,7 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley-Horn]
 
 <table>
 <tr><td rowspan="10"></td><td>Heating and/or cooling systems</td><td>No</td></tr>
@@ -442,7 +438,7 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley Horn]
 
 <table>
 <tr><td rowspan="4"></td><td>Construction/demolition debris and/or dumped fill dirt</td><td>No</td></tr>
@@ -477,7 +473,7 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley Horn]
 
 ## 4.3 ADJOINING PROPERTIES
 
@@ -500,27 +496,28 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley-Horn]
 
-## 5. RECORDS REVIEW
+# 5. RECORDS REVIEW
 
-### 5.1 PHYSICAL SETTING
+## 5.1 PHYSICAL SETTING
 
 The following is a summary of the physical setting of the subject property.
 
-<table>
-<tr><td colspan="3">**Table 3.1 - Physical Setting**</td></tr>
-<tr><td colspan="2">PHYSICAL SETTING INFORMATION FOR THE SUBJECT PROPERTY AND SURROUNDING AREA</td><td>SOURCE</td></tr>
-<tr><td colspan="3">**Topography Refer to Figure 1 for an excerpt of the Topographic Map**</td></tr>
-<tr><td>Site Elevation</td><td>Approximately 44 feet above sea level.</td><td rowspan="3">United States Geological Survey Division (U.S.G.S.) 7.5-Minute Topographic Map Cupertino and San Jose West Quadrangle, California, 2007</td></tr>
-<tr><td>Topographic Gradient</td><td>The Subject Property slopes generally to the north-northeast.</td></tr>
-<tr><td>Closest Surface Water</td><td>The closest surface water to the Subject Property is a 17.63-acre Freshwater Pond (<sub></sub>Appendix D).</td></tr>
-<tr><td colspan="3">**General Soil Characteristics Refer to Appendix D for a copy of the soil survey map and soil type descriptions**</td></tr>
-<tr><td>Soil Type and Description</td><td>101 - Urban land, 0 to 2 percent slopes, basins. Parent material is disturbed and human transported material. The soil type is not considered hydric.<br>145 – Urbanland-Hangerone complex, 0 to 2 percent slopes, drained. The parent material is alluvium derived from metamorphic and sedimentary rock and/or alluvium derived from metavolcanics. The depth to restrictive feature and depth to water table is more than 80 inches. The soil has no frequency of flooding or ponding and is poorly drained. Soils are part of hydrologic soil group C.</td><td>United States Department of Agriculture, Soil Survey of Santa Clara County, California, accessed June 3, 2025.</td></tr>
-<tr><td colspan="3">**Area Specific Geology/Hydrogeology Characteristics:**</td></tr>
-<tr><td>Geology</td><td>The Subject Property is situated in the Pacific Border province of California. Geology existing within the site consists of silty clay and organic clay, fossiliferous.</td><td rowspan="2">Available from reasonably ascertainable resources reviewed as part of this Phase I ESA</td></tr>
-<tr><td>Hydrogeology</td><td>Groundwater under the Subject Property was measured by EDR. EDR conducted a 1.25-mile search radius and found approximately 10 feet in</td></tr>
-</table>
+**Table 3.1 - Physical Setting**
+
+| **PHYSICAL SETTING INFORMATION FOR THE SUBJECT PROPERTY AND SURROUNDING AREA** | **SOURCE** |
+|---|---|
+| **Topography Refer to Figure 1 for an excerpt of the Topographic Map** | |
+| **Site Elevation**: Approximately 44 feet above sea level. | United States Geological Survey Division (U.S.G.S.) 7.5-Minute Topographic Map Cupertino and San Jose West Quadrangle, California, 2007 |
+| **Topographic Gradient**: The Subject Property slopes generally to the north-northeast. | |
+| **Closest Surface Water**: The closest surface water to the Subject Property is a 17.63-acre Freshwater Pond (**Appendix D**). | |
+| **General Soil Characteristics Refer to Appendix D for a copy of the soil survey map and soil type descriptions** | |
+| **Soil Type and Description**: 101 - Urban land, 0 to 2 percent slopes, basins. Parent material is disturbed and human transported material. The soil type is not considered hydric.
+145 - Urbanland-Hangerone complex, 0 to 2 percent slopes, drained. The parent material is alluvium derived from metamorphic and sedimentary rock and/or alluvium derived from metavolcanics. The depth to restrictive feature and depth to water table is more than 80 inches. The soil has no frequency of flooding or ponding and is poorly drained. Soils are part of hydrologic soil group C. | United States Department of Agriculture, Soil Survey of Santa Clara County, California, accessed June 3, 2025. |
+| **Area Specific Geology/Hydrogeology Characteristics:** | |
+| **Geology**: The Subject Property is situated in the Pacific Border province of California. Geology existing within the site consists of silty clay and organic clay, fossiliferous. | Available from reasonably ascertainable resources reviewed as part of this Phase I ESA |
+| **Hydrogeology**: Groundwater under the Subject Property was measured by EDR. EDR conducted a 1.25-mile search radius and found approximately 10 feet in | |
 
 12
 
@@ -532,12 +529,11 @@ June 2025
 
 [logo: Kimley Horn]
 
-<table>
-<tr><td></td><td>the upper aquifer and 200 to 250 feet in the lower aquifer. The FEMA Flood Plain Panel for the Subject Property is 06085C0227H.</td><td></td></tr>
-<tr><td colspan="3">**Oil and Gas Wells:**</td></tr>
-<tr><td>Current Oil and Gas Wells on Subject Property</td><td>None</td><td rowspan="2">State of California Department of Conservation Division of Geologic Energy Management (CalGEM) Accessed June 3, 2025.</td></tr>
-<tr><td>Historical Oil and Gas Wells On Subject Property</td><td>None</td></tr>
-</table>
+| | the upper aquifer and 200 to 250 feet in the lower aquifer. The FEMA Flood Plain Panel for the Subject Property is 06085C0227H. | |
+|---|---|---|
+| **Oil and Gas Wells:** | | |
+| **Current Oil and Gas Wells on Subject Property** | None | State of California Department of Conservation Division of Geologic Energy Management (CalGEM) Accessed June 3, 2025. |
+| **Historical Oil and Gas Wells On Subject Property** | None | |
 
 ## 5.2 HISTORICAL RECORDS REVIEW
 
@@ -565,18 +561,9 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley Horn]
 
-<table>
-<tr><td>1982 EDR</td><td>No significant changes to the Subject Property since the 1974 aerial photographs.</td></tr>
-<tr><td>1993 EDR</td><td>The Subject Property appears to be graded in preparation for construction. The surrounding properties to the east and south have been subdivided and also appear to be graded, and to the north there has been more commercial development.</td></tr>
-<tr><td>1998 EDR</td><td>The Subject Property appears to have been developed into a surface parking lot. The surrounding properties to the southeast have been developed as part of an expansion of the San Jose Mineta International Airport with what appears to be an additional runway lane.</td></tr>
-<tr><td>2006 EDR</td><td>No significant changes to the Subject Property since the 1998 aerial photograph.</td></tr>
-<tr><td>2009 EDR</td><td>No significant changes to the Subject Property since the 2006 aerial photograph.</td></tr>
-<tr><td>2012 EDR</td><td>No significant changes to the Subject Property since the 2009 aerial photograph. The San Jose Mineta International Airport continues to develop to the east.</td></tr>
-<tr><td>2016 EDR</td><td>No significant changes to the Subject Property since the 2012 aerial photograph. South of the property there has been additional development of the San Jose Mineta International Airport.</td></tr>
-<tr><td>2020 EDR</td><td>No significant changes to the Subject Property since the 2016 aerial photograph.</td></tr>
-</table>
+- **1982 EDR**: No significant changes to the Subject Property since the 1974 aerial photographs.<br>- **1993 EDR**: The Subject Property appears to be graded in preparation for construction. The surrounding properties to the east and south have been subdivided and also appear to be graded, and to the north there has been more commercial development.<br>- **1998 EDR**: The Subject Property appears to have been developed into a surface parking lot. The surrounding properties to the southeast have been developed as part of an expansion of the San Jose Mineta International Airport with what appears to be an additional runway lane.<br>- **2006 EDR**: No significant changes to the Subject Property since the 1998 aerial photograph.<br>- **2009 EDR**: No significant changes to the Subject Property since the 2006 aerial photograph.<br>- **2012 EDR**: No significant changes to the Subject Property since the 2009 aerial photograph. The San Jose Mineta International Airport continues to develop to the east.<br>- **2016 EDR**: No significant changes to the Subject Property since the 2012 aerial photograph. South of the property there has been additional development of the San Jose Mineta International Airport.<br>- **2020 EDR**: No significant changes to the Subject Property since the 2016 aerial photograph.
 
 <table>
 <tr><td colspan="2">Table 5: Topographic Map Summary **(Appendix F)**</td></tr>
@@ -602,7 +589,7 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley Horn]
 
 Kimley-Horn attempted to review reasonably ascertainable Sanborn Fire Insurance Maps for the subject property. EDR searched for available Sanborn Fire Insurance and stated that no coverage was available for the Subject Property. The no coverage letter is included in **Appendix G.**
 
@@ -636,7 +623,7 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley Horn]
 
 <table>
 <tr><td colspan="4">**Table 9.1 - Regulatory Records Review**</td></tr>
@@ -666,7 +653,7 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley-Horn]
 
 <table>
 <tr><td colspan="4">**Table 9.1 - Regulatory Records Review**</td></tr>
@@ -681,7 +668,7 @@ In addition to the above ASTM-required listings, Kimley-Horn reviewed other fede
 
 ### 5.4.2 Subject Property and Occupant Listings
 
-The Subject Property or its known occupants are not identified in the referenced databases. The Subject Property is situated in the northwest corner of the San Jose Airport (SJC). EDR did not identify the Airport on any of the searched databases. According to Geotracker ([https://geotracker.waterboards.ca.gov/](https://geotracker.waterboards.ca.gov/), accessed June 30, 2025) SJC is an open cleanup program site (T10000012766), related to releases of Per- And Polyfluoroalkyl Substances (PFAS) related to firefighting activities. Past releases have contaminated soils and groundwater at SJC. A PFAS Preliminary Investigation Sampling and Analysis Completion Report was prepared in January 2020 by Woodard and Curran (**Appendix J**). According to the report, an accidental release of firefighting foam occurred at the hangar (Hangar 7) situated south of the Subject Property in November 2016. Six soil borings were advanced in the area of impact around Hangar 7, three were in paved areas, and three in landscape areas. The borings were all located within the Subject Property. From the six borings, three samples were collected at each boring at depths of 1-, 5-, and 1-feet below ground surface. The three borings in paved areas were also used as temporary groundwater wells. According to Woodard and Curren, none of the soil samples collected contained levels of PFAS above the laboratory reporting limits, except for the 1-foot sample at Borings L14-2, L14-3, and L14-4, which were all below the California Notification Level. PFAS compounds were not found in groundwater samples taken from this area. While a known release of PFAS occurred, sampling data suggests there are no impacts to onsite soils or groundwater. Therefore, the November 2016 release of firefighting foam is a not a REC, but is a BER.
+The Subject Property or its known occupants are not identified in the referenced databases. The Subject Property is situated in the northwest corner of the San Jose Airport (SJC). EDR did not identify the Airport on any of the searched databases. According to Geotracker (https://geotracker.waterboards.ca.gov/, accessed June 30, 2025) SJC is an open cleanup program site (T10000012766), related to releases of Per- And Polyfluoroalkyl Substances (PFAS) related to firefighting activities. Past releases have contaminated soils and groundwater at SJC. A PFAS Preliminary Investigation Sampling and Analysis Completion Report was prepared in January 2020 by Woodard and Curran (**Appendix J**). According to the report, an accidental release of firefighting foam occurred at the hangar (Hangar 7) situated south of the Subject Property in November 2016. Six soil borings were advanced in the area of impact around Hangar 7, three were in paved areas, and three in landscape areas. The borings were all located within the Subject Property. From the six borings, three samples were collected at each boring at depths of 1-, 5-, and 1-feet below ground surface. The three borings in paved areas were also used as temporary groundwater wells. According to Woodard and Curren, none of the soil samples collected contained levels of PFAS above the laboratory reporting limits, except for the 1-foot sample at Borings L14-2, L14-3, and L14-4, which were all below the California Notification Level. PFAS compounds were not found in groundwater samples taken from this area. While a known release of PFAS occurred, sampling data suggests there are no impacts to onsite soils or groundwater. Therefore, the November 2016 release of firefighting foam is a not a REC, but is a BER.
 
 ## 5.4.3 Adjoining and Nearby Sites
 
@@ -695,19 +682,19 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley Horn]
 
-* The type of database on which the adjoining/nearby property is identified.
-* The topographic position of the property relative to the subject property.
-* The direction and distance of the identified facility from the subject property.
-* Local soil conditions in the subject property area.
-* The known and/or inferred groundwater flow direction in the subject property area.
-* The status of the respective regulatory agency-required investigations and/or cleanup associated with the identified facility.
-* Surface and subsurface obstructions and diversions (e.g., buildings, roads, sewer systems, utility service lines, rivers, lakes, and ditches) located between the identified facility and the subject property.
-* Only those sites that are judged to present a potential environmental risk to the Subject Property and/or warrant additional clarification are further evaluated. Using the referenced criteria, and based upon a review of readily available information contained within the regulatory database report, Kimley-Horn did not identify adjoining (i.e., bordering) or nearby sites (e.g., properties within a ¼-mile radius) listed in the regulatory database report that were judged to present a potential environmental risk to the Subject Property with the exception of the following LUST cases:
+- The type of database on which the adjoining/nearby property is identified.
+- The topographic position of the property relative to the subject property.
+- The direction and distance of the identified facility from the subject property.
+- Local soil conditions in the subject property area.
+- The known and/or inferred groundwater flow direction in the subject property area.
+- The status of the respective regulatory agency-required investigations and/or cleanup associated with the identified facility.
+- Surface and subsurface obstructions and diversions (e.g., buildings, roads, sewer systems, utility service lines, rivers, lakes, and ditches) located between the identified facility and the subject property.
+- Only those sites that are judged to present a potential environmental risk to the Subject Property and/or warrant additional clarification are further evaluated. Using the referenced criteria, and based upon a review of readily available information contained within the regulatory database report, Kimley-Horn did not identify adjoining (i.e., bordering) or nearby sites (e.g., properties within a ¼-mile radius) listed in the regulatory database report that were judged to present a potential environmental risk to the Subject Property with the exception of the following LUST cases:
 
 <table>
-<tr><td>Facility</td><td>Table 9.2 – Adjoining and Nearby Sites<br>Notes</td></tr>
+<tr><td>Facility</td><td>Table 9.2 - Adjoining and Nearby Sites<br>Notes</td></tr>
 <tr><td>RICHARD WEHNER CONST COMP, located at 390 Martin, up-gradient, approximately 160 feet west of the Subject Property.</td><td>The facility is listed under the LUST, HIST LUST, HIST UST, Cortese, HWTS, HAZNET, and CERS databases. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 16, 2025), the site is listed as a closed LUST Cleanup Site (T0608500718). Per closure documents (Appendix K) there were four USTs at the Wehner facility, consisting of one 8,000 gallon tank containing gasoline, one 300-gallon tank containing waste oil, one 550-gallon tank containing diesel, and a 1,000 gallon tank containing gasoline. Tanks were removed in May 1991. Upon removal, holes in the waste oil and diesel tanks were discovered, and piping appeared to be compromised. Impacted soils were removed from below the LUSTs. Groundwater underlaying the site was impacted by the release, and monitoring activities continued through 1998. The closure documents suggest that significant residual soil contamination remains in place and benzene remains in groundwater at the site. Despite this, the Wehner case was conditionally granted regulatory closure. Any future property developer or subsurface work may necessitate the preparation of a human health risk assessment or worker health and safety plan. Groundwater flows towards the north, from the Wehner property towards the Subject Property. One monitoring well was installed at the Subject Property and was used to sample groundwater. Benzene was detected in 1995, and concentrations of benzene decreased by the time sampling was completed in 1997. The monitoring well was abandoned under permit from Santa Clara Valley Water District. Given that regulatory closure is complete, and the available documentation</td></tr>
 </table>
 
@@ -719,13 +706,13 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley Horn]
 
 <table>
-<tr><td colspan="2">Table 9.2 – Adjoining and Nearby Sites</td></tr>
+<tr><td colspan="2">Table 9.2 - Adjoining and Nearby Sites</td></tr>
 <tr><td>Facility</td><td>Notes</td></tr>
-<tr><td></td><td>suggests the release did not result in impacts to the Subject Property, <b>this facility is not considered a REC for the subject property.</b></td></tr>
-<tr><td>CLI-Metrics Service Company Inc., located at 382 Martin Avenue, up-gradient, approximately 110 feet west of Subject Property</td><td>The facility is listed under the LUST, HIST LUST, Cortese, HIST CORTESE, HWTS, HAZNET, and CERS. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 9, 2025), the site is listed as a closed LUST Cleanup Site (T0608500702). The contaminant of concern was gasoline and the potential media of concern was groundwater. According to case closure documents (<b>Appendix K</b>), stained soils were encountered during removal of a UST. Groundwater monitoring near the UST location occurred between 1992 and 1998. The County noted natural attenuation and over-excavation have reduced concentrations of petroleum hydrocarbons to water quality objectives A No Further Action Letter was provided by the Santa Clara Valley Water District, with concurrence from the SWRCB, and the case was closed as of June 2, 1999. Given that regulatory closure is complete, and the available documentation does not suggest the release impacted the Subject Property, <b>this facility is not considered a REC for the subject property.</b></td></tr>
+<tr><td></td><td>suggests the release did not result in impacts to the Subject Property, **this facility is not considered a REC for the subject property.**</td></tr>
+<tr><td>CLI-Metrics Service Company Inc., located at 382 Martin Avenue, up-gradient, approximately 110 feet west of Subject Property</td><td>The facility is listed under the LUST, HIST LUST, Cortese, HIST CORTESE, HWTS, HAZNET, and CERS. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 9, 2025), the site is listed as a closed LUST Cleanup Site (T0608500702). The contaminant of concern was gasoline and the potential media of concern was groundwater. According to case closure documents (**Appendix K**), stained soils were encountered during removal of a UST. Groundwater monitoring near the UST location occurred between 1992 and 1998. The County noted natural attenuation and over-excavation have reduced concentrations of petroleum hydrocarbons to water quality objectives A No Further Action Letter was provided by the Santa Clara Valley Water District, with concurrence from the SWRCB, and the case was closed as of June 2, 1999. Given that regulatory closure is complete, and the available documentation does not suggest the release impacted the Subject Property, **this facility is not considered a REC for the subject property.**</td></tr>
 <tr><td>Unocal Station #5290, located at 2495 De La Cruz Blvd, up-gradient, approximately 300 feet west of the Subject Property.</td><td>The facility is listed under the LUST, HIST LUST, Cortese, HIST CORTESE, and CERS databases. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 9, 2025), the site is listed as a closed LUST Cleanup Site (T0608500541). The contaminant of concern was gasoline, MTBE, and other fuel oxygenates and the potential media of concern was groundwater. According to case closure documents (Appendix J), stained soils were encountered during removal of a UST. In 1997, a soil gas survey was completed at the fuel station, which found impacts from a release of petroleum hydrocarbons. Additional sampling, including soil borings and the installation of monitoring wells at the Subject Property, took place between 1998 and 2009. In 2002, groundwater extraction activies took place at the fuel station. In 2004, ten ozone sparge wells were installed at the fuel station. In 2009, the final round of groundwater monitoring was conducted. MTBE was found in groundwater samples taken from the Subject Property. Residual contamination in soil and groundwater remains at the fuel station, and the County determined that the contamination could pose and unacceptable risk under certain site development activities. The release from the Unocal Station has resulted in impact to the Subject Property. The release has been addressed to the satisfaction of the regulatory authorities, however, the release has not been addressed to unrestricted use. Therefore, the Unocal Station is a CREC associated with Subject Property.</td></tr>
 </table>
 
@@ -737,13 +724,13 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley Horn]
 
 <table>
-<tr><td colspan="2">Table 9.2 – Adjoining and Nearby Sites</td></tr>
+<tr><td colspan="2">Table 9.2 - Adjoining and Nearby Sites</td></tr>
 <tr><td>Facility</td><td>Notes</td></tr>
-<tr><td>Graphic Packaging International Inc, located at 2600 De La Cruz Blvd, upgradient, approximately 300 feet west of Subject Property.</td><td>The facility is listed under the LUST, HIST LUST, Cortese, HIST CORTESE, and CERS databases. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 9, 2025), the site is listed as a closed LUST Cleanup Site (T0608500459). The contaminant of concern as gasoline and the potential media of concern was groundwater. According to closure documents for the Container Company, a release of gasoline occurred from a UST in 1982. In Spring 1983, an extraction well was installed, and groundwater extraction activities took place over a two-year period. In February 1985, a release of diesel occurred because of a leak in a 2,000-gallon UST. Groundwater monitoring occurred between 1985 and 1999. Closure was granted because "District staff does not believe a significant threat to groundwater exist at the site due to the stable to decreasing trend of petroleum hydrocarbon concentrations in groundwater samples from onsite wells and the stability of the hydrocarbon plum." Closure was granted with residual soil and groundwater contamination remaining in place. Structures associated with Graphic Packaging International were demolished between 2016 and 2020. Given that regulatory closure is complete, and the available documentation does not suggest the release impacted the Subject Property, <b>this facility is not considered a REC for the subject property.</b></td></tr>
-<tr><td>Avenzino Property, located at 376 Martin Ave, up-gradient, approximately 395 feet west of the Subject Property.</td><td>The facility is listed under the LUST, HIST LUST, Cortese, HIST CORTESE, and CERS databases. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 9, 2025), the site is listed as a closed LUST Cleanup Site (T0608598749). The contaminant of concern as gasoline and the potential media of concern was groundwater. In 1997, a UST containing gasoline was removed from the Avenzino property. According to closure documents, there was no evidence of leaks based on observations of the tank. MTBE was found in materials used to backfill the tank. Neither petroleum hydrocarbons, VOC, nor metals were found in any samples of the backfill material. As such, closure was granted by the Santa Clara Valley Water District in March 1997, with concurrence of the SWRCB. Given that regulatory closure is complete, and the available documentation does not suggest the release impacted the Subject Property, this facility is not considered a REC for the subject property.</td></tr>
+<tr><td>Graphic Packaging International Inc, located at 2600 De La Cruz Blvd, upgradient, approximately 300 feet west of Subject Property.</td><td>The facility is listed under the LUST, HIST LUST, Cortese, HIST CORTESE, and CERS databases. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 9, 2025), the site is listed as a closed LUST Cleanup Site (T0608500459). The contaminant of concern as gasoline and the potential media of concern was groundwater. According to closure documents for the Container Company, a release of gasoline occurred from a UST in 1982. In Spring 1983, an extraction well was installed, and groundwater extraction activities took place over a two-year period. In February 1985, a release of diesel occurred because of a leak in a 2,000-gallon UST. Groundwater monitoring occurred between 1985 and 1999. Closure was granted because "District staff does not believe a significant threat to groundwater exist at the site due to the stable to decreasing trend of petroleum hydrocarbon concentrations in groundwater samples from onsite wells and the stability of the hydrocarbon plum." Closure was granted with residual soil and groundwater contamination remaining in place. Structures associated with Graphic Packaging International were demolished between 2016 and 2020. Given that regulatory closure is complete, and the available documentation does not suggest the release impacted the Subject Property, this facility is not considered a REC for the subject property.</td></tr>
+<tr><td>Avenzino Property, located at 376 Martin Ave, up-gradient, approximately 395 feet west of the Subject Property.</td><td>The facility is listed under the LUST, HIST LUST, Cortese, HIST CORTESE, and CERS databases. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 9, 2025), the site is listed as a closed LUST Cleanup Site (T0608598749). The contaminant of concern as gasoline and the potential media of concern was groundwater. In 1997, a UST containing gasoline was removed from the Avenzino property. According to closure documents, there was no evidence of leaks based on observations of the tank. MTBE was found in materials used to backfill the tank. Neither petroleum hydrocarbons, VOC, nor metals were found in any samples of the backfill material. As such, closure was granted by the Santa Clara Valley Water District in March 1997, with concurrence of the SWRCB. Given that regulatory closure is complete, and the available documentation does not suggest the release impacted the Subject Property, <b>this facility is not considered a REC for the subject property.</b></td></tr>
 <tr><td>Chioini Property, located at 2433 De La Cruz Blvd, up-gradient, approximately 390 feet west of the Subject Property.</td><td>The facility is listed under the LUST, HIST LUST, Cortese, HIST CORTESE, and CERS databases. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 9, 2025), the site is listed as a closed LUST Cleanup Site (T0608500407). The contaminant of concern as gasoline and the potential media of concern was groundwater. Per a 1993 Re-Excavation and Soil Sampling Report, a former gasoline UST was</td></tr>
 </table>
 
@@ -758,7 +745,7 @@ June 2025
 [logo: Kimley Horn]
 
 <table>
-<tr><td colspan="2">Table 9.2 – Adjoining and Nearby Sites</td></tr>
+<tr><td colspan="2">Table 9.2 - Adjoining and Nearby Sites</td></tr>
 <tr><td>Facility</td><td>Notes</td></tr>
 <tr><td></td><td>removed from the Chioni property. Upon removal, the soils underneath the UST were impacted by petroleum hydrocarbons. Groundwater sampling confirmed that groundwater was also impacted by gasoline. According to an August 1997 Groundwater Monitoring and Sampling Documentation report, gasoline impacted groundwater is no longer present at the site. According to Geotracker, the LUST case was closed in July 1998, however, a copy of the closure letter was not available. Given that regulatory closure is complete, and the available documentation does not suggest the release impacted the Subject Property, <b>this facility is not considered a REC for the subject property.</b></td></tr>
 <tr><td>Quality Fork Lift, located at 2375 De La Cruz Blvd, up-gradient, approximately 530 feet west of the Subject Property.</td><td>The facility is listed under the LUST, HIST LUST, Cortese, HIST CORTESE, and CERS databases. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 11, 2025), the site is listed as a closed LUST Cleanup Site (T0608501476). The contaminant of concern as gasoline and the potential media of concern was soil. Per closure documents associated with the LUST case, a 3,000-gallon tank containing gasoline, a 1,000-gallon tank containing gasoline, and a clarifier were removed in August 1990. Upon removal, evidence of a release was observed and confirmed by soil sampling. Groundwater sampling was undertaken to evaluate impacts to groundwater. Impacted soil was removed from the site. Between 1993 and 1997, hydrocarbon concentrations in groundwater decreased to nondetectable levels. Given that regulatory closure is complete, and the available documentation does not suggest the release impacted the Subject Property, <b>this facility is not considered a REC for the subject property.</b></td></tr>
@@ -777,11 +764,11 @@ June 2025
 [logo: Kimley»Horn]
 
 <table>
-<tr><td colspan="2">Table 9.2 – Adjoining and Nearby Sites</td></tr>
+<tr><td colspan="2">Table 9.2 - Adjoining and Nearby Sites</td></tr>
 <tr><td>Facility</td><td>Notes</td></tr>
-<tr><td>up-gradient, approximately 670 feet west of the Subject Property.</td><td>June 11, 2025), the site is listed as a closed LUST Cleanup Site (T0608500287). The contaminant of concern as gasoline and the potential media of concern was groundwater. According to closure documents (<sup></sup>**Appendix K**), two 1,000-gallon tanks containing gasoline were removed from the site in 1986, and petroleum hydrocarbons were found in the soil. Impacted soil materials were excavated and removed. Subsequent groundwater sampling data indicates that petroleum hydrocarbon levels have decreased below detection limits. Given that regulatory closure is complete, and the available documentation does not suggest the release impacted the Subject Property, **this facility is not considered a REC for the subject property.**</td></tr>
-<tr><td>Interstate Brands Corp, located at 2450 De La Cruz Blvd, up-gradient, approximately 840 feet west of the Subject Property.</td><td>The facility is listed under the LUST, Cortese, and CERS databases. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 16, 2025), the site is listed as a closed LUST Cleanup Site (T0608505773). The contaminant of concern as diesel and the potential media of concern was groundwater. According to closure documents (**Appendix K**), a 10,000-gallon UST containing diesel was removed in October 1998. At the time of excavation, no soil contamination was found. However, water in the tank pit contained diesel and benzene. Groundwater sampling done after the tank excavation found no impacts to groundwater resulting from the leaking diesel tank. Given that regulatory closure is complete, and the available documentation does not suggest the release impacted the Subject Property, **this facility is not considered a REC for the subject property.**</td></tr>
-<tr><td>Ozuna Food Products, located at 510 Martin Avenue, up-gradient, approximately 925 feet west of the Subject Property.</td><td>The facility is listed under the LUST, Cortese, and CERS databases. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 16, 2025), the site is listed as a closed LUST Cleanup Site (T0608559698). The contaminant of concern as diesel and the potential media of concern was groundwater. According to closure documents (<b>Appendix K</b>), a 10,000-gallon UST containing diesel was removed in October 1998. At the time of excavation, no soil contamination was found. However, water in the tank pit contained diesel and benzene. Groundwater sampling done after the tank excavation found no impacts to groundwater resulting from the leaking diesel tank. Given that regulatory closure is complete, and the available documentation does not suggest the release impacted the Subject Property, <b>this facility is not considered a REC for the subject property.</b></td></tr>
+<tr><td>up-gradient, approximately 670 feet west of the Subject Property.</td><td>June 11, 2025), the site is listed as a closed LUST Cleanup Site (T0608500287). The contaminant of concern as gasoline and the potential media of concern was groundwater. According to closure documents (<b>Appendix K</b>), two 1,000-gallon tanks containing gasoline were removed from the site in 1986, and petroleum hydrocarbons were found in the soil. Impacted soil materials were excavated and removed. Subsequent groundwater sampling data indicates that petroleum hydrocarbon levels have decreased below detection limits. Given that regulatory closure is complete, and the available documentation does not suggest the release impacted the Subject Property, <b>this facility is not considered a REC for the subject property.</b></td></tr>
+<tr><td>Interstate Brands Corp, located at 2450 De La Cruz Blvd, up-gradient, approximately 840 feet west of the Subject Property.</td><td>The facility is listed under the LUST, Cortese, and CERS databases. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 16, 2025), the site is listed as a closed LUST Cleanup Site (T0608505773). The contaminant of concern as diesel and the potential media of concern was groundwater. According to closure documents (<b>Appendix K</b>), a 10,000-gallon UST containing diesel was removed in October 1998. At the time of excavation, no soil contamination was found. However, water in the tank pit contained diesel and benzene. Groundwater sampling done after the tank excavation found no impacts to groundwater resulting from the leaking diesel tank. Given that regulatory closure is complete, and the available documentation does not suggest the release impacted the Subject Property, <b>this facility is not considered a REC for the subject property.</b></td></tr>
+<tr><td>Ozuna Food Products, located at 510 Martin Avenue, up-gradient, approximately 925 feet west of the Subject Property.</td><td>The facility is listed under the LUST, Cortese, and CERS databases. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 16, 2025), the site is listed as a closed LUST Cleanup Site (T0608559698). The contaminant of concern as diesel and the potential media of concern was groundwater. According to closure documents (<sub></sub>Appendix K), a 10,000-gallon UST containing diesel was removed in October 1998. At the time of excavation, no soil contamination was found. However, water in the tank pit contained diesel and benzene. Groundwater sampling done after the tank excavation found no impacts to groundwater resulting from the leaking diesel tank. Given that regulatory closure is complete, and the available documentation does not suggest the release impacted the Subject Property, this facility is not considered a REC for the subject property.</td></tr>
 <tr><td>Thrifty Car Rental, located at 2362 De La Cruz Blvd, up-gradient, approximately 830 feet west of the Subject Property.</td><td>The facility is listed under the LUST, Cortese, and CERS databases. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 20, 2025), the site is listed as a closed LUST Cleanup Site (T0608500197). The contaminant of concern as diesel and the potential media of concern was groundwater. According to closure documents (Appendix K), a 550-gallon</td></tr>
 </table>
 
@@ -796,9 +783,9 @@ June 2025
 [logo: Kimley Horn]
 
 <table>
-<tr><td>Facility</td><td>Table 9.2 – Adjoining and Nearby Sites<br>Notes</td></tr>
-<tr><td></td><td>UST containing gasoline was removed in June 1991. Soil was over-excavated from the former dispenser location, and confirmatory soil samples collected after the excavation confirmed that impacted materials were adequately removed. Given that regulatory closure is complete, and the available documentation does not suggest the release impacted the Subject Property, <b>this facility is not considered a REC for the subject property.</b></td></tr>
-<tr><td>TTM Technologies INC, located at 407 Mathew Street, up-gradient, approximately 690 feet south of the Subject Property.<br>Sigma Circuts, located at 393 Mathew Street, up-gradient, approximately 700feet south of the Subject Property.</td><td>The facility is listed under the RCRA-LQG, TRIS, LUST, Cortese, and CERS databases. EDR linked the LUST files to Sigma Circuits, located at 393 Mathew Street. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 20, 2025), the site is listed as a closed LUST Cleanup Site (0608501323). The contaminant of concern as gasoline and the potential media of concern was groundwater. According to closure documents (<b>Appendix K</b>), one 550-gallon UST containing gasoline was removed in September 1984 and one 2,000-gallon UST containing gasoline was removed in December 1987. Soil was over-excavated from the former dispenser location, and confirmatory soil samples collected after the excavation confirmed that impacted materials were adequately removed. Given that regulatory closure is complete, and the available documentation does not suggest the release impacted the Subject Property, <b>this facility is not considered a REC for the subject property.</b><br>TTM Technologies (http://www.ttm.com, accessed June 20, 2025) manufactures technology products at this location, including circuit boards for aerospace and defense uses. According to EDR, the Following Spent Halogenated Solvents Used In Degreasing are employed at TTM Technologies: Tetrachloroethylene, Trichloroethylene, Methylene Chloride, 1,1,1-Trichloroethane, Carbon Tetrachloride And Chlorinated Fluorocarbons. Kimley-Horn did not identify any records through EDR, Geotracker, or DTSC related to this property suggesting a release of any of these materials has occurred.</td></tr>
+<tr><td>Facility</td><td>Table 9.2 - Adjoining and Nearby Sites<br>Notes</td></tr>
+<tr><td></td><td>UST containing gasoline was removed in June 1991. Soil was over-excavated from the former dispenser location, and confirmatory soil samples collected after the excavation confirmed that impacted materials were adequately removed. Given that regulatory closure is complete, and the available documentation does not suggest the release impacted the Subject Property, **this facility is not considered a REC for the subject property.**</td></tr>
+<tr><td>TTM Technologies INC, located at 407 Mathew Street, up-gradient, approximately 690 feet south of the Subject Property.<br>Sigma Circuts, located at 393 Mathew Street, up-gradient, approximately 700feet south of the Subject Property.</td><td>The facility is listed under the RCRA-LQG, TRIS, LUST, Cortese, and CERS databases. EDR linked the LUST files to Sigma Circuts, located at 393 Mathew Street. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 20, 2025), the site is listed as a closed LUST Cleanup Site (0608501323). The contaminant of concern as gasoline and the potential media of concern was groundwater. According to closure documents (**Appendix K**), one 550-gallon UST containing gasoline was removed in September 1984 and one 2,000-gallon UST containing gasoline was removed in December 1987. Soil was over-excavated from the former dispenser location, and confirmatory soil samples collected after the excavation confirmed that impacted materials were adequately removed. Given that regulatory closure is complete, and the available documentation does not suggest the release impacted the Subject Property, **this facility is not considered a REC for the subject property.**<br>TTM Technologies (http://www.ttm.com, accessed June 20, 2025) manufactures technology products at this location, including circuit boards for aerospace and defense uses. According to EDR, the Following Spent Halogenated Solvents Used In Degreasing are employed at TTM Technologies: Tetrachloroethylene, Trichlorethylene, Methylene Chloride, 1,1,1-Trichloroethane, Carbon Tetrachloride And Chlorinated Fluorocarbons. Kimley-Horn did not identify any records through EDR, Geotracker, or DTSC related to this property suggesting a release of any of these materials has occurred.</td></tr>
 <tr><td>Reliance Steel &amp; Aluminum CO, located at 2460 De La Cruz Blvd, up-gradient, approximately 1,105 feet west of the Subject Property.</td><td>The facility is listed under the LUST, Cortese, and CERS databases. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 20, 2025), the site is listed as a closed LUST Cleanup Site (T0608501100). The contaminant of concern as gasoline and the potential media of concern was groundwater. According to closure documents (Appendix K), a 1,000-gallon UST containing gasoline, and a 1,000-gallon UST containing diesel were removed in March 1986, and a 4,000-gallon UST containing diesel was removed in August 1994. Soil was over-excavated from the former tank locations, which created ponding conditions. Contaminated groundwater perched in the pond areas. Groundwater remediation consisting of aeration and bioremediation took place. Following confirmatory sampling after</td></tr>
 </table>
 
@@ -813,11 +800,11 @@ June 2025
 [logo: Kimley Horn]
 
 <table>
-<tr><td colspan="2">Table 9.2 – Adjoining and Nearby Sites</td></tr>
+<tr><td colspan="2">Table 9.2 - Adjoining and Nearby Sites</td></tr>
 <tr><td>Facility</td><td>Notes</td></tr>
 <tr><td></td><td>remediation, ponds were backfilled and completed. The closure documents indicate that contaminated soils were left onsite, though groundwater sampling suggested the impacted materials were not impairing groundwater. Given that regulatory closure is complete, and the available documentation does not suggest the release impacted the Subject Property, <b>this facility is not considered a REC for the subject property.</b></td></tr>
 <tr><td>D &amp; D Associates, located at 570 Martin Ave, up-gradient, approximately 1,305 feet west of the Subject Property.</td><td>The facility is listed under the LUST, Cortese, and CERS databases. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 20, 2025), the site is listed as a closed LUST Cleanup Site (T0608500486). The contaminant of concern as gasoline and the potential media of concern was groundwater. According to closure documents (<b>Appendix K</b>), a 1,000-gallon UST containing gasoline was removed in March 1991. Soil was over-excavated from the former UST location, and confirmatory soil and groundwater samples collected, which indicated that impacts from the fuel release have been addressed. Given, and the available documentation does not suggest the release impacted Subject Property, <b>this facility is not considered a REC for the subject property.</b></td></tr>
-<tr><td>JENIC, located at 448 Robert Avenue, up-gradient, approximately 1,275 feet west of the Subject Property.</td><td>The facility is listed under the LUST, Cortese, and CERS databases. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 20, 2025), the site is listed as a closed LUST Cleanup Site (T0608500772). The contaminant of concern as gasoline, benzene, toluene, xylene, and other fuel oxygenates and the potential media of concern was groundwater and soil. According to closure documents (<sup></sup>Appendix K), a 2,000-gallon UST was installed and used from 1971 to 1973; and then not used again. The UST was removed in 1990. Groundwater monitoring and vapor extraction activities took place from 1991 – 2015. Closure for the facility was granted conditionally because residual contamination was allowed to remain in place. Further investigation and review of design documents and safety plans by County of Santa Clara Department of Environmental Health staff is required prior to soil disturbance. However, there is no documentation to suggest the release impacted the Subject Property, therefore, this facility is not considered a REC for the subject property.</td></tr>
+<tr><td>JENIC, located at 448 Robert Avenue, up-gradient, approximately 1,275 feet west of the Subject Property.</td><td>The facility is listed under the LUST, Cortese, and CERS databases. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 20, 2025), the site is listed as a closed LUST Cleanup Site (T0608500772). The contaminant of concern as gasoline, benzene, toluene, xylene, and other fuel oxygenates and the potential media of concern was groundwater and soil. According to closure documents (<sup></sup>Appendix K), a 2,000-gallon UST was installed and used from 1971 to 1973; and then not used again. The UST was removed in 1990. Groundwater monitoring and vapor extraction activities took place from 1991 - 2015. Closure for the facility was granted conditionally because residual contamination was allowed to remain in place. Further investigation and review of design documents and safety plans by County of Santa Clara Department of Environmental Health staff is required prior to soil disturbance. However, there is no documentation to suggest the release impacted the Subject Property, therefore, this facility is not considered a REC for the subject property.</td></tr>
 <tr><td>Roto-Rooter, located at 356 Mathew St, up-gradient, approximately 1,190 feet south of the Subject Property.</td><td>The facility is listed under the LUST, Cortese, and CERS databases. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 20, 2025), the site is listed as a closed LUST Cleanup Site (T0608501125). The contaminant of concern as gasoline and the potential media of concern was groundwater. According to closure documents (Appendix K), two 5,000-gallon UST containing gasoline was removed in September 1985. Soils impacted by the release were identified and may have been left in place.</td></tr>
 </table>
 
@@ -832,7 +819,7 @@ June 2025
 [logo: Kimley Horn]
 
 <table>
-<tr><td colspan="2">Table 9.2 – Adjoining and Nearby Sites</td></tr>
+<tr><td colspan="2">Table 9.2 - Adjoining and Nearby Sites</td></tr>
 <tr><td>Facility</td><td>Notes</td></tr>
 <tr><td></td><td>However, significant groundwater contamination was reportedly not observed over a three-year sampling period, which made the site eligible for regulatory closure. Given the site was granted regulatory closure, and the available documentation does not suggest the release impacted the Subject Property, <b>this facility is not considered a REC for the subject property.</b></td></tr>
 <tr><td>Lombardo Diamond Core Drilling, located at 2225 De La Cruz Blvd, up-gradient, approximately 1,125 feet west of the Subject Property.</td><td>The facility is listed under the SLIC and DEED databases. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 30, 2025), the site is listed as an open cleanup program site (SL18215595). The contaminant of concern as metals and the potential media of concern was groundwater. According to Geotracker, a metal galvanizing company operated at this facility. Galvanizing operations resulted in a release of metals, specifically zinc. Geotracker notes that the extent of soil and groundwater contamination has been defined, and no off-site migration has occurred. A deed restriction applies to the Lombardo property, which is currently used as a parking lot. Given the available documentation does not suggest the release impacted Subject Property, <b>this facility is not considered a REC for the subject property.</b></td></tr>
@@ -848,12 +835,12 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley Horn]
 
 <table>
-<tr><td>Facility</td><td>Table 9.2 – Adjoining and Nearby Sites<br>Notes</td></tr>
-<tr><td></td><td>was granted conditionally because residual contamination was allowed to remain in place. Further investigation and review of design documents and safety plans by County of Santa Clara Department of Environmental Health staff is required prior to soil disturbance. However, there is no documentation to suggest the release impacted the Subject Property, therefore, <b>this facility is not considered a REC for the subject property.</b></td></tr>
-<tr><td>California Paperboard Com, located at 525 Mathew, up-gradient, approximately 1,345 feet south of the Subject Property.</td><td>The facility is listed under the LUST, Cortese, and CERS databases. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 30, 2025), the site is listed as an open LUST Cleanup Site (T0608500290). The contaminant of concern as diesel and the potential media of concern was groundwater. According to the 2024 Second Semiannual Groundwater Monitoring Report prepared for this property (<b>Appendix K</b>), three unregistered tanks were removed in September/October 2014. Soils impacted by the release were over-excavated and removed. Groundwater impacts appeared to be limited to the former tank location, with no evidence of off-site migration towards the Subject Property. Given the available documentation does not suggest the release impacted Subject Property, <b>this facility is not considered a REC for the subject property.</b></td></tr>
+<tr><td>Facility</td><td>Table 9.2 - Adjoining and Nearby Sites<br>Notes</td></tr>
+<tr><td></td><td>was granted conditionally because residual contamination was allowed to remain in place. Further investigation and review of design documents and safety plans by County of Santa Clara Department of Environmental Health staff is required prior to soil disturbance. However, there is no documentation to suggest the release impacted the Subject Property, therefore, **this facility is not considered a REC for the subject property.**</td></tr>
+<tr><td>California Paperboard Com, located at 525 Mathew, up-gradient, approximately 1,345 feet south of the Subject Property.</td><td>The facility is listed under the LUST, Cortese, and CERS databases. According to the GeoTracker database (http://geotracker.waterboards.ca.gov/ accessed June 30, 2025), the site is listed as an open LUST Cleanup Site (T0608500290). The contaminant of concern as diesel and the potential media of concern was groundwater. According to the 2024 Second Semiannual Groundwater Monitoring Report prepared for this property (**Appendix K**), three unregistered tanks were removed in September/October 2014. Soils impacted by the release were over-excavated and removed. Groundwater impacts appeared to be limited to the former tank location, with no evidence of off-site migration towards the Subject Property. Given the available documentation does not suggest the release impacted Subject Property, **this facility is not considered a REC for the subject property.**</td></tr>
 </table>
 
 26
@@ -864,7 +851,7 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley Horn]
 
 ## 5.5 VAPOR EVALUATION
 
@@ -896,7 +883,7 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley Horn]
 
 ## 5.8 FIRE DEPARTMENT
 
@@ -906,7 +893,7 @@ Kimley-Horn submitted a FOIA request (Public Records Request #R008592-060425) to
 
 Kimley-Horn submitted a FOIA request (Public Records Request #25-998) to the Santa Clara County Health Department to review records for the Subject Property. Kimley-Horn did not receive a response within the time constraints of this report. If Kimley-Horn does receive a response, and it changes the findings of the report, the client will be notified.
 
-Additionally, Kimley-Horn submitted a FOIA Request (Public Records Request #R008591-060425) to the City of San Jose Environmental Health Department to review records on the Subject Property. Kimley-Horn received a response on June 17, 2025, stating no records were found (**Appendix M**).
+Additionally, Kimley-Horn submitted a FOIA Request (Public Records Request #R008591-060425) to the City of San Jose Environmental Health Department to review records on the Subject Property. Kimley-Horn received a response on June 17, 2025, stating no records were found (**Appendix M)**.
 
 ## 5.10 PRIOR REPORTS
 
@@ -940,7 +927,7 @@ Ms. Lam is not aware of any buried debris or tanks at the Subject Property. Ms. 
 <tr><td>San Jose Fire Department</td><td>Online Portal<br>06/04/2025</td><td>Kimley-Horn submitted an FOIA request to San Jose Fire Department. Kimley-Horn did not receive a response within the time constraints of this report.</td></tr>
 <tr><td>Santa Clara Environmental Health Department</td><td>Online Portal<br>06/04/2025</td><td>Kimley-Horn submitted an FOIA request to Santa Clara Environmental Health Department.</td></tr>
 <tr><td>Santa Clara County Assessors</td><td>Online Database<br>06/04/2025</td><td>Kimley-Horn reviewed records on the Santa Clara County Assessor website to obtain parcel information on the Subject Property.</td></tr>
-<tr><td>City of San Jose – Building Department</td><td>Online Portal<br>06/04/2025</td><td>Kimley-Horn submitted an FOIA request to review building records for the Subject Property. Kimley-Horn did not receive a response within the time constraints of this report.</td></tr>
+<tr><td>City of San Jose - Building Department</td><td>Online Portal<br>06/04/2025</td><td>Kimley-Horn submitted an FOIA request to review building records for the Subject Property. Kimley-Horn did not receive a response within the time constraints of this report.</td></tr>
 <tr><td>Regional Water Quality Control Board (RWQCB)</td><td>Online Database review<br><br>6/13/2025</td><td>Kimley-Horn reviewed records on the RWQCB website, Geotracker to review potential for environmental cases on or surrounding the Subject Property. At the time of</td></tr>
 </table>
 
@@ -952,7 +939,7 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley-Horn]
 
 <table>
 <tr><td></td><td></td><td>reporting no cases or UST records were determined for the Subject Property.</td></tr>
@@ -997,7 +984,7 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley Horn]
 
 unrestricted use criteria. This assessment has not revealed evidence of historical recognized environmental conditions connected with the subject property.
 
@@ -1005,7 +992,7 @@ unrestricted use criteria. This assessment has not revealed evidence of historic
 
 A Business Environmental Risk (BER), as defined in the ASTM Standard, is a risk which can have a material environmental or environmentally-driven impact on the business associated with the use of a commercial site, and which does not require further investigation to the same degree as a REC. Kimley-Horn did not identify areas of potential concern associated with business environmental risks in connection with the subject property during the completion of this Phase I ESA with the exception of the following:
 
-* **November 2016 Release of Firefighting Foam** – an accidental release of firefighting foam occurred at the hangar (Hangar 7) situated south of the Subject Property in November 2016. Six soil borings were advanced in the area of impact around Hangar 7 and are located within the Subject Property. Three borings were in paved areas, and three in landscape areas. From the six borings, three samples were collected at each boring at depths of 1-, 5-, and 1-feet below ground surface. The three borings in paved areas were also used as temporary groundwater wells. None of the soil samples collected contained levels of PFAS above the laboratory reporting limits, except for the 1-foot sample at Borings L14-2, L14-3, and L14-4, which were all below the California Notification Level. PFAS compounds were not found in groundwater samples taken from this area. While a known release of PFAS occurred, sampling data suggests there are no impacts to onsite soils or groundwater. Therefore, the November 2016 release of firefighting foam is not a REC, but is a BER.
+* **November 2016 Release of Firefighting Foam** - an accidental release of firefighting foam occurred at the hangar (Hangar 7) situated south of the Subject Property in November 2016. Six soil borings were advanced in the area of impact around Hangar 7 and are located within the Subject Property. Three borings were in paved areas, and three in landscape areas. From the six borings, three samples were collected at each boring at depths of 1-, 5-, and 1-feet below ground surface. The three borings in paved areas were also used as temporary groundwater wells. None of the soil samples collected contained levels of PFAS above the laboratory reporting limits, except for the 1-foot sample at Borings L14-2, L14-3, and L14-4, which were all below the California Notification Level. PFAS compounds were not found in groundwater samples taken from this area. While a known release of PFAS occurred, sampling data suggests there are no impacts to onsite soils or groundwater. Therefore, the November 2016 release of firefighting foam is not a REC, but is a BER.
 
 32
 
@@ -1035,7 +1022,7 @@ Phase I Environmental Site Assessment
 San Jose Airport Orange Lot
 June 2025
 
-[logo: Kimley»Horn]
+[logo: Kimley-Horn]
 
 ## 9. REFERENCES
 
@@ -1045,7 +1032,7 @@ June 2025
 
 * San Jose Water District. 2024 Water Quality Report. https://www.sjwater.com/sites/default/files/2025-05/sjw_2025_ccr_1.pdf
 
-* The EDR – City Directory Abstract for Martin Ave and De La Cruz Blvd, Santa Clara, CA 95050. EDR Environmental Data Resources Inc., May 2025.
+* The EDR - City Directory Abstract for Martin Ave and De La Cruz Blvd, Santa Clara, CA 95050. EDR Environmental Data Resources Inc., May 2025.
 
 * The EDR Environmental Lien and AUL Search for Martin Ave and De La Cruz Blvd, Santa Clara, CA 95050. EDR Environmental Data Resources Inc., May 2025.
 
@@ -1065,4 +1052,4 @@ June 2025
 
 34
 
-<!-- doc_id=parse-01m7rybjtmeqwt7ns22rn1fj6q -->
+<!-- doc_id=parse-01mad64zwhkrbwkstfm5jwkc0g -->

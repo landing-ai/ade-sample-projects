@@ -1,0 +1,107 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 2,
+  "preview_pages": [
+    1,
+    2
+  ],
+  "fields": [
+    {
+      "path": "tax_year",
+      "label": "Tax year",
+      "value": "2025",
+      "page": 1,
+      "box": {
+        "xmin": 0.82008,
+        "ymin": 0.96073,
+        "xmax": 0.85123,
+        "ymax": 0.96925
+      },
+      "range": {
+        "end": 7961,
+        "start": 7957
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "tax_year.png"
+    },
+    {
+      "path": "part_i_amti.line_4_amti",
+      "label": "Alternative minimum taxable income (line 4)",
+      "value": 31620,
+      "page": 1,
+      "box": {
+        "xmin": 0.90114,
+        "ymin": 0.56494,
+        "xmax": 0.94114,
+        "ymax": 0.57459
+      },
+      "range": {
+        "end": 4483,
+        "start": 4477
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "part_i_amti-line_4_amti.png"
+    },
+    {
+      "path": "part_ii_amt.line_9_tentative_minimum_tax",
+      "label": "Tentative minimum tax (line 9)",
+      "value": 0,
+      "page": 1,
+      "box": {
+        "xmin": 0.93371,
+        "ymin": 0.85366,
+        "xmax": 0.94089,
+        "ymax": 0.86236
+      },
+      "range": {
+        "end": 6879,
+        "start": 6878
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "part_ii_amt-line_9_tentative_minimum_tax.png"
+    },
+    {
+      "path": "part_ii_amt.line_10_regular_tax",
+      "label": "Regular tax (line 10)",
+      "value": 162,
+      "page": 1,
+      "box": {
+        "xmin": 0.91922,
+        "ymin": 0.92865,
+        "xmax": 0.94113,
+        "ymax": 0.93751
+      },
+      "range": {
+        "end": 7665,
+        "start": 7662
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "part_ii_amt-line_10_regular_tax.png"
+    },
+    {
+      "path": "part_i_amti.line_1a_taxable_income_adjusted",
+      "label": "Line 1a taxable income adjusted",
+      "value": 30000,
+      "page": 1,
+      "box": {
+        "xmin": 0.74703,
+        "ymin": 0.17137,
+        "xmax": 0.78714,
+        "ymax": 0.18123
+      },
+      "range": {
+        "end": 675,
+        "start": 669
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "part_i_amti-line_1a_taxable_income_adjusted.png"
+    }
+  ]
+}

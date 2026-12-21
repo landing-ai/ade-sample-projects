@@ -17,12 +17,8 @@
   "feature_page": 1,
   "fields": [
     {
-      "path": "employer.ein",
-      "label": "Employer identification number",
-      "occurrence": {
-        "pro": 0,
-        "verity": 1
-      }
+      "path": "employer.trade_name",
+      "label": "Trade name"
     },
     {
       "path": "quarter",
@@ -57,8 +53,8 @@
       "path": "runs/dpt-3-pro-20261111/extract-20261111",
       "pages": 3,
       "service_tier": "standard",
-      "parse_credits": 4.1,
-      "extract_credits": 4.3
+      "parse_credits": 4.2,
+      "extract_credits": 4.4
     },
     {
       "parse_model": "dpt-3-verity-20261111",
@@ -67,6 +63,15 @@
       "pages": 3,
       "service_tier": "standard",
       "parse_credits": 1.4,
+      "extract_credits": 4.2
+    },
+    {
+      "parse_model": "dpt-3-verity-20261125",
+      "extract_model": "extract-20261111",
+      "path": "runs/dpt-3-verity-20261125/extract-20261111",
+      "pages": 3,
+      "service_tier": "standard",
+      "parse_credits": 1.5,
       "extract_credits": 4.2
     }
   ]

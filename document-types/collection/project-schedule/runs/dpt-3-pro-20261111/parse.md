@@ -4,9 +4,7 @@ Initial Baseline Schedule Narrative
 
 <!-- PAGE BREAK -->
 
-Opitz Preliminary Baseline Schedule Narrative
-
-[logo]
+[logo] **Opitz Preliminary Baseline Schedule Narrative**
 
 # 95 Express Lanes Opitz Boulevard Project
 
@@ -20,12 +18,12 @@ Table 01: Contract and Schedule Milestones
 <tr><td>Contract and Schedule Milestones</td><td>Date</td></tr>
 <tr><td>Notice to Proceed</td><td>August 15, 2022</td></tr>
 <tr><td>Start Stage 1 Work on Slip Ramp / Opitz Blvd Bridge</td><td>November 15, 2022</td></tr>
-<tr><td>Start TMS Level A Testing – Slip Ramp</td><td>June 19, 2023</td></tr>
-<tr><td>Start TMS Level B Testing – Slip Ramp</td><td>August 1, 2023</td></tr>
+<tr><td>Start TMS Level A Testing - Slip Ramp</td><td>June 19, 2023</td></tr>
+<tr><td>Start TMS Level B Testing - Slip Ramp</td><td>August 1, 2023</td></tr>
 <tr><td>Open Pedestrian Facility on Opitz Blvd</td><td>July 14, 2023</td></tr>
 <tr><td>Open New Slip Ramp to Traffic</td><td>December 5, 2023</td></tr>
-<tr><td>Start TMS Level A Testing – Opitz Reversible Ramp</td><td>February 1, 2024</td></tr>
-<tr><td>Start TMS Level B Testing – Opitz Reversible Ramp</td><td>March 14, 2024</td></tr>
+<tr><td>Start TMS Level A Testing - Opitz Reversible Ramp</td><td>February 1, 2024</td></tr>
+<tr><td>Start TMS Level B Testing - Opitz Reversible Ramp</td><td>March 14, 2024</td></tr>
 <tr><td>Service Commencement Date</td><td>July 15, 2024</td></tr>
 <tr><td>Final Completion</td><td>October 13, 2024</td></tr>
 </table>
@@ -34,23 +32,25 @@ Table 01: Contract and Schedule Milestones
 
 The Team has developed a Preliminary Baseline Schedule in accordance with the RFP requirements and has organized the Schedule into a hierarchical Work Breakdown Structure (WBS), shown in Table 02, in order to demonstrate the relationships and activity durations amongst the milestones, permitting and contractor design(if needed), material procurement, utility relocation, and construction. All elements of the process are captured under these Level 1 tasks and are described below:
 
-- **A. Schedule Milestones:** Area reserved for easy review of the Project status. TMS Level A and B testing, Service Commencement and Final Completion dates will be tracked closely in this section to provide goals for keeping the project on schedule.
+**A. Schedule Milestones:** Area reserved for easy review of the Project status. TMS Level A and B testing, Service Commencement and Final Completion dates will be tracked closely in this section to provide goals for keeping the project on schedule.
 
-- **B. Design and Permitting Phase:** Includes any design activities or permits required to be obtained after Plan Approval and Notice to Proceed is provided by Transurban. This includes both Owner and Contractor activities for obtaining permits or completing any additional design. This includes obtaining VPDES permit from DEQ for land disturbing activities. We have included time for revising and submitting alternate Maintenance of Traffic Plans for Transurban and VDOT to approve if necessary. This will be determined after the Final Plans are received if this is required or not.
+**B. Design and Permitting Phase:** Includes any design activities or permits required to be obtained after Plan Approval and Notice to Proceed is provided by Transurban. This includes both Owner and Contractor activities for obtaining permits or completing any additional design. This includes obtaining VPDES permit from DEQ for land disturbing activities. We have included time for revising and submitting alternate Maintenance of Traffic Plans for Transurban and VDOT to approve if necessary. This will be determined after the Final Plans are received if this is required or not.
 
-- **C. Stakeholder / Adjacent Project Coordination:** This section was added to track any coordination efforts with adjacent projects or other stakeholders within the project limits. Currently we are not aware of any other adjacent projects that would impact this project schedule and therefore there are currently no activities for this section.
+**C. Stakeholder / Adjacent Project Coordination:** This section was added to track any coordination efforts with adjacent projects or other stakeholders within the project limits. Currently we are not aware of any other adjacent projects that would impact this project schedule and therefore there are currently no activities for this section.
 
-- **D. Material Procurement:** This section has been included to track the major and long lead time material procurement items from shop drawing to fabrication and delivery. As there are numerous items that will require long lead times to obtain, these activities are critical to start early in the project and to monitor to ensure the materials are delivered to the project on time to meet the schedule requirements. We will continue to update this section after NTP once more detailed
+**D. Material Procurement:** This section has been included to track the major and long lead time material procurement items from shop drawing to fabrication and delivery. As there are numerous items that will require long lead times to obtain, these activities are critical to start early in the project and to monitor to ensure the materials are delivered to the project on time to meet the schedule requirements. We will continue to update this section after NTP once more detailed
 
 <!-- PAGE BREAK -->
 
-# Opitz Preliminary Baseline Schedule Narrative
+## Opitz Preliminary Baseline Schedule Narrative
 
 information is provided from our subcontractor and suppliers for shop drawings, fabrication and delivery timeframes.
 
-**E. Utilities:** This section will outline third part utility relocations including field investigation, third party designs and relocation work. Activities will be tied to Construction activities for which can not start until an existing utility has been relocated or moved out of conflict with the proposed work. It is currently unknown if there will be any utility relocations required until additional test pit information is provided. However, we are prepared to manage the process and determine what impacts (if any) to the schedule these utility conflicts may have.
+***E. Utilities:*** This section will outline third part utility relocations including field investigation, third party designs and relocation work. Activities will be tied to Construction activities for which can not start until an existing utility has been relocated or moved out of conflict with the proposed work. It is currently unknown if there will be any utility relocations required until additional test pit information is provided. However, we are prepared to manage the process and determine what impacts (if any) to the schedule these utility conflicts may have.
 
 ***F. Construction:*** The Construction section of the schedule is segmented by additional levels of WBS structure to divide the construction activities into Stages and elements of work for the Project. This grouping of work packages is proven to allow for easy and clear tracking of activity progress to ensure on-time completion of the Project and the Critical Milestones. We have distinguished the major phases of the project into four distinct areas: 1) New SB Slip Ramp, 2) Opitz Bridge Widening/Repairs, 3) Reversible T-Ramp Construction, and 4) Project Finishes. Each major area of work is then broken down further into the individual MOT stages to correspond with the project plans provided. Activities cover the scope of work necessary to complete the project on time and will be further broken down into additional shorter duration activities once the Final Plans are provided in the Final Baseline Schedule.
+
+Table 02: WBS Structure
 
 <table>
 <tr><td>WBS Path</td><td>WBS Name</td></tr>
@@ -109,7 +109,7 @@ Opitz Preliminary Baseline Schedule Narrative
 <tr><td>95EXPRESS-OPTIZ-_BS-2.I-95 NB RRC.G.B.1</td><td>STAGE 3B</td></tr>
 <tr><td>95EXPRESS-OPTIZ-_BS-2.I-95 NB</td><td>ROADWAY WORK</td></tr>
 <tr><td>95EXPRESS-OPTIZ-_BS-2.I-95 NB</td><td>SUBSTRUCTURE</td></tr>
-<tr><td>95EXPRESS-OPTIZ-_BS-2.I-95 NB</td><td>UTILITIES</td></tr>
+<tr><td>95EXPRESS-OPTIZ-_BS-2.I-95 NB</td><td>UTILTIES</td></tr>
 <tr><td>95EXPRESS-OPTIZ-_BS-2.I-95 NB</td><td>SUPERSTRUCTURE</td></tr>
 <tr><td>95EXPRESS-OPTIZ-_BS-2.I-95 NB RRC.G.B.D</td><td>STAGE 4</td></tr>
 <tr><td>95EXPRESS-OPTIZ-_BS-2.I-95 NB</td><td>ROADWAY WORK</td></tr>
@@ -120,52 +120,52 @@ Opitz Preliminary Baseline Schedule Narrative
 <tr><td>95EXPRESS-OPTIZ-_BS-2.I-95 NB RRC.G.D.B</td><td>PROJECT COMPLETION</td></tr>
 </table>
 
-## Construction Sequencing
+## Construction Sequencing Our Schedule is organized by Four Major Areas of work. Within each Area, the Schedule is further divided into the specific MOT Stages to follow the approved plans. The Four Areas are broken out in the Schedule to identify the three main features of work with the fourth area to focus on Project Finishes as detailed below:
 
-Our Schedule is organized by Four Major Areas of work. Within each Area, the Schedule is further divided into the specific MOT Stages to follow the approved plans. The Four Areas are broken out in the Schedule to identify the three main features of work with the fourth area to focus on Project Finishes as detailed below:
+■ **1) Relocation of Existing SB Slip Ramp** - All work required for construction of the new Slip Ramp from I-95 Southbound to the Express Lanes is included in this area of work to include MOT, Demolition Work, Roadway/Drainage Construction, TMS/Lighting/Signage and Finishes required to open the new Slip Ramp to traffic. All of this work will be completed in MOT Stage 1. During this stage, minor lane shifts will be performed on the existing 95 Southbound and Express Lanes to create room and access to construct the new SB Slip Ramp and associated elements.
 
-* **1) Relocation of Existing SB Slip Ramp** – All work required for construction of the new Slip Ramp from I-95 Southbound to the Express Lanes is included in this area of work to include MOT, Demolition Work, Roadway/Drainage Construction, TMS/Lighting/Signage and Finishes required to open the new Slip Ramp to traffic. All of this work will be completed in MOT Stage 1. During this stage, minor lane shifts will be performed on the existing 95 Southbound and Express Lanes to create room and access to construct the new SB Slip Ramp and associated elements.
-
-* **2) Opitz Bridge Widening** – Work in this area will consist of all work to be performed on the Opitz Bridge Structure and roadway approaches. This includes MOT, Demolition Work, Bridge Rehabilitation/Repairs, Bridge Widenings, TMS/Lighting/Signals/Signage and Finish Work to complete all work on Opitz Boulevard including accommodation for access to the new reversible ramp to the Express Lanes. This work is scheduled to be completed in four MOT Stages:
-  - Stage 1 – Traffic for both EB and WB Opitz Boulevard will be shifted to the outside of the existing roadway including reducing lane widths. Work will be focused on demolition and new
+* **2) Opitz Bridge Widening** - Work in this area will consist of all work to be performed on the Opitz Bridge Structure and roadway approaches. This includes MOT, Demolition Work, Bridge Rehabilitation/Repairs, Bridge Widenings, TMS/Lighting/Signals/Signage and Finish Work to complete all work on Opitz Boulevard including accommodation for access to the new reversible ramp to the Express Lanes. This work is scheduled to be completed in four MOT Stages:
+  - Stage 1 - Traffic for both EB and WB Opitz Boulevard will be shifted to the outside of the existing roadway including reducing lane widths. Work will be focused on demolition and new
 
 <!-- PAGE BREAK -->
+
+# **Opitz Preliminary Baseline Schedule Narrative**
 
 # Opitz Preliminary Baseline Schedule Narrative
 
-**Opitz Preliminary Baseline Schedule Narrative**
-
 construction of median area on the bridge and roadway approaches. This will include bridge substructure and joint reconstruction, bridge superstructure work and installation of utility infrastructure for future signal, lighting, signage and TMS elements.
 
-* Stage 2 – In this stage, traffic will be shifted to the South side of Opitz Blvd. utilizing work completed in Stage 1. Work will focus on demolition and reconstruction of the bridge structure and approaches on the North Side of Opitz Blvd. Bridge rehab and repairs will continue in this stage including substructure repairs, bearing replacement and superstructure repairs at abutments and joints as well as new superstructure construction to construct the new pedestrian facilities, parapets, and fencing. Work will continue on installation of infrastructure and devices for signals, lighting, signage and TMS elements. On the roadway approaches, drainage, roadway widenings, sidewalks and work at the existing signal at Telegraph Road will be completed in this phase. Some work on 95 will also be completed in this phase to include modifications to the existing SWM Pond, grading and drainage work in the medians and construction of new OH sign foundations, guardrails and barrier walls. Bridge substructure work for the bridge widening on Opitz Blvd will also commence in this stage. New pedestrian facilities will be opened in this stage across the bridge and the approaches on Opitz Blvd including modifications made at Telegraph Road intersection for pedestrian crossings.
+* Stage 2 - In this stage, traffic will be shifted to the South side of Opitz Blvd. utilizing work completed in Stage 1. Work will focus on demolition and reconstruction of the bridge structure and approaches on the North Side of Opitz Blvd. Bridge rehab and repairs will continue in this stage including substructure repairs, bearing replacement and superstructure repairs at abutments and joints as well as new superstructure construction to construct the new pedestrian facilities, parapets, and fencing. Work will continue on installation of infrastructure and devices for signals, lighting, signage and TMS elements. On the roadway approaches, drainage, roadway widenings, sidewalks and work at the existing signal at Telegraph Road will be completed in this phase. Some work on 95 will also be completed in this phase to include modifications to the existing SWM Pond, grading and drainage work in the medians and construction of new OH sign foundations, guardrails and barrier walls. Bridge substructure work for the bridge widening on Opitz Blvd will also commence in this stage. New pedestrian facilities will be opened in this stage across the bridge and the approaches on Opitz Blvd including modifications made at Telegraph Road intersection for pedestrian crossings.
 
-* Stage 3 – In this stage, traffic will be shifted to the North side of Optiz Blvd. utilizing work completed in previous stages. Work will focus on demolition and reconstruction of the bridge structure and approaches on the South Side of Opitz Blvd. This will include widening of Opitz Blvd Bridge and construction of new Abutments, Piers and Retaining Walls to accommodate the bridge and roadway widenings. Once the substructure work is completed, work will commence on installation of new bridge girders, bridge deck, parapet walls and completion of roadway approaches. This work will be accelerated to ensure there is ample time to complete the TMS work on schedule for Level A and B testing. Bridge rehab and repairs will continue in this stage on substructure elements, bearing replacements as well as at the abutments and deck joints. At the roadway approaches new roadway widening to tie into the bridge structure will be completed with new drainage, signage, guardrails and other roadway components. New TMS gates, signage and signal poles, cabinets and other components will be installed as well as remaining infrastructure in the approaches and on the bridge for wiring to tie to these components. Lighting components will be completed on the bridge and new lighting installed. Traffic will be configured in few minor shifts for EB Opitz Blvd to complete all the permanent components for the new reversible ramp while also completing all the new bridge work and repairs and accommodating construction of the new reversible ramp which is covered in the final major area of work section. During all minor shifts, the same number of travel lanes will be maintained on Opitz Blvd. Work on 95 to accommodate new signage, median grading and drainage, guardrails and barrier wall will be completed in this stage.
+* Stage 3 - In this stage, traffic will be shifted to the North side of Optiz Blvd. utilizing work completed in previous stages. Work will focus on demolition and reconstruction of the bridge structure and approaches on the South Side of Opitz Blvd. This will include widening of Opitz Blvd Bridge and construction of new Abutments, Piers and Retaining Walls to accommodate the bridge and roadway widenings. Once the substructure work is completed, work will commence on installation of new bridge girders, bridge deck, parapet walls and completion of roadway approaches. This work will be accelerated to ensure there is ample time to complete the TMS work on schedule for Level A and B testing. Bridge rehab and repairs will continue in this stage on substructure elements, bearing replacements as well as at the abutments and deck joints. At the roadway approaches new roadway widening to tie into the bridge structure will be completed with new drainage, signage, guardrails and other roadway components. New TMS gates, signage and signal poles, cabinets and other components will be installed as well as remaining infrastructure in the approaches and on the bridge for wiring to tie to these components. Lighting components will be completed on the bridge and new lighting installed. Traffic will be configured in few minor shifts for EB Opitz Blvd to complete all the permanent components for the new reversible ramp while also completing all the new bridge work and repairs and accommodating construction of the new reversible ramp which is covered in the final major area of work section. During all minor shifts, the same number of travel lanes will be maintained on Opitz Blvd. Work on 95 to accommodate new signage, median grading and drainage, guardrails and barrier wall will be completed in this stage.
 
-* Stage 4 – In this stage, traffic lanes will be shifted to their final configuration on Opitz Blvd while leaving the turning lanes to the new reversible ramp closed. Work in this stage will focus on permanent finish work to complete all construction on Opitz Blvd prior to opening all lanes to traffic including access to the new reversible ramp. This will include final milling and asphalt paving, striping and any remaining signage, grading and stabilization on the roadway approaches. All bridge repairs will be completed in previous stages so any remaining bridge deck milling and latex overlay including the final striping will be completed in this stage. This work will be concurrent with final testing of TMS equipment and any remaining work for the new signal at the intersection with the new reversible ramp. At the end of this stage, all work will be completed on Opitz Blvd and the area will be ready to open to traffic.
+* Stage 4 - In this stage, traffic lanes will be shifted to their final configuration on Opitz Blvd while leaving the turning lanes to the new reversible ramp closed. Work in this stage will focus on permanent finish work to complete all construction on Opitz Blvd prior to opening all lanes to traffic including access to the new reversible ramp. This will include final milling and asphalt paving, striping and any remaining signage, grading and stabilization on the roadway approaches. All bridge repairs will be completed in previous stages so any remaining bridge deck milling and latex overlay including the final striping will be completed in this stage. This work will be concurrent with final testing of TMS equipment and any remaining work for the new signal at the intersection with the new reversible ramp. At the end of this stage, all work will be completed on Opitz Blvd and the area will be ready to open to traffic.
 
-■ **3) Reversible T-Ramp –** Work in this area will focus on construction of the new Reversible T-Ramp to tie Opitz Blvd. to the Express Lanes. This area will also include the subsequent work required on the Express Lanes and 95 NB/SB General Purpose Lanes to accommodate this new ramp. This work will be completed in Stages 3 and 4 of the overall MOT phasing. Work in this area will commence after the new SB Slip Ramp is completed and opened to traffic. The work will include demolition of existing facilities for the old SB Slip Ramp, construction of the new MSE Walls and roadway work for the new ramp,
+■ **3) Reversible T-Ramp -** Work in this area will focus on construction of the new Reversible T-Ramp to tie Opitz Blvd. to the Express Lanes. This area will also include the subsequent work required on the Express Lanes and 95 NB/SB General Purpose Lanes to accommodate this new ramp. This work will be completed in Stages 3 and 4 of the overall MOT phasing. Work in this area will commence after the new SB Slip Ramp is completed and opened to traffic. The work will include demolition of existing facilities for the old SB Slip Ramp, construction of the new MSE Walls and roadway work for the new ramp,
 
 <!-- PAGE BREAK -->
 
-**Opitz Preliminary Baseline Schedule Narrative**
+# **Opitz Preliminary Baseline Schedule Narrative**
 
 installation of new lighting, TMS, Signage components and roadway work for 95 SB and Express lanes to include drainage, roadway, barrier walls, guardrail and signage work. Work in this area will be coordinated with work on Opitz Blvd Stage 3 as superstructure work will tie into the abutment constructed with the new Reversible Ramp. Traffic lanes will be shifted on 95 SB and Express lanes in Stage 3 to accommodate the ramp construction. The focus will be completion of the ramp work to install all TMS, Signage and Lighting components to accommodate the start of Level A and B testing. In subsequent stage, work will focus on finishing roadway construction on 95 and Express Lanes to include pavement sections, barrier walls, guardrail, final grading and stabilization and signage. At the end of this stage the temporary MOT devices will be removed and all lanes will be shifted to their final configuration prior to the start of final milling, surface paving and striping on 95 SB and the Express Lanes.
 
-■ **4) Project Finishes** – Work in this area will focus on completing any remaining work to reach both Service Commencement dates and Final Completion of the project. This will include final milling, surface paving and striping of 95 General Purpose Lanes and Express Lanes. Any remaining grading, stabilization and signage work. Final video inspections of storm drains and underdrains and Final Inspections with Transurban and VDOT and completion of any punchlist items. Review of all documentation required for closing out the project will be accomplished during this time and all required paperwork will be submitted for final approval including As-built Plans, Material Notebooks, Approved Submittals, O&M Manuals as well as finishing required burn in periods, Level A and B testing and performing any remaining field training or demonstrations for new equipment installed.
+■ **4) Project Finishes** - Work in this area will focus on completing any remaining work to reach both Service Commencement dates and Final Completion of the project. This will include final milling, surface paving and striping of 95 General Purpose Lanes and Express Lanes. Any remaining grading, stabilization and signage work. Final video inspections of storm drains and underdrains and Final Inspections with Transurban and VDOT and completion of any punchlist items. Review of all documentation required for closing out the project will be accomplished during this time and all required paperwork will be submitted for final approval including As-built Plans, Material Notebooks, Approved Submittals, O&M Manuals as well as finishing required burn in periods, Level A and B testing and performing any remaining field training or demonstrations for new equipment installed.
 
-## **Schedule Calendars**
+## Schedule Calendars
 The following is a description of the calendars used for this Project.
 
 ***Standard 5-Day Holidays No Weather Calendar***
 This calendar is based on five working days per week with holidays inserted as non-work days. This calendar is used for all design and administrative activities in the CPM network.
 
 ***Standard 5-Day Holiday w/Weather Calendar***
-This calendar is used for the majority of construction activities. It includes holidays inserted in the “Standard 5-Day Holidays No Weather” calendar as well as ‘block-out’ days for the anticipated normal weather in the region.
+This calendar is used for the majority of construction activities. It includes holidays inserted in the "Standard 5-Day Holidays No Weather" calendar as well as 'block-out' days for the anticipated normal weather in the region.
 
 ***Winter Shutdown Calendar***
+
 Assigned to activities that are unable to be performed during mid-December through mid-March due to cold weather. Activities such as roadway paving and permanent striping are included in this restricted calendar.
 
 ***Standard 7-Day Calendar***
+
 Assigned to activities that have durations based on calendar days instead of work days. Activities such as Material Fabrication, Level A and B Testing, Third Party Utility Work, Transurban and VDOT's Reviews are included in this calendar.
 
 ## Plan to Accomplish the Work / Means and Methods
@@ -181,18 +181,16 @@ The narrative below describes our Team's overall plan and sequence of operations
 This section of the schedule includes those activities that will be required for any remaining design and permitting acquisitions. This work will commence as soon as Notice to Proceed is received. Obtaining the permit from DEQ for land disturbing activities is on the critical path so focus will be on completed this first.
 
 **Material Procurement**
-
 Obtaining long lead time materials will be critical to the overall schedule. We have identified the most critical elements and including activities with obtain, submitting and approving shop drawings, fabricating and purchasing materials and delivery of materials to the project. These activities are then tied to installation activities in the Construction section. We have committed with Transurban to start on locking in certain elements prior to NTP as well as starting on shop drawings to ensure this work is completed on time. We will continue to monitor this closely with our subcontractors and suppliers to ensure the materials are tracking to be delivered per the schedule.
 
-## **Utilities**
+**Utilities**
 
 It is anticipated that the impacts to existing utilities will be minimal and will likely not be on the critical path. However, we do have extensive experience working with all private utility owners in this region and will identify any utility conflicts early on in the project and coordinate relocation designs with the private utility owners so that their work can be completed well before it will impact any of the permanent work. This section is also being utilized to track work necessary for new services to be provided for the new electric services to TMS/Lighting/Signage equipment as well as for new VDOT Signal and lighting on Opitz Blvd. We will start all coordination efforts as soon as NTP is provided to ensure this work is never on the critical path.
 
-## **Construction**
+## Construction
 Construction requires substantial resource coordination and management while working simultaneously in different areas, and sometimes in different stages. Our Project Team will employ a very detailed CPM to manage the multiple features of work. Field resource efficiency, planning and communication will be maximized utilizing three-week schedules in addition to the CPM, production planners, machine control, GPS and Field Data Capture. The sequence of work by Stage is described above.
 
 ## Critical Path
-
 Critical path is highlighted in the Preliminary Baseline CPM Schedule. In summary, the Critical Path runs directly through obtaining the DEQ permit to start initial land disturbing activities to include mobilization, initial MOT, clearing and E&S Controls. Procurement of OH Sign Structures necessary for work in Stage 1 for New SB Slip Ramp is also on the Critical Path.
 
 Construction of the new SB Slip Ramp including the major grading, drainage, roadway, pavement section work is on the critical path leading to installation of TMS/Signage Components and installation of new OH Sign structures for Variable Message Signs. This work is proceeding the Level A and B testing which will proceed the opening of the new SB Slip Ramp. Completion and opening of the new SB Slip Ramp is on the Critical Path as this is needed to start construction on the new Reversible Ramp at Opitz Blvd.
@@ -201,7 +199,7 @@ Opening of the new SB Slip Ramp ties to decommissioning of the existing equipmen
 
 <!-- PAGE BREAK -->
 
-## Opitz Preliminary Baseline Schedule Narrative
+# Opitz Preliminary Baseline Schedule Narrative
 
 Commencement Date and will include completion of all work as detailed in the RFP for this milestone. This will also kickoff any remaining work permissible to be completed after service commencement and all final inspections and punchlist work which is also on the Critical Path leading to Final Completion of the project.
 
@@ -221,10 +219,6 @@ Commencement Date and will include completion of all work as detailed in the RFP
 <!-- PAGE BREAK -->
 
 # Initial Baseline Schedule
-
-[image: decorative diamond shapes]
-
-Initial Baseline Schedule
 
 <!-- PAGE BREAK -->
 
@@ -268,7 +262,7 @@ Initial Baseline Schedule
 <tr><td>DES-1300</td><td>PREPARE SUBMIT FINAL MOT PLANS</td><td>$0.00</td><td>25</td><td>10-05-22</td><td>10-29-22</td><td>92</td></tr>
 <tr><td>DES-1400</td><td>OWNER / VDOT REVIEW / APPROVE FINAL MOT PLANS</td><td>$0.00</td><td>17</td><td>10-30-22</td><td>11-15-22</td><td>105</td></tr>
 <tr><td colspan="2">PERMITTING</td><td>$0.00</td><td>182</td><td>05-31-22</td><td>11-28-22</td><td>92</td></tr>
-<tr><td colspan="2">CONCESSIONNAIRE PERMITTING</td><td>$0.00</td><td>55</td><td>05-31-22</td><td>07-24-22</td><td>21</td></tr>
+<tr><td colspan="2">CONCESSIONAIRE PERMITTING</td><td>$0.00</td><td>55</td><td>05-31-22</td><td>07-24-22</td><td>21</td></tr>
 <tr><td>PRMT-1300</td><td>OWNER OBTAIN VDOT LUP - SLIP RAMP (IF REQUIRED)</td><td>$0.00</td><td>55</td><td>05-31-22</td><td>07-24-22</td><td>21</td></tr>
 <tr><td colspan="2">CONTRACTOR PERMITTING</td><td>$0.00</td><td>106</td><td>08-15-22</td><td>11-28-22</td><td>92</td></tr>
 <tr><td>PRMT-1200</td><td>CONTRACTOR OBTAIN DEQ PERMIT FOR LAND DISTURBANCE</td><td>$0.00</td><td>60</td><td>08-15-22</td><td>10-13-22</td><td>0</td></tr>
@@ -281,17 +275,71 @@ Initial Baseline Schedule
 <tr><td>MATL-1100</td><td>FABRICATE DELIVER ITS / TMS FOR SLIP RAMP</td><td>$1,000,000.00</td><td>120</td><td>11-03-22</td><td>03-02-23</td><td>42</td></tr>
 <tr><td>MATL-1200</td><td>FABRICATE DELIVER ITS / TMS FOR REVERSIBLE RAMP</td><td>$1,000,000.00</td><td>120</td><td>01-02-23</td><td>05-01-23</td><td>232</td></tr>
 <tr><td colspan="2">SIGNAGE / SIGNALS / LIGHTING</td><td>$1,000,000.00</td><td>337</td><td>08-15-22</td><td>07-17-23</td><td>125</td></tr>
-<tr><td>MATL-1300</td><td>SUBMIT / APPROVE SHOP DRAWINGS</td><td>$0.00</td><td>77</td><td>10-30-22</td><td>10-30-22</td><td>0</td></tr>
+<tr><td>MATL-1300</td><td>SUBMIT / APPROVE SHOP DRAWINGS</td><td>$0.00</td><td>77</td><td>08-15-22</td><td>10-30-22</td><td>0</td></tr>
 <tr><td>MATL-1400</td><td>FABRICATE DELIVER SIGN/POLE STRUCTURES FOR SLIP RAMP</td><td>$500,000.00</td><td>200</td><td>10-31-22</td><td>05-18-23</td><td>0</td></tr>
 </table>
 
-<figure type="CHART">Gantt chart spanning 2022 to 2025 with monthly grid (J, F, M, A, M, J, J, A, S, O, N, D) across years 2022, 2023, 2024, 2025. Rows from top: black milestone bars with downward triangle endpoints ending at 10-13-24 labeled EXHIBIT..., OPTIZ..., SCHED..., PROJE... (truncated at right edge). Then black diamond milestone ANTICIPATED NOTICE OF INTENT TO AWARD; red bar CONTRACT EXECUTION starting at left edge; diamond NOTICE TO PROCEED; diamonds for START STAGE 1A WORK ON SLIP RAMP, COMPLETE CONTRACTOR MOT PLANS, START ITS / TMS FINAL TESTING/INTEGRATION - SLIP RAMP (LEVEL A), START TMS CONTRACTOR PROGRAMMING/INTEGRATION - SLIP..., OPEN PEDESTRIAN FACILITY ON OPITZ, OPEN NEW SLIP RAMP TO TRAFFIC, START STAGE 1 WORK ON OPTIZ BLVD, START CONSTRUCTION OF REVERSIBLE T-RAMP, START ITS / TMS FINAL TESTING/INTEGRATIO..., START TMS CONTRACTOR PROGRAMM..., OPEN REVERSIBLE RAMP T..., SERVICE COMMENCEMENT..., COMPLETE BRIDGE WIDENING W..., red bar FINAL INSPECTIO..., diamonds ADMINISTRATIVE... and FINAL COMPLET.... Black milestone 11-15-22, DESIGN PHASE and 11-15-22, CONTRACTOR PLANS. Green bars: PREPARE/SUBMIT 1ST SUBMISSION MOT PLANS, OWNER / VDOT REVIEW / COMMENT MOT PLANS, COMMENT REPSONSES - 1ST SUBMISSION PLANS, PREPARE SUBMIT FINAL MOT PLANS, OWNER / VDOT REVIEW / APPROVE FINAL MOT PLANS. Black milestone 11-28-22, PERMITTING; 07-24-22, CONCESSIONAIRE PERMITTING; green bar OWNER OBTAIN VDOT LUP - SLIP RAMP (IF REQUIRED); 11-28-22, CONTRACTOR PERMITTING; red bar CONTRACTOR OBTAIN DEQ PERMIT FOR LAND DISTURBANCE; green bars CONTRACTOR OBTAIN PW COUNTY PERMIT (IF REQUIRED) and CONTRACTOR OBTAIN VDOT LUP - BRIDGE AND REVERSIBLE RAMP (IF REQUIRED). Black bar 07-17-23, MATERIAL PROCUREMENT; black bar 05-01-23, ITS / TMS with green bars SUBMIT / APPROVE SHOP DRAWINGS, FABRICATE DELIVER ITS / TMS FOR SLIP RAMP, and FABRICATE DELIVER ITS / TMS FOR REVERSIBLE RAMP. Black bar 07-17-23, SIGNAGE / SIGNALS / LIGHTING with red bar SUBMIT / APPROVE SHOP DRAWINGS and red bar FABRICATE DELIVER SIGN/POLE STRUCTURES FOR SLIP RAMP.</figure>
+<figure type="CHART">
 
 <table>
-<tr><td>Actual Work<br>Remaining Work</td><td>Critical Remaining Work ▼▼ Summary<br>◆ Milestone</td><td>Page 1 of 6</td><td>TASK filter: All Activities<br>© Oracle Corporation</td></tr>
+<tr><td></td><td>Start</td><td>End</td></tr>
+<tr><td>10-13-24, EXHIBIT</td><td></td><td>10-13-24</td></tr>
+<tr><td>10-13-24, OPTIZ E</td><td></td><td>10-13-24</td></tr>
+<tr><td>10-13-24, SCHED</td><td></td><td>10-13-24</td></tr>
+<tr><td>10-13-24, PROJE</td><td></td><td>10-13-24</td></tr>
+<tr><td>ANTICIPATED NOTICE OF INTENT TO AWARD</td><td>~Jun 2022</td><td>~Jun 2022</td></tr>
+<tr><td>CONTRACT EXECUTION</td><td>~Jun 2022</td><td>~Aug 2022</td></tr>
+<tr><td>NOTICE TO PROCEED</td><td>~Aug 2022</td><td>~Aug 2022</td></tr>
+<tr><td>START STAGE 1A WORK ON SLIP RAMP</td><td>~Nov 2022</td><td>~Nov 2022</td></tr>
+<tr><td>COMPLETE CONTRACTOR MOT PLANS</td><td>~Nov 2022</td><td>~Nov 2022</td></tr>
+<tr><td>START ITS / TMS FINAL TESTING/INTEGRATION - SLIP RAMP (LEVEL A)</td><td>~Jul 2023</td><td>~Jul 2023</td></tr>
+<tr><td>START TMS CONTRACTOR PROGRAMMING/INTEGRATION - SLIP</td><td>~Aug 2023</td><td>~Aug 2023</td></tr>
+<tr><td>OPEN PEDESTRIAN FACILITY ON OPITZ</td><td>~Jul 2023</td><td>~Jul 2023</td></tr>
+<tr><td>OPEN NEW SLIP RAMP TO TRAFFIC</td><td>~Dec 2023</td><td>~Dec 2023</td></tr>
+<tr><td>START STAGE 1 WORK ON OPTIZ BLVD</td><td>~Nov 2022</td><td>~Nov 2022</td></tr>
+<tr><td>START CONSTRUCTION OF REVERSIBLE T-RAMP</td><td>~Dec 2023</td><td>~Dec 2023</td></tr>
+<tr><td>START ITS / TMS FINAL TESTING/INTEGRATIO</td><td>~Feb 2024</td><td>~Feb 2024</td></tr>
+<tr><td>START TMS CONTRACTOR PROGRAMM</td><td>~Mar 2024</td><td>~Mar 2024</td></tr>
+<tr><td>OPEN REVERSIBLE RAMP T</td><td>~Jun 2024</td><td>~Jun 2024</td></tr>
+<tr><td>SERVICE COMMENCEMENT</td><td>~Jun 2024</td><td>~Jun 2024</td></tr>
+<tr><td>COMPLETE BRIDGE WIDENING WO</td><td>~Apr 2024</td><td>~Apr 2024</td></tr>
+<tr><td>FINAL INSPECTIO</td><td>~Jun 2024</td><td>~Oct 2024</td></tr>
+<tr><td>ADMINISTRATIVE</td><td>~Oct 2024</td><td>~Oct 2024</td></tr>
+<tr><td>FINAL COMPLET</td><td>~Oct 2024</td><td>~Oct 2024</td></tr>
+<tr><td>11-15-22, DESIGN PHASE</td><td></td><td>11-15-22</td></tr>
+<tr><td>11-15-22, CONTRACTOR PLANS</td><td></td><td>11-15-22</td></tr>
+<tr><td>PREPARE/SUBMIT 1ST SUBMISSION MOT PLANS</td><td></td><td>~Sep 2022</td></tr>
+<tr><td>OWNER / VDOT REVIEW / COMMENT MOT PLANS</td><td>~Sep 2022</td><td>~Sep 2022</td></tr>
+<tr><td>COMMENT REPSONSES - 1ST SUBMISSION PLANS</td><td>~Oct 2022</td><td>~Oct 2022</td></tr>
+<tr><td>PREPARE SUBMIT FINAL MOT PLANS</td><td>~Oct 2022</td><td>~Nov 2022</td></tr>
+<tr><td>OWNER / VDOT REVIEW / APPROVE FINAL MOT PLANS</td><td>~Nov 2022</td><td>~Nov 2022</td></tr>
+<tr><td>11-28-22, PERMITTING</td><td></td><td>11-28-22</td></tr>
+<tr><td>07-24-22, CONCESSIONAIRE PERMITTING</td><td></td><td>07-24-22</td></tr>
+<tr><td>OWNER OBTAIN VDOT LUP - SLIP RAMP (IF REQUIRED)</td><td></td><td>~Jul 2022</td></tr>
+<tr><td>11-28-22, CONTRACTOR PERMITTING</td><td>~Aug 2022</td><td>11-28-22</td></tr>
+<tr><td>CONTRACTOR OBTAIN DEQ PERMIT FOR LAND DISTURBANCE</td><td>~Aug 2022</td><td>~Sep 2022</td></tr>
+<tr><td>CONTRACTOR OBTAIN PW COUNTY PERMIT (IF REQUIRED)</td><td>~Nov 2022</td><td>~Nov 2022</td></tr>
+<tr><td>CONTRACTOR OBTAIN VDOT LUP - BRIDGE AND REVERSIBLE RAMP (IF REQUIRED)</td><td>~Nov 2022</td><td>~Nov 2022</td></tr>
+<tr><td>07-17-23, MATERIAL PROCUREMENT</td><td>~Aug 2022</td><td>07-17-23</td></tr>
+<tr><td>05-01-23, ITS / TMS</td><td>~Aug 2022</td><td>05-01-23</td></tr>
+<tr><td>SUBMIT / APPROVE SHOP DRAWINGS</td><td>~Aug 2022</td><td>~Nov 2022</td></tr>
+<tr><td>FABRICATE DELIVER ITS / TMS FOR SLIP RAMP</td><td>~Nov 2022</td><td>~Mar 2023</td></tr>
+<tr><td>FABRICATE DELIVER ITS / TMS FOR REVERSIBLE RAMP</td><td>~Jan 2023</td><td>~May 2023</td></tr>
+<tr><td>07-17-23, SIGNAGE / SIGNALS / LIGHTING</td><td>~Aug 2022</td><td>07-17-23</td></tr>
+<tr><td>SUBMIT / APPROVE SHOP DRAWINGS</td><td>~Aug 2022</td><td>~Nov 2022</td></tr>
+<tr><td>FABRICATE DELIVER SIGN/POLE STRUCTURES FOR SLIP RAMP</td><td>~Nov 2022</td><td>~Jun 2023</td></tr>
+</table>
+
+<description>Gantt chart with a timeline from mid-2022 to early 2025 across month columns; black triangles mark printed milestone dates, black diamonds mark milestones, red bars mark critical tasks and green bars mark non-critical tasks. Labels cut off at the crop edges are written as far as printed. Dates marked ~ are read from bar position against the month columns.</description>
+</figure>
+
+<table>
+<tr><td>Actual Work<br>Remaining Work</td><td>Critical Remaining Work<br>◆ Milestone<br>Summary</td><td>Page 1 of 6</td><td>TASK filter: All Activities<br>© Oracle Corporation</td></tr>
 </table>
 
 <!-- PAGE BREAK -->
+
+SHIRLEY CONTRACTING COMPANY, LLC 07-28-22
 
 <table>
 <tr><td colspan="3">EXHIBIT O - INITIAL BASELINE SCHEDULE</td><td colspan="6">THE 95 EXPRESS LANES OPITZ BOULEVARD PROJECT</td></tr>
@@ -318,7 +366,7 @@ Initial Baseline Schedule
 <tr><td></td><td>UTIL-2700</td><td colspan="2">COORDINATE WITH VDOT / COMM COMPANY FOR SIGNAL COMM DESIGN</td><td>$0.00</td><td>120</td><td>08-15-22</td><td>12-12-22</td><td>372</td></tr>
 <tr><td></td><td>UTIL-2800</td><td>INSTALL SERVICE FOR SIGNAL COMM AT REVERSIBLE RAMP</td><td></td><td>$10,000.00</td><td>180</td><td>12-13-22</td><td>06-10-23</td><td>372</td></tr>
 <tr><td></td><td colspan="2">CONSTRUCTION</td><td></td><td>$54,642,675.84</td><td>520</td><td>08-15-22</td><td>09-11-24</td><td>22</td></tr>
-<tr><td></td><td>GEN-1000</td><td>MOBILIZATION / SET UP FIELD OFFICE / LAYDOWN YARDS</td><td></td><td>$2,985,500.00</td><td>45</td><td>09-06-22</td><td>11-07-22</td><td>0</td></tr>
+<tr><td></td><td>GEN-1000</td><td>MOBILZATION / SET UP FIELD OFFICE / LAYDOWN YARDS</td><td></td><td>$2,985,500.00</td><td>45</td><td>09-06-22</td><td>11-07-22</td><td>0</td></tr>
 <tr><td></td><td>GEN-1100</td><td>PRELIMINARY SURVEY / RECOVER CONTROL</td><td></td><td>$20,000.00</td><td>30</td><td>10-04-22</td><td>11-14-22</td><td>0</td></tr>
 <tr><td></td><td>GEN-1200</td><td>INSTALL PRELIMINARY MOT SIGNAGE / E&amp;S CONTROLS</td><td></td><td>$28,010.00</td><td>5</td><td>11-08-22</td><td>11-14-22</td><td>0</td></tr>
 <tr><td></td><td>GEN-1220</td><td>CLEAR AND GRUB / INSTALL ADDITIONAL E&amp;S CONTROLS</td><td></td><td>$75,000.00</td><td>7</td><td>11-15-22</td><td>11-23-22</td><td>91</td></tr>
@@ -347,82 +395,80 @@ Initial Baseline Schedule
 </table>
 
 <table>
-<tr><td colspan="4">2022 U H A J O N B</td><td colspan="3">2023<br>J F M A M J J A S O N D</td><td></td><td>EM</td><td>IA</td><td>MI</td><td></td><td></td><td>U</td><td></td><td>J</td><td></td><td></td><td>A</td><td>SON</td><td>DJ</td><td>FM</td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td>[image: barcode]</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>[image: barcode bars]</td><td>[image: barcode bars]</td><td>[image: barcode bars]</td><td>[image: barcode bars]</td><td>[image: barcode bars]</td><td>[image: barcode bars]</td><td>[image: barcode bars]</td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td>[image: barcode]</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>[image: barcode bars]</td><td>[image: barcode bars]</td><td>[image: barcode bars]</td><td>[image: barcode bars]</td><td>[image: barcode bars]</td><td>[image: barcode bars]</td><td>[image: barcode bars]</td></tr>
-<tr><td></td><td></td><td></td><td></td><td colspan="2"></td><td colspan="5">FABRICATE DELIVER MATERIALS</td><td>FOR</td><td></td><td></td><td></td><td>REVERSIBLE RAMP</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="8">00 00 00 STRUCTURAL STEEL / BIL.NG</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">2022</td><td colspan="3">2025<br>J F M A M J J A S O N D</td><td></td><td>FM</td><td>A</td><td>M</td><td></td><td>J</td><td></td><td></td><td></td><td></td><td></td><td>A</td><td>SO</td><td>DJ</td><td>F</td></tr>
+<tr><td>J</td><td>JA</td><td>ON</td><td>D</td><td>J</td><td>FM</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>[image: comb boxes]</td><td>[image: comb boxes]</td><td>[image: comb boxes]</td><td>[image: comb boxes]</td><td>[image: comb boxes]</td><td>[image: comb boxes]</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td colspan="2"></td><td colspan="5">FABRICATE DELIVER MATERIALS</td><td>S</td><td>FOF</td><td></td><td></td><td>R</td><td></td><td></td><td></td><td></td><td>RAMP</td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="8">03 04 08 STRUCTURAL STEEL (BILLING</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td>[image: black arrow]</td><td colspan="2"></td><td colspan="11">▼ 06-30-23, STRUCTURAL STEEL / PILING</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2">▼ 03-30-28, STRUCTURAL
-
-PROVE SHOP DRAWINGS</td><td></td><td colspan="7">| | | |</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td colspan="7">▭ SUBMIT / APPROVE SHOP DRAWINGS</td><td></td><td></td><td colspan="11">""</td><td></td></tr>
-<tr><td></td><td></td><td colspan="17">[image: green legend bar] FABRICATE DELIVER FOUNDATION / WALL PILING</td><td></td><td></td><td></td></tr>
-<tr><td></td><td rowspan="2" colspan="17">FABRICATE DELIVER FOUNDATION / WALL PILING<br>FABRICATE DELIVER STRUCTURAL STEEL</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2">▼ 00 00 25 STRUCTURAL ... ROVE SHOP DRAWINGS</td><td></td><td colspan="7">| | | |<br>| | | |</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td colspan="7">SUBMIT / APPROVE SHOP DRAWINGS</td><td></td><td></td><td colspan="11"></td><td></td></tr>
+<tr><td></td><td></td><td colspan="17">FABRICATE DELIVER FOUNDATION / WALL PILING</td><td></td><td></td><td></td></tr>
+<tr><td></td><td rowspan="2" colspan="17">[image: green bar] FABRICATE DELIVER STRUCTURAL STEEL</td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td colspan="6">FABRICATE DELIVER 06-10-23 UTILITIES</td><td colspan="5">| | | | | |</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td colspan="3"></td><td></td><td></td><td colspan="5">▼ 06-10-23, UTILITIES</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td colspan="6">06-10-23 UTILITIES</td><td colspan="5">│ │ │ │ │ │</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td colspan="3">|</td><td></td><td></td><td colspan="5">▼ 06-10-23, UTILITIES</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td colspan="17">▼ 03-06-23, PRIVATE UTILITY RELOCATIONS</td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td rowspan="2" colspan="15">▼ 03-06-25, PRIVATE UTILITY RELOCATIONS<br>■ FINALIZE UTILITY RELOCATION PLANS / COORDINATE WITH UTILITY OW</td><td colspan="3">NNERO</td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td colspan="2">NERS</td><td></td><td>[illegible]</td></tr>
-<tr><td></td><td></td><td colspan="12">RELOCATE EXISTING THIRD PARTY UTILITIES (TBD</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td colspan="8">RESOURCE ... NEW UTILITY SERVICES 06-10-23 NEW UTILITY SERVICES</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td colspan="9">▼ 06-10-23, NEW UTILITY SERVICES<br>04-15-23, POWER</td><td></td><td></td><td colspan="2"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td colspan="7">▼ 04-15-23, POWER</td><td colspan="2">Ι Ι<br>Ι Ι<br>Ι Ι</td><td colspan="2"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td rowspan="2" colspan="15">🟩 FINALIZE UTILITY RELOCATION PLANS / COORDINATE WITH UTILITY OW</td><td colspan="3">NNERS</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td colspan="2">OWNERS</td><td></td><td></td></tr>
+<tr><td></td><td></td><td colspan="12">▭ RELOCATE EXISTING THIRD PARTY UTILITIES (TBD)</td><td>)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td colspan="8">06-10-23 NEW UTILITY SERVICES</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td colspan="9">▼ 06-10-23, NEW UTILITY SERVICES <br> 04-15-23, POWER</td><td></td><td></td><td colspan="2"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td colspan="7">▼ 04-15-23, POWER</td><td colspan="2">| | |<br>| | |<br>| | |</td><td colspan="2"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td>SUBMIT</td><td colspan="8">LOAD LETTERS / WORK ORDERS FOR NEW POWER SERVICES</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td colspan="14">[image: green rectangle] DESIGN FOR POWER FEED TO PANEL H118A</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="14">🟩 DESIGN FOR POWER FEED TO PANEL H118A</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td colspan="13">[image: green rectangle] POWER COMPANY INSTALL METER / POWER SERVICE</td><td colspan="3">TO</td><td colspan="4">H118A</td><td></td><td></td></tr>
 <tr><td colspan="2">""</td><td colspan="14">DESIGN FOR POWER FEED TO PANEL H117A</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td colspan="2"></td><td colspan="7">[image: green bar] POWER COMPANY INSTALL METER / POW</td><td colspan="11">WER SERVICE TO H117A</td><td></td><td></td></tr>
+<tr><td colspan="2"></td><td colspan="7">POWER COMPANY INSTALL METER / POWER</td><td colspan="11">WER SERVICE TO H117A</td><td></td><td></td></tr>
 <tr><td colspan="20">[image: green rectangle] DESIGN FOR POWER FEED FOR REVERSIBLE RAMP SIGNAL</td><td></td><td></td></tr>
-<tr><td></td><td colspan="20">[image: green rectangle] POWER COMPANY INSTALL METER / POWER SERVICE TO SIGNAL</td><td></td></tr>
-<tr><td></td><td colspan="20">▼━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━▼ 06-10-23, COMM</td><td></td></tr>
-<tr><td></td><td colspan="19">COORDINATE WITH VDOT / COMM COMPANY FOR SIGNAL COMM DESIGN</td><td></td><td></td></tr>
+<tr><td></td><td colspan="20">[image: green rectangle legend] POWER COMPANY INSTALL METER / POWER SERVICE TO SIGNAL</td><td></td></tr>
+<tr><td></td><td colspan="20">▼ 06-10-23, COMM</td><td></td></tr>
+<tr><td></td><td colspan="19">🟩 COORDINATE WITH VDOT / COMM COMPANY FOR SIGNAL COMM DESIGN</td><td></td><td></td></tr>
 <tr><td></td><td></td><td colspan="19">[image: green rectangle] INSTALL SERVICE FOR SIGNAL COMMAT REVERSIBLE RAMP</td><td></td></tr>
 <tr><td></td><td></td><td colspan="14"></td><td></td><td colspan="2"></td><td></td><td colspan="2">24 CONSTRU</td></tr>
-<tr><td></td><td colspan="13">[image: red rectangle] MOBILIZATION / SET UP FIELD OFFICE / LAYDOWN YARDS</td><td></td><td></td><td></td><td></td><td></td><td colspan="2">Y 05-11-24, CON</td><td></td></tr>
+<tr><td></td><td colspan="13">🟥 MOBILZATION / SET UP FIELD OFFICE / LAYDOWN YARDS</td><td></td><td></td><td></td><td></td><td></td><td colspan="2">Y 05-11-24, CON</td><td></td></tr>
 <tr><td></td><td></td><td colspan="9">[image: red rectangle] PRELIMINARY SURVEY / RECOVER CONTROL</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td colspan="8">▮ INSTALL PRELIMINARY MOT SIGNAGE / E&amp;S CONTROLS</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td colspan="9">▯ CLEAR AND GRUB / INSTALLADDITIONAL E&amp;S CONTROLS</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td colspan="2"></td><td colspan="4"></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td colspan="17">""</td><td>EROSION AND SEDIM</td><td></td><td></td></tr>
+<tr><td></td><td></td><td colspan="2"></td><td colspan="4"></td><td></td><td></td><td colspan="2">|</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td colspan="17"></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td colspan="5"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="3"></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td colspan="5"></td><td></td><td></td><td colspan="6"></td><td>[ ]</td><td colspan="3"></td><td>CONSTRUCTION SU</td><td></td><td></td></tr>
-<tr><td></td><td></td><td colspan="17">""</td><td rowspan="2" colspan="3">DAILY MOT NEEDS AI</td></tr>
-<tr><td></td><td></td><td colspan="17">[image: green horizontal bar with dashed tick marks]</td></tr>
-<tr><td></td><td></td><td colspan="17"></td><td>QA-QC</td><td></td><td></td></tr>
+<tr><td></td><td></td><td colspan="5">[image: green horizontal bar with black outline]</td><td></td><td></td><td colspan="6"></td><td></td><td colspan="3"></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td colspan="17"></td><td rowspan="2" colspan="3">DAILY MOT NEEDS AI</td></tr>
+<tr><td></td><td></td><td colspan="17">""</td></tr>
+<tr><td></td><td></td><td colspan="17">[image: green horizontal bar with tick marks]</td><td>QA-QC</td><td></td><td></td></tr>
 <tr><td></td><td></td><td colspan="2"></td><td></td><td rowspan="2" colspan="13">▼ 12-05-23, RELOCATION OF</td><td colspan="2">E EXIST SB S</td><td colspan="2">SLIP RAMP - S</td></tr>
-<tr><td></td><td></td><td>▼</td><td></td><td></td><td></td><td></td><td colspan="2">OLEH FRAMI C</td></tr>
-<tr><td></td><td></td><td>[image: black arrow shape]</td><td colspan="7">08-07-23, ROADWAY / MOT</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td>[image: red rectangle]</td><td colspan="3">SHIFT LANES</td><td>ES INSTALL STAGE 1A MOT</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>▼</td><td></td><td></td><td></td><td></td><td colspan="2">JEIF FRAMI C</td></tr>
+<tr><td></td><td></td><td>[image: black arrow pointing down]</td><td colspan="7">08-07-23, ROADWAY / MOT</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>[image: red rectangle]</td><td colspan="3">SHIFT LANES</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td colspan="8">🟥 DEMO EXISTING ELEMENTS</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td colspan="7">INSTALL PERMANENT DRAINAGE - PH. 1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td colspan="7">🟥 INSTALL PERMANENT DRAINAGE - PH. 1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td rowspan="2" colspan="5">🟩 CUT / FILL ROUGH FINISH GRADE - PH. 1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td rowspan="2" colspan="5">🟥 INSTALL PERMANENT DRAINAGE - PH. 2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td colspan="3">🟥 CUT / FILL ROUGH FINISH GRADE</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td colspan="3">▭ CUT / FILL ROUGH FINISH GRADE</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td colspan="3">🟥 PLACE SUB-BASE AGGREGATE</td><td colspan="2"></td><td colspan="2"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td colspan="3">🟥 INSTALL UNDERDRAIN / ADJUST</td><td colspan="2">T STRUC</td><td>CT</td><td colspan="3">URE</td><td></td><td></td><td colspan="2">TO</td><td colspan="2">GRADE</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td colspan="3">▮ INSTALL UNDERDRAIN / ADJUST</td><td colspan="2">T STRUC</td><td></td><td colspan="3">URE</td><td></td><td>T</td><td colspan="2">TO</td><td colspan="2">GRADE</td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td rowspan="2" colspan="3">🟥 FPS BARRIER WALL FOOTINGS</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="3">🟥 PAVEMENT SECTION</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="3">▭ BARRIER WALL / GUARDRAIL</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="5">□ COMPLETE ROADWAY WORK A</td><td>AT</td><td colspan="9">T OH SIGN FOUNDATION</td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td colspan="4">▼ 11-28-23. ITS</td><td colspan="3">/ TMS /</td><td rowspan="2" colspan="7">LIGHTING</td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td colspan="6">REMOVE EXISTING POLES AND EQUIPMENT</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="5">🟩 COMPLETE ROADWAY WORK A</td><td></td><td colspan="9">T OH SIGN FOUNDATION</td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td colspan="4">▼ 11-28-23, ITS</td><td colspan="3">/ TMS /</td><td rowspan="2" colspan="7">LIGHTING</td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td colspan="6">V-11 25-28, ITC<br>REMOVE EXISTING POLES AND EQUIPMENT</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td rowspan="2" colspan="6">🟩 INSTALL NEW LIGHT POLE FOUNDATIONS</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td colspan="2">🟩 INSTALL LIGHTING CONDUIT /</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td colspan="2">🟩 INSTALL LIGHTING CONDUIT /</td><td>[image: JB logo]</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 </table>
 
 <table>
-<tr><td>C202</td><td>L397</td><td></td><td></td><td></td><td>[illegible]</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 </table>
 
 <table>
-<tr><td>Actual Work<br>Remaining Work</td><td>Critical Remaining Work ▼ Summary<br>◆ Milestone</td><td>Page 2 of 6</td><td>TASK filter: All Activities<br>© Oracle Corporation</td></tr>
+<tr><td>[image: blue bar] Actual Work<br>[image: green bar] Remaining Work</td><td>[image: red bar] Critical Remaining Work [image: summary arrows] Summary<br>◆ [image: diamond] Milestone</td><td>Page 2 of 6</td><td>TASK filter: All Activities © Oracle Corporation</td></tr>
 <tr><td></td><td></td><td></td><td></td></tr>
 </table>
 
@@ -450,8 +496,8 @@ PROVE SHOP DRAWINGS</td><td></td><td colspan="7">| | | |</td><td></td><td></td><
 <tr><td>SLIP-2400</td><td>REMOVE MOT DEVICES / SHIFT TRAFFIC TO FINAL CONFIGURATION</td><td>$28,010.00</td><td>5</td><td>11-29-23</td><td>12-05-23</td><td>0</td></tr>
 <tr><td>SLIP-2600</td><td>OPEN NEW SLIP RAMP TO TRAFFIC</td><td>$0.00</td><td>0</td><td></td><td>12-05-23</td><td>0</td></tr>
 <tr><td colspan="3">OPTIZ BRIDGE WIDENING</td><td>$24,944,040.00</td><td>393</td><td>11-15-22</td><td>06-13-24</td><td>21</td></tr>
-<tr><td>[image: colorful bars]</td><td>STAGE 1</td><td></td><td>$1,401,962.00</td><td>56</td><td>11-15-22</td><td>02-10-23</td><td>12</td></tr>
-<tr><td rowspan="28"></td><td colspan="2">**ROADWAY WORK**</td><td>$445,615.00</td><td>41</td><td>11-15-22</td><td>01-20-23</td><td>27</td></tr>
+<tr><td></td><td>STAGE 1</td><td></td><td>$1,401,962.00</td><td>56</td><td>11-15-22</td><td>02-10-23</td><td>12</td></tr>
+<tr><td rowspan="28">""</td><td colspan="2">**ROADWAY WORK**</td><td>$445,615.00</td><td>41</td><td>11-15-22</td><td>01-20-23</td><td>27</td></tr>
 <tr><td>OPTZ1-1700</td><td>SHIFT TRAFFIC / INSTALL STAGE 1A MOT</td><td>$61,621.00</td><td>11</td><td>11-15-22</td><td>12-01-22</td><td>12</td></tr>
 <tr><td>OPTZ1-1800</td><td>MODIFY EXISTING SIGNAL</td><td>$97,926.00</td><td>6</td><td>11-22-22</td><td>12-01-22</td><td>12</td></tr>
 <tr><td>OPTZ1-1900</td><td>DEMO EXISTING APPROACH MEDIANS / INSTALL TEMPORARY PAVEMENT</td><td>$286,068.00</td><td>10</td><td>01-09-23</td><td>01-20-23</td><td>27</td></tr>
@@ -481,67 +527,66 @@ PROVE SHOP DRAWINGS</td><td></td><td colspan="7">| | | |</td><td></td><td></td><
 <tr><td>OPTZ2-2800</td><td>INSTALL NEW OH SIGN FOUNDATIONS 95 NB / BARRIER WALL / BPPS WALL / GUA</td><td>$603,525.00</td><td>30</td><td>02-27-23</td><td>04-07-23</td><td>50</td></tr>
 </table>
 
+SHIRLEY CONTRACTING COMPANY, LLC 07-28-22
+
 <table>
 <tr><td colspan="6">2022</td><td></td><td colspan="22">2023 2024</td><td>2025</td></tr>
-<tr><td>J</td><td>JA</td><td>S</td><td>O</td><td>N</td><td>D</td><td></td><td></td><td></td><td>F</td><td></td><td>M</td><td>A</td><td>M</td><td></td><td>J</td><td>A</td><td>S</td><td>O</td><td>N D</td><td>J</td><td>F</td><td>M</td><td>A</td><td>M</td><td>J</td><td>S</td><td>O N</td><td>D</td><td>J F M</td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>[image: vertical bars]</td><td>[image: vertical bars]</td><td>[image: vertical bars]</td><td>[image: vertical bars]</td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="12">[ ] PULL WIRE / INSTALL LIGHT POLES<br>INSTALL GATE / POLE FOUNDATIONS</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2">[image: green rectangle with black border]</td><td colspan="2">INSTA</td><td colspan="9">ALL ITS / TMS CONDUITS / JB</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>J</td><td>J</td><td>A</td><td>S</td><td>O</td><td>N</td><td>D</td><td></td><td></td><td>P</td><td></td><td>M</td><td>A</td><td>M</td><td>J</td><td>J</td><td>A</td><td>S</td><td>O</td><td>N<br>D</td><td>J</td><td>F</td><td>M</td><td>A</td><td>M</td><td>J</td><td>S</td><td>O N</td><td>D</td><td>J F M</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>[image: striped pattern]</td><td>[image: striped pattern]</td><td>[image: striped pattern]</td><td>[image: striped pattern]</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="12">▪ PULL WIRE / INSTALL LIGHT POLES<br>INSTALL GATE / POLE FOUNDATIONS</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2">[image: green rectangle with black border]</td><td colspan="2">INSTALL</td><td colspan="9">ALL ITS / TMS CONDUITS / JB</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="16">▭ INSTALL SERVICE PANEL / BACKUP GENERATOR - 95 SB</td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td rowspan="2"></td><td rowspan="2" colspan="3"></td><td rowspan="2" colspan="12">INSTALL ITS / TMS EQUIPMENT / PULL WIRE</td><td colspan="2"></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2">|  |  |  |</td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="16">ITS / TMS INTEGRATION TO EXISTING SYSTEM / SYSTEM TEST IN</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2">| | | |</td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="16">▬ ITS / TMS INTEGRATION TO EXISTING SYSTEM / SYSTEM TEST IN</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="14">TMS PROGRAMMING / INTEGRATION (TMS CONTRA</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="14">▼ 07-24-23, SIGNAGE / STRIPING</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td colspan="2">INSTA</td><td>_L C</td><td colspan="8">OH SIGN FOUNDATIONS</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td colspan="2">INSTALL</td><td>[illegible]</td><td colspan="8">OH SIGN FOUNDATIONS</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="11">🟥 ERECT NEW OH SIGN STRUCTURES</td><td colspan="2">""</td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="11">■ INSTALL DMS CONDUIT / CABINETS / EQU</td><td colspan="2">UIPMENT</td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="11">🟩 INSTALL GROUND MOUNT SIGNAGE</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="11">■ INSTALL DMS CONDUIT / CABINETS / EQU</td><td colspan="2">EQUIPMENT</td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="11">▭ INSTALL GROUND MOUNT SIGNAGE</td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="15">▭ REMOVE EXISTING SIGN STRUCTURES / FOUNDATIONS</td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="12">▼━━━━━━━━━━━━━━▼ 12-05-23, FINISHES</td><td colspan="2">""</td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="12">▼━━━━━━━━━━━━━━━━━━━━━━━━━━━━━▼ 12-05-23, FINISHES</td><td colspan="2"></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td colspan="13">FNISH GRADE SLOPES / DITCHES / FINAL STABILIZATION</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="10">■ MIL/OVERLAY AND STRIPING EXPRESS LA<br>▮ REMOVE MOT DEVICES / SHIFT TRAFFIC<br>◆ OPEN NEW SLIP RAMP TO TRAFFIC</td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td colspan="20">▼━━━━━▼ 02-10-23, STAGE 1</td><td>06-13-2</td><td></td><td></td><td></td><td colspan="2">BRIDGE WIDE</td></tr>
+<tr><td></td><td></td><td></td><td></td><td colspan="20">▼━━━━━▼ 02-10-23, STAGE 1</td><td></td><td></td><td></td><td></td><td colspan="2">BRIDGE WIDE</td></tr>
 <tr><td></td><td></td><td></td><td></td><td colspan="3"></td><td>◤</td><td colspan="12">01-20-23, ROADWAY WORK</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td colspan="15">SHIFT TRAFFIC / INSTALL STAGE 1A MOT</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td colspan="16">MODIFY EXISTING SIGNAL ::::::::</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td>[image: green rectangle]</td><td colspan="15">SHIFT TRAFFIC / INSTALL STAGE 1A MOT</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td>[image: green rectangle]</td><td colspan="16">MODIFY EXISTING SIGNAL ::::::::</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td colspan="16">▯ DEMO EXISTING APPROACH MEDIANS /</td><td colspan="2">INSTALL</td><td>TEMP</td><td colspan="4">ORARY PAVEMENT</td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td colspan="15">▼ 01-06-23, DEMO</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td colspan="2">[image: green rectangle with black border]</td><td colspan="15">DEMO EXISTING MEDIAN / BRIDGE DECK</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td colspan="2">⁚ ⁚ ⁚ ▢ ⁚ ⁚ ⁚</td><td colspan="15">DEMO EXISTING ABUTMENT BACKWALLS</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td colspan="2">■</td><td></td><td colspan="11">DEMO EXISTING JOINTS</td><td colspan="2">‖ ‖
-‖ ‖
-‖ ‖
-‖ ‖</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td colspan="2">""</td><td colspan="15">DEMO EXISTING MEDIAN / BRIDGE DECK</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td colspan="2">⋮ ⋮ ⋮ ⋮ ⋮</td><td colspan="15">DEMO EXISTING ABUTMENT BACKWALLS</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td colspan="2">[image: green square with black border on dashed vertical lines]</td><td></td><td colspan="11">DEMO EXISTING JOINTS</td><td colspan="2"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td rowspan="2"></td><td rowspan="2">▼</td><td rowspan="2" colspan="11">01-13-23, SUBSTRUCTURE</td><td colspan="2"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td>[image: green rectangle]</td><td></td><td colspan="12">FPS ABUT A BACKWALL</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td>[image: green rectangle]</td><td></td><td colspan="13">FPS ABUT B BACKWALL</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td colspan="2">▼</td><td colspan="9">01-13-23, UTILITIES</td><td colspan="5"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td colspan="2">▼</td><td colspan="9">01-13-23. UTILITIES</td><td colspan="5"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td rowspan="2"></td><td rowspan="2" colspan="16">INSTALL CONDUITS / JB FOR FUTURE DEVICES</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="3"></td><td></td><td colspan="12">02-10-23, SUPERSTRUCTURE</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="12">FPS NEW BRIDGE DECK AND JOINTS</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2">🔻</td><td></td><td colspan="14">▼ 06-29-23, STAGE 2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2">[image: black downward triangle with dashed vertical line]</td><td></td><td colspan="14">▼ 06-29-23, STAGE 2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="12">▼ 06-29-23, ROADWAY WORK</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="12">SWITCH TRAFFIC / INSTALL STAGE 2A MOT</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td colspan="6"></td><td colspan="4"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td colspan="6">""</td><td colspan="4">'</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="12">MODIFY EXISTING SIGNAL</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="16">DEMO / GRADE WORK FOR SIDEWALK/CURB/PAVEMENT SECT</td><td>ION</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="16">[ ] DEMO / GRADE WORK FOR SIDEWALK/CURB/PAVEMENT SECTION</td><td>ION</td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="12">■ INSTALL NEW SIGNAL EQUIPMENT</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="13">▯ INSTALL STORM DRAINAGE - OPITZ BLVD</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>[image: green square]</td><td colspan="12">PLACE AGGREGATE / UNDERDRAIN / CURB &amp; G</td><td colspan="2">GUTTER - (</td><td colspan="3">OPTIZ BLVD</td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>[image: green rectangle]</td><td colspan="12">INSTALL PAVEMENT SECTION - OPITZ BLVD</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td rowspan="2"></td><td></td><td rowspan="2" colspan="13">☐ INSTALL SIDEWALK / GUARDRAIL - OPITZ BLVD</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="12">PLACE AGGREGATE / UNDERDRAIN / CURB &amp; G</td><td colspan="2">GUTTER - (</td><td colspan="3">OPTIZ BLVD</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="12">INSTALL PAVEMENT SECTION - OPITZ BLVD</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td rowspan="2"></td><td></td><td rowspan="2" colspan="13">□ INSTALL SIDEWALK / GUARDRAIL - OPITZ BLVD</td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>[image: green square]</td><td colspan="12">MODIFY RAMPS/SIDEWALK AT TELEGRAPH RD</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="12">MODIFY RAMPS/SIDEWALK AT TELEGRAPH RD</td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td colspan="5">FINAL GRADING /</td><td colspan="4">STABILIZATION</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td colspan="18">INSTALL NEW OH SIGN FOUNDATIONS 95 NB / BARRIER WALL / BPPS WALL / G</td></tr>
 </table>
 
 <table>
-<tr><td>Actual Work<br>Remaining Work</td><td>Critical Remaining Work ▼ Summary<br>◆ ◆ Milestone</td><td>Page 3 of 6</td><td>TASK filter: All Activities<br>© Oracle Corporation</td></tr>
+<tr><td>[image: blue and green legend bars]<br>Actual Work<br>Remaining Work</td><td>[image: red bar and black summary and diamond legend]<br>Critical Remaining Work ▼▬▼ Summary<br>◆ Milestone</td><td>Page 3 of 6</td><td>TASK filter: All Activities<br>© Oracle Corporation</td></tr>
 </table>
 
 <!-- PAGE BREAK -->
@@ -549,61 +594,66 @@ PROVE SHOP DRAWINGS</td><td></td><td colspan="7">| | | |</td><td></td><td></td><
 <table>
 <tr><td colspan="3">EXHIBIT O - INITIAL BASELINE SCHEDULE</td><td colspan="7">THE 95 EXPRESS LANES OPITZ BOULEVARD PROJECT</td><td colspan="21">SHIRLEY CONTRACTING COMPANY, LLC 07-28-22</td><td colspan="2"></td></tr>
 <tr><td rowspan="3" colspan="2">Activity ID</td><td rowspan="3" colspan="2">Activity Name</td><td rowspan="3">Budgeted Total Cost</td><td rowspan="3">Dur</td><td rowspan="3">Start</td><td rowspan="3">Finish</td><td rowspan="3">Total Float</td><td colspan="2">2022</td><td colspan="11">2023</td><td colspan="10">2024</td><td>2025</td></tr>
-<tr><td>J<br>J<br>A<br>S<br>O<br>N<br>D<br>J</td><td></td><td></td><td></td><td>F</td><td>M A</td><td>M</td><td>J</td><td>J</td><td>A</td><td></td><td>O</td><td>N</td><td>D</td><td>J</td><td>F</td><td>M A M</td><td>J</td><td>J</td><td>A</td><td>S</td><td>O</td><td>N</td><td>J F M</td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>[image: barcode]</td><td>[image: barcode]</td><td>[image: barcode]</td><td>[image: barcode]</td><td>[image: barcode]</td><td>[image: barcode]</td><td>[image: barcode]</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td rowspan="19"></td><td>OPTZ2-2900</td><td colspan="2">MODIFY EXIST SWM POND ON 95 NB</td><td>$278,074.00</td><td>20</td><td>04-10-23</td><td>05-05-23</td><td>50</td><td></td><td></td><td></td><td></td><td></td><td colspan="17">🟩 MODIFY EXIST SWM POND ON 95 NB</td><td></td><td></td></tr>
+<tr><td>J<br>J<br>A<br>S<br>O<br>N<br>D<br>J</td><td></td><td></td><td></td><td>F</td><td>M A</td><td>M</td><td>J</td><td>J</td><td>A</td><td>S</td><td>O</td><td>N</td><td>D</td><td>J</td><td>F</td><td>M A M</td><td>J</td><td>J</td><td>A</td><td>S</td><td>O</td><td>N</td><td>D J F M</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td rowspan="19"></td><td>OPTZ2-2900</td><td colspan="2">MODIFY EXIST SWM POND ON 95 NB</td><td>$278,074.00</td><td>20</td><td>04-10-23</td><td>05-05-23</td><td>50</td><td></td><td></td><td></td><td></td><td></td><td colspan="17">▭ MODIFY EXIST SWM POND ON 95 NB</td><td></td><td></td></tr>
 <tr><td>OPTZ2-3000</td><td colspan="2">INSTALL OH SIGN STRUCTURE / GROUND MOUNTED SIGNS - 95 NB</td><td>$301,763.00</td><td>15</td><td>05-19-23</td><td>06-09-23</td><td>26</td><td></td><td></td><td></td><td></td><td></td><td colspan="18">▭ INSTALL OH SIGN STRUCTURE / GROUND MOUNTED SIGNS</td><td>- 95 NB</td></tr>
-<tr><td colspan="3">DEMO</td><td>$677,727.00</td><td>50</td><td>02-27-23</td><td>05-05-23</td><td>50</td><td></td><td></td><td></td><td></td><td colspan="19">▼━━━▼ 05-05-23, DEMO</td><td></td></tr>
-<tr><td>OPTZ2-1800</td><td colspan="2">DEMO EXISTING BRIDGE PARAPETS / DECK / SUBSTRUCTURE</td><td>$63,346.00</td><td>20</td><td>02-27-23</td><td>03-24-23</td><td>12</td><td></td><td></td><td></td><td></td><td colspan="19">🟩 DEMO EXISTING BRIDGE PARAPETS / DECK / SUBSTRUCTURE</td><td></td></tr>
+<tr><td colspan="3">DEMO</td><td>$677,727.00</td><td>50</td><td>02-27-23</td><td>05-05-23</td><td>50</td><td></td><td></td><td></td><td></td><td colspan="19">▼━━━━▼ 05-05-23, DEMO</td><td></td></tr>
+<tr><td>OPTZ2-1800</td><td colspan="2">DEMO EXISTING BRIDGE PARAPETS / DECK / SUBSTRUCTURE</td><td>$63,346.00</td><td>20</td><td>02-27-23</td><td>03-24-23</td><td>12</td><td></td><td></td><td></td><td></td><td colspan="19">▭ DEMO EXISTING BRIDGE PARAPETS / DECK / SUBSTRUCTURE</td><td></td></tr>
 <tr><td>OPTZ2-2100</td><td colspan="2">DEMO EXISTING ABUTMENT BACKWALLS / WINGWALLS</td><td>$47,509.00</td><td>15</td><td>03-06-23</td><td>03-24-23</td><td>12</td><td></td><td></td><td></td><td></td><td colspan="19">🟩 DEMO EXISTING ABUTMENT BACKWALLS / WINGWALLS</td><td></td></tr>
-<tr><td>OPTZ2-2200</td><td colspan="2">DEMO EXISTING JOINTS</td><td>$15,836.00</td><td>5</td><td>03-20-23</td><td>03-24-23</td><td>50</td><td></td><td></td><td></td><td></td><td colspan="16">▯ DEMO EXISTING JOINTS</td><td colspan="2"></td><td></td><td></td></tr>
+<tr><td>OPTZ2-2200</td><td colspan="2">DEMO EXISTING JOINTS</td><td>$15,836.00</td><td>5</td><td>03-20-23</td><td>03-24-23</td><td>50</td><td></td><td></td><td></td><td></td><td colspan="16">▯ DEMO EXISTING JOINTS</td><td colspan="2">[illegible]</td><td></td><td></td></tr>
 <tr><td>OPTZ2-2500</td><td colspan="2">REHAB EXISTING BEARING ASSEMBLIES</td><td>$551,036.00</td><td>30</td><td>03-27-23</td><td>05-05-23</td><td>50</td><td></td><td></td><td></td><td></td><td></td><td colspan="12">▭ REHAB EXISTING BEARING ASSEMBLIES</td><td colspan="5"></td><td></td><td></td></tr>
 <tr><td colspan="3">**SUBSTRUCTURE**</td><td>$734,714.00</td><td>20</td><td>03-27-23</td><td>04-21-23</td><td>12</td><td></td><td></td><td></td><td></td><td></td><td colspan="17">▼▼ 04-21-23, SUBSTRUCTURE</td><td></td><td></td></tr>
 <tr><td>OPTZ2-1600</td><td colspan="2">FPS ABUTMENT A BACKWALL / WINGWALL</td><td>$367,357.00</td><td>20</td><td>03-27-23</td><td>04-21-23</td><td>12</td><td></td><td></td><td></td><td></td><td></td><td colspan="18">▭ FPS ABUTMENT A BACKWALL / WINGWALL</td><td></td></tr>
 <tr><td>OPTZ2-1700</td><td colspan="2">FPS AUBTMENT B BACKWALL / WINGWALL</td><td>$367,357.00</td><td>20</td><td>03-27-23</td><td>04-21-23</td><td>12</td><td></td><td></td><td></td><td></td><td></td><td colspan="15">▭ FPS AUBTMENT B BACKWALL / WINGWALL</td><td></td><td></td><td></td><td></td></tr>
-<tr><td colspan="3">UTILITIES</td><td>$775,439.00</td><td>25</td><td>04-10-23</td><td>05-12-23</td><td>177</td><td></td><td></td><td></td><td></td><td></td><td colspan="15">▼ 05-12-23, UTILITIES</td><td></td><td></td><td></td><td></td></tr>
-<tr><td>OPTZ2-1000</td><td colspan="2">INSTALL CONDUITS / JB FOR FUTURE DEVICES</td><td>$221,554.00</td><td>10</td><td>04-10-23</td><td>04-21-23</td><td>22</td><td></td><td></td><td></td><td></td><td></td><td colspan="15">🟩 INSTALL CONDUITS / JB FOR FUTURE DEVICES</td><td colspan="3"></td><td></td></tr>
-<tr><td>OPTZ2-1500</td><td colspan="2">INSTALL ELECTRICAL PANEL / BACKUP GENERATOR - 95 NB</td><td>$553,885.00</td><td>25</td><td>04-10-23</td><td>05-12-23</td><td>177</td><td></td><td></td><td></td><td></td><td></td><td colspan="18">▭ INSTALL ELECTRICAL PANEL / BACKUP GENERATOR - 95 NB</td><td></td></tr>
-<tr><td colspan="3">SUPERSTRUTURE</td><td>$1,102,072.00</td><td>45</td><td>04-10-23</td><td>06-12-23</td><td>25</td><td></td><td></td><td></td><td></td><td></td><td colspan="18">▼▬▬▬▼ 06-12-23, SUPERSTRUTURE</td><td></td></tr>
-<tr><td>OPTZ2-1100</td><td colspan="2">FPS BRIDGE DECKS / JOINTS</td><td>$367,357.00</td><td>20</td><td>04-10-23</td><td>05-05-23</td><td>12</td><td></td><td></td><td></td><td></td><td></td><td colspan="18">▭ FPS BRIDGE DECKS / JOINTS . . . . . . . . . . . . . . . . . . . .</td><td></td></tr>
-<tr><td>OPTZ2-1200</td><td colspan="2">FPS APPROACH SLABS / PARAPET WALLS / BLISTERS / CPSR WALL</td><td>$367,357.00</td><td>20</td><td>05-08-23</td><td>06-05-23</td><td>12</td><td></td><td></td><td></td><td></td><td></td><td colspan="19">🟩 FPS APPROACH SLABS / PARAPET WALLS / BLISTERS / CPSR WALL</td></tr>
-<tr><td>OPTZ2-1400</td><td colspan="2">INSTALL DECK OVERLAY ON EXISTING BRIDGE DECK</td><td>$183,679.00</td><td>10</td><td>05-22-23</td><td>06-05-23</td><td>30</td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="15">☐ INSTALL DECK OVERLAY ON EXISTING BRIDGE DECK</td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">UTILITIES</td><td>$775,439.00</td><td>25</td><td>04-10-23</td><td>05-12-23</td><td>177</td><td></td><td></td><td></td><td></td><td></td><td colspan="15">▼▼ 05-12-23, UTILITIES</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>OPTZ2-1000</td><td colspan="2">INSTALL CONDUITS / JB FOR FUTURE DEVICES</td><td>$221,554.00</td><td>10</td><td>04-10-23</td><td>04-21-23</td><td>22</td><td></td><td></td><td></td><td></td><td></td><td colspan="15">▯ INSTALL CONDUITS / JB FOR FUTURE DEVICES</td><td colspan="3"></td><td></td></tr>
+<tr><td>OPTZ2-1500</td><td colspan="2">INSTALL ELECTRICAL PANEL / BACKUP GENERATOR - 95 NB</td><td>$553,885.00</td><td>25</td><td>04-10-23</td><td>05-12-23</td><td>177</td><td></td><td></td><td></td><td></td><td></td><td colspan="18">🟩 INSTALL ELECTRICAL PANEL / BACKUP GENERATOR - 95 NB</td><td></td></tr>
+<tr><td colspan="3">**SUPERSTRUTURE**</td><td>$1,102,072.00</td><td>45</td><td>04-10-23</td><td>06-12-23</td><td>25</td><td></td><td></td><td></td><td></td><td></td><td colspan="18">▼━━━━━▼ 06-12-23, SUPERSTRUTURE</td><td></td></tr>
+<tr><td>OPTZ2-1100</td><td colspan="2">FPS BRIDGE DECKS / JOINTS</td><td>$367,357.00</td><td>20</td><td>04-10-23</td><td>05-05-23</td><td>12</td><td></td><td></td><td></td><td></td><td></td><td colspan="18">▭ FPS BRIDGE DECKS / JOINTS</td><td></td></tr>
+<tr><td>OPTZ2-1200</td><td colspan="2">FPS APPROACH SLABS / PARAPET WALLS / BLISTERS / CPSR WALL</td><td>$367,357.00</td><td>20</td><td>05-08-23</td><td>06-05-23</td><td>12</td><td></td><td></td><td></td><td></td><td></td><td colspan="19">▭ FPS APPROACH SLABS / PARAPET WALLS / BLISTERS / CPSR WALL</td></tr>
+<tr><td>OPTZ2-1400</td><td colspan="2">INSTALL DECK OVERLAY ON EXISTING BRIDGE DECK</td><td>$183,679.00</td><td>10</td><td>05-22-23</td><td>06-05-23</td><td>30</td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="15">■ INSTALL DECK OVERLAY ON EXISTING BRIDGE DECK</td><td></td><td></td><td></td></tr>
 <tr><td>OPTZ2-1450</td><td colspan="2">INSTALL BRIDGE RAILING / FENCE</td><td>$183,679.00</td><td>10</td><td>05-30-23</td><td>06-12-23</td><td>25</td><td></td><td></td><td></td><td></td><td></td><td colspan="17">🟩 INSTALL BRIDGE RAILING / FENCE</td><td></td><td></td></tr>
-<tr><td colspan="3">STAGE 3A</td><td>$3,729,251.00</td><td>172</td><td>05-08-23</td><td>01-17-24</td><td>94</td><td></td><td></td><td></td><td></td><td></td><td colspan="17">▼━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━▼ 01-17-24, STAGE 3A</td><td></td><td></td></tr>
-<tr><td rowspan="29"></td><td colspan="3">ROADWAY WORK</td><td>$1,523,573.00</td><td>134</td><td>06-30-23</td><td>01-17-24</td><td>94</td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="17">▼━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━▼ 01-17-24, ROADWAY WORK</td><td></td></tr>
-<tr><td></td><td colspan="2">SWITCH TRAFFIC / INSTALL STAGE 3A MOT</td><td>$56,019.00</td><td>10</td><td>06-30-23</td><td>07-14-23</td><td>12</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="15">SWITCH TRAFFIC / INSTALL STAGE 3A MOT</td><td></td></tr>
-<tr><td></td><td>MODIFY EXISTING SIGNAL</td><td></td><td>$81,605.00</td><td>5</td><td>07-10-23</td><td>07-14-23</td><td>12</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="16">▯ MODIFY EXISTING SIGNAL</td><td></td></tr>
-<tr><td></td><td colspan="2">CONSTRUCT BPPS / BARRIER WALL / GUARDRAIL ON 95</td><td>$547,628.00</td><td>30</td><td>07-17-23</td><td>08-25-23</td><td>158</td><td></td><td></td><td></td><td></td><td></td><td colspan="2">[image: dashed lines and perforation marks]</td><td colspan="17">▭ CONSTRUCT BPPS / BARRIER WALL / GUARDRAIL ON 95</td></tr>
-<tr><td></td><td>INSTALL OH SIGN FOUNDATIONS / OH SIGN STRUCTURES</td><td></td><td>$603,525.00</td><td>30</td><td>08-28-23</td><td>10-09-23</td><td>158</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="3"></td><td colspan="13">INSTALL OH SIGN FOUNDATIONS / OH SIGN STRUCTURE</td></tr>
-<tr><td></td><td colspan="2">INSTALL STORM DRAINAGE ON 95</td><td>$139,037.00</td><td>10</td><td>12-06-23</td><td>12-19-23</td><td>94</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="4">""</td><td colspan="13">🟩 INSTALL STORM DRAINAGE ON 95</td></tr>
-<tr><td></td><td colspan="2">FINAL GRADING / STABILIZATION ON 95</td><td>$95,759.00</td><td>15</td><td>12-20-23</td><td>01-17-24</td><td>94</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="3">[illegible]</td><td></td><td colspan="12">▭ FINAL GRADING / STABILIZATION ON 95</td></tr>
-<tr><td colspan="3">DEMO</td><td>$1,010,058.00</td><td>162</td><td>05-08-23</td><td>01-03-24</td><td>0</td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="17">▼━━━━━━━━━━━━━━━━▼ 01-03-24, DEMO</td><td></td></tr>
-<tr><td></td><td colspan="2">DECOMISSION / REMOVE TMS / ITS EQUIPMENT</td><td>$332,331.00</td><td>15</td><td>12-06-23</td><td>01-03-24</td><td>0</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="4"></td><td colspan="12">[image: red rectangle] DECOMISSION / REMOVE TMS / ITS EQUIPMENT</td></tr>
+<tr><td colspan="3">STAGE 3A</td><td>$3,729,251.00</td><td>172</td><td>05-08-23</td><td>01-17-24</td><td>94</td><td></td><td></td><td></td><td></td><td></td><td colspan="17">▼━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━▼ 01-17-24, STAGE 3A</td><td></td><td></td></tr>
+<tr><td rowspan="29"></td><td colspan="3">**ROADWAY WORK**</td><td>$1,523,573.00</td><td>134</td><td>06-30-23</td><td>01-17-24</td><td>94</td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="17">▼━━━━━━━━━━━━━━━━━━━━━━━━▼ 01-17-24, ROADWAY WORK</td><td></td></tr>
+<tr><td>OPTZ3A-110</td><td colspan="2">SWITCH TRAFFIC / INSTALL STAGE 3A MOT</td><td>$56,019.00</td><td>10</td><td>06-30-23</td><td>07-14-23</td><td>12</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="15">SWITCH TRAFFIC / INSTALL STAGE 3A MOT</td><td></td></tr>
+<tr><td>OPTZ3A-120</td><td>MODIFY EXISTING SIGNAL</td><td></td><td>$81,605.00</td><td>5</td><td>07-10-23</td><td>07-14-23</td><td>12</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="16">▯ MODIFY EXISTING SIGNAL</td><td></td></tr>
+<tr><td>OPTZ3A-130</td><td colspan="2">CONSTRUCT BPPS / BARRIER WALL / GUARDRAIL ON 95</td><td>$547,628.00</td><td>30</td><td>07-17-23</td><td>08-25-23</td><td>158</td><td></td><td></td><td></td><td></td><td></td><td colspan="2">""</td><td colspan="17">▭ CONSTRUCT BPPS / BARRIER WALL / GUARDRAIL ON 95</td></tr>
+<tr><td>OPTZ3A-135</td><td>INSTALL OH SIGN FOUNDATIONS / OH SIGN STRUCTURES</td><td></td><td>$603,525.00</td><td>30</td><td>08-28-23</td><td>10-09-23</td><td>158</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="3">[image: green rectangle with dashed vertical lines]</td><td colspan="13">INSTALL OH SIGN FOUNDATIONS / OH SIGN STRUCTURE</td></tr>
+<tr><td>OPTZ3A-140</td><td colspan="2">INSTALL STORM DRAINAGE ON 95</td><td>$139,037.00</td><td>10</td><td>12-06-23</td><td>12-19-23</td><td>94</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="4">""</td><td colspan="13">🟩 INSTALL STORM DRAINAGE ON 95</td></tr>
+<tr><td>OPTZ3A-250</td><td colspan="2">FINAL GRADING / STABILIZATION ON 95</td><td>$95,759.00</td><td>15</td><td>12-20-23</td><td>01-17-24</td><td>94</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="3">| | | |</td><td></td><td colspan="12">▭ FINAL GRADING / STABILIZATION ON 95</td></tr>
+<tr><td colspan="3">DEMO</td><td>$1,010,058.00</td><td>162</td><td>05-08-23</td><td>01-03-24</td><td>0</td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="17">▼━━━━━━━━━━━━━━━━━━━━▼ 01-03-24, DEMO</td><td></td></tr>
+<tr><td></td><td colspan="2">DECOMISSION / REMOVE TMS / ITS EQUIPMENT</td><td>$332,331.00</td><td>15</td><td>12-06-23</td><td>01-03-24</td><td>0</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="4"></td><td colspan="12">🟥 DECOMISSION / REMOVE TMS / ITS EQUIPMENT</td></tr>
 <tr><td></td><td colspan="2">DEMO EXISTING BRIDGE PARAPETS / DECK / SUBSTRUCTURE</td><td>$63,346.00</td><td>20</td><td>07-17-23</td><td>08-11-23</td><td>12</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="16">🟩 DEMO EXISTING BRIDGE PARAPETS / DECK / SUBSTRUCTURE</td></tr>
 <tr><td></td><td colspan="2">DEMO EXISTING ABUTMENT BACKWALLS / WINGWALLS</td><td>$47,509.00</td><td>15</td><td>07-24-23</td><td>08-11-23</td><td>19</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="16">▭ DEMO EXISTING ABUTMENT BACKWALLS / WINGWALLS</td></tr>
 <tr><td></td><td>DEMO EXISTING JOINTS</td><td></td><td>$15,836.00</td><td>5</td><td>08-07-23</td><td>08-11-23</td><td>12</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="13">▯ DEMO EXISTING JOINTS</td><td></td><td></td><td></td></tr>
 <tr><td></td><td colspan="2">REHAB EXISTING BEARING ASSEMBLIES</td><td>$551,036.00</td><td>30</td><td>05-08-23</td><td>06-19-23</td><td>127</td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="15">▭ REHAB EXISTING BEARING ASSEMBLIES</td><td></td><td></td><td></td></tr>
-<tr><td colspan="3">SUBSTRUCTURE</td><td>$367,357.00</td><td>20</td><td>08-14-23</td><td>09-11-23</td><td>19</td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2">""</td><td colspan="15">▼▼ 09-11-23, SUBSTRUCTURE</td><td></td></tr>
+<tr><td colspan="3">SUBSTRUCTURE</td><td>$367,357.00</td><td>20</td><td>08-14-23</td><td>09-11-23</td><td>19</td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2">[illegible]</td><td colspan="15">▼▼ 09-11-23, SUBSTRUCTURE</td><td></td></tr>
 <tr><td>OPTZ3A-24(</td><td colspan="2">RECONSTRUCT ABUTMENT BACKWALLS / APPROACH SLAB JOINTS</td><td>$367,357.00</td><td>20</td><td>08-14-23</td><td>09-11-23</td><td>19</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="16">▭ RECONSTRUCT ABUTMENT BACKWALLS / APPROACH SLAB</td></tr>
 <tr><td>UTILTIES</td><td colspan="2"></td><td>$332,331.00</td><td>15</td><td>08-14-23</td><td>09-01-23</td><td>24</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="15">▼ 09-01-23, UTILTIES</td><td></td></tr>
-<tr><td>OPTZ3A-10(</td><td colspan="2">INSTALL CONDUITS / JB FOR FUTURE DEVICES</td><td>$332,331.00</td><td>15</td><td>08-14-23</td><td>09-01-23</td><td>24</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="15">🟩 INSTALL CONDUITS / JB FOR FUTURE DEVICES</td><td></td></tr>
-<tr><td colspan="3">SUPERSTRUCTURE</td><td>$495,932.00</td><td>27</td><td>08-14-23</td><td>09-20-23</td><td>12</td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td colspan="13">▼ 09-20-23, SUPERSTRUCTURE</td><td></td><td></td><td></td></tr>
-<tr><td>OPTZ3A-21(</td><td>RECONSTRUCT BRIDGE JOINTS</td><td></td><td>$275,518.00</td><td>15</td><td>08-14-23</td><td>09-01-23</td><td>12</td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2">""</td><td colspan="14">🟩 RECONSTRUCT BRIDGE JOINTS</td><td></td><td></td></tr>
-<tr><td>OPTZ3A-22(</td><td>DECK OVERLAY ON EXISTING BRIDGE</td><td></td><td>$220,414.00</td><td>12</td><td>09-05-23</td><td>09-20-23</td><td>12</td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td colspan="13">🟩 DECK OVERLAY ON EXISTING BRIDGE</td><td></td><td></td><td></td></tr>
+<tr><td>OPTZ3A-10(</td><td colspan="2">INSTALL CONDUITS / JB FOR FUTURE DEVICES</td><td>$332,331.00</td><td>15</td><td>08-14-23</td><td>09-01-23</td><td>24</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="15">▭ INSTALL CONDUITS / JB FOR FUTURE DEVICES</td><td></td></tr>
+<tr><td colspan="3">SUPERSTRUCTURE</td><td>$495,932.00</td><td>27</td><td>08-14-23</td><td>09-20-23</td><td>12</td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td colspan="13">▼▼ 09-20-23, SUPERSTRUCTURE</td><td></td><td></td><td></td></tr>
+<tr><td>OPTZ3A-21(</td><td>RECONSTRUCT BRIDGE JOINTS</td><td></td><td>$275,518.00</td><td>15</td><td>08-14-23</td><td>09-01-23</td><td>12</td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td colspan="14">🟩 RECONSTRUCT BRIDGE JOINTS</td><td></td><td></td></tr>
+<tr><td>OPTZ3A-22(</td><td>DECK OVERLAY ON EXISTING BRIDGE</td><td></td><td>$220,414.00</td><td>12</td><td>09-05-23</td><td>09-20-23</td><td>12</td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td colspan="13">[ ] DECK OVERLAY ON EXISTING BRIDGE</td><td></td><td></td><td></td></tr>
 <tr><td>OPTZ3A-23(</td><td>SHIFT LANES TO STAGE 3B</td><td></td><td>$0.00</td><td>0</td><td></td><td>09-20-23</td><td>12</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td colspan="12">◆ SHIFT LANES TO STAGE 3B</td><td></td><td></td><td></td></tr>
-<tr><td colspan="3">STAGE 3B</td><td>$13,068,818.00</td><td>234</td><td>06-30-23</td><td>06-06-24</td><td>26</td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="9"></td><td colspan="9">▼ 06-06-24, STAGE 3B</td></tr>
-<tr><td colspan="2">ROADWAY WORK</td><td></td><td>$1,565,478.00</td><td>88</td><td>09-21-23</td><td>02-01-24</td><td>83</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="4">[image: black arrow pointing down-left on dashed lines]</td><td>▬</td><td colspan="11">▼ 02-01-24, ROADWAY WORK</td></tr>
+<tr><td colspan="3">STAGE 3B</td><td>$13,068,818.00</td><td>234</td><td>06-30-23</td><td>06-06-24</td><td>26</td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="9">▼</td><td colspan="9">▼ 06-06-24, STAGE 3B</td></tr>
+<tr><td colspan="2">ROADWAY WORK</td><td></td><td>$1,565,478.00</td><td>88</td><td>09-21-23</td><td>02-01-24</td><td>83</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="4"></td><td>▬</td><td colspan="11">▼ 02-01-24, ROADWAY WORK</td></tr>
 <tr><td></td><td>SWITCH TRAFFIC / INSTALL STAGE 3B MOT</td><td></td><td>$56,019.00</td><td>10</td><td>09-21-23</td><td>10-04-23</td><td>12</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="14">🟩 SWITCH TRAFFIC / INSTALL STAGE 3B MOT</td></tr>
-<tr><td></td><td>MODIFY EXISTING SIGNAL TO FINAL CONFIGURATION</td><td></td><td>$163,210.00</td><td>10</td><td>09-28-23</td><td>10-11-23</td><td>12</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="14">☐ MODIFY EXISTING SIGNAL TO FINAL CONFIGURATION</td></tr>
-<tr><td></td><td colspan="2">DEMO / GRADE WORK FOR SIDEWALK/CURB/PAVEMENT SECTION</td><td>$63,840.00</td><td>10</td><td>10-05-23</td><td>10-18-23</td><td>83</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="14">🟩 DEMO / GRADE WORK FOR SIDEWALK/CURB/PAVEMENT</td></tr>
-<tr><td></td><td>INSTALL STORM DRAINAGE - OPITZ BLVD</td><td></td><td>$111,230.00</td><td>8</td><td>10-19-23</td><td>10-30-23</td><td>83</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="14">🟩 INSTALL STORM DRAINAGE - OPITZ BLVD</td></tr>
+<tr><td></td><td>MODIFY EXISTING SIGNAL TO FINAL CONFIGURATION</td><td></td><td>$163,210.00</td><td>10</td><td>09-28-23</td><td>10-11-23</td><td>12</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="14">■ MODIFY EXISTING SIGNAL TO FINAL CONFIGURATION</td></tr>
+<tr><td></td><td colspan="2">DEMO / GRADE WORK FOR SIDEWALK/CURB/PAVEMENT SECTION</td><td>$63,840.00</td><td>10</td><td>10-05-23</td><td>10-18-23</td><td>83</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="14">▢ DEMO / GRADE WORK FOR SIDEWALK/CURB/PAVEMENT</td></tr>
+<tr><td></td><td>INSTALL STORM DRAINAGE - OPITZ BLVD</td><td></td><td>$111,230.00</td><td>8</td><td>10-19-23</td><td>10-30-23</td><td>83</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="14">■ INSTALL STORM DRAINAGE - OPITZ BLVD</td></tr>
 <tr><td></td><td colspan="2">PLACE AGGREGATE / UNDERDRAIN / CURB &amp; GUTTER - OPTIZ BLVD</td><td>$343,282.00</td><td>12</td><td>10-31-23</td><td>11-15-23</td><td>83</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td><td colspan="13">🟩 PLACE AGGREGATE / UNDERDRAIN / CURB &amp; GUTTER</td></tr>
 <tr><td></td><td>INSTALL PAVEMENT SECTION - OPITZ BLVD</td><td></td><td>$143,034.00</td><td>5</td><td>11-16-23</td><td>11-22-23</td><td>83</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="13">▯ INSTALL PAVEMENT SECTION - OPITZ BLVD</td></tr>
 </table>
 
-<table>
-<tr><td>Actual Work<br>Remaining Work</td><td>Critical Remaining Work<br>Summary<br>◆ Milestone</td><td>Page 4 of 6</td><td>TASK filter: All Activities<br>© Oracle Corporation</td></tr>
-</table>
+- **Actual Work**
+- **Critical Remaining Work**
+- **Summary**
+- **Remaining Work** ◆
+- ◆ **Milestone**
+- **Page 4 of 6**
+- **TASK filter**: All Activities
+- **© Oracle Corporation**
 
 <!-- PAGE BREAK -->
 
@@ -613,59 +663,59 @@ PROVE SHOP DRAWINGS</td><td></td><td colspan="7">| | | |</td><td></td><td></td><
 
 <table>
 <tr><td rowspan="3" colspan="2">Activity ID</td><td rowspan="3">Activity Name</td><td rowspan="3">Budgeted Total Cost</td><td rowspan="2">Dur</td><td rowspan="2">Start</td><td rowspan="2">Finish</td><td rowspan="3">Total Float</td><td>2022 2023</td><td colspan="2">2024</td><td colspan="2">2025</td></tr>
-<tr><td>J J A S O N D J F M A M J J A S O N D</td><td>J<br>F<br>M<br>A<br>M<br>J<br>J<br>A</td><td>S<br>O<br>N<br>D</td><td>J<br>F<br>M</td><td></td></tr>
-<tr><td></td><td></td><td></td><td colspan="2">""</td><td></td><td colspan="2"></td></tr>
-<tr><td rowspan="26"></td><td>OPTZ3B-240</td><td>MODIFY RAMPS/SIDEWALK AT TELEGRAPH RD</td><td>$146,034.00</td><td>8</td><td>11-27-23</td><td>12-06-23</td><td>83</td><td colspan="5">▯ MODIFY RAMPS/SIDEWALK AT TELEGRAPH RD</td></tr>
-<tr><td>OPTZ3B-300</td><td>INSTALL REMAINING SIGANGE - OPITZ BLVD</td><td>$201,175.00</td><td>10</td><td>12-07-23</td><td>12-20-23</td><td>83</td><td colspan="5">■ INSTALL REMAINING SIGANGE - OPITZ BLVD</td></tr>
-<tr><td>OPTZ3B-310</td><td>BACKFILL RET. WALLS / GRADE &amp; STABILIZE SLOPES/DITCHES - OPITZ BLVD</td><td>$63,840.00</td><td>10</td><td>12-21-23</td><td>01-11-24</td><td>83</td><td colspan="5">☐ BACKFILL RET. WALLS / GRADE &amp; STABILIZE SL</td></tr>
-<tr><td>OPTZ3B-320</td><td>INSTALL GUARDRAIL/HANDRAIL - OPITZ BLVD</td><td>$273,814.00</td><td>15</td><td>01-12-24</td><td>02-01-24</td><td>83</td><td colspan="5">🟩 INSTALL GUARDRAIL/HANDRAIL - OPITZ BLVD</td></tr>
-<tr><td colspan="2">**SUBSTRUCTURE**</td><td>$4,587,630.00</td><td>100</td><td>06-30-23</td><td>11-20-23</td><td>128</td><td colspan="3">▼━━━━━━━━━━━━━━▼ 11-20-23, SUBSTRUCTURE</td><td></td><td></td></tr>
+<tr><td>J J A S O N D J F M A M J J A S O N D</td><td>J F M A M J J A</td><td>S O N D</td><td>J F</td><td>M</td></tr>
+<tr><td></td><td></td><td></td><td colspan="2">""</td><td></td><td colspan="2">""</td></tr>
+<tr><td rowspan="26"></td><td>OPTZ3B-24(</td><td>MODIFY RAMPS/SIDEWALK AT TELEGRAPH RD</td><td>$146,034.00</td><td>8</td><td>11-27-23</td><td>12-06-23</td><td>83</td><td colspan="5">▯ MODIFY RAMPS/SIDEWALK AT TELEGRAPH RD</td></tr>
+<tr><td>OPTZ3B-30(</td><td>INSTALL REMAINING SIGANGE - OPITZ BLVD</td><td>$201,175.00</td><td>10</td><td>12-07-23</td><td>12-20-23</td><td>83</td><td colspan="5">🟩 INSTALL REMAINING SIGANGE - OPITZ BLVD</td></tr>
+<tr><td>OPTZ3B-31(</td><td>BACKFILL RET. WALLS / GRADE &amp; STABILIZE SLOPES/DITCHES - OPITZ BLVD</td><td>$63,840.00</td><td>10</td><td>12-21-23</td><td>01-11-24</td><td>83</td><td colspan="5">□ BACKFILL RET. WALLS / GRADE &amp; STABILIZE SL</td></tr>
+<tr><td>OPTZ3B-32(</td><td>INSTALL GUARDRAIL/HANDRAIL - OPITZ BLVD</td><td>$273,814.00</td><td>15</td><td>01-12-24</td><td>02-01-24</td><td>83</td><td colspan="5">▭ INSTALL GUARDRAIL/HANDRAIL - OPITZ BLVD</td></tr>
+<tr><td colspan="2">**SUBSTRUCTURE**</td><td>$4,587,630.00</td><td>100</td><td>06-30-23</td><td>11-20-23</td><td>128</td><td colspan="3">▼━━━━━━━━━━━━━━━━▼ 11-20-23, SUBSTRUCTURE</td><td></td><td></td></tr>
 <tr><td></td><td>PIER FOUNDATIONS</td><td>$551,036.00</td><td>30</td><td>06-30-23</td><td>08-11-23</td><td>39</td><td colspan="3">[image: green rectangle legend swatch] PIER FOUNDATIONS</td><td></td><td></td></tr>
-<tr><td></td><td>PIER STEMS / CAPS</td><td>$551,036.00</td><td>30</td><td>07-24-23</td><td>09-01-23</td><td>39</td><td colspan="3">▭ PIER STEMS / CAPS</td><td colspan="2">""</td></tr>
-<tr><td></td><td>ABUTMENT A FOUNDATION</td><td>$275,518.00</td><td>15</td><td>08-07-23</td><td>08-25-23</td><td>54</td><td colspan="3">■ ABUTMENT A FOUNDATION</td><td colspan="2">|  |  |</td></tr>
-<tr><td></td><td>ABUTMENT A STEM / BACKWALL</td><td>$275,518.00</td><td>15</td><td>08-28-23</td><td>09-18-23</td><td>54</td><td colspan="3">🟩 ABUTMENT A STEM / BACKWALL</td><td colspan="2">| | |<br>| | |<br>| | |<br>| | |</td></tr>
+<tr><td></td><td>PIER STEMS / CAPS</td><td>$551,036.00</td><td>30</td><td>07-24-23</td><td>09-01-23</td><td>39</td><td colspan="3">▭ PIER STEMS / CAPS</td><td colspan="2">| | |</td></tr>
+<tr><td></td><td>ABUTMENT A FOUNDATION</td><td>$275,518.00</td><td>15</td><td>08-07-23</td><td>08-25-23</td><td>54</td><td colspan="3">■ ABUTMENT A FOUNDATION</td><td colspan="2">ǀ ǀ<br>ǀ ǀ<br>ǀ ǀ<br>ǀ ǀ</td></tr>
+<tr><td></td><td>ABUTMENT A STEM / BACKWALL</td><td>$275,518.00</td><td>15</td><td>08-28-23</td><td>09-18-23</td><td>54</td><td colspan="3">🟩 ABUTMENT A STEM / BACKWALL</td><td colspan="2">|  |  |</td></tr>
 <tr><td></td><td>ABUTMENT A RETAINING WALL</td><td>$1,161,677.00</td><td>45</td><td>09-19-23</td><td>11-20-23</td><td>54</td><td colspan="3">[image: green rectangle] ABUTMENT A RETAINING WALL</td><td colspan="2"></td></tr>
-<tr><td></td><td>ABUT B FOUNDATION</td><td>$275,518.00</td><td>15</td><td>08-14-23</td><td>09-01-23</td><td>59</td><td colspan="3">🟩 ABUT B FOUNDATION</td><td colspan="2"></td></tr>
-<tr><td></td><td>ABUT B STEM / BACKWALL</td><td>$275,518.00</td><td>15</td><td>09-05-23</td><td>09-25-23</td><td>59</td><td colspan="2">■ ABUT B STEM / BACKWALL</td><td></td><td colspan="2">I<br>I<br>I<br>I</td></tr>
-<tr><td>OPTZ3B-17(</td><td>ABUT B RETAINING WALL</td><td>$774,452.00</td><td>30</td><td>09-26-23</td><td>11-06-23</td><td>64</td><td colspan="3">dotted line pattern with legend: [image: green rectangle legend] ABUT B RETAINING WALL</td><td colspan="2"></td></tr>
-<tr><td>OPTZ3B-29(</td><td>FPS SLOPE PROTECTION AT ABUTMENTS</td><td>$367,357.00</td><td>20</td><td>09-26-23</td><td>10-23-23</td><td>148</td><td colspan="3">▭ FPS SLOPE PROTECTION AT ABUTMENTS</td><td colspan="2"></td></tr>
-<tr><td>OPTZ3B-50(</td><td>CONCRETE SURFACE / CRACK REPAIRS</td><td>$80,000.00</td><td>30</td><td>09-26-23</td><td>11-06-23</td><td>138</td><td colspan="3">▭ CONCRETE SURFACE / CRACK REPAIRS</td><td colspan="2"></td></tr>
-<tr><td colspan="2">UTILTIES</td><td>$1,329,324.00</td><td>60</td><td>10-12-23</td><td>01-15-24</td><td>12</td><td colspan="3">▼━━━━━━━━▼ 01-15-24, UTILTIES</td><td colspan="2">|  |  |</td></tr>
-<tr><td>OPTZ3B-19(</td><td>INSTALL CONDUITS / JB FOR FUTURE DEVICES</td><td>$332,331.00</td><td>15</td><td>10-12-23</td><td>11-01-23</td><td>12</td><td colspan="5">▭ INSTALL CONDUITS / JB FOR FUTURE DEVICES</td></tr>
-<tr><td>OPTZ3B-28(</td><td>COMPLETE OH SIGNS / GATES / CABINETS / LIGHTING ON OPITZ/95</td><td>$996,993.00</td><td>45</td><td>11-02-23</td><td>01-15-24</td><td>12</td><td colspan="5">▭ COMPLETE OH SIGNS / GATES / CABINETS / LIG</td></tr>
+<tr><td></td><td>ABUT B FOUNDATION</td><td>$275,518.00</td><td>15</td><td>08-14-23</td><td>09-01-23</td><td>59</td><td colspan="3">■ ABUT B FOUNDATION</td><td colspan="2">|</td></tr>
+<tr><td></td><td>ABUT B STEM / BACKWALL</td><td>$275,518.00</td><td>15</td><td>09-05-23</td><td>09-25-23</td><td>59</td><td colspan="2">▄ ABUT B STEM / BACKWALL</td><td></td><td colspan="2">I<br>I<br>I<br>I</td></tr>
+<tr><td></td><td>ABUT B RETAINING WALL</td><td>$774,452.00</td><td>30</td><td>09-26-23</td><td>11-06-23</td><td>64</td><td colspan="3">[image: green rectangle legend swatch] ABUT B RETAINING WALL</td><td colspan="2">| | |<br>|  |  |<br>|  |  |<br>|  |  |</td></tr>
+<tr><td></td><td>FPS SLOPE PROTECTION AT ABUTMENTS</td><td>$367,357.00</td><td>20</td><td>09-26-23</td><td>10-23-23</td><td>148</td><td colspan="3">🟩 FPS SLOPE PROTECTION AT ABUTMENTS</td><td colspan="2"></td></tr>
+<tr><td></td><td>CONCRETE SURFACE / CRACK REPAIRS</td><td>$80,000.00</td><td>30</td><td>09-26-23</td><td>11-06-23</td><td>138</td><td colspan="3">[image: green rectangle] CONCRETE SURFACE / CRACK REPAIRS</td><td colspan="2"></td></tr>
+<tr><td colspan="2">UTILTIES</td><td>$1,329,324.00</td><td>60</td><td>10-12-23</td><td>01-15-24</td><td>12</td><td colspan="3">▼━━━━━━━━▼ 01-15-24, UTILTIES</td><td colspan="2">! !<br>! !<br>! !</td></tr>
+<tr><td></td><td>INSTALL CONDUITS / JB FOR FUTURE DEVICES</td><td>$332,331.00</td><td>15</td><td>10-12-23</td><td>11-01-23</td><td>12</td><td colspan="5">▭ INSTALL CONDUITS / JB FOR FUTURE DEVICES</td></tr>
+<tr><td></td><td>COMPLETE OH SIGNS / GATES / CABINETS / LIGHTING ON OPITZ/95</td><td>$996,993.00</td><td>45</td><td>11-02-23</td><td>01-15-24</td><td>12</td><td colspan="5">▭ COMPLETE OH SIGNS / GATES / CABINETS / LIG</td></tr>
 <tr><td colspan="2">**SUPERSTRUCTURE**</td><td>$5,586,386.00</td><td>162</td><td>10-12-23</td><td>06-06-24</td><td>26</td><td colspan="5">▼ 06-06-24, SUPERSTRUCTURE</td></tr>
-<tr><td></td><td>COMPLETE BRIDGE MEDIAN / WALLS / ATTENUATOR / GUARDRAIL ON BRIDGE</td><td>$551,036.00</td><td>30</td><td>10-12-23</td><td>11-22-23</td><td>12</td><td colspan="5">[ ] COMPLETE BRIDGE MEDIAN / WALLS / ATTENUATOR</td></tr>
+<tr><td></td><td>COMPLETE BRIDGE MEDIAN / WALLS / ATTENUATOR / GUARDRAIL ON BRIDGE</td><td>$551,036.00</td><td>30</td><td>10-12-23</td><td>11-22-23</td><td>12</td><td colspan="5">[image: green rectangle] COMPLETE BRIDGE MEDIAN / WALLS / ATTENUATOR</td></tr>
 <tr><td></td><td>ERECT STRUCTURAL STEEL</td><td>$1,102,071.00</td><td>60</td><td>12-20-23</td><td>03-20-24</td><td>0</td><td colspan="3">ERECT STRUCTURAL STEEL</td><td colspan="2"></td></tr>
-<tr><td></td><td>INSTALL UNDERBRIDGE CONDUIT SYSTEMS</td><td>$332,331.00</td><td>15</td><td>01-11-24</td><td>01-31-24</td><td>0</td><td colspan="3">🟥 INSTALL UNDERBRIDGE CONDUIT S</td><td colspan="2">S YSTEMS</td></tr>
+<tr><td></td><td>INSTALL UNDERBRIDGE CONDUIT SYSTEMS</td><td>$332,331.00</td><td>15</td><td>01-11-24</td><td>01-31-24</td><td>0</td><td colspan="3">▀ INSTALL UNDERBRIDGE CONDUIT S</td><td colspan="2">S YSTEMS</td></tr>
 <tr><td></td><td>FPS BRIDGE DECKS</td><td>$1,102,071.00</td><td>60</td><td>01-18-24</td><td>04-10-24</td><td>0</td><td></td><td colspan="2">▬ FPS BRIDGE DECKS</td><td colspan="2">ı   ı<br>ı   ı<br>ı   ı<br>ı   ı</td></tr>
 <tr><td></td><td>FPS APPROACH SLABS / PARAPET WALLS</td><td>$826,553.00</td><td>45</td><td>02-15-24</td><td>04-17-24</td><td>0</td><td></td><td colspan="4">FPS APPROACH SLABS / PARAPET W</td></tr>
 <tr><td></td><td>INSTALL TMS/GATES ON BRIDGE DECK</td><td>$332,331.00</td><td>15</td><td>02-22-24</td><td>03-13-24</td><td>0</td><td></td><td colspan="4">🟥 INSTALL TMS/GATES ON BRIDGE DECK</td></tr>
 <tr><td></td><td>GROOVING / STRIPING BRIDGE DECKS</td><td>$91,839.00</td><td>5</td><td>04-18-24</td><td>04-24-24</td><td>56</td><td></td><td colspan="4">▯ GROOVING / STRIPING BRIDGE DE</td></tr>
-<tr><td rowspan="2">[image: vertical bars of blue, green, yellow, blue, red, cyan]</td><td></td><td>INSTALL FENCE / RAILINGS</td><td>$275,518.00</td><td>15</td><td>04-11-24</td><td>05-01-24</td><td>19</td><td></td><td colspan="4">▭ INSTALL FENCE / RAILINGS</td></tr>
-<tr><td></td><td>STRIP OVERHANGS / FINAL PATCHING AND RUBBING</td><td>$275,518.00</td><td>15</td><td>04-18-24</td><td>05-08-24</td><td>26</td><td></td><td colspan="4">▭ STRIP OVERHANGS / FINAL PATCH</td></tr>
+<tr><td rowspan="2"></td><td></td><td>INSTALL FENCE / RAILINGS</td><td>$275,518.00</td><td>15</td><td>04-11-24</td><td>05-01-24</td><td>19</td><td></td><td colspan="4">🟩 INSTALL FENCE / RAILINGS</td></tr>
+<tr><td></td><td>STRIP OVERHANGS / FINAL PATCHING AND RUBBING</td><td>$275,518.00</td><td>15</td><td>04-18-24</td><td>05-08-24</td><td>26</td><td></td><td colspan="4">🟩 STRIP OVERHANGS / FINAL PATCH</td></tr>
 <tr><td rowspan="4"></td><td></td><td>COMPLETE SIGNAL FOR REVERSIBLE RAMP</td><td>$326,421.00</td><td>20</td><td>04-11-24</td><td>05-08-24</td><td>46</td><td></td><td colspan="4">▭ COMPLETE SIGNAL F OR REVERSI</td></tr>
-<tr><td></td><td>PAINT/COAT STRUCTURAL STEEL / SUBSTRUCTURE ELEMENTS</td><td>$80,000.00</td><td>20</td><td>05-09-24</td><td>06-06-24</td><td>26</td><td></td><td colspan="4">☐ PAINT/COAT STRUCTURAL STE</td></tr>
+<tr><td></td><td>PAINT/COAT STRUCTURAL STEEL / SUBSTRUCTURE ELEMENTS</td><td>$80,000.00</td><td>20</td><td>05-09-24</td><td>06-06-24</td><td>26</td><td></td><td colspan="4">[ ] PAINT/COAT STRUCTURAL STE</td></tr>
 <tr><td></td><td>INSTALL BRIDGE LIGHT POLES</td><td>$290,697.00</td><td>20</td><td>04-18-24</td><td>05-15-24</td><td>41</td><td></td><td colspan="4">▭ INSTALL BRIDGE LIGHT POLES</td></tr>
 <tr><td></td><td>REVERSIBLE RAMP READY TO OPEN</td><td>$0.00</td><td>0</td><td></td><td>05-15-24</td><td>41</td><td></td><td colspan="4">◆ REVERSIBLE RAMP READY TO OP</td></tr>
-<tr><td rowspan="4"></td><td colspan="2">**STAGE 4**</td><td>$743,181.00</td><td>30</td><td>05-02-24</td><td>06-13-24</td><td>19</td><td></td><td colspan="2">▼▼ 06-13-24, STAGE 4</td><td colspan="2">| | |</td></tr>
+<tr><td rowspan="4"></td><td colspan="2">STAGE 4</td><td>$743,181.00</td><td>30</td><td>05-02-24</td><td>06-13-24</td><td>19</td><td></td><td colspan="2">▼▼ 06-13-24, STAGE 4</td><td colspan="2"></td></tr>
 <tr><td colspan="2">ROADWAY WORK</td><td>$743,181.00</td><td>30</td><td>05-02-24</td><td>06-13-24</td><td>19</td><td colspan="5">▼ 06-13-24, ROADWAY WORK</td></tr>
 <tr><td>OPTZ4-1000</td><td>REMOVE REMAIING MOT DEVICES / SHIFT TRAFFIC TO PERMANENT CONFIGURA</td><td>$28,010.00</td><td>5</td><td>05-02-24</td><td>05-08-24</td><td>19</td><td></td><td colspan="4">▯ REMOVE REMAIING MOT DEVICES</td></tr>
-<tr><td>OPTZ4-1100</td><td>FINAL MILLAND OVERLAY / STRIPING - BRIDGE / OPITZ APPROACHES</td><td>$715,171.00</td><td>25</td><td>05-09-24</td><td>06-13-24</td><td>19</td><td></td><td colspan="4">[image: green rectangle legend] FINAL MILLAND OVERLAY / ST</td></tr>
-<tr><td colspan="3">REVERSIBLE T-RAMP</td><td>$6,264,554.00</td><td>151</td><td>12-06-23</td><td>07-15-24</td><td>0</td><td colspan="5">▼ 07-15-24, REVERSIBLE T-R</td></tr>
-<tr><td rowspan="10">[image: vertical color bars with grid lines]</td><td colspan="2">STAGE 3</td><td>$5,013,254.00</td><td>151</td><td>12-06-23</td><td>07-15-24</td><td>0</td><td colspan="5">▼━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━▼ 07-15-24, STAGE 3</td></tr>
+<tr><td>OPTZ4-1100</td><td>FINAL MILL AND OVERLAY / STRIPING - BRIDGE / OPITZ APPROACHES</td><td>$715,171.00</td><td>25</td><td>05-09-24</td><td>06-13-24</td><td>19</td><td></td><td colspan="4">[image: green rectangle] FINAL MILLAND OVERLAY / ST</td></tr>
+<tr><td colspan="3">REVERSIBLE T-RAMP</td><td>$6,264,554.00</td><td>151</td><td>12-06-23</td><td>07-15-24</td><td>0</td><td colspan="5">▼━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━▼ 07-15-24, REVERSIBLE T-R[</td></tr>
+<tr><td rowspan="10">""</td><td colspan="2">STAGE 3</td><td>$5,013,254.00</td><td>151</td><td>12-06-23</td><td>07-15-24</td><td>0</td><td colspan="5">▼━━━━━━━━━━━━━━━━━━━━━▼ 07-15-24, STAGE 3</td></tr>
 <tr><td>TRMP-1000</td><td>SAW CUT / DEMO ASPHALT ON 95 / EXPRESS LANE SHOULDERS</td><td>$143,034.00</td><td>5</td><td>12-06-23</td><td>12-12-23</td><td>0</td><td colspan="5">▮ SAW CUT / DEMO ASPHALT ON 95 / EXPRESS LANE</td></tr>
 <tr><td>TRMP-1020</td><td>INITIAL GRADING FOR REVERSIBLE RAMP WORK</td><td>$63,840.00</td><td>10</td><td>12-13-23</td><td>01-03-24</td><td>0</td><td></td><td colspan="4">INITIAL GRADING FOR REVERSIBLE RAMP WOR</td></tr>
 <tr><td>TRMP-1080</td><td>INSTALL ABUT C FOUNDATION PILES</td><td>$220,414.00</td><td>12</td><td>01-04-24</td><td>01-19-24</td><td>0</td><td></td><td colspan="4">🟥 INSTALL ABUT C FOUNDATION PILES</td></tr>
 <tr><td>TRMP-1100</td><td>INSTALL DEEP DRAINAGE PIPE IN MEDIAN 95</td><td>$139,037.00</td><td>10</td><td>01-04-24</td><td>01-17-24</td><td>2</td><td rowspan="2" colspan="5">🟩 INSTALL DEEP DRAINAGE PIPE IN MEDIAN 95<br>🟥 INSTALL MSE WALLS / DRAINAGE</td></tr>
 <tr><td>TRMP-1200</td><td>INSTALL MSE WALLS / DRAINAGE</td><td>$645,376.00</td><td>30</td><td>01-22-24</td><td>03-01-24</td><td>0</td></tr>
-<tr><td>TRMP-1300</td><td>FPS ABUT C FTG / STEM</td><td>$367,357.00</td><td>25</td><td>02-12-24</td><td>03-15-24</td><td>0</td><td></td><td colspan="2">🟥 FPS ABUT C FTG / STEM</td><td colspan="2">""</td></tr>
+<tr><td>TRMP-1300</td><td>FPS ABUT C FTG / STEM</td><td>$367,357.00</td><td>25</td><td>02-12-24</td><td>03-15-24</td><td>0</td><td></td><td colspan="2">▬ FPS ABUT C FTG / STEM</td><td colspan="2"></td></tr>
 <tr><td>TRMP-1500</td><td>INSTALL MOMENTS SLABS / PARAPET WALLS / BARRIER WALLS</td><td>$774,452.00</td><td>28</td><td>03-04-24</td><td>04-10-24</td><td>0</td><td></td><td rowspan="3" colspan="4">🟥 INSTALL MOMENTS SLABS / PARAPET<br>🟩 INSTALL LIGHTING CONDUIT, JB<br>🟥 COMPLETE APPROACH SLAB / PAV</td></tr>
 <tr><td>TRMP-1550</td><td>INSTALL LIGHTING CONDUIT, JB</td><td>$218,022.00</td><td>15</td><td>03-25-24</td><td>04-12-24</td><td>16</td><td></td></tr>
 <tr><td>TRMP-1600</td><td>COMPLETE APPROACH SLAB / PAVEMENT SECTION</td><td>$572,137.00</td><td>18</td><td>04-11-24</td><td>05-06-24</td><td>0</td><td></td></tr>
 </table>
 
 <table>
-<tr><td>Actual Work<br>Remaining Work</td><td>Critical Remaining Work ▼▬▼ Summary<br>◆ Milestone</td><td>Page 5 of 6</td><td>TASK filter: All Activities<br>© Oracle Corporation</td></tr>
+<tr><td>Actual Work<br>Remaining Work</td><td>Critical Remaining Work<br>Milestone</td><td>Page 5 of 6</td><td>TASK filter: All Activities<br>© Oracle Corporation</td></tr>
 </table>
 
 <!-- PAGE BREAK -->
@@ -679,7 +729,7 @@ PROVE SHOP DRAWINGS</td><td></td><td colspan="7">| | | |</td><td></td><td></td><
 <tr><td>J J A S O N D J F M A M J J A S O N D J F M A M J J A S O N D</td><td>J F M</td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td>TRMP-1800</td><td>INSTALL GUARDRAIL, SIGNAGE, LIGHT POLES ON REVERSIBLE RAMP</td><td>$290,697.00</td><td>18</td><td>05-07-24</td><td>05-31-24</td><td>0</td><td colspan="3">🟥 INSTALL GUARDRAIL, SIGNAGE</td></tr>
-<tr><td></td><td>TRMP-1850</td><td>INSTALL ITS/TMS, LIGHTING, SIGNAGE FOUNDATIONS/INFRASTRUCTURE</td><td>$443,108.00</td><td>25</td><td>12-06-23</td><td>01-17-24</td><td>0</td><td colspan="3">[image: red rectangle] INSTALL ITS/TMS, LIGHTING, SIGNAGE FOUND</td></tr>
+<tr><td></td><td>TRMP-1850</td><td>INSTALL ITS/TMS, LIGHTING, SIGNAGE FOUNDATIONS/INFRASTRUCTURE</td><td>$443,108.00</td><td>25</td><td>12-06-23</td><td>01-17-24</td><td>0</td><td colspan="3">▬ INSTALL ITS/TMS, LIGHTING, SIGNAGE FOUND</td></tr>
 <tr><td></td><td>TRMP-1900</td><td>INSTALL ITS/TMS EQUIPMENT</td><td>$443,108.00</td><td>25</td><td>12-20-23</td><td>01-31-24</td><td>0</td><td>[image: red rectangle] INSTALL ITS/TMS EQUIPMENT</td><td colspan="2"></td></tr>
 <tr><td></td><td>TRMP-2200</td><td>ITS / TMS INTEGRATION / SYSTEM TESTING (LEVEL A)</td><td>$664,662.00</td><td>30</td><td>02-01-24</td><td>03-13-24</td><td>0</td><td rowspan="3" colspan="3">ITS / TMS INTEGRATION / SYSTEM TEST<br>TMS PROGRAMMING / TMS<br>REMOVE MOT DEVICES / S</td></tr>
 <tr><td></td><td>TRMP-2300</td><td>TMS PROGRAMMING / TMS INTEGRATION (TMS CONTRACTOR) (LEVEL B)</td><td>$0.00</td><td>120</td><td>03-14-24</td><td>07-11-24</td><td>0</td></tr>
@@ -688,16 +738,18 @@ PROVE SHOP DRAWINGS</td><td></td><td colspan="7">| | | |</td><td></td><td></td><
 <tr><td></td><td>TRMP-3000</td><td>INSTALL PAVEMENT SECTION ON 95 / EXPRESS LANE SHLDR WORK AT T-RAMP</td><td>$858,205.00</td><td>30</td><td>03-04-24</td><td>04-12-24</td><td>9</td><td colspan="3">🟩 INSTALL PAVEMENT SECTION ON 95</td></tr>
 <tr><td></td><td>TRMP-3100</td><td>INSTALL BARRIER WALL / GUARDRAIL ON 95 / EXPRESS LANE SHLDR WORK AT T-</td><td>$365,085.00</td><td>20</td><td>04-15-24</td><td>05-10-24</td><td>9</td><td rowspan="2" colspan="3">▭ INSTALL BARRIER WALL / GUARDR<br>▯ REMOVE MOT DEVICES ON 95 / E</td></tr>
 <tr><td></td><td>TRMP-3600</td><td>REMOVE MOT DEVICES ON 95 / EXPRESS LANES - SHIFT TO FINAL CONFIGURATI</td><td>$28,010.00</td><td>5</td><td>05-13-24</td><td>05-17-24</td><td>9</td></tr>
-<tr><td></td><td colspan="2">PROJECT CLOSEOUT</td><td>$1,326,276.84</td><td>64</td><td>04-15-24</td><td>07-15-24</td><td>20</td><td colspan="3">▼━━━━━━━━━━━━━━━━━━ 07-15-24, PROJECT CLOSE</td></tr>
+<tr><td></td><td colspan="2">PROJECT CLOSEOUT</td><td>$1,326,276.84</td><td>64</td><td>04-15-24</td><td>07-15-24</td><td>20</td><td colspan="3">▼━━━━━━━━━━━━━━━ 07-15-24, PROJECT CLOSE</td></tr>
 <tr><td></td><td colspan="2">PROJECT COMPLETION</td><td>$1,326,276.84</td><td>64</td><td>04-15-24</td><td>07-15-24</td><td>20</td><td colspan="2">▼ 07-15-24, PROJECT COMF</td><td></td></tr>
 <tr><td></td><td>GEN-2450</td><td>CLEAN / VIDEO INSPECT STORM PIPE AND UNDERDRAIN</td><td>$200,000.00</td><td>25</td><td>04-15-24</td><td>05-17-24</td><td>39</td><td colspan="3">▭ CLEAN / VIDEO INSPECT STORM</td></tr>
-<tr><td></td><td>GEN-2500</td><td>FINAL MILL AND OVERLAY / STRIPING - 95 / EXPRESS LANES</td><td>$1,001,239.00</td><td>30</td><td>06-03-24</td><td>07-15-24</td><td>0</td><td colspan="3">🟥 FINAL MILLAND OVERLAY</td></tr>
-<tr><td></td><td>GEN-2700</td><td>FINAL GRADING / STABILIZATION</td><td>$125,037.84</td><td>20</td><td>06-03-24</td><td>06-28-24</td><td>30</td><td colspan="3">[ ] FINAL GRADING / STABILIZATION</td></tr>
+<tr><td></td><td>GEN-2500</td><td>FINAL MILL AND OVERLAY / STRIPING - 95 / EXPRESS LANES</td><td>$1,001,239.00</td><td>30</td><td>06-03-24</td><td>07-15-24</td><td>0</td><td colspan="3">▭ FINAL MILLAND OVERLAY</td></tr>
+<tr><td></td><td>GEN-2700</td><td>FINAL GRADING / STABILIZATION</td><td>$125,037.84</td><td>20</td><td>06-03-24</td><td>06-28-24</td><td>30</td><td colspan="3">🟩 FINAL GRADING / STABILIZA</td></tr>
 </table>
 
-<table>
-<tr><td>[image: blue bar] Actual Work<br>[image: green bar] Remaining Work</td><td>[image: red bar] Critical Remaining Work ▼ Summary<br>◆ ◆ Milestone</td><td>Page 6 of 6</td><td>TASK filter: All Activities<br>© Oracle Corporation</td></tr>
-</table>
+[icon: blue bar] Actual Work [icon: red bar] Critical Remaining Work [icon: black summary bar] Summary
+[icon: green bar] Remaining Work ◆ Milestone
+Page 6 of 6
+TASK filter: All Activities
+© Oracle Corporation
 
 <!-- PAGE BREAK -->
 
@@ -714,7 +766,7 @@ SHIRLEY CONTRACTING COMPANY, LLC
 **Monthly Payment Schedule**
 
 <table>
-<tr><td>Period Ending (Month)</td><td>Projected Monthly Total:</td><td>Projected Cumulative Total:</td></tr>
+<tr><td>Period Ending<br>(Month)</td><td>Projected Monthly Total:</td><td>Projected Cumulative Total:</td></tr>
 <tr><td>September 2022</td><td>$ 1,579,886</td><td>$ 1,579,886</td></tr>
 <tr><td>October 2022</td><td>$ 1,849,159</td><td>$ 3,429,045</td></tr>
 <tr><td>November 2022</td><td>$ 1,072,060</td><td>$ 4,501,105</td></tr>
@@ -750,10 +802,43 @@ SHIRLEY CONTRACTING COMPANY, LLC
 
 SHIRLEY CONTRACTING COMPANY, LLC
 
-<figure type="CHART">Projected Revenue Curve
+<figure type="CHART">
+Projected Revenue Curve
 
+<table>
+<tr><td>Date</td><td>Monthly Value</td><td>Cummulative Value</td></tr>
+<tr><td>Sep-22</td><td>~$1,600,000</td><td>~$3,400,000</td></tr>
+<tr><td>Oct-22</td><td>~$2,000,000</td><td>~$4,600,000</td></tr>
+<tr><td>Nov-22</td><td>~$1,100,000</td><td>~$6,500,000</td></tr>
+<tr><td>Dec-22</td><td>~$1,900,000</td><td>~$9,600,000</td></tr>
+<tr><td>Jan-23</td><td>~$4,000,000</td><td>~$14,000,000</td></tr>
+<tr><td>Feb-23</td><td>~$3,900,000</td><td>~$16,600,000</td></tr>
+<tr><td>Mar-23</td><td>~$2,600,000</td><td>~$18,300,000</td></tr>
+<tr><td>Apr-23</td><td>~$2,100,000</td><td>~$22,700,000</td></tr>
+<tr><td>May-23</td><td>~$4,200,000</td><td>~$25,800,000</td></tr>
+<tr><td>Jun-23</td><td>~$3,700,000</td><td>~$29,900,000</td></tr>
+<tr><td>Jul-23</td><td>~$4,000,000</td><td>~$33,000,000</td></tr>
+<tr><td>Aug-23</td><td>~$3,400,000</td><td>~$35,900,000</td></tr>
+<tr><td>Sep-23</td><td>~$3,100,000</td><td>~$38,000,000</td></tr>
+<tr><td>Oct-23</td><td>~$2,000,000</td><td>~$39,600,000</td></tr>
+<tr><td>Nov-23</td><td>~$1,900,000</td><td>~$41,500,000</td></tr>
+<tr><td>Dec-23</td><td>~$2,100,000</td><td>~$43,000,000</td></tr>
+<tr><td>Jan-24</td><td>~$1,600,000</td><td>~$46,100,000</td></tr>
+<tr><td>Feb-24</td><td>~$2,800,000</td><td>~$48,500,000</td></tr>
+<tr><td>Mar-24</td><td>~$2,800,000</td><td>~$51,000,000</td></tr>
+<tr><td>Apr-24</td><td>~$2,100,000</td><td>~$53,100,000</td></tr>
+<tr><td>May-24</td><td>~$2,400,000</td><td>~$55,600,000</td></tr>
+<tr><td>Jun-24</td><td>~$2,700,000</td><td>~$57,600,000</td></tr>
+<tr><td>Jul-24</td><td>~$1,900,000</td><td>~$58,300,000</td></tr>
+<tr><td>Aug-24</td><td>~$1,000,000</td><td>~$58,900,000</td></tr>
+<tr><td>Sep-24</td><td>~$600,000</td><td>~$59,200,000</td></tr>
+<tr><td>Oct-24</td><td>~$300,000</td><td></td></tr>
+</table>
 
-<description>Combo chart titled "Projected Revenue Curve" with a gray plot area. Y-axis labeled "Revenue" ranges from $- to $70,000,000 in $10,000,000 steps. X-axis labeled "Date" shows labels Sep-22, Dec-22, Mar-23, Jun-23, Sep-23, Dec-23, Mar-24, Jun-24, Sep-24 rotated 45 degrees. Blue-purple bars with black outlines represent "Monthly Value" and stay small, roughly $1,000,000 to $4,000,000 per month, peaking around Jun-23 and Sep-23 and tapering to near zero by Sep-24. A magenta line labeled "Cummulative Value" rises steadily from about $3,500,000 in Sep-22 to about $59,000,000 near Sep-24, with a steeper climb in 2023 and a flattening curve in 2024. Legend sits at the right-middle of the chart in a box.</description>
-<table><thead><tr><th>Date</th><th>Monthly Value (approx.)</th><th>Cumulative Value (approx.)</th></tr></thead><tbody><tr><td>Sep-22</td><td>$1,500,000</td><td>$3,500,000</td></tr><tr><td>Dec-22</td><td>$1,800,000</td><td>$14,000,000</td></tr><tr><td>Mar-23</td><td>$2,500,000</td><td>$18,000,000</td></tr><tr><td>Jun-23</td><td>$3,700,000</td><td>$33,000,000</td></tr><tr><td>Sep-23</td><td>$2,900,000</td><td>$38,000,000</td></tr><tr><td>Dec-23</td><td>$2,000,000</td><td>$43,000,000</td></tr><tr><td>Mar-24</td><td>$2,700,000</td><td>$52,000,000</td></tr><tr><td>Jun-24</td><td>$2,400,000</td><td>$57,500,000</td></tr><tr><td>Sep-24</td><td>$500,000</td><td>$59,000,000</td></tr></tbody></table></figure>
+Revenue
+Date
 
-<!-- doc_id=parse-01m7ryfzw3m67kw9a9q3jq912q -->
+<description>Combo chart: monthly value bars (blue-violet, outlined) with a magenta cumulative value line, on a grey plot area. Bars and line are read against the $0-$70,000,000 revenue axis; the cumulative line ends at Sep-24. Bar and line values are estimates, not printed on the marks.</description>
+</figure>
+
+<!-- doc_id=parse-01mad6617ca4dmh6yvdks2cvt3 -->

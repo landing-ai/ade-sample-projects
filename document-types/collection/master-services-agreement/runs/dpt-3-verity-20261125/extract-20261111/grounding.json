@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 6,
+  "page_count": 7,
+  "preview_pages": [
+    1,
+    2,
+    5,
+    6
+  ],
+  "fields": [
+    {
+      "path": "order_form.payment_term",
+      "label": "Payment term",
+      "value": "Net 60",
+      "page": 6,
+      "box": {
+        "xmin": 0.19122,
+        "ymin": 0.392,
+        "xmax": 0.22724,
+        "ymax": 0.40037
+      },
+      "range": {
+        "end": 13576,
+        "start": 13570
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "order_form-payment_term.png"
+    },
+    {
+      "path": "order_form.subscription_periods[0].line_items[2].item",
+      "label": "Subscription",
+      "value": "PowerPolicy Professional Subscription",
+      "page": 6,
+      "box": {
+        "xmin": 0.06783,
+        "ymin": 0.64732,
+        "xmax": 0.31301,
+        "ymax": 0.65826
+      },
+      "range": {
+        "end": 14483,
+        "start": 14446
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "order_form-subscription_periods-0-line_items-2-item.png"
+    },
+    {
+      "path": "order_form.subscription_periods[0].line_items[2].quantity",
+      "label": "Users",
+      "value": 89,
+      "page": 6,
+      "box": {
+        "xmin": 0.7791,
+        "ymin": 0.6473,
+        "xmax": 0.79509,
+        "ymax": 0.65649
+      },
+      "range": {
+        "end": 14550,
+        "start": 14548
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "order_form-subscription_periods-0-line_items-2-quantity.png"
+    },
+    {
+      "path": "order_form.subscription_periods[0].line_items[2].total_usd",
+      "label": "Total usd",
+      "value": 993.21,
+      "page": 6,
+      "box": {
+        "xmin": 0.88314,
+        "ymin": 0.64737,
+        "xmax": 0.93223,
+        "ymax": 0.65743
+      },
+      "range": {
+        "end": 14566,
+        "start": 14560
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "order_form-subscription_periods-0-line_items-2-total_usd.png"
+    },
+    {
+      "path": "order_form.subscription_periods[0].period_total_usd",
+      "label": "Prorated total",
+      "value": 1260.69,
+      "page": 6,
+      "box": {
+        "xmin": 0.87061,
+        "ymin": 0.69918,
+        "xmax": 0.9349,
+        "ymax": 0.7103
+      },
+      "range": {
+        "end": 15025,
+        "start": 15016
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "order_form-subscription_periods-0-period_total_usd.png"
+    }
+  ]
+}

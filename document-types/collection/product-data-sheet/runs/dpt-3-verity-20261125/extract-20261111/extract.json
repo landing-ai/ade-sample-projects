@@ -1,0 +1,1911 @@
+{
+  "extraction": {
+    "application_notes": [
+      {
+        "document_number": "PRD-08407",
+        "title": "LM Module Platform Mounting Guide"
+      },
+      {
+        "document_number": "PRD-04814",
+        "title": "Design Options for Wolfspeed® Silicon Carbide MOSFET Gate Bias Power Supplies"
+      },
+      {
+        "document_number": "PRD-09301",
+        "title": "Gate Driver Design for SiC Power Modules"
+      },
+      {
+        "document_number": "PRD-06379",
+        "title": "Environmental Considerations for Power Electronics Systems"
+      },
+      {
+        "document_number": "PRD-07845",
+        "title": "Power Module Baseplate Capacitance and Electromagnetic Compatibility"
+      },
+      {
+        "document_number": "PRD-07933",
+        "title": "Wolfspeed Power Module Thermal Interface Material Application User Guide"
+      },
+      {
+        "document_number": "PRD-08376",
+        "title": "Thermal Characterization Methods and Applications"
+      },
+      {
+        "document_number": "PRD-08710",
+        "title": "Measuring Stray Inductance in Power Electronics Systems"
+      },
+      {
+        "document_number": "PRD-08911",
+        "title": "Considerations for Current Balancing in Paralleled SiC Power Modules"
+      },
+      {
+        "document_number": "PRD-09035",
+        "title": "Power Module RC Thermal Models User Guide"
+      }
+    ],
+    "characteristics_table": [
+      {
+        "conditions": "VGS = 0 V, TvJ = -55 °C",
+        "max": null,
+        "min": "3300",
+        "parameter": "Drain-Source Breakdown Voltage",
+        "symbol": "V(BR)DSS",
+        "typ": null,
+        "unit": "V"
+      },
+      {
+        "conditions": "VDS = VGS, ID = 530 mA",
+        "max": "4.4",
+        "min": "2.6",
+        "parameter": "Gate Threshold Voltage",
+        "symbol": "VGS(th)",
+        "typ": "3.5",
+        "unit": "V"
+      },
+      {
+        "conditions": "VDS = VGS, ID = 530 mA, TvJ = 175 °C",
+        "max": null,
+        "min": null,
+        "parameter": "Gate Threshold Voltage",
+        "symbol": "VGS(th)",
+        "typ": "2.6",
+        "unit": "V"
+      },
+      {
+        "conditions": "VGS = 0 V, VDS = 3300 V",
+        "max": "400",
+        "min": null,
+        "parameter": "Zero Gate Voltage Drain Current",
+        "symbol": "IDSS",
+        "typ": "20",
+        "unit": "µA"
+      },
+      {
+        "conditions": "VGS = 18 V, VDS = 0 V",
+        "max": "5000",
+        "min": null,
+        "parameter": "Gate-Source Leakage Current",
+        "symbol": "IGSS",
+        "typ": "200",
+        "unit": "nA"
+      },
+      {
+        "conditions": "VGS = 18 V, ID = 900 A",
+        "max": "2.6",
+        "min": null,
+        "parameter": "Drain-Source On-State Resistance (Devices Only)",
+        "symbol": "RDS(on)",
+        "typ": "2.0",
+        "unit": "mΩ"
+      },
+      {
+        "conditions": "VGS = 18 V, ID = 900 A, TvJ = 175 °C",
+        "max": null,
+        "min": null,
+        "parameter": "Drain-Source On-State Resistance (Devices Only)",
+        "symbol": "RDS(on)",
+        "typ": "5.0",
+        "unit": "mΩ"
+      },
+      {
+        "conditions": "VDS = 20 V, IDS = 900 A",
+        "max": null,
+        "min": null,
+        "parameter": "Transconductance",
+        "symbol": "gfs",
+        "typ": "617",
+        "unit": "S"
+      },
+      {
+        "conditions": "VDS = 20 V, IDS = 900 A, TvJ = 175 °C",
+        "max": null,
+        "min": null,
+        "parameter": "Transconductance",
+        "symbol": "gfs",
+        "typ": "619",
+        "unit": "S"
+      },
+      {
+        "conditions": "f = 100 kHz",
+        "max": null,
+        "min": null,
+        "parameter": "Internal Gate Resistance",
+        "symbol": "RG(int)",
+        "typ": "0.5",
+        "unit": "Ω"
+      },
+      {
+        "conditions": "VGS = 0 V, VDS = 1800 V, VAC = 25 mV, f = 100 kHz",
+        "max": null,
+        "min": null,
+        "parameter": "Input Capacitance",
+        "symbol": "Ciss",
+        "typ": "159.9",
+        "unit": "nF"
+      },
+      {
+        "conditions": "VGS = 0 V, VDS = 1800 V, VAC = 25 mV, f = 100 kHz",
+        "max": null,
+        "min": null,
+        "parameter": "Output Capacitance",
+        "symbol": "Coss",
+        "typ": "2.4",
+        "unit": "nF"
+      },
+      {
+        "conditions": "VGS = 0 V, VDS = 1800 V, VAC = 25 mV, f = 100 kHz",
+        "max": null,
+        "min": null,
+        "parameter": "Reverse Transfer Capacitance",
+        "symbol": "Crss",
+        "typ": "6.7",
+        "unit": "pF"
+      },
+      {
+        "conditions": "",
+        "max": null,
+        "min": null,
+        "parameter": "FET Thermal Resistance, Junction to Heatsink",
+        "symbol": "Rth JHS",
+        "typ": "0.021",
+        "unit": "°C/W"
+      }
+    ],
+    "headline_ratings": {
+      "rated_drain_source_voltage": "3300 V",
+      "rated_on_resistance": "2 mΩ"
+    },
+    "maximum_ratings": {
+      "continuous_drain_current_25c_a": 1200,
+      "continuous_drain_current_90c_a": 908,
+      "drain_source_voltage_v": 3300,
+      "gate_source_voltage_recommended": "-5/+18",
+      "max_junction_temperature_c": 175,
+      "power_dissipation_w": 7282,
+      "pulsed_drain_current_a": 3600
+    },
+    "mosfet_characteristics": {
+      "body_diode_forward_voltage_v": 5.7,
+      "gate_threshold_voltage_max_v": 4.4,
+      "gate_threshold_voltage_min_v": 2.6,
+      "gate_threshold_voltage_typ_v": 3.5,
+      "input_capacitance_nf": 159.9,
+      "on_resistance_max_mohm": 2.6,
+      "on_resistance_test_conditions": "VGS = 18 V, ID = 900 A",
+      "on_resistance_typ_175c_mohm": 5.0,
+      "on_resistance_typ_mohm": 2.0
+    },
+    "ntc_sensor": {
+      "beta_25_80_k": 3435,
+      "resistance_25c_ohm": 4700
+    },
+    "performance_figures": [
+      {
+        "figure_number": 1,
+        "title": "Output Characteristics for Various Junction Temperatures"
+      },
+      {
+        "figure_number": 2,
+        "title": "Normalized On-State Resistance vs. Drain Current for Various Junction Temperatures"
+      },
+      {
+        "figure_number": 3,
+        "title": "Normalized On-State Resistance vs. Junction Temperature"
+      },
+      {
+        "figure_number": 4,
+        "title": "Transfer Characteristic for Various Junction Temperatures"
+      },
+      {
+        "figure_number": 5,
+        "title": "3rd Quadrant Characteristic vs. Junction Temperatures at VGS = 18 V"
+      },
+      {
+        "figure_number": 6,
+        "title": "3rd Quadrant Characteristic vs. Junction Temperatures at VGS = 0 V (Body Diode)"
+      },
+      {
+        "figure_number": 7,
+        "title": "3rd Quadrant Characteristic vs. Junction Temperatures at VGS = -5 V (Body Diode)"
+      },
+      {
+        "figure_number": 8,
+        "title": "Typical Capacitances vs. Drain to Source Voltage (0 - 200 V)"
+      },
+      {
+        "figure_number": 9,
+        "title": "Typical Capacitances vs. Drain to Source Voltage (0 - 3300V)"
+      },
+      {
+        "figure_number": 10,
+        "title": "Threshold Voltage vs. Junction Temperature"
+      },
+      {
+        "figure_number": 11,
+        "title": "Continuous Drain Current Derating vs. Case Temperature"
+      },
+      {
+        "figure_number": 12,
+        "title": "Maximum Power Dissipation Derating vs. Case Temperature"
+      },
+      {
+        "figure_number": 14,
+        "title": "Turn-on Transient Definitions"
+      },
+      {
+        "figure_number": 16,
+        "title": "VGS Transient Definitions"
+      }
+    ],
+    "physical_characteristics": {
+      "comparative_tracking_index": 600,
+      "creepage_terminal_to_baseplate_mm": 45,
+      "isolation_voltage_kv": 6,
+      "stray_inductance_nh": 9.5,
+      "weight_g": 745
+    },
+    "product": {
+      "description": "3300 V, 900 A, Silicon Carbide, Half-Bridge Module",
+      "document_status": "Preliminary Datasheet",
+      "manufacturer": "Wolfspeed, Inc.",
+      "manufacturer_address": "4600 Silicon Drive, Durham, NC 27703 USA",
+      "manufacturer_phone": "+1.919.313.5300",
+      "part_number": "HAB900C33LM4",
+      "revision": "Preliminary Rev. 1",
+      "revision_date": "May 2026"
+    }
+  },
+  "extraction_metadata": {
+    "application_notes": [
+      {
+        "document_number": {
+          "ranges": [
+            {
+              "end": 18222,
+              "start": 18213
+            }
+          ],
+          "value": "PRD-08407"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 18257,
+              "start": 18224
+            }
+          ],
+          "value": "LM Module Platform Mounting Guide"
+        }
+      },
+      {
+        "document_number": {
+          "ranges": [
+            {
+              "end": 18270,
+              "start": 18261
+            }
+          ],
+          "value": "PRD-04814"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 18349,
+              "start": 18272
+            }
+          ],
+          "value": "Design Options for Wolfspeed® Silicon Carbide MOSFET Gate Bias Power Supplies"
+        }
+      },
+      {
+        "document_number": {
+          "ranges": [
+            {
+              "end": 18362,
+              "start": 18353
+            }
+          ],
+          "value": "PRD-09301"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 18404,
+              "start": 18364
+            }
+          ],
+          "value": "Gate Driver Design for SiC Power Modules"
+        }
+      },
+      {
+        "document_number": {
+          "ranges": [
+            {
+              "end": 18417,
+              "start": 18408
+            }
+          ],
+          "value": "PRD-06379"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 18477,
+              "start": 18419
+            }
+          ],
+          "value": "Environmental Considerations for Power Electronics Systems"
+        }
+      },
+      {
+        "document_number": {
+          "ranges": [
+            {
+              "end": 18490,
+              "start": 18481
+            }
+          ],
+          "value": "PRD-07845"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 18560,
+              "start": 18492
+            }
+          ],
+          "value": "Power Module Baseplate Capacitance and Electromagnetic Compatibility"
+        }
+      },
+      {
+        "document_number": {
+          "ranges": [
+            {
+              "end": 18573,
+              "start": 18564
+            }
+          ],
+          "value": "PRD-07933"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 18647,
+              "start": 18575
+            }
+          ],
+          "value": "Wolfspeed Power Module Thermal Interface Material Application User Guide"
+        }
+      },
+      {
+        "document_number": {
+          "ranges": [
+            {
+              "end": 18660,
+              "start": 18651
+            }
+          ],
+          "value": "PRD-08376"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 18711,
+              "start": 18662
+            }
+          ],
+          "value": "Thermal Characterization Methods and Applications"
+        }
+      },
+      {
+        "document_number": {
+          "ranges": [
+            {
+              "end": 18724,
+              "start": 18715
+            }
+          ],
+          "value": "PRD-08710"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 18781,
+              "start": 18726
+            }
+          ],
+          "value": "Measuring Stray Inductance in Power Electronics Systems"
+        }
+      },
+      {
+        "document_number": {
+          "ranges": [
+            {
+              "end": 18794,
+              "start": 18785
+            }
+          ],
+          "value": "PRD-08911"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 18864,
+              "start": 18796
+            }
+          ],
+          "value": "Considerations for Current Balancing in Paralleled SiC Power Modules"
+        }
+      },
+      {
+        "document_number": {
+          "ranges": [
+            {
+              "end": 18877,
+              "start": 18868
+            }
+          ],
+          "value": "PRD-09035"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 18920,
+              "start": 18879
+            }
+          ],
+          "value": "Power Module RC Thermal Models User Guide"
+        }
+      }
+    ],
+    "characteristics_table": [
+      {
+        "conditions": {
+          "ranges": [
+            {
+              "end": 3706,
+              "start": 3661
+            }
+          ],
+          "value": "VGS = 0 V, TvJ = -55 °C"
+        },
+        "max": {
+          "ranges": null,
+          "value": null
+        },
+        "min": {
+          "ranges": [
+            {
+              "end": 3612,
+              "start": 3608
+            }
+          ],
+          "value": "3300"
+        },
+        "parameter": {
+          "ranges": [
+            {
+              "end": 3571,
+              "start": 3541
+            }
+          ],
+          "value": "Drain-Source Breakdown Voltage"
+        },
+        "symbol": {
+          "ranges": [
+            {
+              "end": 3599,
+              "start": 3580
+            }
+          ],
+          "value": "V(BR)DSS"
+        },
+        "typ": {
+          "ranges": null,
+          "value": null
+        },
+        "unit": {
+          "ranges": [
+            {
+              "end": 3652,
+              "start": 3651
+            }
+          ],
+          "value": "V"
+        }
+      },
+      {
+        "conditions": {
+          "ranges": [
+            {
+              "end": 3906,
+              "start": 3851
+            }
+          ],
+          "value": "VDS = VGS, ID = 530 mA"
+        },
+        "max": {
+          "ranges": [
+            {
+              "end": 3842,
+              "start": 3839
+            }
+          ],
+          "value": "4.4"
+        },
+        "min": {
+          "ranges": [
+            {
+              "end": 3818,
+              "start": 3815
+            }
+          ],
+          "value": "2.6"
+        },
+        "parameter": {
+          "ranges": [
+            {
+              "end": 3767,
+              "start": 3745
+            }
+          ],
+          "value": "Gate Threshold Voltage"
+        },
+        "symbol": {
+          "ranges": [
+            {
+              "end": 3806,
+              "start": 3788
+            }
+          ],
+          "value": "VGS(th)"
+        },
+        "typ": {
+          "ranges": [
+            {
+              "end": 3830,
+              "start": 3827
+            }
+          ],
+          "value": "3.5"
+        },
+        "unit": {
+          "ranges": [
+            {
+              "end": 3652,
+              "start": 3651
+            }
+          ],
+          "value": "V"
+        }
+      },
+      {
+        "conditions": {
+          "ranges": [
+            {
+              "end": 4043,
+              "start": 3963
+            }
+          ],
+          "value": "VDS = VGS, ID = 530 mA, TvJ = 175 °C"
+        },
+        "max": {
+          "ranges": null,
+          "value": null
+        },
+        "min": {
+          "ranges": null,
+          "value": null
+        },
+        "parameter": {
+          "ranges": [
+            {
+              "end": 3767,
+              "start": 3745
+            }
+          ],
+          "value": "Gate Threshold Voltage"
+        },
+        "symbol": {
+          "ranges": [
+            {
+              "end": 3806,
+              "start": 3788
+            }
+          ],
+          "value": "VGS(th)"
+        },
+        "typ": {
+          "ranges": [
+            {
+              "end": 3945,
+              "start": 3942
+            }
+          ],
+          "value": "2.6"
+        },
+        "unit": {
+          "ranges": [
+            {
+              "end": 3652,
+              "start": 3651
+            }
+          ],
+          "value": "V"
+        }
+      },
+      {
+        "conditions": {
+          "ranges": [
+            {
+              "end": 4222,
+              "start": 4177
+            }
+          ],
+          "value": "VGS = 0 V, VDS = 3300 V"
+        },
+        "max": {
+          "ranges": [
+            {
+              "end": 4157,
+              "start": 4154
+            }
+          ],
+          "value": "400"
+        },
+        "min": {
+          "ranges": null,
+          "value": null
+        },
+        "parameter": {
+          "ranges": [
+            {
+              "end": 4101,
+              "start": 4070
+            }
+          ],
+          "value": "Zero Gate Voltage Drain Current"
+        },
+        "symbol": {
+          "ranges": [
+            {
+              "end": 4125,
+              "start": 4110
+            }
+          ],
+          "value": "IDSS"
+        },
+        "typ": {
+          "ranges": [
+            {
+              "end": 4145,
+              "start": 4143
+            }
+          ],
+          "value": "20"
+        },
+        "unit": {
+          "ranges": [
+            {
+              "end": 4168,
+              "start": 4166
+            }
+          ],
+          "value": "µA"
+        }
+      },
+      {
+        "conditions": {
+          "ranges": [
+            {
+              "end": 4397,
+              "start": 4354
+            }
+          ],
+          "value": "VGS = 18 V, VDS = 0 V"
+        },
+        "max": {
+          "ranges": [
+            {
+              "end": 4334,
+              "start": 4330
+            }
+          ],
+          "value": "5000"
+        },
+        "min": {
+          "ranges": null,
+          "value": null
+        },
+        "parameter": {
+          "ranges": [
+            {
+              "end": 4276,
+              "start": 4249
+            }
+          ],
+          "value": "Gate-Source Leakage Current"
+        },
+        "symbol": {
+          "ranges": [
+            {
+              "end": 4300,
+              "start": 4285
+            }
+          ],
+          "value": "IGSS"
+        },
+        "typ": {
+          "ranges": [
+            {
+              "end": 4321,
+              "start": 4318
+            }
+          ],
+          "value": "200"
+        },
+        "unit": {
+          "ranges": [
+            {
+              "end": 4345,
+              "start": 4343
+            }
+          ],
+          "value": "nA"
+        }
+      },
+      {
+        "conditions": {
+          "ranges": [
+            {
+              "end": 4631,
+              "start": 4587
+            }
+          ],
+          "value": "VGS = 18 V, ID = 900 A"
+        },
+        "max": {
+          "ranges": [
+            {
+              "end": 4555,
+              "start": 4552
+            }
+          ],
+          "value": "2.6"
+        },
+        "min": {
+          "ranges": null,
+          "value": null
+        },
+        "parameter": {
+          "ranges": [
+            {
+              "end": 4483,
+              "start": 4436
+            }
+          ],
+          "value": "Drain-Source On-State Resistance (Devices Only)"
+        },
+        "symbol": {
+          "ranges": [
+            {
+              "end": 4522,
+              "start": 4504
+            }
+          ],
+          "value": "RDS(on)"
+        },
+        "typ": {
+          "ranges": [
+            {
+              "end": 4543,
+              "start": 4540
+            }
+          ],
+          "value": "2.0"
+        },
+        "unit": {
+          "ranges": [
+            {
+              "end": 4578,
+              "start": 4576
+            }
+          ],
+          "value": "mΩ"
+        }
+      },
+      {
+        "conditions": {
+          "ranges": [
+            {
+              "end": 4782,
+              "start": 4713
+            }
+          ],
+          "value": "VGS = 18 V, ID = 900 A, TvJ = 175 °C"
+        },
+        "max": {
+          "ranges": null,
+          "value": null
+        },
+        "min": {
+          "ranges": null,
+          "value": null
+        },
+        "parameter": {
+          "ranges": [
+            {
+              "end": 4483,
+              "start": 4436
+            }
+          ],
+          "value": "Drain-Source On-State Resistance (Devices Only)"
+        },
+        "symbol": {
+          "ranges": [
+            {
+              "end": 4522,
+              "start": 4504
+            }
+          ],
+          "value": "RDS(on)"
+        },
+        "typ": {
+          "ranges": [
+            {
+              "end": 4695,
+              "start": 4692
+            }
+          ],
+          "value": "5.0"
+        },
+        "unit": {
+          "ranges": [
+            {
+              "end": 4578,
+              "start": 4576
+            }
+          ],
+          "value": "mΩ"
+        }
+      },
+      {
+        "conditions": {
+          "ranges": [
+            {
+              "end": 4958,
+              "start": 4913
+            }
+          ],
+          "value": "VDS = 20 V, IDS = 900 A"
+        },
+        "max": {
+          "ranges": null,
+          "value": null
+        },
+        "min": {
+          "ranges": null,
+          "value": null
+        },
+        "parameter": {
+          "ranges": [
+            {
+              "end": 4828,
+              "start": 4812
+            }
+          ],
+          "value": "Transconductance"
+        },
+        "symbol": {
+          "ranges": [
+            {
+              "end": 4852,
+              "start": 4849
+            }
+          ],
+          "value": "gfs"
+        },
+        "typ": {
+          "ranges": [
+            {
+              "end": 4873,
+              "start": 4870
+            }
+          ],
+          "value": "617"
+        },
+        "unit": {
+          "ranges": [
+            {
+              "end": 4904,
+              "start": 4903
+            }
+          ],
+          "value": "S"
+        }
+      },
+      {
+        "conditions": {
+          "ranges": [
+            {
+              "end": 5103,
+              "start": 5033
+            }
+          ],
+          "value": "VDS = 20 V, IDS = 900 A, TvJ = 175 °C"
+        },
+        "max": {
+          "ranges": null,
+          "value": null
+        },
+        "min": {
+          "ranges": null,
+          "value": null
+        },
+        "parameter": {
+          "ranges": [
+            {
+              "end": 4828,
+              "start": 4812
+            }
+          ],
+          "value": "Transconductance"
+        },
+        "symbol": {
+          "ranges": [
+            {
+              "end": 4852,
+              "start": 4849
+            }
+          ],
+          "value": "gfs"
+        },
+        "typ": {
+          "ranges": [
+            {
+              "end": 5015,
+              "start": 5012
+            }
+          ],
+          "value": "619"
+        },
+        "unit": {
+          "ranges": [
+            {
+              "end": 4904,
+              "start": 4903
+            }
+          ],
+          "value": "S"
+        }
+      },
+      {
+        "conditions": {
+          "ranges": [
+            {
+              "end": 5232,
+              "start": 5221
+            }
+          ],
+          "value": "f = 100 kHz"
+        },
+        "max": {
+          "ranges": null,
+          "value": null
+        },
+        "min": {
+          "ranges": null,
+          "value": null
+        },
+        "parameter": {
+          "ranges": [
+            {
+              "end": 5145,
+              "start": 5121
+            }
+          ],
+          "value": "Internal Gate Resistance"
+        },
+        "symbol": {
+          "ranges": [
+            {
+              "end": 5172,
+              "start": 5154
+            }
+          ],
+          "value": "RG(int)"
+        },
+        "typ": {
+          "ranges": [
+            {
+              "end": 5193,
+              "start": 5190
+            }
+          ],
+          "value": "0.5"
+        },
+        "unit": {
+          "ranges": null,
+          "value": "Ω"
+        }
+      },
+      {
+        "conditions": {
+          "ranges": [
+            {
+              "end": 5458,
+              "start": 5376
+            }
+          ],
+          "value": "VGS = 0 V, VDS = 1800 V, VAC = 25 mV, f = 100 kHz"
+        },
+        "max": {
+          "ranges": null,
+          "value": null
+        },
+        "min": {
+          "ranges": null,
+          "value": null
+        },
+        "parameter": {
+          "ranges": [
+            {
+              "end": 5276,
+              "start": 5259
+            }
+          ],
+          "value": "Input Capacitance"
+        },
+        "symbol": {
+          "ranges": [
+            {
+              "end": 5300,
+              "start": 5285
+            }
+          ],
+          "value": "Ciss"
+        },
+        "typ": {
+          "ranges": [
+            {
+              "end": 5323,
+              "start": 5318
+            }
+          ],
+          "value": "159.9"
+        },
+        "unit": {
+          "ranges": [
+            {
+              "end": 5355,
+              "start": 5353
+            }
+          ],
+          "value": "nF"
+        }
+      },
+      {
+        "conditions": {
+          "ranges": [
+            {
+              "end": 5458,
+              "start": 5376
+            }
+          ],
+          "value": "VGS = 0 V, VDS = 1800 V, VAC = 25 mV, f = 100 kHz"
+        },
+        "max": {
+          "ranges": null,
+          "value": null
+        },
+        "min": {
+          "ranges": null,
+          "value": null
+        },
+        "parameter": {
+          "ranges": [
+            {
+              "end": 5521,
+              "start": 5503
+            }
+          ],
+          "value": "Output Capacitance"
+        },
+        "symbol": {
+          "ranges": [
+            {
+              "end": 5545,
+              "start": 5530
+            }
+          ],
+          "value": "Coss"
+        },
+        "typ": {
+          "ranges": [
+            {
+              "end": 5566,
+              "start": 5563
+            }
+          ],
+          "value": "2.4"
+        },
+        "unit": {
+          "ranges": [
+            {
+              "end": 5355,
+              "start": 5353
+            }
+          ],
+          "value": "nF"
+        }
+      },
+      {
+        "conditions": {
+          "ranges": [
+            {
+              "end": 5458,
+              "start": 5376
+            }
+          ],
+          "value": "VGS = 0 V, VDS = 1800 V, VAC = 25 mV, f = 100 kHz"
+        },
+        "max": {
+          "ranges": null,
+          "value": null
+        },
+        "min": {
+          "ranges": null,
+          "value": null
+        },
+        "parameter": {
+          "ranges": [
+            {
+              "end": 5621,
+              "start": 5593
+            }
+          ],
+          "value": "Reverse Transfer Capacitance"
+        },
+        "symbol": {
+          "ranges": [
+            {
+              "end": 5645,
+              "start": 5630
+            }
+          ],
+          "value": "Crss"
+        },
+        "typ": {
+          "ranges": [
+            {
+              "end": 5666,
+              "start": 5663
+            }
+          ],
+          "value": "6.7"
+        },
+        "unit": {
+          "ranges": [
+            {
+              "end": 5686,
+              "start": 5684
+            }
+          ],
+          "value": "pF"
+        }
+      },
+      {
+        "conditions": {
+          "ranges": null,
+          "value": ""
+        },
+        "max": {
+          "ranges": null,
+          "value": null
+        },
+        "min": {
+          "ranges": null,
+          "value": null
+        },
+        "parameter": {
+          "ranges": [
+            {
+              "end": 5748,
+              "start": 5704
+            }
+          ],
+          "value": "FET Thermal Resistance, Junction to Heatsink"
+        },
+        "symbol": {
+          "ranges": [
+            {
+              "end": 5775,
+              "start": 5757
+            }
+          ],
+          "value": "Rth JHS"
+        },
+        "typ": {
+          "ranges": [
+            {
+              "end": 5798,
+              "start": 5793
+            }
+          ],
+          "value": "0.021"
+        },
+        "unit": {
+          "ranges": [
+            {
+              "end": 5820,
+              "start": 5816
+            }
+          ],
+          "value": "°C/W"
+        }
+      }
+    ],
+    "headline_ratings": {
+      "rated_drain_source_voltage": {
+        "ranges": [
+          {
+            "end": 162,
+            "start": 156
+          }
+        ],
+        "value": "3300 V"
+      },
+      "rated_on_resistance": {
+        "ranges": [
+          {
+            "end": 187,
+            "start": 183
+          }
+        ],
+        "value": "2 mΩ"
+      }
+    },
+    "maximum_ratings": {
+      "continuous_drain_current_25c_a": {
+        "ranges": [
+          {
+            "end": 1429,
+            "start": 1425
+          }
+        ],
+        "value": 1200
+      },
+      "continuous_drain_current_90c_a": {
+        "ranges": [
+          {
+            "end": 1601,
+            "start": 1598
+          }
+        ],
+        "value": 908
+      },
+      "drain_source_voltage_v": {
+        "ranges": [
+          {
+            "end": 977,
+            "start": 973
+          }
+        ],
+        "value": 3300
+      },
+      "gate_source_voltage_recommended": {
+        "ranges": [
+          {
+            "end": 1283,
+            "start": 1277
+          }
+        ],
+        "value": "-5/+18"
+      },
+      "max_junction_temperature_c": {
+        "ranges": [
+          {
+            "end": 2357,
+            "start": 2354
+          }
+        ],
+        "value": 175
+      },
+      "power_dissipation_w": {
+        "ranges": [
+          {
+            "end": 2154,
+            "start": 2150
+          }
+        ],
+        "value": 7282
+      },
+      "pulsed_drain_current_a": {
+        "ranges": [
+          {
+            "end": 1976,
+            "start": 1972
+          }
+        ],
+        "value": 3600
+      }
+    },
+    "mosfet_characteristics": {
+      "body_diode_forward_voltage_v": {
+        "ranges": [
+          {
+            "end": 6183,
+            "start": 6180
+          }
+        ],
+        "value": 5.7
+      },
+      "gate_threshold_voltage_max_v": {
+        "ranges": [
+          {
+            "end": 3842,
+            "start": 3839
+          }
+        ],
+        "value": 4.4
+      },
+      "gate_threshold_voltage_min_v": {
+        "ranges": [
+          {
+            "end": 3818,
+            "start": 3815
+          }
+        ],
+        "value": 2.6
+      },
+      "gate_threshold_voltage_typ_v": {
+        "ranges": [
+          {
+            "end": 3830,
+            "start": 3827
+          }
+        ],
+        "value": 3.5
+      },
+      "input_capacitance_nf": {
+        "ranges": [
+          {
+            "end": 5323,
+            "start": 5318
+          }
+        ],
+        "value": 159.9
+      },
+      "on_resistance_max_mohm": {
+        "ranges": [
+          {
+            "end": 4555,
+            "start": 4552
+          }
+        ],
+        "value": 2.6
+      },
+      "on_resistance_test_conditions": {
+        "ranges": [
+          {
+            "end": 4631,
+            "start": 4587
+          }
+        ],
+        "value": "VGS = 18 V, ID = 900 A"
+      },
+      "on_resistance_typ_175c_mohm": {
+        "ranges": [
+          {
+            "end": 4695,
+            "start": 4692
+          }
+        ],
+        "value": 5.0
+      },
+      "on_resistance_typ_mohm": {
+        "ranges": [
+          {
+            "end": 4543,
+            "start": 4540
+          }
+        ],
+        "value": 2.0
+      }
+    },
+    "ntc_sensor": {
+      "beta_25_80_k": {
+        "ranges": [
+          {
+            "end": 9138,
+            "start": 9134
+          }
+        ],
+        "value": 3435
+      },
+      "resistance_25c_ohm": {
+        "ranges": [
+          {
+            "end": 8901,
+            "start": 8897
+          }
+        ],
+        "value": 4700
+      }
+    },
+    "performance_figures": [
+      {
+        "figure_number": {
+          "ranges": [
+            {
+              "end": 10522,
+              "start": 10521
+            }
+          ],
+          "value": 1
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 10580,
+              "start": 10524
+            }
+          ],
+          "value": "Output Characteristics for Various Junction Temperatures"
+        }
+      },
+      {
+        "figure_number": {
+          "ranges": [
+            {
+              "end": 10747,
+              "start": 10746
+            },
+            {
+              "end": 10831,
+              "start": 10798
+            }
+          ],
+          "value": 2
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 10797,
+              "start": 10718
+            },
+            {
+              "end": 10831,
+              "start": 10798
+            }
+          ],
+          "value": "Normalized On-State Resistance vs. Drain Current for Various Junction Temperatures"
+        }
+      },
+      {
+        "figure_number": {
+          "ranges": [
+            {
+              "end": 11002,
+              "start": 11001
+            }
+          ],
+          "value": 3
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 11059,
+              "start": 11004
+            }
+          ],
+          "value": "Normalized On-State Resistance vs. Junction Temperature"
+        }
+      },
+      {
+        "figure_number": {
+          "ranges": [
+            {
+              "end": 11205,
+              "start": 11204
+            }
+          ],
+          "value": 4
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 11264,
+              "start": 11207
+            }
+          ],
+          "value": "Transfer Characteristic for Various Junction Temperatures"
+        }
+      },
+      {
+        "figure_number": {
+          "ranges": [
+            {
+              "end": 11430,
+              "start": 11429
+            }
+          ],
+          "value": 5
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 11499,
+              "start": 11432
+            }
+          ],
+          "value": "3rd Quadrant Characteristic vs. Junction Temperatures at VGS = 18 V"
+        }
+      },
+      {
+        "figure_number": {
+          "ranges": [
+            {
+              "end": 11663,
+              "start": 11662
+            }
+          ],
+          "value": 6
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 11744,
+              "start": 11665
+            }
+          ],
+          "value": "3rd Quadrant Characteristic vs. Junction Temperatures at VGS = 0 V (Body Diode)"
+        }
+      },
+      {
+        "figure_number": {
+          "ranges": [
+            {
+              "end": 12401,
+              "start": 12400
+            }
+          ],
+          "value": 7
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 12483,
+              "start": 12403
+            }
+          ],
+          "value": "3rd Quadrant Characteristic vs. Junction Temperatures at VGS = -5 V (Body Diode)"
+        }
+      },
+      {
+        "figure_number": {
+          "ranges": [
+            {
+              "end": 12640,
+              "start": 12639
+            },
+            {
+              "end": 12702,
+              "start": 12691
+            }
+          ],
+          "value": 8
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 12690,
+              "start": 12611
+            },
+            {
+              "end": 12702,
+              "start": 12691
+            }
+          ],
+          "value": "Typical Capacitances vs. Drain to Source Voltage (0 - 200 V)"
+        }
+      },
+      {
+        "figure_number": {
+          "ranges": [
+            {
+              "end": 12840,
+              "start": 12839
+            },
+            {
+              "end": 12902,
+              "start": 12891
+            }
+          ],
+          "value": 9
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 12890,
+              "start": 12811
+            },
+            {
+              "end": 12902,
+              "start": 12891
+            }
+          ],
+          "value": "Typical Capacitances vs. Drain to Source Voltage (0 - 3300V)"
+        }
+      },
+      {
+        "figure_number": {
+          "ranges": [
+            {
+              "end": 13041,
+              "start": 13039
+            }
+          ],
+          "value": 10
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 13085,
+              "start": 13043
+            }
+          ],
+          "value": "Threshold Voltage vs. Junction Temperature"
+        }
+      },
+      {
+        "figure_number": {
+          "ranges": [
+            {
+              "end": 13215,
+              "start": 13213
+            }
+          ],
+          "value": 11
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 13271,
+              "start": 13217
+            }
+          ],
+          "value": "Continuous Drain Current Derating vs. Case Temperature"
+        }
+      },
+      {
+        "figure_number": {
+          "ranges": [
+            {
+              "end": 13415,
+              "start": 13413
+            }
+          ],
+          "value": 12
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 13472,
+              "start": 13417
+            }
+          ],
+          "value": "Maximum Power Dissipation Derating vs. Case Temperature"
+        }
+      },
+      {
+        "figure_number": {
+          "ranges": [
+            {
+              "end": 14557,
+              "start": 14555
+            }
+          ],
+          "value": 14
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 14588,
+              "start": 14559
+            }
+          ],
+          "value": "Turn-on Transient Definitions"
+        }
+      },
+      {
+        "figure_number": {
+          "ranges": [
+            {
+              "end": 14814,
+              "start": 14812
+            }
+          ],
+          "value": 16
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 14841,
+              "start": 14816
+            }
+          ],
+          "value": "VGS Transient Definitions"
+        }
+      }
+    ],
+    "physical_characteristics": {
+      "comparative_tracking_index": {
+        "ranges": [
+          {
+            "end": 8069,
+            "start": 8066
+          }
+        ],
+        "value": 600
+      },
+      "creepage_terminal_to_baseplate_mm": {
+        "ranges": [
+          {
+            "end": 8478,
+            "start": 8476
+          }
+        ],
+        "value": 45
+      },
+      "isolation_voltage_kv": {
+        "ranges": [
+          {
+            "end": 7947,
+            "start": 7946
+          }
+        ],
+        "value": 6
+      },
+      "stray_inductance_nh": {
+        "ranges": [
+          {
+            "end": 7290,
+            "start": 7287
+          }
+        ],
+        "value": 9.5
+      },
+      "weight_g": {
+        "ranges": [
+          {
+            "end": 7519,
+            "start": 7516
+          }
+        ],
+        "value": 745
+      }
+    },
+    "product": {
+      "description": {
+        "ranges": [
+          {
+            "end": 139,
+            "start": 89
+          }
+        ],
+        "value": "3300 V, 900 A, Silicon Carbide, Half-Bridge Module"
+      },
+      "document_status": {
+        "ranges": [
+          {
+            "end": 21,
+            "start": 0
+          }
+        ],
+        "value": "Preliminary Datasheet"
+      },
+      "manufacturer": {
+        "ranges": [
+          {
+            "end": 23137,
+            "start": 23122
+          }
+        ],
+        "value": "Wolfspeed, Inc."
+      },
+      "manufacturer_address": {
+        "ranges": [
+          {
+            "end": 23047,
+            "start": 23029
+          },
+          {
+            "end": 23068,
+            "start": 23048
+          }
+        ],
+        "value": "4600 Silicon Drive, Durham, NC 27703 USA"
+      },
+      "manufacturer_phone": {
+        "ranges": [
+          {
+            "end": 23089,
+            "start": 23074
+          }
+        ],
+        "value": "+1.919.313.5300"
+      },
+      "part_number": {
+        "ranges": [
+          {
+            "end": 88,
+            "start": 76
+          }
+        ],
+        "value": "HAB900C33LM4"
+      },
+      "revision": {
+        "ranges": [
+          {
+            "end": 2833,
+            "start": 2815
+          }
+        ],
+        "value": "Preliminary Rev. 1"
+      },
+      "revision_date": {
+        "ranges": [
+          {
+            "end": 2843,
+            "start": 2835
+          }
+        ],
+        "value": "May 2026"
+      }
+    }
+  },
+  "markdown": "Preliminary Datasheet\nSubject to change without notice\n\n[logo: Wolfspeed.]\n\nHAB900C33LM4\n3300 V, 900 A, Silicon Carbide, Half-Bridge Module\n\nV<sub>DS</sub> 3300 V\nR<sub>DS(0n)</sub>\n\n2 m�\n\n<figure type=\"DIAGRAM\">DC+\nG1\nS1\nAC\nNTC\nG2\nS2\n-t°\nDC-</figure>\n\nTypical Applications\n\n* Solar & Wind-Power Infrastructure\n\n* Grid-Scale Energy Storage\n\n* Rail Traction\n\n* Heavy-Duty E-Mobility: Transportation and Mining\n* Marine and Aerospace Propulsion\n\nSystem Benefits\n\n* Increased System Efficiency due to Low Switching &\nConduction Losses of SiC\n\n* Improved Power Cycling Capabilities for Increased\nSystem Lifetime\n\n* Enhanced Durability and Reduced System Cost\n\n* Enables Two-level Conversion for 2000 V or Greater\nDC Systems\n\nMaximum Parameters (Verified by Design)\n\n<table><tr><td>Parameter</td><td>Symbol</td><td>Min.</td><td>Typ.</td><td>Max.</td><td>Unit</td><td>Conditions</td><td>Note</td></tr><tr><td>Drain-Source Voltage</td><td>V<sub>DS</sub></td><td></td><td></td><td>3300</td><td rowspan=\"3\">V</td><td></td><td></td></tr><tr><td>Voltage, Gate-Source Maximum Value</td><td>V<sub>GS(max)</sub></td><td>-10</td><td></td><td>23</td><td>Transient</td><td rowspan=\"2\">Note 1 Fig. 16</td></tr><tr><td>Gate-Source Voltage, Recommended</td><td>V<sub>GS(op)</sub></td><td></td><td>-5/+18</td><td></td><td>Static</td></tr><tr><td rowspan=\"2\">DC Continuous Drain Current</td><td rowspan=\"2\">I<sub>D</sub></td><td></td><td></td><td>1200</td><td rowspan=\"4\">A</td><td>V<sub>GS</sub> = 18 V, T<sub>C</sub> = 25 °C, T<sub>vJ</sub> ≤ 175 °C</td><td rowspan=\"4\">Notes 2, 3, 4 Fig. 11</td></tr><tr><td></td><td>908</td><td></td><td>V<sub>GS</sub> = 18 V, T<sub>C</sub> = 90 °C, T<sub>vJ</sub> ≤ 175 °C</td></tr><tr><td>DC Source-Drain Current (Body Diode)</td><td>I<sub>SD(BD)</sub></td><td></td><td>876</td><td></td><td>V<sub>GS</sub> = -5 V, T<sub>C</sub> = 90 °C, T<sub>vJ</sub> ≤ 175 °C</td></tr><tr><td>Pulsed Drain-Source Current</td><td>I<sub>DM</sub></td><td></td><td></td><td>3600</td><td>t<sub>Pmax</sub> limited by T<sub>vJmax</sub> V<sub>GS</sub> = 18 V, T<sub>C</sub> = 25 °C</td></tr><tr><td>Power Dissipation</td><td>P<sub>D</sub></td><td></td><td>7282</td><td></td><td>W</td><td>T<sub>C</sub> = 25 °C, T<sub>vJ</sub> ≤ 175 °C</td><td>Note 5 Fig. 12</td></tr><tr><td>Virtual Junction Temperature</td><td>T<sub>vJ(op)</sub></td><td>-55</td><td></td><td>175</td><td>°C</td><td></td><td></td></tr></table>\n\nNote (1): Recommended turn-on gate voltage is 18 V with ±5 % regulation tolerance\nNote (2): Current limit at T<sub>C</sub> = 25 °C imposed by package\n\nNote (3): Typical current limit calculated by I<sub>D(max)</sub> = √(PD/R<sub>D</sub>S<sub>(typ)</sub>(T<sub>vJ(max)</sub>,I<sub>D(max)</sub>))\n\nNote (4): Verified by design\n\nNote (5): P<sub>D</sub> = (T<sub>vJ</sub> - T<sub>c</sub>)/R<sub>TH(JC,typ)</sub>\n\nPreliminary Rev. 1, May 2026\n\n4600 Silicon Drive | Durham, NC 27703 | Tel: +1.919.313.5300 | wolfspeed.com/power\n\n@ 2026 Wolfspeed, Inc. All rights reserved. Wolfspeed®, the Wolfspeed logo, the Wolfstreak logo, WolfPACK®, Wolfspeed WolfPACK®, and the Wolfspeed WolfPACK logo are registered\ntrademarks of Wolfspeed, Inc. The information in this document is subject to change without notice..\n\n<!-- PAGE BREAK -->\n\nHAB900C33LM4\n\nPreliminary Datasheet\nSubject to change without notice\n\n[logo: 2]\n\nMOSFET Characteristics (Per Position) (T<sub>v,</sub> = 25 °C Unless Otherwise Specified)\n\n<table><tr><td>Parameter</td><td>Symbol</td><td>Min.</td><td>Typ.</td><td>Max.</td><td>Unit</td><td>Conditions</td><td>Note</td></tr><tr><td>Drain-Source Breakdown Voltage</td><td>V<sub>(BR)DSS</sub></td><td>3300</td><td></td><td></td><td rowspan=\"3\">V</td><td>V<sub>GS</sub> = 0 V, T<sub>vJ</sub> = -55 °C</td><td></td></tr><tr><td rowspan=\"2\">Gate Threshold Voltage</td><td rowspan=\"2\">V<sub>GS(th)</sub></td><td>2.6</td><td>3.5</td><td>4.4</td><td>V<sub>DS</sub> = V<sub>GS</sub>, I<sub>D</sub> = 530 mA</td><td></td></tr><tr><td></td><td>2.6</td><td></td><td>V<sub>DS</sub> = V<sub>GS</sub>, I<sub>D</sub> = 530 mA, T<sub>vJ</sub> = 175 °C</td><td></td></tr><tr><td>Zero Gate Voltage Drain Current</td><td>I<sub>DSS</sub></td><td></td><td>20</td><td>400</td><td>µA</td><td>V<sub>GS</sub> = 0 V, V<sub>DS</sub> = 3300 V</td><td></td></tr><tr><td>Gate-Source Leakage Current</td><td>I<sub>GSS</sub></td><td></td><td>200</td><td>5000</td><td>nA</td><td>V<sub>GS</sub> = 18 V, V<sub>DS</sub> = 0 V</td><td></td></tr><tr><td rowspan=\"2\">Drain-Source On-State Resistance (Devices Only)</td><td rowspan=\"2\">R<sub>DS(on)</sub></td><td></td><td>2.0</td><td>2.6</td><td rowspan=\"2\">m�</td><td>V<sub>GS</sub> = 18 V, I<sub>D</sub> = 900 A</td><td rowspan=\"2\">Fig. 2 Fig. 3</td></tr><tr><td></td><td>5.0</td><td></td><td>V<sub>GS</sub> = 18 V, I<sub>D</sub> = 900 A, T<sub>vJ</sub> = 175 °C</td></tr><tr><td rowspan=\"2\">Transconductance</td><td rowspan=\"2\">gfs</td><td></td><td>617</td><td></td><td rowspan=\"2\">S</td><td>V<sub>DS</sub> = 20 V, I<sub>DS</sub> = 900 A</td><td rowspan=\"2\">Fig. 4</td></tr><tr><td></td><td>619</td><td></td><td>V<sub>DS</sub> = 20 V, I<sub>DS</sub> = 900 A, T<sub>vJ</sub> = 175 °C</td></tr><tr><td>Internal Gate Resistance</td><td>RG<sub>(int)</sub></td><td></td><td>0.5</td><td></td><td>�</td><td>f = 100 kHz</td><td></td></tr><tr><td>Input Capacitance</td><td>C<sub>iss</sub></td><td></td><td>159.9</td><td></td><td rowspan=\"2\">nF</td><td rowspan=\"3\">V<sub>GS</sub> = 0 V, V<sub>DS</sub> = 1800 V, V<sub>AC</sub> = 25 mV, f = 100 kHz</td><td rowspan=\"3\">Fig. 9</td></tr><tr><td>Output Capacitance</td><td>CO<sub>SS</sub></td><td></td><td>2.4</td><td></td></tr><tr><td>Reverse Transfer Capacitance</td><td>C<sub>rss</sub></td><td></td><td>6.7</td><td></td><td>pF</td></tr><tr><td>FET Thermal Resistance, Junction to Heatsink</td><td>R<sub>th</sub> JHS</td><td></td><td>0.021</td><td></td><td>°C/W</td><td></td><td></td></tr></table>\n\nDiode Characteristics (Per Position) (T<sub>v,</sub> = 25 °C Unless Otherwise Specified)\n\n<table><tr><td>Parameter</td><td>Symbol</td><td>Min.</td><td>Typ.</td><td>Max.</td><td>Unit</td><td>Conditions</td><td>Note</td></tr><tr><td rowspan=\"2\">Body Diode Forward Voltage</td><td rowspan=\"2\">V<sub>SD</sub></td><td></td><td>5.7</td><td></td><td rowspan=\"2\">V</td><td>V<sub>GS</sub> = -5 V, I<sub>SD</sub> = 900 A</td><td rowspan=\"2\">Fig. 7</td></tr><tr><td></td><td>4.7</td><td></td><td>V<sub>GS</sub> = -5 V, I<sub>SD</sub> = 900 A, T<sub>vJ</sub> = 175 °C</td></tr></table>\n\nPreliminary Rev. 1, May 2026\n\n4600 Silicon Drive | Durham, NC 27703 | Tel: +1.919.313.5300 | wolfspeed.com/power\n\n@ 2026 Wolfspeed, Inc. All rights reserved. Wolfspeed®, the Wolfspeed logo, the Wolfstreak logo, WolfPACK®, Wolfspeed WolfPACK®, and the Wolfspeed WolfPACK logo are registered\ntrademarks of Wolfspeed, Inc. The information in this document is subject to change without notice.\n\n<!-- PAGE BREAK -->\n\nHAB900C33LM4\n\nPreliminary Datasheet\nSubject to change without notice\n\n[logo: 3]\n\nModule Physical Characteristics\n\n<table><tr><td>Parameter</td><td>Symbol</td><td>Min.</td><td>Typ.</td><td>Max.</td><td>Unit</td><td>Conditions</td></tr><tr><td>Package Resistance</td><td>R<sub>pkg</sub></td><td></td><td>0.19</td><td></td><td>m�</td><td>T<sub>C</sub> = 25 °C, Note 6</td></tr><tr><td>Stray Inductance</td><td>LS<sub>tra</sub>y</td><td></td><td>9.5</td><td></td><td>nH</td><td>Between DC+ and DC-, f = 10 MHz</td></tr><tr><td>Storage Temperature</td><td>T<sub>Stg</sub></td><td>-55</td><td></td><td>150</td><td>°C</td><td></td></tr><tr><td>Weight</td><td>W</td><td></td><td>745</td><td></td><td>g</td><td></td></tr><tr><td rowspan=\"3\">Mounting Torque</td><td rowspan=\"3\">M<sub>S</sub></td><td>3.5</td><td>4.5</td><td>5.5</td><td rowspan=\"3\">N-m</td><td>Baseplate, M6 bolts</td></tr><tr><td>8</td><td>12</td><td>16</td><td>Power Terminals, M8 bolts</td></tr><tr><td>0.5</td><td>0.7</td><td>1.3</td><td>Auxiliary Terminals, M3 bolts</td></tr><tr><td>Case Isolation Voltage</td><td>V<sub>isol</sub></td><td>6</td><td></td><td></td><td>kV</td><td>AC, 50 Hz, 1 min</td></tr><tr><td>Comparative Tracking Index</td><td>CTI</td><td>600</td><td></td><td></td><td></td><td></td></tr><tr><td rowspan=\"2\">Clearance Distance</td><td rowspan=\"2\"></td><td></td><td>11</td><td></td><td rowspan=\"4\">mm</td><td>Terminal to Terminal</td></tr><tr><td></td><td>33</td><td></td><td>Terminal to Baseplate</td></tr><tr><td rowspan=\"2\">Creepage Distance</td><td rowspan=\"2\"></td><td></td><td>23</td><td></td><td>Terminal to Terminal</td></tr><tr><td></td><td>45</td><td></td><td>Terminal to Baseplate</td></tr></table>\n\nNote (6): Total Effective Resistance (Per Switch Position) = MOSFET R<sub>DS(on)</sub> + Switch Position Package Resistance\n\nTemperature Sensor (NTC) Characteristics\n\n<table><tr><td>Parameter</td><td>Symbol</td><td>Min.</td><td>Typ.</td><td>Max.</td><td>Unit</td><td>Test Conditions</td></tr><tr><td>Resistance at 25 °C</td><td>R<sub>25</sub></td><td></td><td>4700</td><td></td><td>�</td><td>T<sub>NTC</sub> = 25 °C</td></tr><tr><td>Tolerance of R<sub>25</sub></td><td></td><td></td><td>±1</td><td></td><td>%</td><td></td></tr><tr><td>Beta Value for 25 °C to 85 °C</td><td>B25/80</td><td></td><td>3435</td><td></td><td>K</td><td></td></tr><tr><td>Beta Value for 0 °C to 100 °C</td><td>B0/100</td><td></td><td>3399</td><td></td><td>K</td><td></td></tr><tr><td>Tolerance of B<sub>2</sub>5/85</td><td></td><td></td><td>±1</td><td></td><td>%</td><td></td></tr><tr><td>Maximum Power Dissipation</td><td>P<sub>25</sub></td><td></td><td>50</td><td></td><td>mW</td><td>T<sub>NTC</sub> = 25°C</td></tr></table>\n\nSteinhart & Hart Coefficients for NTC Resistance & NTC Temperature Computation (T in K)\n\nIn R = NB D\nA + C\nT2 + T3\nR<sub>2</sub>5\n\nT\n\n1\n= T\n\nA<sub>1</sub> + B<sub>1</sub> In ( R R<sub>2</sub>5) + C<sub>1</sub> ln<sup>2</sup>\n( R\n(R<sub>2</sub>5)\n\n+D<sub>1</sub> ln<sup>3</sup>\nR\n(R<sub>2</sub>5)\n\nA\n\nB\n\nC\n\nD\n\nA<sub>1</sub>\n\nB<sub>1</sub>\n\nC<sub>1</sub>\n\nD<sub>1</sub>\n\n-1.289E+01\n\n4.245E+03\n\n-8.749E+04\n\n-9.588E+06\n\n3.354E-03\n\n3.001E-04\n\n5.085E-06\n\n2.188E-07\n\nPreliminary Rev. 1, May 2026\n\n4600 Silicon Drive | Durham, NC 27703 | Tel: +1.919.313.5300 | wolfspeed.com/power\n\n@ 2026 Wolfspeed, Inc. All rights reserved. Wolfspeed®, the Wolfspeed logo, the Wolfstreak logo, WolfPACK®, Wolfspeed WolfPACK®, and the Wolfspeed WolfPACK logo are registered\ntrademarks of Wolfspeed, Inc. The information in this document is subject to change without notice.\n\n<!-- PAGE BREAK -->\n\nHAB900C33LM4\n\nPreliminary Datasheet\nSubject to change without notice\n\n[logo: 4]\n\n<figure type=\"CHART\">Figure 1. Output Characteristics for Various Junction Temperatures\ntp < 350 µs\nV_GS = 18 V\n-40 °C\n25 °C\n100 °C\n125 °C\n150 °C\n175 °C\nDrain-Source Current, I_DS (A)\nDrain-Source Voltage, V_DS (V)</figure>\n\n<figure type=\"CHART\">Figure 2. Normalized On-State Resistance vs. Drain Current\nfor Various Junction Temperatures\nNormalized On-resistance (p.u.)\nDrain-Source Current, IDS (A)\ntp < 350 µs\nVGS = 18 V\n175 °C\n150 °C\n125 °C\n100 °C\n25 °C\n0 °C\n-40 °C</figure>\n\n<figure type=\"CHART\">Figure 3. Normalized On-State Resistance vs. Junction Temperature\nNormalized On-resistance (p.u.)\nVirtual Junction Temperature, TVJ (°C)\ntp < 350 µs\nVGS = 18 V\nIDS = 900 A</figure>\n\n<figure type=\"CHART\">Figure 4. Transfer Characteristic for Various Junction Temperatures\ntp < 350 µs\nV_DS = 20 V\nDrain-Source Current, I_DS (A)\nGate-Source Voltage, V_GS (V)\n175 °C\n150 °C\n125 °C\n100 °C\n25 °C\n-40 °C</figure>\n\n<figure type=\"CHART\">Figure 5. 3rd Quadrant Characteristic vs. Junction Temperatures at VGS = 18 V\ntp < 350 µs\nVGS = 18 V\n-40 °C\n25 °C\n100 °C\n125 °C\n150 °C\n175 °C\nSource-Drain Current, ISD (A)\nSource-Drain Voltage, VSD (V)</figure>\n\n<figure type=\"CHART\">Figure 6. 3rd Quadrant Characteristic vs. Junction Temperatures at VGS = 0 V (Body Diode)\nSource-Drain Current, ISD (A)\nSource-Drain Voltage, VSD (V)\ntp < 300 µs\nVGS = 0 V\n-40 °C\n25 °C\n100 °C\n125 °C\n150 °C\n175 °C</figure>\n\nPreliminary Rev. 1, May 2026\n\n4600 Silicon Drive | Durham, NC 27703 | Tel: +1.919.313.5300 | wolfspeed.com/power\n\n@ Wolfspeed, Inc. All rights reserved. Wolfspeed®, the Wolfspeed logo, the Wolfstreak logo, WolfPACK®, Wolfspeed WolfPACK®, and the Wolfspeed WolfPACK logo are registered\n2026\n\ntrademarks of Wolfspeed, Inc. The information in this document is subject to change without notice.\n\n<!-- PAGE BREAK -->\n\nHAB900C33LM4\n\nPreliminary Datasheet\nSubject to change without notice\n\n[logo: 5]\n\n<figure type=\"CHART\">Figure 7. 3rd Quadrant Characteristic vs. Junction Temperatures at VGS = -5 V (Body Diode)\nSource-Drain Current, ISD (A)\nSource-Drain Voltage, VSD (V)\ntp < 350 µs\nVGS = -5 V\n175 °C\n150 °C\n100 °C\n25 °C\n-40 °C</figure>\n\n<figure type=\"CHART\">Figure 8. Typical Capacitances vs. Drain to Source Voltage\n(0 - 200 V)\nCapacitance (nF)\nDrain-Source Voltage, VDS (V)\nCiss\nCoss\nCrss\nTVJ = 25 °C\nVAC = 25 mV\nf = 100 kHz</figure>\n\n<figure type=\"CHART\">Figure 9. Typical Capacitances vs. Drain to Source Voltage\n(0 - 3300V)\nCapacitance (nF)\nDrain-Source Voltage, VDS (V)\nCiss\nCoss\nCrss\nTVJ = 25 °C\nVAC = 25 mV\nf = 100 kHz</figure>\n\n<figure type=\"CHART\">Figure 10. Threshold Voltage vs. Junction Temperature\nThreshold Voltage, VTH (V)\nVirtual Junction Temperature, TVJ (°C)\nVGS = VDS\nIDS = 530 mA</figure>\n\n<figure type=\"CHART\">Figure 11. Continuous Drain Current Derating vs. Case Temperature\nDrain-Source DC Current, IDS (DC) (A)\nCase Temperature, TC (°C)\nPackage Limit\nConditions:\nTVJ ≤ 175 °C</figure>\n\n<figure type=\"CHART\">Figure 12. Maximum Power Dissipation Derating vs. Case Temperature\nFET Power Dissipation, PD (W)\nCase Temperature, TC (°C)\nConditions:\nTVJ ≤ 175 °C</figure>\n\nPreliminary Rev. 1, May 2026\n\n4600 Silicon Drive | Durham, NC 27703 | Tel: +1.919.313.5300 | wolfspeed.com/power\n\n@ Wolfspeed, Inc. All rights Wolfspeed®, the Wolfspeed logo, the Wolfstreak logo, WolfPACK®, Wolfspeed WolfPACK®, and the Wolfspeed WolfPACK logo are registered\n2026 trademarks of Wolfspeed, Inc. The information in this document is subject to change without notice.\n\n<!-- PAGE BREAK -->\n\nHAB900C33LM4\n\nPreliminary Datasheet\nSubject to change without notice\n\n[logo: 6]\n\n<figure type=\"DIAGRAM\">90% VGS\nGate – Source Voltage, VGS (V)\ntoff\ntd(off)\ntf\nDrain – Source Voltage, VDS (V)\n90% IS\n*dv/dtOFF\ndi/dtOFF*\n10% VDS\nSource Current, IS (A)\n10% IS\nEOFF = ∫ VDS x IS\n*Peak rate of change for a sliding 5 ns window</figure>\n\n<figure type=\"DIAGRAM\">Gate – Source Voltage, V_GS (V)\n10% V_GS\nt_on\nt_d(on)r\nt_r\nSource Current, I_S (A)\n90% I_S\n*di/dt_ON\ndv/dt_ON*\nDrain – Source Voltage, V_DS (V)\n10% I_S\n10% V_DS\nE_ON = ∫ V_DS x I_S\n*Peak rate of change for a sliding 5 ns window\nFigure 14. Turn-on Transient Definitions</figure>\n\n<figure type=\"DIAGRAM\">Reverse Recovery Current, I_RR (A)\nI_F\ndi/dt_RR\n0 A\nQ_RR\n0 A\nt_rr\nt_f\nt_s\nI_RRM\n*Peak rate of change for a sliding 5 ns window during the falling event</figure>\n\n<figure type=\"CHART\">Figure 16. VGS Transient Definitions\nGate - Source Voltage, VGS (V)\n23 V\n18 V\n-5 V\n-10 V\nVGS-Static\nVGS-Dynamic</figure>\n\nPreliminary Rev. 1, May 2026\n\n4600 Silicon Drive | Durham, NC 27703 | Tel: +1.919.313.5300 | wolfspeed.com/power\n\n@ 2026 Wolfspeed, Inc. All rights reserved. Wolfspeed®, the Wolfspeed logo, the Wolfstreak logo, WolfPACK®, Wolfspeed WolfPACK®, and the Wolfspeed WolfPACK logo are registered\ntrademarks of Wolfspeed, Inc. The information in this document is subject to change without notice.\n\n<!-- PAGE BREAK -->\n\nHAB900C33LM4\n\nPreliminary Datasheet\nSubject to change without notice\n\n[logo: 7]\n\n<figure type=\"DIAGRAM\">1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15</figure>\n\n<figure type=\"DIAGRAM\">1,2\n9\n10\n11\n12\n3,4,5\n13\n14\n-t°\n15\n8\n6,7</figure>\n\n<figure type=\"DIAGRAM\">6\n1\n7\n2\n15\n14\n13\n12\n5\n4\n3\n8\n9\n10\n11</figure>\n\n<figure type=\"DIAGRAM\">8× M3 ∓ 5 MAX\n7× M8 ∓ 15 MAX\nA4\nA3\nB3\nA2\nC5\n3\n4\n5\n12\n11\nC8\n10\nC7\nC4\n9\nC6\n13\n8\nC3\nC2\n14\n7\nB2\nC1\n6\n15\n1\n2\n68.96±0.75\nA7\nA6\nC10\nB5\nB6\nB4\nC9\nA5\nA1\nB1\n0\n73.24±0.30</figure>\n\n<figure type=\"DIAGRAM\">B\nCT\nAB</figure>\n\n<table><tr><td colspan=\"3\">DIMENSION TABLE</td></tr><tr><td>SYMBOL</td><td>DIMENSION</td><td>TOLERANCE</td></tr><tr><td>A1&gt;</td><td>2× 6.5</td><td>±1.0</td></tr><tr><td>AZ</td><td>2× 133.5</td><td>±1.0</td></tr><tr><td>AD</td><td>140</td><td>±0.75</td></tr><tr><td>(A)</td><td>144</td><td>±0.5</td></tr><tr><td>A5</td><td>2× 6.9</td><td>±0.75</td></tr><tr><td>AB</td><td>2× 92.9</td><td>±0.75</td></tr><tr><td>A7</td><td>99.8</td><td>±0.5</td></tr><tr><td>AB</td><td>4</td><td>±0.3</td></tr><tr><td>B1</td><td>2× 11</td><td>±0.5</td></tr><tr><td>[8]</td><td>2× 40.5</td><td>±0.5</td></tr><tr><td>B3</td><td>3× 133.5</td><td>±0.5</td></tr><tr><td>B4</td><td>3× 26.9</td><td>±0.5</td></tr><tr><td>B5</td><td>49.9</td><td>±0.5</td></tr><tr><td>E6&gt;</td><td>3× 72.9</td><td>±0.5</td></tr><tr><td>B7</td><td>40</td><td>±0.75</td></tr><tr><td>CD</td><td>57</td><td>±0.4</td></tr><tr><td>C2</td><td>66.5</td><td>±0.4</td></tr><tr><td>[C3&gt;</td><td>57</td><td>±0.6</td></tr><tr><td>CX</td><td>79 5</td><td>±0.4</td></tr><tr><td>CS</td><td>110.5</td><td>±0.4</td></tr><tr><td>[3]</td><td>82.3</td><td>±0.5</td></tr><tr><td>C7</td><td>101</td><td>±0.4</td></tr><tr><td>159</td><td>110.5</td><td>±0.4</td></tr><tr><td>C9</td><td>4× 8 9</td><td>±0.6</td></tr><tr><td>[C10]</td><td>4× 90 9</td><td>±0.6</td></tr><tr><td>C11&gt;</td><td>35</td><td>±0.75</td></tr></table>\n\nPreliminary Rev. 1, May 2026\n\n4600 Silicon Drive | Durham, NC 27703 | Tel: +1.919.313.5300 | wolfspeed.com/power\n\n@ 2026 Wolfspeed, Inc. All rights reserved. Wolfspeed®, the Wolfspeed logo, the Wolfstreak logo, WolfPACK®, Wolfspeed WolfPACK®, and the Wolfspeed WolfPACK logo are registered\ntrademarks of Wolfspeed, Inc. The information in this document is subject to change without notice.\n\n<!-- PAGE BREAK -->\n\nHAB900C33LM4\n\nPreliminary Datasheet\nSubject to change without notice\n\n[logo: 8]\n\nSupporting Links & Tools\n\nEvaluation Tools & Support\n\n* LTspice and PLECS Models\n\n* SpeedFit<sup>®</sup> Design Simulator\n\n* Technical Support Forum\n\nDual-Channel Gate Driver Board\n\n* CGD12HB00D: Differential Transceiver Daughter Board Companion Tool for Differential Gate Drivers\n\n* CGD1700HB2M-UNA: Wolfspeed Gate Driver Board\n\n* EVAL-ADUM4146WHB1Z: Analog Devices<sup>®</sup> Gate Driver Board\n\n* UCC21710QDWEVM-054: Texas Instruments<sup>®</sup> Gate Driver Board\n\nApplication Notes\n\n* PRD-08407: LM Module Platform Mounting Guide\n\n* PRD-04814: Design Options for Wolfspeed® Silicon Carbide MOSFET Gate Bias Power Supplies\n\n* PRD-09301: Gate Driver Design for SiC Power Modules\n\n* PRD-06379: Environmental Considerations for Power Electronics Systems\n\n* PRD-07845: Power Module Baseplate Capacitance and Electromagnetic Compatibility\n\n* PRD-07933: Wolfspeed Power Module Thermal Interface Material Application User Guide\n\n* PRD-08376: Thermal Characterization Methods and Applications\n\n* PRD-08710: Measuring Stray Inductance in Power Electronics Systems\n\n* PRD-08911: Considerations for Current Balancing in Paralleled SiC Power Modules\n\n* PRD-09035: Power Module RC Thermal Models User Guide\n\nPreliminary Rev. 1, May 2026\n\n4600 Silicon Drive | Durham, NC 27703 | Tel: +1.919.313.5300 | wolfspeed.com/power\n\n@ 2026 Wolfspeed, Inc. All rights reserved. Wolfspeed®, the Wolfspeed logo, the Wolfstreak logo, WolfPACK®, Wolfspeed WolfPACK®, and the Wolfspeed WolfPACK logo are registered\ntrademarks of Wolfspeed, Inc. The information in this document is subject to change without notice.\n\n<!-- PAGE BREAK -->\n\nHAB900C33LM4\n\nPreliminary Datasheet\n\n[logo: 9]\n\nNotes & Disclaimers\n\nWOLFSPEED PROVIDES TECHNICAL AND RELIABILITY DATA, DESIGN RESOURCES, APPLICATION OR OTHER DESIGN\nADVICE, WEB TOOLS, AND OTHER RESOURCES \"AS IS\" AND WITH ALL FAULTS, AND DISCLAIMS ALL WARRANTIES,\nEXPRESS AND IMPLIED, WITH RESPECT THERETO, INCLUDING WITHOUT LIMITATION ANY IMPLIED WARRANTIES\nOF MERCHANTABILITY, SUITABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT OF THIRD-\nPARTY INTELLECTUAL PROPERTY RIGHTS.\n\nThis document and the information contained herein are subject to change without notice. Any such change\nshall be evidenced by the publication of an updated version of this document by Wolfspeed. No communication\nfrom any employee or agent of Wolfspeed or any third party shall effect an amendment or modification of this\ndocument. No responsibility is assumed by Wolfspeed for any infringement of patents or other rights of third\nparties which may result from use of the information contained herein. No license is granted by implication or\notherwise under any patent or patent rights of Wolfspeed.\n\nThe information contained in this document (excluding examples, as well as figures or values that are labeled as\n\"typical\") constitutes Wolfspeed's sole published specifications for the subject product. \"Typical\" parameters are\nthe average values expected by Wolfspeed in large quantities and are provided for informational purposes only.\nAny examples provided herein have not been produced under conditions intended to replicate any specific end\nuse. Product performance can and does vary due to a number of factors.\n\nThis product has not been designed or tested for use in, and is not intended for use in, any application in which\nfailure of the product would reasonably be expected to cause death, personal injury, or property damage. For\npurposes of (but without limiting) the foregoing, this product is not designed, intended, or authorized for use as a\ncritical component in equipment implanted into the human body, life-support machines, cardiac defibrillators, and\nsimilar emergency medical equipment; air traffic control systems; or equipment used in the planning, construction,\nmaintenance, or operation of nuclear facilities. Notwithstanding any application-specific information, guidance,\nassistance, or support that Wolfspeed may provide, the buyer of this product is solely responsible for determining\nthe suitability of this product for the buyer's purposes, including without limitation (1) selecting the appropriate\nWolfspeed products for the buyer's application, (2) designing, validating, and testing the buyer's application, and\n(3) ensuring the buyer's application meets applicable standards and any other legal, regulatory, and safety-related\nrequirements.\n\nRoHS Compliance\n\nThe levels of RoHS restricted materials in this product are below the maximum concentration values (also\nreferred to as the threshold limits) permitted for such substances, or are used in an exempted application, in\naccordance with EU Directive 2011/65/EC (RoHS2), as implemented January 2, 2013. RoHS Declarations for this\nproduct can be obtained from your Wolfspeed representative or from the Product Documentation sections of\nwww.wolfspeed.com.\n\nREACh Compliance\n\nREACh substances of high concern (SVHCs) information is available for this product. Since the European Chemical\nAgency (ECHA) has published notice of their intent to frequently revise the SVHC listing for the foreseeable future,\nplease contact your Wolfspeed representative to ensure you get the most up-to-date REACh SVHC Declaration.\nREACh banned substance information (REACh Article 67) is also available upon request.\n\nContact info:\n4600 Silicon Drive\nDurham, NC 27703 USA\nTel: +1.919.313.5300\nwww.wolfspeed.com/power\n\n© 2026 Wolfspeed, Inc. All rights reserved. Wolfspeed® and the Wolfstreak logo are registered trademarks and the Wolfspeed logo is a trademark of Wolfspeed, Inc.\nPATENT: https://www.wolfspeed.com/legal/patents\n\nThe information in this document is subject to change without notice.\n\nPreliminary Rev. 1, May 2026\n\n4600 Silicon Drive | Durham, NC 27703 | Tel: +1.919.313.5300 | wolfspeed.com/power\n\n@ 2026 Wolfspeed, Inc. All rights reserved. Wolfspeed®, the Wolfspeed logo, the Wolfstreak logo, WolfPACK®, Wolfspeed WolfPACK®, and the Wolfspeed WolfPACK logo are registered\ntrademarks of Wolfspeed, Inc. The information in this document is subject to change without notice.\n\n<!-- doc_id=parse-01mad8ahxdx78cx44mae8fqcf5 -->",
+  "metadata": {
+    "job_id": "extract-01mad8dekns1qjk1gm1q0kk9rz",
+    "version": null,
+    "model_version": "extract-20261111",
+    "duration_ms": 95708,
+    "doc_id": "parse-01mad8ahxdx78cx44mae8fqcf5",
+    "credit_usage": 0.0,
+    "billing": {
+      "service_tier": "standard",
+      "total_credits": 10.5,
+      "input_markdown_chars": null,
+      "output_extraction_chars": null
+    },
+    "input_markdown_chars": 23836,
+    "output_extraction_chars": 5716,
+    "range_units": "unicode_codepoints",
+    "openapi_spec": "https://api.ade.landing.ai/openapi.json",
+    "filename": "inline_markdown.md",
+    "org_id": "u3z0u1hn4acl"
+  },
+  "output_ref": null,
+  "schema_violation_error": null,
+  "warnings": []
+}

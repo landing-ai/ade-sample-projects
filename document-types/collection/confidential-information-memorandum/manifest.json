@@ -45,9 +45,8 @@
   ],
   "fields": [
     {
-      "path": "target_companies[2]",
-      "label": "Target company",
-      "occurrence": 0
+      "path": "group_name",
+      "label": "Group"
     },
     {
       "path": "seller.name",
@@ -60,9 +59,8 @@
       "occurrence": 0
     },
     {
-      "path": "memorandum_date",
-      "label": "Memorandum date",
-      "occurrence": 1
+      "path": "business_overview.quarry_permits",
+      "label": "Quarry permits"
     }
   ],
   "notes": "Features the receiver's covering letter on page 3, which states the whole deal in one place: which company is for sale, that the seller is a court-appointed receiver, the court and date of the receivership order, and the deadline for binding offers. The request's notes suggested page 7 (the executive summary) with receiver, receivership order date, court, offer deadline and employee count, as suggestions only. Across three extraction runs the grounding of the court and the order date moved between page 3, page 7 and page 15 from run to run, and the offer deadline always grounded on page 3; the committed run grounds only the receiver's name, the founding age and the employee count on page 7, too few for that page's story. Page 3 carries four of the five suggested facts, all marked ok; the employee count is only on page 7 and is not featured. The page also shows the stand-in contact names, which are not featured.",
@@ -82,8 +80,8 @@
       "path": "runs/dpt-3-pro-20261111/extract-20261111",
       "pages": 19,
       "service_tier": "standard",
-      "parse_credits": 22.3,
-      "extract_credits": 13.8
+      "parse_credits": 22.1,
+      "extract_credits": 13.6
     },
     {
       "parse_model": "dpt-3-verity-20261111",
@@ -93,6 +91,15 @@
       "service_tier": "standard",
       "parse_credits": 8.1,
       "extract_credits": 14.0
+    },
+    {
+      "parse_model": "dpt-3-verity-20261125",
+      "extract_model": "extract-20261111",
+      "path": "runs/dpt-3-verity-20261125/extract-20261111",
+      "pages": 19,
+      "service_tier": "standard",
+      "parse_credits": 7.4,
+      "extract_credits": 12.7
     }
   ]
 }

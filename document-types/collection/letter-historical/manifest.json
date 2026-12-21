@@ -19,7 +19,8 @@
     {
       "path": "salutation_opening",
       "label": "Opening line",
-      "occurrence": 0
+      "occurrence": 0,
+      "large_box": "Handwritten letter: grounded to the lines that hold the text"
     },
     {
       "path": "date_written",
@@ -29,12 +30,14 @@
     {
       "path": "sender.closing",
       "label": "Closing",
-      "occurrence": 0
+      "occurrence": 0,
+      "large_box": "Handwritten letter: grounded to the lines that hold the text"
     },
     {
       "path": "sender.name",
       "label": "Signature",
-      "occurrence": 0
+      "occurrence": 0,
+      "large_box": "Handwritten letter: grounded to the lines that hold the text"
     },
     {
       "path": "delivery_note.signed_by",
@@ -59,8 +62,8 @@
       "path": "runs/dpt-3-pro-20261111/extract-20261111",
       "pages": 1,
       "service_tier": "standard",
-      "parse_credits": 1.3,
-      "extract_credits": 1.8
+      "parse_credits": 1.0,
+      "extract_credits": 1.6
     }
   ]
 }

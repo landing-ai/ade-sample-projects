@@ -1,5 +1,9 @@
 [logo: COMMONWEALTH ENGINEERS, INC. A wealth of resources to master a common goal.]
 
+**COMMONWEALTH ENGINEERS, INC.**
+
+A wealth of resources to master a common goal.
+
 # JACKSON TOWNSHIP REGIONAL SEWER DISTRICT
 WASTEWATER SYSTEM IMPROVEMENTS
 DIVISION "B" - COLLECTION SYSTEM IMPROVEMENTS
@@ -7,7 +11,7 @@ BID TABULATION
 
 <table>
 <tr><td></td><td></td><td></td><td colspan="2">**Tabulation of Bids Received <u>June 12, 2026</u>**</td></tr>
-<tr><td></td><td></td><td></td><td></td><td><sub></sub>Prepared By : N.Patterson</td></tr>
+<tr><td></td><td></td><td></td><td></td><td><sub></sub><b>Prepared By</b> : N.Patterson</td></tr>
 <tr><td>CONTRACTORS:</td><td>Engineer's Estimate</td><td>Yarberry Companies, Inc.<br>9940 S 1000 W<br>Anderson, IN 46017</td><td>VTF Excavation, LLC<br>8398 Celina Mendon Rd<br>Celina, OH 45822</td><td>S&amp;S Directional Boring, Ltd.<br>525 Winzeler Dr, Unit 1<br>Bryan, OH 43506</td></tr>
 <tr><td>Form No. 96 w/Non-Collusion Affidavit</td><td></td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
 <tr><td>Bid Bond</td><td></td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
@@ -49,7 +53,7 @@ Z:\Shared\IN Clients A-L\Jackson Township RSD\D S18018 Wastewater Utilities Impr
 <!-- PAGE BREAK -->
 
 <table>
-<tr><td>CONTRACTORS:</td><td>Engineer's Estimate</td><td>Yarberry Companies, Inc.<br>9940 S 1000 W<br>Anderson, IN 46017</td><td>VTF Excavation, LLC 8398 Celina Mendon Rd Celina, OH 45822</td><td>S&amp;S Directional Boring, Ltd. 525 Winzeler Dr, Unit 1 Bryan, OH 43506</td></tr>
+<tr><td>CONTRACTORS:</td><td>Engineer's Estimate</td><td>Yarberry Companies, Inc.<br>9940 S 1000 W<br>Anderson, IN 46017</td><td>VTF Excavation, LLC<br>8398 Celina Mendon Rd<br>Celina, OH 45822</td><td>S&amp;S Directional Boring, Ltd.<br>525 Winzeler Dr, Unit 1<br>Bryan, OH 43506</td></tr>
 </table>
 
 **Mandatory Alternate No. 1 (MA-1) - LINES E & E-1**
@@ -108,7 +112,7 @@ Z:\Shared\IN Clients A-L\Jackson Township RSD\D S18018 Wastewater Utilities Impr
 <tr><td>CONTRACTORS:</td><td>Engineer's Estimate</td><td>Yarberry Companies, Inc.<br>9940 S 1000 W<br>Anderson, IN 46017</td><td>VTF Excavation, LLC 8398 Celina Mendon Rd Celina, OH 45822</td><td>S&amp;S Directional Boring, Ltd. 525 Winzeler Dr, Unit 1 Bryan, OH 43506</td></tr>
 </table>
 
-**Mandatory Alternate No. 3 (MA-3) - LINE C**
+Mandatory Alternate No. 3 (MA-3) - LINE C
 
 <table>
 <tr><td>Item #</td><td>Description</td><td>Est. Qty</td><td>Unit</td><td>Unit Price</td><td>Total</td><td>Unit Price</td><td>Total</td><td>Unit Price</td><td>Total</td><td>Unit Price</td><td>Total</td></tr>
@@ -128,10 +132,10 @@ Z:\Shared\IN Clients A-L\Jackson Township RSD\D S18018 Wastewater Utilities Impr
 <tr><td>14</td><td>Final Grading, Seeding, and Mulching</td><td>1</td><td>LS</td><td>$4,000.00</td><td>$4,000.00</td><td>$2,000.00</td><td>$2,000.00</td><td>$6,398.52</td><td>$6,398.52</td><td>$14,690.00</td><td>$14,690.00</td></tr>
 <tr><td>15</td><td>Erosion Control</td><td>1</td><td>LS</td><td>$1,000.00</td><td>$1,000.00</td><td>$1,000.00</td><td>$1,000.00</td><td>$643.41</td><td>$643.41</td><td>$2,500.00</td><td>$2,500.00</td></tr>
 <tr><td>16</td><td>Traffic Maintenance</td><td>1</td><td>LS</td><td>$3,000.00</td><td>$3,000.00</td><td>$2,000.00</td><td>$2,000.00</td><td>$1,281.59</td><td>$1,281.59</td><td>$26,448.60</td><td>$26,448.60</td></tr>
-<tr><td colspan="2">Total Mandatory Alternate No. 3 (MA-3) - LINE C</td><td></td><td></td><td></td><td>$200,320.00</td><td></td><td>$164,913.00</td><td></td><td>$159,225.00</td><td></td><td>$245,650.00</td></tr>
+<tr><td colspan="2">**Total Mandatory Alternate No. 3 (MA-3) - LINE C**</td><td></td><td></td><td></td><td>$200,320.00</td><td></td><td>$164,913.00</td><td></td><td>$159,225.00</td><td></td><td>$245,650.00</td></tr>
 </table>
 
-**Mandatory Alternate No. 4 (MA-4) - LINES B & B1**
+Mandatory Alternate No. 4 (MA-4) - LINES B & B1
 
 <table>
 <tr><td>Item #</td><td>Description</td><td>Est. Qty</td><td>Unit</td><td>Unit Price</td><td>Total</td><td>Unit Price</td><td>Total</td><td>Unit Price</td><td>Total</td><td>Unit Price</td><td>Total</td></tr>
@@ -166,7 +170,8 @@ Z:\Shared\IN Clients A-L\Jackson Township RSD\D S18018 Wastewater Utilities Impr
 <tr><td>TOTAL BASE BID PLUS ALL MANDATORY ALTERNATE BIDS</td><td></td><td></td><td>$2,666,583.00</td><td></td><td>$2,391,402.00</td><td></td><td>$2,460,068.00</td><td></td><td>$3,956,000.00</td></tr>
 </table>
 
-- **Yarberry Companies, Inc**: Unit Price for MA-1, Item 8a does not match the Unit Price for Item 8a on Base Bid as instructed on the Bid Schedule;<br>Bidder did not provide current Evidence of Authority to do Business in Indiana (Engineer has now obtained for record purposes)
+- **Yarberry Companies, Inc:** Unit Price for MA-1, Item 8a does not match the Unit Price for Item 8a on Base Bid as instructed on the Bid Schedule;
+Bidder did not provide current Evidence of Authority to do Business in Indiana (Engineer has now obtained for record purposes)
 
 - **VTF Excavation LLC**: Bidder did not provide current Evidence of Authority to do Business in Indiana
 
@@ -176,10 +181,10 @@ Indiana Registered P.E. No. 19700338
 
 Date: June 19, 2026
 
-[seal: CHRIS A. LIMCACO ★ PROFESSIONAL ENGINEER ★ REGISTERED No. 19700338 STATE OF INDIANA]
+[seal: CHRIS A. LIMCACO REGISTERED No. 19700338 STATE OF INDIANA PROFESSIONAL ENGINEER]
 
 4 of 4
 
 Z:\Shared\IN Clients A-L\Jackson Township RSD\D S18018 Wastewater Utilities Imprvs\11 Post Bid Docs\d Bid Tab\Div B\Div B Bid Tab
 
-<!-- doc_id=parse-01m7rtdkd7fj103dz019ajy5fq -->
+<!-- doc_id=parse-01mad4jjpcq0mbfg2f7mavrdbh -->

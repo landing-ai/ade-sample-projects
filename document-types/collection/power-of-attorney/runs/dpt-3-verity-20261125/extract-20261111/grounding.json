@@ -1,0 +1,106 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 1,
+  "preview_pages": [
+    1
+  ],
+  "fields": [
+    {
+      "path": "principal.name",
+      "label": "Principal",
+      "value": "Fake Mortgage Company",
+      "page": 1,
+      "box": {
+        "xmin": 0.18977,
+        "ymin": 0.1386,
+        "xmax": 0.37368,
+        "ymax": 0.15156
+      },
+      "range": {
+        "end": 81,
+        "start": 60
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "principal-name.png"
+    },
+    {
+      "path": "agent.name",
+      "label": "Agent",
+      "value": "Sample Financial Services, Inc.",
+      "page": 1,
+      "box": {
+        "xmin": 0.30566,
+        "ymin": 0.19747,
+        "xmax": 0.50861,
+        "ymax": 0.20946
+      },
+      "range": {
+        "end": 407,
+        "start": 376
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "agent-name.png"
+    },
+    {
+      "path": "execution_date",
+      "label": "Execution date",
+      "value": "2025-01-01",
+      "page": 1,
+      "box": {
+        "xmin": 0.11749,
+        "ymin": 0.60375,
+        "xmax": 0.56511,
+        "ymax": 0.61675
+      },
+      "range": {
+        "end": 3072,
+        "start": 3029
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "execution_date.png"
+    },
+    {
+      "path": "principal.representative_name",
+      "label": "Principal representative",
+      "value": "James Doe",
+      "page": 1,
+      "box": {
+        "xmin": 0.16692,
+        "ymin": 0.18095,
+        "xmax": 0.25804,
+        "ymax": 0.19227
+      },
+      "range": {
+        "end": 279,
+        "start": 270
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "principal-representative_name.png"
+    },
+    {
+      "path": "agent.address",
+      "label": "Agent address",
+      "value": "123 Fake Grant Avenue, Auburn NY 12345",
+      "page": 1,
+      "box": {
+        "xmin": 0.53603,
+        "ymin": 0.19834,
+        "xmax": 0.78598,
+        "ymax": 0.20829
+      },
+      "range": {
+        "end": 449,
+        "start": 411
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "agent-address.png"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 1,
+  "preview_pages": [
+    1
+  ],
+  "fields": [
+    {
+      "path": "receiving_bank.name",
+      "label": "Receiving bank",
+      "value": "First Western Trust Bank",
+      "page": 1,
+      "box": {
+        "xmin": 0.41279,
+        "ymin": 0.31828,
+        "xmax": 0.60601,
+        "ymax": 0.32892
+      },
+      "range": {
+        "end": 580,
+        "start": 556
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "receiving_bank-name.png"
+    },
+    {
+      "path": "aba_routing_number",
+      "label": "ABA routing number",
+      "value": "796630226",
+      "page": 1,
+      "box": {
+        "xmin": 0.41285,
+        "ymin": 0.39387,
+        "xmax": 0.49052,
+        "ymax": 0.40428
+      },
+      "range": {
+        "end": 676,
+        "start": 667
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "aba_routing_number.png"
+    },
+    {
+      "path": "account_number",
+      "label": "Account number",
+      "value": "6677087",
+      "page": 1,
+      "box": {
+        "xmin": 0.41221,
+        "ymin": 0.42382,
+        "xmax": 0.47414,
+        "ymax": 0.43424
+      },
+      "range": {
+        "end": 698,
+        "start": 691
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "account_number.png"
+    },
+    {
+      "path": "account_type",
+      "label": "Account type",
+      "value": "IOLTA",
+      "page": 1,
+      "box": {
+        "xmin": 0.4118,
+        "ymin": 0.46859,
+        "xmax": 0.46101,
+        "ymax": 0.47912
+      },
+      "range": {
+        "end": 787,
+        "start": 782
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "account_type.png"
+    },
+    {
+      "path": "reference_number",
+      "label": "Reference order number",
+      "value": "FIN-78796415",
+      "page": 1,
+      "box": {
+        "xmin": 0.41319,
+        "ymin": 0.49815,
+        "xmax": 0.51487,
+        "ymax": 0.50877
+      },
+      "range": {
+        "end": 829,
+        "start": 817
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "reference_number.png"
+    }
+  ]
+}

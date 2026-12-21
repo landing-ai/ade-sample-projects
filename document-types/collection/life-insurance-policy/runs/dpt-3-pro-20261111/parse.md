@@ -28,9 +28,13 @@ Secretary
 * **Convertible**
 * **Non-Participating**
 
-- **INSURED**: LELAND STANFORD<br>- **SEX AND AGE**: MALE 35<br>- **RISK CLASS**: STANDARD NONSMOKER<br>- **POLICY NUMBER**: VF99999990<br>- **POLICY DATE**: MAY 1, 2008
+- **INSURED**: LELAND STANFORD
+- **SEX AND AGE**: MALE 35
+- **RISK CLASS**: STANDARD NONSMOKER
+- **POLICY NUMBER**: VF99999990
+- **POLICY DATE**: MAY 1, 2008
 
-INITIAL
+- **INITIAL**: [blank]
 - **[MONTHLY] PREMIUM**: $36.00
 - **FACE AMOUNT**: $500,000
 - **OWNER**: LELAND STANFORD
@@ -39,12 +43,12 @@ INITIAL
 
 P08TRM
 
-[logo: PAC ART]
+PAC ART
 
 <!-- PAGE BREAK -->
 
-(This page intentionally left blank)
 [stamp: SAMPLE]
+(This page intentionally left blank)
 
 Page 2
 
@@ -54,8 +58,7 @@ POLICY SPECIFICATIONS
 
 - **BASE POLICY**: TERM LIFE INSURANCE
 
-- **PREMIUMS INCREASE ANNUALLY AFTER THE FIRST POLICY YEAR**: [blank]
-
+- PREMIUMS INCREASE ANNUALLY AFTER THE FIRST POLICY YEAR
 - **CONVERSION PERIOD END DATE**: *MAY 1,2018*
 
 - **REQUESTED PREMIUM PAYMENT INTERVAL**: MONTHLY
@@ -79,11 +82,11 @@ Page 3.0
 
 <!-- PAGE BREAK -->
 
-POLICY SPECIFICATIONS
+# POLICY SPECIFICATIONS
 
 SUMMARY OF COVERAGES EFFECTIVE ON THE POLICY DATE
 
-- **P08TRM**: BASIC COVERAGE
+P08TRM BASIC COVERAGE
 
 - **FACE AMOUNT**: $500,000
 - **INSURED**: LELAND STANFORD
@@ -103,7 +106,7 @@ P08TRM
 
 Page 3.1
 
-[logo: PAC ART]
+PAC ART
 
 <!-- PAGE BREAK -->
 
@@ -221,16 +224,15 @@ P08TRM
 
 Page 4.1
 
-[logo: PAC ART]
+PAC ART
 
 <!-- PAGE BREAK -->
 
 POLICY SPECIFICATIONS
 
-TABLE OF PREMIUMS AT ANNUAL INTERVALS
-FOR PREMIUM WAIVER COVERAGE
+TABLE OF PREMIUMS AT ANNUAL INTERVALS FOR PREMIUM WAIVER COVERAGE
 
-- **INSURED**: LELAND STANFORD
+INSURED: LELAND STANFORD
 
 <table>
 <tr><td>POLICY</td><td>ANNUAL</td></tr>
@@ -268,61 +270,59 @@ FOR PREMIUM WAIVER COVERAGE
 </table>
 
 [stamp: SAMPLE]
-70
-82
-90
-1,15
-1,35
-1,45
-1,55
-1,70
-1,80
+8
+9
+1,1
+1,3
+1,4
+1,5
+1,7
+1,8
 
 P08TRM
 
 Page 4.2
 
-[logo: PAC ART]
+PAC ART
 
 <!-- PAGE BREAK -->
 
-**DEFINITIONS**
+# **DEFINITIONS**
 
 In this section, we define certain terms used throughout this policy. Other terms may be defined in other parts of the policy. Defined terms are usually capitalized to show emphasis.
 
-**Administrative Office –** is the office that administers your policy. The address of the Administrative Office at the time you applied for this policy is shown in the heading of the Application. If the address changes, we will send you written notice of the new address.
+**Administrative Office -** is the office that administers your policy. The address of the Administrative Office at the time you applied for this policy is shown in the heading of the Application. If the address changes, we will send you written notice of the new address.
 
-**Age –** means the age as of the Insured’s birthday nearest to the Policy Date, increased by the number of complete policy years elapsed.
+**Age -** means the age as of the Insured's birthday nearest to the Policy Date, increased by the number of complete policy years elapsed.
 
-**Application** – consists of the application for this policy, including any Certificate of Health, amendments, or endorsements, and any application for reinstatement or increase in benefits.
+**Application** - consists of the application for this policy, including any Certificate of Health, amendments, or endorsements, and any application for reinstatement or increase in benefits.
 
-**Code** – is the U.S. Internal Revenue Code of 1986, as amended, and the rules and regulations issued thereunder.
+- **Code** - is the U.S. Internal Revenue Code of 1986, as amended, and the rules and regulations issued
+thereunder.
 
-**Evidence of Insurability –** is information, including medical information, satisfactory to us that is used to determine insurability and the Insured's Risk Class.
+**Evidence of Insurability -** is information, including medical information, satisfactory to us that is used to determine insurability and the Insured's Risk Class.
 
-**Face Amount** – is the Face Amount of Basic Coverage as shown in the Policy Specifications.
+- **Face Amount** - is the Face Amount of Basic Coverage as shown in the Policy Specifications.
 
-**Insured –** is the person insured under this policy, as shown in the Policy Specifications.
+**Insured -** is the person insured under this policy, as shown in the Policy Specifications.
 
-**In Force** – means a policy is in effect and provides death benefit coverage on the Insured.
+**In Force** - means a policy is in effect and provides death benefit coverage on the Insured.
 
-**In Force** – means a policy is in effect and provides death benef
+**In Force** - means a policy is in effect and provides death benef
 
-**Owner, you, or your** – refers to the Owner of this policy.
+**Owner, you, or your** - refers to the Owner of this policy.
 
-**Owner, you, or your –** refers to the Owner of this policy.
+**Owner, you, or your -** refers to the Owner of this policy.
 
-**Policy Date –** is shown in the Policy Specifications. Policy months, years and anniversaries are measured from this date.
+**Policy Date -** is shown in the Policy Specifications. Policy months, years and anniversaries are measured from this date.
 
-[stamp: SAMPLE]
+**Policy Specifications** - is a section of the policy that shows information specific to your policy.
 
-**Policy Specifications** – is a section of the policy that shows information specific to your policy.
+**Risk Class** - is used in determining policy premiums and is determined by us during the underwriting process. It depends on the Insured's gender, health, tobacco use, and other factors. The Risk Class of the Insured is shown in the Policy Specifications. Risk Class may also be referred to as Risk Classification.
 
-**Risk Class** – is used in determining policy premiums and is determined by us during the underwriting process. It depends on the Insured's gender, health, tobacco use, and other factors. The Risk Class of the Insured is shown in the Policy Specifications. Risk Class may also be referred to as Risk Classification.
+**We, our, ours,** and **us -** refer to Pacific Life Insurance Company.
 
-**We, our, ours,** and **us –** refer to Pacific Life Insurance Company.
-
-**Written Request –** is your signed request in writing, or on a form we provide, and received by us at our Administrative Office, containing information we need to act on the request.
+**Written Request -** is your signed request in writing, or on a form we provide, and received by us at our Administrative Office, containing information we need to act on the request.
 
 P08TRM
 
@@ -330,20 +330,18 @@ Page 5
 
 <!-- PAGE BREAK -->
 
-## DEATH BENEFIT
+**DEATH BENEFIT**
 
-**When the Policy is In Force –** This policy is In Force as of the Policy Date, subject to your acceptance of the delivered policy and payment of the initial premium. The policy remains In Force until terminated as provided in the Termination provision as long as premiums are paid when due or within the Grace Period.
+**When the Policy is In Force -** This policy is In Force as of the Policy Date, subject to your acceptance of the delivered policy and payment of the initial premium. The policy remains In Force until terminated as provided in the Termination provision as long as premiums are paid when due or within the Grace Period.
 
-**Death Benefit –** This policy provides a Death Benefit payable on the death of the Insured while this policy is In Force. The Death Benefit is equal to the Face Amount shown in the Policy Specifications but may be subject to adjustment as provided in the Misstatement provision or elsewhere in the policy.
+**Death Benefit -** This policy provides a Death Benefit payable on the death of the Insured while this policy is In Force. The Death Benefit is equal to the Face Amount shown in the Policy Specifications but may be subject to adjustment as provided in the Misstatement provision or elsewhere in the policy.
 
-**Death Benefit Proceeds –** The Death Benefit Proceeds (“Proceeds”) are the actual amount payable if the Insured dies while this policy is In Force. The Proceeds are equal to the Death Benefit, as of the date of death, plus the pro-rata portion of any premium paid beyond the end of the policy month of death, less the amount of any premiums that are due but not yet paid at the time of death.
+**Death Benefit Proceeds -** The Death Benefit Proceeds ("Proceeds") are the actual amount payable if the Insured dies while this policy is In Force. The Proceeds are equal to the Death Benefit, as of the date of death, plus the pro-rata portion of any premium paid beyond the end of the policy month of death, less the amount of any premiums that are due but not yet paid at the time of death.
 
 We will pay the Proceeds within two months after we receive, at our Administrative Office:
 
 * due proof of the Insured's death, consisting of a certified copy of the death certificate for the Insured or other lawful evidence providing equivalent information;
-
 * proof of the claimant's legal interest in the proceeds; and
-
 * sufficient evidence that any legal impediments to payment of Proceeds that depend on parties other than us have been resolved. Legal impediments to payment include, but are not limited to (a) the establishment of guardianships and conservatorships; (b) the appointment and qualification of trustees, executors and administrators; (c) submission of information required to satisfy state and federal reporting requirements; and (d) conflicting claims.
 
 Proceeds paid are subject to the conditions and adjustments defined in other policy provisions, such as General Provisions. We will pay interest on the Proceeds from the date of death at a rate not less than the rate payable for funds left on deposit (see the Income Benefits section). If payment of Proceeds is delayed more than 31 calendar days after we receive the above requirements needed to pay the claim, we will pay additional interest at a rate of 10% annually beginning with the 31<sup>st</sup> calendar day referenced above. Proceeds are paid as a lump sum unless you choose another payment method, as described in the Income Benefits section.
@@ -353,14 +351,14 @@ on the Proceeds from
 (see the Income Be
 we receive the abo
 10% annually begin
-n unless you choose
+unless you choose
 [stamp: SAMPLE]
 
 # PREMIUMS
 
-**Premium Payments –** This policy will not be In Force until the initial premium is paid. The initial premium is payable either at our Administrative Office or to our authorized representative. Subsequent premiums are payable only at our Administrative Office. At your request, a premium receipt signed by one of our officers will be given to you. We will notify you at your last known address if there is a change in this mailing address. Any premium paid after the initial premium will be considered ‘received by us’ when it is actually received at our Administrative Office. Except for the initial premium, Pacific Life bears no responsibility for any premium unless the premium is received by us.
+**Premium Payments -** This policy will not be In Force until the initial premium is paid. The initial premium is payable either at our Administrative Office or to our authorized representative. Subsequent premiums are payable only at our Administrative Office. At your request, a premium receipt signed by one of our officers will be given to you. We will notify you at your last known address if there is a change in this mailing address. Any premium paid after the initial premium will be considered 'received by us' when it is actually received at our Administrative Office. Except for the initial premium, Pacific Life bears no responsibility for any premium unless the premium is received by us.
 
-**Guaranteed Premiums** – There is a table of Premiums shown in the Policy Specifications. Those premiums are guaranteed and cannot be changed by us.
+**Guaranteed Premiums** - There is a table of Premiums shown in the Policy Specifications. Those premiums are guaranteed and cannot be changed by us.
 
 P08TRM
 
@@ -370,16 +368,16 @@ Page 6
 
 **POLICY LAPSE AND REINSTATEMENT**
 
-**Grace Period and Lapse –** After the first premium, there is a Grace Period of 31 days from the premium due date for you to pay each premium. The policy will continue In Force during the Grace Period. If any premium is not paid by the end of its Grace Period, this policy will lapse. The date of lapse will be the due date of the unpaid premium. Upon lapse, the policy will terminate with no value and no coverage will be In Force.
+**Grace Period and Lapse -** After the first premium, there is a Grace Period of 31 days from the premium due date for you to pay each premium. The policy will continue In Force during the Grace Period. If any premium is not paid by the end of its Grace Period, this policy will lapse. The date of lapse will be the due date of the unpaid premium. Upon lapse, the policy will terminate with no value and no coverage will be In Force.
 
-**Reinstatement –** If this policy terminates due to lapse, it may be reinstated before the Expiration Date shown in the Policy Specifications and within five years after the end of the Grace Period. To reinstate this policy you must provide us with the following requirements:
+**Reinstatement -** If this policy terminates due to lapse, it may be reinstated before the Expiration Date shown in the Policy Specifications and within five years after the end of the Grace Period. To reinstate this policy you must provide us with the following requirements:
 * Your written Application;
 * Evidence of Insurability satisfactory to us;
 * Payment of all past due premiums, with interest at an effective annual rate of 6% from their due dates to the reinstatement effective date.
 
 The reinstatement effective date will be the beginning of the policy month that follows our receipt of the above requirements and our approval of your Application.
 
-# TERMINATION
+**TERMINATION**
 
 This policy will terminate and, except for the limited right to reinstate the policy, all rights of the owner will end upon the earliest of the following events:
 
@@ -397,8 +395,7 @@ in the Conversion pro
 e Grace Period and La
 escribed in the Incont
 o terminate the policy.
-
-[stamp: CANCELLED]
+[stamp: VOID]
 
 Upon termination we will refund to you the pro-rata portion of any premium you have paid that applies to a period beyond the end of the policy month in which the policy terminates.
 
@@ -420,11 +417,11 @@ The Face Amount of the new policy cannot exceed the Face Amount of this policy. 
 
 # INCOME BENEFITS
 
-**Income Benefits** – All or part of any policy proceeds may, instead of being paid in a lump sum, be left with us under any one, or a combination of the income benefit plans available, subject to our minimum amount requirements on the date of election. If the payee is not a natural person, the choice of a payment option will be subject to our approval. We guarantee that the income benefit will not be less than the income that would be provided by the immediate annuity purchase rates we offer at the time. We guarantee that we will have at least the following income benefit plans available.
+**Income Benefits** - All or part of any policy proceeds may, instead of being paid in a lump sum, be left with us under any one, or a combination of the income benefit plans available, subject to our minimum amount requirements on the date of election. If the payee is not a natural person, the choice of a payment option will be subject to our approval. We guarantee that the income benefit will not be less than the income that would be provided by the immediate annuity purchase rates we offer at the time. We guarantee that we will have at least the following income benefit plans available.
 
-**Fixed Income** – Equal payments of the amount chosen with interest of not less than 2% per year until the funds left on deposit are exhausted.
+**Fixed Income** - Equal payments of the amount chosen with interest of not less than 2% per year until the funds left on deposit are exhausted.
 
-**Life Income** – Monthly income will automatically be guaranteed to continue for at least ten years. If the payee dies before the end of the ten-year period, payments will continue to the end of the ten-year period to a person designated in writing by that payee. The purchase rates for the monthly income for a male or female income recipient bought by each $1,000 of benefits are shown below.
+**Life Income** - Monthly income will automatically be guaranteed to continue for at least ten years. If the payee dies before the end of the ten-year period, payments will continue to the end of the ten-year period to a person designated in writing by that payee. The purchase rates for the monthly income for a male or female income recipient bought by each $1,000 of benefits are shown below.
 
 <table>
 <tr><td>Age</td><td>Monthly Income</td><td>Age</td><td>Monthly Income</td><td>Age</td><td>Monthly Income</td><td>Age</td><td>Monthly Income</td><td>Age</td><td>Monthly Income</td></tr>
@@ -439,11 +436,11 @@ Monthly income amounts for Ages not shown are halfway between the two amounts fo
 
 ## OWNER AND BENEFICIARY
 
-**Owner –** The Owner of this policy is as shown in the Policy Specifications or in a later Written Request. If you change the Owner, the change is effective on the date the Written Request is signed, subject to our receipt of it. If there are two or more Owners, they will own this contract as joint tenants with right of survivorship, unless otherwise provided by Written Request.
+**Owner -** The Owner of this policy is as shown in the Policy Specifications or in a later Written Request. If you change the Owner, the change is effective on the date the Written Request is signed, subject to our receipt of it. If there are two or more Owners, they will own this contract as joint tenants with right of survivorship, unless otherwise provided by Written Request.
 
-**Assignment –** You may assign this policy by Written Request. An assignment will take place only when recorded at our Administrative Office. When recorded, the assignment will take effect as of the date the Written Request was signed. Any rights created by the assignment will be subject to any payments made or actions taken by us before the change is recorded. We will not be responsible for the validity of any assignment.
+**Assignment -** You may assign this policy by Written Request. An assignment will take place only when recorded at our Administrative Office. When recorded, the assignment will take effect as of the date the Written Request was signed. Any rights created by the assignment will be subject to any payments made or actions taken by us before the change is recorded. We will not be responsible for the validity of any assignment.
 
-**Beneficiary –** The beneficiary is named by you in the Application to receive the Death Benefit proceeds. You may name one or more beneficiaries. If you name more than one beneficiary, they will share the Death Benefit proceeds equally or as you may otherwise specify by Written Request. If you have named a contingent beneficiary, that person becomes the beneficiary if the beneficiary dies before the Insured. A beneficiary may not, at or after the Insured's death, assign, transfer or encumber any benefit payable. To the extent allowed by law, policy benefits will not be subject to the claims of any creditor of any beneficiary.
+**Beneficiary -** The beneficiary is named by you in the Application to receive the Death Benefit proceeds. You may name one or more beneficiaries. If you name more than one beneficiary, they will share the Death Benefit proceeds equally or as you may otherwise specify by Written Request. If you have named a contingent beneficiary, that person becomes the beneficiary if the beneficiary dies before the Insured. A beneficiary may not, at or after the Insured's death, assign, transfer or encumber any benefit payable. To the extent allowed by law, policy benefits will not be subject to the claims of any creditor of any beneficiary.
 
 P08TRM
 
@@ -457,15 +454,15 @@ The interest of a beneficiary who does not outlive the Insured will be divided p
 
 **GENERAL PROVISIONS**
 
-**Entire Contract –** This policy is a contract between you and us. This policy, the attached copy of the initial Application, including any amendments and endorsements to the Application, any applications for reinstatement, any endorsements, benefits, or riders, and all additional policy information sections added to this policy are the entire contract. Only our president, chief executive officer or secretary is authorized to change this contract or extend the time for paying premiums. Any such change must be in writing.
+**Entire Contract -** This policy is a contract between you and us. This policy, the attached copy of the initial Application, including any amendments and endorsements to the Application, any applications for reinstatement, any endorsements, benefits, or riders, and all additional policy information sections added to this policy are the entire contract. Only our president, chief executive officer or secretary is authorized to change this contract or extend the time for paying premiums. Any such change must be in writing.
 
 All statements in the Application shall, in the absence of fraud, be deemed representations and not warranties. We will not use any statement to contest this policy or defend a claim on grounds of misrepresentation unless the statement is in an Application.
 
-**Incontestability –** We will not contest this policy unless there was a material misrepresentation in the Application. If we determine that the Application contains a material misrepresentation, we will rescind the policy and return to you the premiums paid. No Death Benefit will be paid. Unless you fail to pay required premiums, this policy cannot be contested, except as provided below, after it has been in force for two years during the Insured's lifetime. [stamp: SAMPLE]
+**Incontestability -** We will not contest this policy unless there was a material misrepresentation in the Application. If we determine that the Application contains a material misrepresentation, we will rescind the policy and return to you the premiums paid. No Death Benefit will be paid. Unless you fail to pay required premiums, this policy cannot be contested, except as provided below, after it has been in force for two years during the Insured's lifetime. [stamp: VOID]
 
 policy unless there w
 cation contains a ma
-paid. No Death Ben
+paid.  No Death Ben
 contested, except as
 [stamp: SIGNED]
 d, we will not contes
@@ -473,13 +470,13 @@ ation required for re
 
 If this policy lapses and is later reinstated, we will not contest the reinstated policy unless there was a material misrepresentation in the Application required for reinstatement. If we determine that such Application contains a material misrepresentation, we will rescind the reinstated policy as of the reinstatement date and return to you the premiums paid after the reinstatement date. No Death Benefit will be paid. We will not contest the reinstated policy after it has been in force for two years following such reinstatement during the Insured's lifetime.
 
-**Non-Participating –** This policy will not share in any of our surplus earnings.
+**Non-Participating -** This policy will not share in any of our surplus earnings.
 
-**Suicide Exclusion –** If the Insured dies by suicide, while sane or insane, within two years of the Policy Date, the Death Benefit Proceeds will be limited to an amount equal to the sum of the premiums paid. If this policy has been reinstated and the Insured dies by suicide, while sane or insane, within two years of the latest reinstatement date, the Death Benefit Proceeds will be limited to an amount equal to the sum of the premiums paid since such date.
+**Suicide Exclusion -** If the Insured dies by suicide, while sane or insane, within two years of the Policy Date, the Death Benefit Proceeds will be limited to an amount equal to the sum of the premiums paid. If this policy has been reinstated and the Insured dies by suicide, while sane or insane, within two years of the latest reinstatement date, the Death Benefit Proceeds will be limited to an amount equal to the sum of the premiums paid since such date.
 
-**Misstatement –** If the Insured’s sex or birth date is misstated in the application, we will adjust all policy benefits. The adjusted benefit amounts, end dates for benefits, and other features will be those that the premiums paid would have purchased using the correct sex and birth date. The adjustment will occur whether the misstatement is discovered before or after the death of the Insured.
+**Misstatement -** If the Insured's sex or birth date is misstated in the application, we will adjust all policy benefits. The adjusted benefit amounts, end dates for benefits, and other features will be those that the premiums paid would have purchased using the correct sex and birth date. The adjustment will occur whether the misstatement is discovered before or after the death of the Insured.
 
-**Compliance –** We reserve the right to make any change to the provisions of this policy to comply with, or to give you the benefit of, any federal or state statute, rule, or regulation, including but not limited to requirements for life insurance contracts under the Code. We will provide you with a copy of any such change, and file such a change with the insurance supervisory official of the state in which this policy is delivered. You have the right to refuse any such change.
+**Compliance -** We reserve the right to make any change to the provisions of this policy to comply with, or to give you the benefit of, any federal or state statute, rule, or regulation, including but not limited to requirements for life insurance contracts under the Code. We will provide you with a copy of any such change, and file such a change with the insurance supervisory official of the state in which this policy is delivered. You have the right to refuse any such change.
 
 P08TRM
 
@@ -538,7 +535,7 @@ Page 10
 
 [stamp: SAMPLE]
 
-[logo: PACIFIC LIFE]
+[logo: Pacific Life]
 
 **Pacific Life Insurance Company • 45 Enterprise Drive • Aliso Viejo, CA  92656**
 
@@ -550,4 +547,4 @@ Page 10
 * **Convertible**
 * **Non-Participating**
 
-<!-- doc_id=parse-01m7rxsw8zbzbvere9kpspdstw -->
+<!-- doc_id=parse-01mad5xncfd7n7zyhh7t9r3w96 -->

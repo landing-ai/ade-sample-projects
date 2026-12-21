@@ -1,0 +1,107 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 2,
+  "preview_pages": [
+    1,
+    2
+  ],
+  "fields": [
+    {
+      "path": "registration_number",
+      "label": "Registration number",
+      "value": "5,886,375",
+      "page": 1,
+      "box": {
+        "xmin": 0.15529,
+        "ymin": 0.38481,
+        "xmax": 0.25488,
+        "ymax": 0.4012
+      },
+      "range": {
+        "end": 130,
+        "start": 121
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "registration_number.png"
+    },
+    {
+      "path": "international_classes[0]",
+      "label": "International class",
+      "value": 21,
+      "page": 1,
+      "box": {
+        "xmin": 0.14863,
+        "ymin": 0.44101,
+        "xmax": 0.17272,
+        "ymax": 0.45377
+      },
+      "range": {
+        "end": 168,
+        "start": 166
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "international_classes-0.png"
+    },
+    {
+      "path": "register",
+      "label": "Register",
+      "value": "Principal Register",
+      "page": 1,
+      "box": {
+        "xmin": 0.05807,
+        "ymin": 0.49801,
+        "xmax": 0.25206,
+        "ymax": 0.51477
+      },
+      "range": {
+        "end": 197,
+        "start": 179
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "register.png"
+    },
+    {
+      "path": "owner.name",
+      "label": "Owner",
+      "value": "Tokyo Broadcasting System Television, Inc.",
+      "page": 1,
+      "box": {
+        "xmin": 0.33502,
+        "ymin": 0.38653,
+        "xmax": 0.61922,
+        "ymax": 0.39757
+      },
+      "range": {
+        "end": 241,
+        "start": 199
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "owner-name.png"
+    },
+    {
+      "path": "serial_number",
+      "label": "Serial number",
+      "value": "87-981,735",
+      "page": 1,
+      "box": {
+        "xmin": 0.40329,
+        "ymin": 0.61754,
+        "xmax": 0.48027,
+        "ymax": 0.62746
+      },
+      "range": {
+        "end": 977,
+        "start": 967
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "serial_number.png"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 1,
+  "preview_pages": [
+    1
+  ],
+  "fields": [
+    {
+      "path": "entity.name",
+      "label": "Entity name",
+      "value": "COLORADO STATE SCIENCE FAIR, INC.",
+      "page": 1,
+      "box": {
+        "xmin": 0.33572,
+        "ymin": 0.25545,
+        "xmax": 0.66485,
+        "ymax": 0.26807
+      },
+      "range": {
+        "end": 263,
+        "start": 230
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "entity-name.png"
+    },
+    {
+      "path": "entity.formation_date",
+      "label": "Formation date",
+      "value": "02/24/1977",
+      "page": 1,
+      "box": {
+        "xmin": 0.30765,
+        "ymin": 0.33056,
+        "xmax": 0.38946,
+        "ymax": 0.34191
+      },
+      "range": {
+        "end": 328,
+        "start": 318
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "entity-formation_date.png"
+    },
+    {
+      "path": "entity.entity_id_number",
+      "label": "Entity ID number",
+      "value": "19871318213",
+      "page": 1,
+      "box": {
+        "xmin": 0.28189,
+        "ymin": 0.36275,
+        "xmax": 0.3789,
+        "ymax": 0.37359
+      },
+      "range": {
+        "end": 530,
+        "start": 519
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "entity-entity_id_number.png"
+    },
+    {
+      "path": "issuance.issue_date",
+      "label": "Issue date",
+      "value": "01/23/2026",
+      "page": 1,
+      "box": {
+        "xmin": 0.43161,
+        "ymin": 0.47427,
+        "xmax": 0.51395,
+        "ymax": 0.48564
+      },
+      "range": {
+        "end": 932,
+        "start": 922
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "issuance-issue_date.png"
+    },
+    {
+      "path": "issuance.confirmation_number",
+      "label": "Confirmation number",
+      "value": "18120661",
+      "page": 1,
+      "box": {
+        "xmin": 0.48227,
+        "ymin": 0.49069,
+        "xmax": 0.55072,
+        "ymax": 0.50171
+      },
+      "range": {
+        "end": 1036,
+        "start": 1028
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "issuance-confirmation_number.png"
+    }
+  ]
+}

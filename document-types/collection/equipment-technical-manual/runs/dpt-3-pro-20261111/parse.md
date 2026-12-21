@@ -1,10 +1,24 @@
-# Group 15
-# Repair Information
+# Group 15 Repair Information
 
-<figure type="CHART">METRIC FASTENER TORQUE VALUES
+<figure type="DIAGRAM">
+METRIC FASTENER TORQUE VALUES
 
+Property Class and Head Markings
+4.8 (×3)
+8.8 (×3)
+9.8 (×3)
+10.9 (×3)
+12.9 (×3)
 
-<description>Grid table with two row headers and four columns showing metric fastener property class head and nut markings. Row 1 header: "Property Class and Head Markings". Row 2 header: "Property Class and Nut Markings". Column 1 head markings: 4.8 shown as a round head with cross recess and a hex head marked 4.8 with a side view nut marked 4.8. Column 2 head markings: 8.8 and 9.8 shown as hex heads marked 8.8 and 9.8 with side view nuts marked 8.8 and 9.8. Column 3 head markings: 10.9 shown as a hex head marked 10.9 with a side view nut marked 10.9. Column 4 head markings: 12.9 shown as a hex head marked 12.9, a round socket head with hex recess, a side view nut marked 12.9, and a rectangular socket head marked 12.9. Nut markings row: column 1 property class 5 with hex nut marked 5 on face, side view marked 5, and hex nut with dot and slash mark. Column 2 property class 10 with hex nut marked 10 on face, side view marked 10, and hex nut with dot and slash. Column 3 property class 10 with hex nut marked 10 on face, side view marked 10, and hex nut with dot and slash. Column 4 property class 12 with hex nut marked 12 on face, side view marked 12, and hex nut with dot mark. Figure reference code TS1163 appears at bottom right.</description></figure>
+Property Class and Nut Markings
+5 (×3)
+10 (×6)
+12 (×3)
+
+TS1163
+
+<description>Reference grid of metric fastener markings. Top row shows head markings for property classes 4.8, 8.8, 9.8, 10.9 and 12.9 on bolt heads, hex nuts and a slotted or socket head. Bottom row shows nut markings for classes 5, 10 and 12 as embossed numbers or dot-and-mark patterns. Column headers sit above each group of drawings.</description>
+</figure>
 
 <table>
 <tr><td></td><td colspan="4">Class 4.8</td><td colspan="4">Class 8.8 or 9.8</td><td colspan="4">Class 10.9</td><td colspan="4">Class 12.9</td></tr>
@@ -36,9 +50,9 @@ When bolt and nut combination fasteners are used, torque values should be applie
 
 Tighten toothed or serrated-type lock nuts to the full torque value.
 
-^a^ *“Lubricated” means coated with a lubricant such as engine oil, or fasteners with phosphate and oil coatings. “Dry” means plain or zinc plated (yellow dichromate - Specification JDS117) without any lubrication.*
+^a^ *"Lubricated" means coated with a lubricant such as engine oil, or fasteners with phosphate and oil coatings. "Dry" means plain or zinc plated (yellow dichromate - Specification JDS117) without any lubrication.*
 
-Reference: JDS—G200.
+Reference: JDS-G200.
 
 10-15-1
 
@@ -50,11 +64,27 @@ Reference: JDS—G200.
 
 *Repair Information/Metric Cap Screw Torque Values*
 
-<figure type="CHART">INCH FASTENER TORQUE VALUES
+<figure type="DIAGRAM">
+INCH FASTENER TORQUE VALUES
 
+SAE Grade and Head Markings
+No Marks
+1 or 2b
+5
+5.1
+5.2
+8
+8.2
 
+SAE Grade and Nut Markings
+No Marks
+2
+5
+8
+TS1162
 
-<description><table><tr><th>Row</th><th>Category</th><th>Column 1</th><th>Column 2</th><th>Column 3</th></tr><tr><td>SAE Grade and Head Markings</td><td>No Marks</td><td>1 or 2<sup>b</sup>: hex head with plain circle, no marks</td><td>5: hex head with three radial lines marks; 5.1: hex head with three lines marks (one vertical and two angled); 5.2: hex head with marks of four radial lines</td><td>8: hex head with six radial lines marks; 8.2: hex head with eight or more radial lines marks</td></tr><tr><td>SAE Grade and Nut Markings</td><td>No Marks</td><td>2: hex nut with circular bearing face, no marks (side view not shown)</td><td>5: hex nut with a dot on top and one radial line mark; side view shown as a flattened nut with serrated edges</td><td>8: hex nut with a dot on top and two radial line marks; side view shown as a flattened nut with serrated edges</td></tr></table>Figure reference code: TS1162</description></figure>
+<description>Diagram table of SAE grade markings on inch bolt heads (top row) and nuts (bottom row). Each cell shows a hexagon drawing with its grade number above it. Head markings are radial lines and dashes on the hex face: no marks for grades 1 or 2, three lines for 5, two lines for 5.1, a single line for 5.2, and six short segments for 8 and eight for 8.2. Nut views show a circle inside a hexagon with a dot and short lines on the face for grade 5 and 8, and a side view for each.</description>
+</figure>
 
 <table>
 <tr><td></td><td colspan="4">Grade 1</td><td colspan="4">Grade 2<sup>b</sup></td><td colspan="4">Grade 5, 5.1 or 5.2</td><td colspan="4">Grade 8 or 8.2</td></tr>
@@ -86,10 +116,9 @@ When bolt and nut combination fasteners are used, torque values should be applie
 
 Tighten toothed or serrated-type lock nuts to the full torque value.
 
-<sup>a</sup> *“Lubricated” means coated with a lubricant such as engine oil, or fasteners with phosphate and oil coatings. “Dry” means plain or zinc plated (yellow dichromate - Specification JDS117) without any lubrication.*
-<sup>b</sup> *“Grade 2” applies for hex cap screws (not hex bolts) up to 152 mm (6-in.) long. “Grade 1” applies for hex cap screws over 152 mm (6-in.) long, and for all other types of bolts and screws of any length.*
+<sup>a</sup> *"Lubricated" means coated with a lubricant such as engine oil, or fasteners with phosphate and oil coatings. "Dry" means plain or zinc plated (yellow dichromate - Specification JDS117) without any lubrication.* <sup>b</sup> *"Grade 2" applies for hex cap screws (not hex bolts) up to 152 mm (6-in.) long. "Grade 1" applies for hex cap screws over 152 mm (6-in.) long, and for all other types of bolts and screws of any length.*
 
-Reference: JDS—G200.
+Reference: JDS-G200.
 
 **10-15-2**
 
@@ -97,11 +126,14 @@ Reference: JDS—G200.
 
 *Service Recommendations/O-Ring Face Seal Fittings*
 
-<figure type="ILLUSTRATION">SERVICE RECOMMENDATIONS
+<figure type="DIAGRAM">
+SERVICE RECOMMENDATIONS
 O-RING FACE SEAL FITTINGS
+A (×2)
+B
 
-
-<description>Line drawing illustration of a male O-ring face seal fitting shown in isometric view. The fitting has a threaded cylindrical body on the left end with external threads, a central hex nut section, and a threaded male end on the right. The right end face shows a black O-ring seal sitting in a groove with a central bore opening. Two callouts are present: circle label "A" points to the threaded body sections (one at the upper left thread and one at the lower right thread), and circle label "B" points to the black O-ring on the end face.</description></figure>
+<description>Labelled schematic of a male straight fitting with a hex body. A → the external threads on each end. B → the black O-ring in the flat sealing face of the fitting.</description>
+</figure>
 
 1. Inspect the fitting sealing surfaces (A). They must be free of dirt or defects.
 2. Inspect the O-ring (B). It must be free of damage or defects.
@@ -157,8 +189,6 @@ O-RING FACE SEAL FITTING INCH TORQUE
 
 6. Tighten straight fittings to torque value shown on chart. For angle fittings, tighten the special nut to value shown in the chart while holding body of fitting with a wrench.
 
-STRAIGHT FITTING OR SPECIAL NUT TORQUE
-
 <table>
 <tr><td>Thread</td><td colspan="2">Torque<sup>a</sup></td><td>Number</td></tr>
 <tr><td>Size</td><td>N•m</td><td>lb-ft</td><td>of Flats<sup>b</sup></td></tr>
@@ -182,8 +212,8 @@ b. To be used if a torque wrench cannot be used. After tightening fitting by han
 
 <!-- PAGE BREAK -->
 
-# Group 20
-## Fuels, Lubricants, and Coolants
+**Group 20**
+**Fuels, Lubricants, and Coolants**
 
 ## DIESEL FUEL - NORTH AMERICA
 
@@ -195,17 +225,17 @@ If diesel fuels being supplied in your area **DO NOT** meet any of the above spe
 
 * Cetane Number 40 (minimum)
 
-  A cetane number **greater than 50 is preferred**, especially for air temperatures below –20°C (–4°F) or elevations above 1500 m (5000 ft).
+  A cetane number **greater than 50 is preferred**, especially for air temperatures below -20°C (-4°F) or elevations above 1500 m (5000 ft).
 
 * Cold Filter Plugging Point (CFPP)
 
-  The air temperature at which diesel fuel **begins to cloud or jell** — at least 5°C (9°F) below the expected low air temperature range.
+  The air temperature at which diesel fuel **begins to cloud or jell** - at least 5°C (9°F) below the expected low air temperature range.
 
 * Sulfur Content of 0.05%
 
-Diesel fuels for highway use in the United States now require sulfur content to be **less than 0.05%**.
+  Diesel fuels for highway use in the United States now require sulfur content to be **less than 0.05%**.
 
-If diesel fuel being used has a sulfur content **greater than 0.05%, reduce the service interval** for engine oil and filter by **50%**.
+  If diesel fuel being used has a sulfur content **greater than 0.05%, reduce the service interval** for engine oil and filter by **50%**.
 
 Consult your local diesel fuel distributor for properties of the diesel fuel available in your area.
 
@@ -219,13 +249,13 @@ Diesel fuel must have adequate lubricity to ensure proper operation and durabili
 
 ## DIESEL FUEL STORAGE
 
-- **IMPORTANT**: **DO NOT USE GALVANIZED CONTAINERS**—**diesel fuel stored in galvanized containers reacts with zinc coating in the container to form zinc flakes. If fuel contains water, a zinc gel will also form. The gel and flakes will quickly plug fuel filters and damage fuel injectors and fuel pumps.**
+- **IMPORTANT**: **DO NOT USE GALVANIZED CONTAINERS**-**diesel fuel stored in galvanized containers reacts with zinc coating in the container to form zinc flakes. If fuel contains water, a zinc gel will also form. The gel and flakes will quickly plug fuel filters and damage fuel injectors and fuel pumps.**
 
 It is recommended that diesel fuel be stored **ONLY** in a clean, approved **POLYETHYLENE PLASTIC** container **WITHOUT** any metal screen or filter. This will help prevent any accidental sparks from occurring. Store fuel in an area that is well ventilated to prevent possible igniting of fumes by an open flame or spark, this includes any appliance with a pilot light.
 
 **IMPORTANT:** **Keep all dirt, scale, water or other foreign material out of fuel.**
 
-Keep fuel in a safe, protected area and in a clean, properly marked (**“DIESEL FUEL”**) container. **DO NOT** use deicers to attempt to remove water from fuel. **DO NOT** depend on fuel filters to remove water from fuel. It is recommended that a water separator be installed in the storage tank outlet. **BE SURE** to properly discard unstable or contaminated diesel fuel and/or their containers when necessary.
+Keep fuel in a safe, protected area and in a clean, properly marked (**"DIESEL FUEL"**) container. **DO NOT** use deicers to attempt to remove water from fuel. **DO NOT** depend on fuel filters to remove water from fuel. It is recommended that a water separator be installed in the storage tank outlet. **BE SURE** to properly discard unstable or contaminated diesel fuel and/or their containers when necessary.
 
 10-20-1
 
@@ -233,4 +263,4 @@ Keep fuel in a safe, protected area and in a clean, properly marked (**“DIESEL
 20
 1
 
-<!-- doc_id=parse-01m7rvzan60v69qyf0ar14eca6 -->
+<!-- doc_id=parse-01mad56638cyygprhqrbvnmc9e -->

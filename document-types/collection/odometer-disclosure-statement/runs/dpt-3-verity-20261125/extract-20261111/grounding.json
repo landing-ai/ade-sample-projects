@@ -1,0 +1,106 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 1,
+  "preview_pages": [
+    1
+  ],
+  "fields": [
+    {
+      "path": "vehicle.year",
+      "label": "Vehicle year",
+      "value": 2018,
+      "page": 1,
+      "box": {
+        "xmin": 0.48504,
+        "ymin": 0.15818,
+        "xmax": 0.522,
+        "ymax": 0.18542
+      },
+      "range": {
+        "end": 362,
+        "start": 352
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "vehicle-year.png"
+    },
+    {
+      "path": "vehicle.make",
+      "label": "Vehicle make",
+      "value": "Honda",
+      "page": 1,
+      "box": {
+        "xmin": 0.54804,
+        "ymin": 0.17436,
+        "xmax": 0.59219,
+        "ymax": 0.18419
+      },
+      "range": {
+        "end": 381,
+        "start": 376
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "vehicle-make.png"
+    },
+    {
+      "path": "odometer.reading_miles",
+      "label": "Odometer reading (miles)",
+      "value": 75123,
+      "page": 1,
+      "box": {
+        "xmin": 0.57087,
+        "ymin": 0.27308,
+        "xmax": 0.87407,
+        "ymax": 0.28838
+      },
+      "range": {
+        "end": 826,
+        "start": 793
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "odometer-reading_miles.png"
+    },
+    {
+      "path": "odometer.odometer_digits",
+      "label": "Odometer digits",
+      "value": 5,
+      "page": 1,
+      "box": {
+        "xmin": 0.26373,
+        "ymin": 0.27812,
+        "xmax": 0.27094,
+        "ymax": 0.28676
+      },
+      "range": {
+        "end": 762,
+        "start": 761
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "odometer-odometer_digits.png"
+    },
+    {
+      "path": "mileage_certification",
+      "label": "Mileage certification",
+      "value": "REFLECTS ACTUAL MILEAGE",
+      "page": 1,
+      "box": {
+        "xmin": 0.29289,
+        "ymin": 0.33029,
+        "xmax": 0.48072,
+        "ymax": 0.33911
+      },
+      "range": {
+        "end": 1013,
+        "start": 990
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "mileage_certification.png"
+    }
+  ]
+}

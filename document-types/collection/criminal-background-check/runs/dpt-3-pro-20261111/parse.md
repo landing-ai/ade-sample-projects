@@ -17,17 +17,14 @@ Background Report
 - **ordered on**: 01/25/2018
 - **updated on**: 08/19/2019
 
-<table>
-<tr><td colspan="2">CANDIDATE INFORMATION PROVIDED</td></tr>
-<tr><td>NAME:</td><td>Doe, Jane</td></tr>
-<tr><td>EMAIL:</td><td>sxxxxxxxx@xxxxxxxx.xxx</td></tr>
-<tr><td>DOB:</td><td>04/20/1972</td></tr>
-<tr><td>SSN:</td><td>123-45-6789</td></tr>
-<tr><td>PHONE:</td><td>xxxxxx0987</td></tr>
-<tr><td>ADDRESS:</td><td>100 Main St</td></tr>
-<tr><td></td><td>Anytown, IL, 76054</td></tr>
-<tr><td></td><td>United States</td></tr>
-</table>
+CANDIDATE INFORMATION PROVIDED
+
+- **NAME**: Doe, Jane
+- **EMAIL**: sxxxxxxxx@xxxxxxxx.xxx
+- **DOB**: 04/20/1972
+- **SSN**: 123-45-6789
+- **PHONE**: xxxxxx0987
+- **ADDRESS**: 100 Main St<br>Anytown, IL, 76054<br>United States
 
 <!-- PAGE BREAK -->
 
@@ -43,7 +40,7 @@ REQUESTED BY
 - **CLIENT NOTE**: Search back 7 years.
 - **REVIEWER NOTES FOR REQUESTOR**: 03/15/2016 06:24 [ABDemo10]: Please take a look at this record. Thanks.<br>03/15/2016 06:23 [ABDemo10]: Thank You. I have looked at it. Passing it on to Compliance.
 
-SEARCHES COLLAPSE ALL
+**SEARCHES** COLLAPSE ALL
 
 <table>
 <tr><td>SSN TRACE &amp; ADDRESS HISTORY</td><td>COMPLETED</td></tr>
@@ -59,13 +56,12 @@ SEARCHES COLLAPSE ALL
 <tr><td>GLOBAL WATCH</td><td>RECORD FOUND</td></tr>
 </table>
 
-<table>
-<tr><td colspan="2">SSN TRACE &amp; ADDRESS HISTORY</td><td>COMPLETED</td></tr>
-<tr><td>SEARCH ID:</td><td>15137127</td><td></td></tr>
-<tr><td>SEARCH TYPE:</td><td>ADDRESS MOVER</td><td></td></tr>
-<tr><td>STATUS/RESULT:</td><td>COMPLETED</td><td></td></tr>
-<tr><td>COMPLETION DATE:</td><td>2019-10-10</td><td></td></tr>
-</table>
+## **SSN TRACE & ADDRESS HISTORY** COMPLETED
+
+- **SEARCH ID**: 15137127
+- **SEARCH TYPE**: ADDRESS MOVER
+- **STATUS/RESULT**: COMPLETED
+- **COMPLETION DATE**: 2019-10-10
 
 <!-- PAGE BREAK -->
 
@@ -78,36 +74,31 @@ SEARCHES COLLAPSE ALL
 - **STATUS/RESULT**: RECORD FOUND
 - **STATE/COUNTY**: CA / PLACER
 - **COMPLETION DATE**: 2019-10-25
-- **NAME(S) SEARCHED**: | Last Name | First Name | Middle Name |<br>|---|---|---|<br>| Doe | Jane |  |
+- **NAME(S) SEARCHED**: | Last Name | First Name | Middle Name |
+|---|---|---|
+| Doe | Jane |  |
 
 **CASE FILE: 1**
 
-<table>
-<tr><td>CASE NUMBER:</td><td>GH56327</td><td>FILING DATE:</td><td>09/09/2019</td></tr>
-</table>
+- **CASE NUMBER**: GH56327
+- **FILING DATE**: 09/09/2019
+- **IDENTIFIED BY**:
+  - [x] **NAME**: DOE, JANE
+  - [x] **SSN**: 123-45-6789
+- **CHARGES**:
 
-<table>
-<tr><td rowspan="2">IDENTIFIED<br>BY:</td><td>[x] NAME:</td><td>DOE, JANE</td></tr>
-<tr><td>[x] SSN:</td><td>123-45-6789</td></tr>
-</table>
+| NUMBER | DESCRIPTION | LEVEL | DISPOSITION |
+|---|---|---|---|
+| #1 | ASSAULT WITH A DEADLY WEAPON | FELONY | GUILTY |
+| **Charge Disposition Date**: | 09/20/2019 | | |
 
-**CHARGES:**
-
-<table>
-<tr><td>NUMBER</td><td>DESCRIPTION</td><td>LEVEL</td><td>DISPOSITION</td></tr>
-<tr><td>#1</td><td>ASSAULT WITH A DEADLY WEAPON</td><td>FELONY</td><td>GUILTY</td></tr>
-<tr><td>Charge Disposition Date:</td><td>09/20/2019</td><td colspan="2"></td></tr>
-</table>
-
-<table>
-<tr><td colspan="4">CHARGE SENTENCING:</td></tr>
-<tr><td>JAIL:</td><td>2 HOURS</td><td>FINES:</td><td>$1,500.00</td></tr>
-<tr><td rowspan="3" colspan="2"></td><td>FEES:</td><td>$2,000.00</td></tr>
-<tr><td>COSTS:</td><td>$6,500.00</td></tr>
-<tr><td>RESTITUTION:</td><td>$100,000.00</td></tr>
-</table>
-
-**CLASSES:** COMPLETED 2 WEEKS OF SPIRITUAL HEALING
+- **CHARGE SENTENCING**:
+  - **JAIL**: 2 HOURS
+  - **FINES**: $1,500.00
+  - **FEES**: $2,000.00
+  - **COSTS**: $6,500.00
+  - **RESTITUTION**: $100,000.00
+  - **CLASSES**: COMPLETED 2 WEEKS OF SPIRITUAL HEALING
 
 <table>
 <tr><td>NUMBER</td><td>DESCRIPTION</td><td>LEVEL</td><td>DISPOSITION</td></tr>
@@ -126,4 +117,4 @@ SEARCHES COLLAPSE ALL
 
 **COMPLETED - DISCREPANCY FOUND**
 
-<!-- doc_id=parse-01m7rvj6e1brt2hmpydm9tgcr1 -->
+<!-- doc_id=parse-01mad4ynsg98ybxadfha5qnqkc -->

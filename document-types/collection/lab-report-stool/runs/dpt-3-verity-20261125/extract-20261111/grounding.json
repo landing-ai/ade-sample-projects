@@ -1,0 +1,108 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 3,
+  "preview_pages": [
+    1,
+    2,
+    3
+  ],
+  "fields": [
+    {
+      "path": "report_title",
+      "label": "Report",
+      "value": "Stool Chemistries",
+      "page": 1,
+      "box": {
+        "xmin": 0.0719,
+        "ymin": 0.06069,
+        "xmax": 0.24735,
+        "ymax": 0.07339
+      },
+      "range": {
+        "end": 17,
+        "start": 0
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "report_title.png"
+    },
+    {
+      "path": "order.order_number",
+      "label": "Order number",
+      "value": "999999-9999",
+      "page": 1,
+      "box": {
+        "xmin": 0.11086,
+        "ymin": 0.11729,
+        "xmax": 0.20209,
+        "ymax": 0.12724
+      },
+      "range": {
+        "end": 109,
+        "start": 98
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "order-order_number.png"
+    },
+    {
+      "path": "specimen_dates.collected",
+      "label": "Collected",
+      "value": "06/28/2026",
+      "page": 1,
+      "box": {
+        "xmin": 0.84789,
+        "ymin": 0.13343,
+        "xmax": 0.92574,
+        "ymax": 0.14348
+      },
+      "range": {
+        "end": 338,
+        "start": 328
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "specimen_dates-collected.png"
+    },
+    {
+      "path": "specimen_dates.received",
+      "label": "Received",
+      "value": "07/01/2026",
+      "page": 1,
+      "box": {
+        "xmin": 0.8478,
+        "ymin": 0.14846,
+        "xmax": 0.92569,
+        "ymax": 0.15842
+      },
+      "range": {
+        "end": 363,
+        "start": 353
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "specimen_dates-received.png"
+    },
+    {
+      "path": "specimen_dates.reported",
+      "label": "Reported",
+      "value": "07/07/2026",
+      "page": 1,
+      "box": {
+        "xmin": 0.84784,
+        "ymin": 0.16334,
+        "xmax": 0.92571,
+        "ymax": 0.17343
+      },
+      "range": {
+        "end": 388,
+        "start": 378
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "specimen_dates-reported.png"
+    }
+  ]
+}

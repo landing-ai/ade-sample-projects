@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 2,
+  "page_count": 26,
+  "preview_pages": [
+    1,
+    2,
+    6,
+    17
+  ],
+  "fields": [
+    {
+      "path": "coverage_details.limit_of_liability",
+      "label": "Limit of liability",
+      "value": 1000000,
+      "page": 2,
+      "box": {
+        "xmin": 0.06109,
+        "ymin": 0.33102,
+        "xmax": 0.14271,
+        "ymax": 0.34304
+      },
+      "range": {
+        "end": 1670,
+        "start": 1660
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "coverage_details-limit_of_liability.png"
+    },
+    {
+      "path": "coverage_details.retention",
+      "label": "Retention per claim",
+      "value": 75000,
+      "page": 2,
+      "box": {
+        "xmin": 0.06113,
+        "ymin": 0.51369,
+        "xmax": 0.1198,
+        "ymax": 0.52587
+      },
+      "range": {
+        "end": 2041,
+        "start": 2034
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "coverage_details-retention.png"
+    },
+    {
+      "path": "policy_premium",
+      "label": "Policy premium",
+      "value": 14366.0,
+      "page": 2,
+      "box": {
+        "xmin": 0.06105,
+        "ymin": 0.60722,
+        "xmax": 0.14264,
+        "ymax": 0.61936
+      },
+      "range": {
+        "end": 2175,
+        "start": 2165
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "policy_premium.png"
+    },
+    {
+      "path": "extended_reporting_period.additional_premium_percentage",
+      "label": "Extended reporting premium (%)",
+      "value": 125,
+      "page": 2,
+      "box": {
+        "xmin": 0.30991,
+        "ymin": 0.68426,
+        "xmax": 0.33588,
+        "ymax": 0.69469
+      },
+      "range": {
+        "end": 2330,
+        "start": 2327
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "extended_reporting_period-additional_premium_percentage.png"
+    },
+    {
+      "path": "extended_reporting_period.additional_months",
+      "label": "Extended reporting months",
+      "value": 12,
+      "page": 2,
+      "box": {
+        "xmin": 0.30986,
+        "ymin": 0.70243,
+        "xmax": 0.32693,
+        "ymax": 0.71202
+      },
+      "range": {
+        "end": 2354,
+        "start": 2352
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "extended_reporting_period-additional_months.png"
+    }
+  ]
+}

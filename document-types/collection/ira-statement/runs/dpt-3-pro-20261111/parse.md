@@ -3,7 +3,11 @@ COMMONWEALTH FINANCIAL NETWORK
 29 SAWYER ROAD
 WALTHAM, MA 02453
 
-[logo: SageRock WEALTH PARTNERS]
+[logo: SageRock Wealth Partners]
+
+SageRock
+
+WEALTH PARTNERS
 
 Your Account Representative does business as Sagerock Wealth Partners, and offers securities and advisory services through Commonwealth Financial Network®, Member FINRA/SIPC, a Registered Investment Adviser.
 
@@ -28,7 +32,7 @@ SECURITIES OFFERED THROUGH COMMONWEALTH FINANCIAL NETWORK MEMBER FINRA, SIPC. YO
 
 **COMMONWEALTH FINANCIAL NETWORK**
 
-MN _ZPJZNWKWQBZDMFT _BBBBB 20250930
+MN   _ZPJZNWKWQBZDMFT _BBBBB 20250930
 
 **STATEMENT FOR THE PERIOD SEPTEMBER 1, 2025 TO SEPTEMBER 30, 2025**
 
@@ -37,9 +41,24 @@ Account Number: B19-187999
 
 - **BEGINNING VALUE OF YOUR PORTFOLIO**: $162,701.55<br>- **TOTAL VALUE OF YOUR PORTFOLIO**: $164,145.49
 
-<figure type="CHART">CHANGE IN VALUE OF YOUR PORTFOLIO Change In Value Of Your Portfolio information can be found in Miscellaneous Footnotes at the end of this statement. 
+<figure type="CHART">
+CHANGE IN VALUE OF YOUR PORTFOLIO
+$ thousands
 
-<description>Line chart titled CHANGE IN VALUE OF YOUR PORTFOLIO, y-axis labeled $ thousands with gridline ticks at 140.925, 146.730, 152.535, 158.340, 164.145. X-axis categories: 2020, 2021, 2022, 2023, 2024, CURRENT. Black line with plus-sign markers. Values are approximate. <table><thead><tr><th>Period</th><th>Value ($ thousands)</th></tr></thead><tbody><tr><td>2020</td><td>146.7</td></tr><tr><td>2021</td><td>147.2</td></tr><tr><td>2022</td><td>140.9</td></tr><tr><td>2023</td><td>148.6</td></tr><tr><td>2024</td><td>154.8</td></tr><tr><td>CURRENT</td><td>164.1</td></tr></tbody></table></description></figure>
+<table>
+<tr><td></td><td>$ thousands</td></tr>
+<tr><td>2020</td><td>~146.2</td></tr>
+<tr><td>2021</td><td>~147.1</td></tr>
+<tr><td>2022</td><td>~140.7</td></tr>
+<tr><td>2023</td><td>~148.6</td></tr>
+<tr><td>2024</td><td>~154.8</td></tr>
+<tr><td>CURRENT</td><td>~164.1</td></tr>
+</table>
+
+Change In Value Of Your Portfolio information can be found in Miscellaneous Footnotes at the end of this statement.
+
+<description>Line chart with cross markers, one point per category. Y-axis gridlines are labelled 140.925, 146.730, 152.535, 158.340 and 164.145. The line dips at 2022 and rises steadily to CURRENT.</description>
+</figure>
 
 Account carried with National Financial Services LLC, Member NYSE, SIPC
 
@@ -51,10 +70,14 @@ Page 1 of 10
 
 **Statement for the Period September 1, 2025 to September 30, 2025**
 
-JOHN Q SAMPLE        - Premiere Select Rollover IRA
-Account Number:  B19-187999
+JOHN Q SAMPLE - Premiere Select Rollover IRA
+Account Number: B19-187999
 
-[logo: SageRock WEALTH PARTNERS]
+[logo: SageRock Wealth Partners]
+
+# SageRock
+
+WEALTH PARTNERS
 
 Your Account Representative does business as Sagerock Wealth Partners, and offers securities and advisory services through Commonwealth Financial Network®, Member FINRA/SIPC, a Registered Investment Adviser.
 
@@ -74,7 +97,7 @@ Your Account Representative does business as Sagerock Wealth Partners, and offer
 *Refer to Miscellaneous Footnotes for more information on Change in Value.*
 
 <table>
-<tr><td colspan="3">**RETIREMENT CONTRIBUTIONS/DISTRIBUTIONS**</td></tr>
+<tr><td colspan="3">RETIREMENT CONTRIBUTIONS/DISTRIBUTIONS</td></tr>
 <tr><td>CONTRIBUTIONS</td><td>Current Period</td><td>Year-to-Date</td></tr>
 <tr><td>For Current Year 2025</td><td>$0.00</td><td>$0.00</td></tr>
 <tr><td>For Prior Year 2024</td><td>$0.00</td><td>$0.00</td></tr>
@@ -103,9 +126,19 @@ MN _ZPJZNWKWQBZDMFT _BBBBB 20250930
 
 S
 
-<figure type="CHART">ACCOUNT ALLOCATION 
+<figure type="CHART">
+ACCOUNT ALLOCATION
 
-<description>A pie chart showing account allocation. A large light gray slice labeled Fixed Income 96.3% fills most of the circle. A very small dark gray slice at the top is labeled Bank Deposits 2.9% and Equities 0.8%. Below the chart is a table of the values: <table><tr><th></th><th>Percent</th><th>Prior Period</th><th>Current Period</th></tr><tr><td>Bank Deposits</td><td>2.9 %</td><td>$3,994.66</td><td>$4,775.29</td></tr><tr><td>Equities</td><td>0.8</td><td>$1,276.55</td><td>$1,304.05</td></tr><tr><td>Fixed Income</td><td>96.3</td><td>$157,430.34</td><td>$158,066.15</td></tr><tr><td>TOTAL</td><td>100.0 %</td><td>$162,701.55</td><td>$164,145.49</td></tr></table></description></figure>
+<table>
+<tr><td></td><td>Percent</td><td>Prior Period</td><td>Current Period</td></tr>
+<tr><td>Bank Deposits</td><td>2.9 %</td><td>$3,994.66</td><td>$4,775.29</td></tr>
+<tr><td>Equities</td><td>0.8</td><td>$1,276.55</td><td>$1,304.05</td></tr>
+<tr><td>Fixed Income</td><td>96.3</td><td>$157,430.34</td><td>$158,066.15</td></tr>
+<tr><td>TOTAL</td><td>100.0 %</td><td>$162,701.55</td><td>$164,145.49</td></tr>
+</table>
+
+<description>Pie chart of account allocation. Fixed Income is the large light grey slice, with Bank Deposits and Equities as thin dark slivers at the top. The printed data grid below the pie gives the values.</description>
+</figure>
 
 **Account Allocation** shows the percentage that each asset class represents of your total account value. Account Allocation for equities, fixed income, and other categories may include mutual funds and may be net of short positions. NFS has made assumptions concerning how certain mutual funds are allocated. Closed-end mutual funds and Exchange Traded Products (ETPs) listed on an exchange may be included in the equity allocation. The chart may not reflect your actual portfolio allocation. Consult your broker/dealer prior to making investment decisions.
 
@@ -117,10 +150,14 @@ Page 2 of 10
 
 **Statement for the Period September 1, 2025 to September 30, 2025**
 
-JOHN Q SAMPLE       - Premiere Select Rollover IRA
-Account Number:  B19-187999
+JOHN Q SAMPLE - Premiere Select Rollover IRA
+Account Number: B19-187999
 
 [logo: SageRock Wealth Partners]
+
+# SageRock
+
+WEALTH PARTNERS
 
 Your Account Representative does business as Sagerock Wealth Partners, and offers securities and advisory services through Commonwealth Financial Network®, Member FINRA/SIPC, a Registered Investment Adviser.
 
@@ -165,10 +202,14 @@ Page 3 of 10
 
 **Statement for the Period September 1, 2025 to September 30, 2025**
 
-JOHN Q SAMPLE       - Premiere Select Rollover IRA
-Account Number:  B19-187999
+JOHN Q SAMPLE - Premiere Select Rollover IRA
+Account Number: B19-187999
 
 [logo: SageRock Wealth Partners]
+
+**SageRock**
+
+WEALTH PARTNERS
 
 Your Account Representative does business as Sagerock Wealth Partners, and offers securities and advisory services through Commonwealth Financial Network®, Member FINRA/SIPC, a Registered Investment Adviser.
 
@@ -183,15 +224,15 @@ CASH AND CASH EQUIVALENTS - 2.91% of Total Account Value
 <tr><td colspan="7">**Bank Deposits**<br>Bank deposits are not securities and are not covered by the Securities Investor Protection Corporation (SIPC). Funds used to purchase or sweep to a bank deposit are SIPC protected until deposited to a Program Bank at which time funds may be eligible for FDIC insurance. Customers are responsible for monitoring their total deposits at each Program Bank to determine the extent of available FDIC insurance. Refer to the Bank Deposit Detail section which appears later in this statement for information on the banks holding your deposits. If your account was established on the last business day of this month, your statement will not include a Bank Deposit Detail section. The Interest Rate below is the interest rate effective for Cash Balances in your FDIC-Insured Bank Deposit Sweep on the last day of the statement period.</td></tr>
 <tr><td colspan="2">ADVISORY RETIREMENT SWEEP PROGRAM</td><td>QLFPQ</td><td>4,775.29</td><td>$1.00</td><td>$4,775.29</td><td></td></tr>
 <tr><td>Interest Rate</td><td>0.01%</td><td>CASH</td><td></td><td></td><td></td><td></td></tr>
-<tr><td colspan="2">**Total Cash and Cash Equivalents**</td><td></td><td></td><td></td><td><b>$4,775.29</b></td><td></td></tr>
+<tr><td colspan="2">**Total Cash and Cash Equivalents**</td><td></td><td></td><td></td><td>$4,775.29</td><td></td></tr>
 <tr><td colspan="4">**HOLDINGS &gt;** MUTUAL FUNDS - 15.81% of Total Account Value</td><td></td><td></td><td></td></tr>
 </table>
 
 <table>
 <tr><td>Description</td><td>Symbol/Cusip<br>Account Type</td><td>Quantity</td><td>Price on<br>09/30/25</td><td>Current Market Value</td><td>Estimated Annual Income</td></tr>
 <tr><td colspan="6">**Fixed Income**</td></tr>
-<tr><td><b>PIMCO INCOME FUND INSTITUTIONAL FUND</b><br>Estimated Yield 6.06%<br>Dividend Option Cash<br>Capital Gain Option Cash</td><td>PIMIX<br>CASH</td><td>2,385.815</td><td>$10.88</td><td>$25,957.67</td><td>$1,574.64</td></tr>
-<tr><td><b>Total Mutual Funds</b></td><td></td><td></td><td></td><td>$25,957.67</td><td>$1,574.64</td></tr>
+<tr><td>PIMCO INCOME FUND INSTITUTIONAL FUND<br>Estimated Yield 6.06%<br>Dividend Option Cash<br>Capital Gain Option Cash</td><td>PIMIX<br>CASH</td><td>2,385.815</td><td>$10.88</td><td>$25,957.67</td><td>$1,574.64</td></tr>
+<tr><td>Total Mutual Funds</td><td></td><td></td><td></td><td>$25,957.67</td><td>$1,574.64</td></tr>
 </table>
 
 **COMMONWEALTH FINANCIAL NETWORK**
@@ -211,20 +252,26 @@ Page 4 of 10
 JOHN Q SAMPLE        - Premiere Select Rollover IRA
 Account Number:  B19-187999
 
-[logo: SageRock WEALTH PARTNERS]
+[logo: SageRock Wealth Partners]
+
+**SageRock**
+
+WEALTH PARTNERS
 
 Your Account Representative does business as Sagerock Wealth Partners, and offers securities and advisory services through Commonwealth Financial Network®, Member FINRA/SIPC, a Registered Investment Adviser.
 
+**HOLDINGS >** EXCHANGE TRADED PRODUCTS - 81.28% of Total Account Value
+
 <table>
-<tr><td>Description</td><td>Symbol/Cusip<br>Account Type</td><td>Quantity</td><td>Price on<br>09/30/25</td><td>Current<br>Market Value</td><td>Estimated<br>Annual Income</td></tr>
+<tr><td>Description</td><td>Symbol/Cusip<br>Account Type</td><td>Quantity</td><td>Price on<br>09/30/25</td><td>Current Market Value</td><td>Estimated Annual Income</td></tr>
 <tr><td colspan="6">**Equity**</td></tr>
 <tr><td><b>FIRST TRUST EXCHANGE-TRADED FUND VI</b><br>FIRSTTRUST BUYWRITE INCOME ETF<br>Estimated Yield 8.60%<br>Dividend Option Cash<br>Capital Gain Option Cash</td><td>FTHI<br>CASH</td><td>55</td><td>$23.71</td><td>$1,304.05</td><td>$112.20</td></tr>
 <tr><td colspan="6">**Fixed Income**</td></tr>
 <tr><td><b>FIRST TR EXCHANGE TRADED FD IV FT VEST</b><br>INVT GRADE &amp;TARGET INCOME ETF<br>Estimated Yield 9.37%<br>Dividend Option Cash<br>Capital Gain Option Cash</td><td>LQTI<br>CASH</td><td>1,066</td><td>$20.4059</td><td>$21,752.69</td><td>$2,039.41</td></tr>
-<tr><td><b>FIRST TRUST EXCHANGE-TRADED FUND VIII</b><br>FIRST TRUST SMITH OPPORTUNISTIC FIXED INCOME ETF<br>Estimated Yield 4.21%<br>Dividend Option Cash<br>Capital Gain Option Cash</td><td>FIXD<br>CASH</td><td>545</td><td>$44.42</td><td>$24,208.90</td><td>$1,019.15</td></tr>
-<tr><td><b>ISHARES TR IBONDS 2027 TERM</b><br>Estimated Yield 6.56%<br>Dividend Option Cash<br>Capital Gain Option Cash</td><td>IBHG<br>CASH</td><td>115</td><td>$22.49</td><td>$2,586.35</td><td>$169.71</td></tr>
-<tr><td><b>ISHARES TR IBONDS 27 TRM TS</b><br>Estimated Yield 4.00%<br>Dividend Option Cash<br>Capital Gain Option Cash</td><td>IBTH<br>CASH</td><td>114</td><td>$22.52</td><td>$2,567.28</td><td>$102.84</td></tr>
-<tr><td><b>ISHARES TR IBONDS 29 TR HI</b><br>Estimated Yield 6.80%<br>Dividend Option Cash<br>Capital Gain Option Cash</td><td>IBHI<br>CASH</td><td>2,005</td><td>$23.85</td><td>$47,819.25</td><td>$3,252.52</td></tr>
+<tr><td>FIRST TRUST EXCHANGE-TRADED FUND VIII<br>FIRST TRUST SMITH OPPORTUNISTIC FIXED INCOME ETF<br>Estimated Yield 4.21%<br>Dividend Option Cash<br>Capital Gain Option Cash</td><td>FIXD<br>CASH</td><td>545</td><td>$44.42</td><td>$24,208.90</td><td>$1,019.15</td></tr>
+<tr><td>ISHARES TR IBONDS 2027 TERM<br>Estimated Yield 6.56%<br>Dividend Option Cash<br>Capital Gain Option Cash</td><td>IBHG<br>CASH</td><td>115</td><td>$22.49</td><td>$2,586.35</td><td>$169.71</td></tr>
+<tr><td>ISHARES TR IBONDS 27 TRM TS<br>Estimated Yield 4.00%<br>Dividend Option Cash<br>Capital Gain Option Cash</td><td>IBTH<br>CASH</td><td>114</td><td>$22.52</td><td>$2,567.28</td><td>$102.84</td></tr>
+<tr><td>ISHARES TR IBONDS 29 TR HI<br>Estimated Yield 6.80%<br>Dividend Option Cash<br>Capital Gain Option Cash</td><td>IBHI<br>CASH</td><td>2,005</td><td>$23.85</td><td>$47,819.25</td><td>$3,252.52</td></tr>
 </table>
 
 **COMMONWEALTH FINANCIAL NETWORK**
@@ -240,18 +287,21 @@ Page 5 of 10
 <!-- PAGE BREAK -->
 
 **Statement for the Period September 1, 2025 to September 30, 2025**
+JOHN Q SAMPLE - Premiere Select Rollover IRA
+Account Number: B19-187999
 
-JOHN Q SAMPLE       - Premiere Select Rollover IRA
-Account Number:  B19-187999
+[logo: SageRock Wealth Partners]
 
-[logo: SageRock WEALTH PARTNERS]
+**SageRock**
+
+WEALTH PARTNERS
 
 Your Account Representative does business as Sagerock Wealth Partners, and offers securities and advisory services through Commonwealth Financial Network®, Member FINRA/SIPC, a Registered Investment Adviser.
 
 **HOLDINGS >** EXCHANGE TRADED PRODUCTS *continued*
 
 <table>
-<tr><td>Description</td><td>Symbol/Cusip<br>Account Type</td><td>Quantity</td><td>Price on<br>09/30/25</td><td>Current<br>Market Value</td><td>Estimated<br>Annual Income</td></tr>
+<tr><td>Description</td><td>Symbol/Cusip<br>Account Type</td><td>Quantity</td><td>Price on<br>09/30/25</td><td>Current Market Value</td><td>Estimated Annual Income</td></tr>
 <tr><td>ISHARES TR IBONDS 29 TRM TS</td><td>IBTJ</td><td>1,511</td><td>$21.955</td><td>$33,174.01</td><td>$1,273.32</td></tr>
 <tr><td>Estimated Yield  3.83%</td><td>CASH</td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Dividend Option Cash</td><td></td><td></td><td></td><td></td><td></td></tr>
@@ -294,7 +344,11 @@ Page 6 of 10
 JOHN Q SAMPLE - Premiere Select Rollover IRA
 Account Number: B19-187999
 
-[logo: SageRock WEALTH PARTNERS]
+[logo: SageRock Wealth Partners]
+
+**SageRock**
+
+WEALTH PARTNERS
 
 Your Account Representative does business as Sagerock Wealth Partners, and offers securities and advisory services through Commonwealth Financial Network®, Member FINRA/SIPC, a Registered Investment Adviser.
 
@@ -302,7 +356,7 @@ Your Account Representative does business as Sagerock Wealth Partners, and offer
 
 Amount
 
-**TOTAL CORE FUND ACTIVITY**: ($780.63)
+**TOTAL CORE FUND ACTIVITY** ($780.63)
 
 **ACTIVITY >** INCOME
 
@@ -340,17 +394,20 @@ Page 7 of 10
 JOHN Q SAMPLE - Premiere Select Rollover IRA
 Account Number: B19-187999
 
-[logo: SageRock WEALTH PARTNERS]
+[logo: SageRock Wealth Partners]
+
+# SageRock
+
+WEALTH PARTNERS
 
 Your Account Representative does business as Sagerock Wealth Partners, and offers securities and advisory services through Commonwealth Financial Network®, Member FINRA/SIPC, a Registered Investment Adviser.
 
 **ACTIVITY** *continued*
 
----
-
-Amount
-
-**TOTAL INCOME**: **$780.63**
+<table>
+<tr><td></td><td>Amount</td><td></td></tr>
+<tr><td>TOTAL INCOME</td><td>$780.63</td><td></td></tr>
+</table>
 
 **ACTIVITY > BANK DEPOSIT DETAIL**
 
@@ -370,7 +427,7 @@ CHANGE IN VALUE reflects appreciation or depreciation of your holdings due to pr
 
 CALLABLE SECURITIES LOTTERY - When street name or bearer securities held for you are subject to a partial call or partial redemption by the issuer, NFS may or may not receive an allocation of called/redeemed securities by the issuer, transfer agent and/or depository. If NFS is allocated a portion of the called/redeemed securities, NFS utilizes an impartial lottery allocation system, in accordance with applicable rules, that randomly selects the securities within customer accounts that will be called/redeemed. NFS' allocations are not made on a pro rata basis and it is possible for you to receive a full or partial allocation, or no allocation. You have the right to withdraw uncalled fully paid securities at any time prior to the cutoff date and time established by the issuer, transfer agent and/or depository with respect to the partial call, and also to withdraw excess margin securities provided your account is not subject to restriction under Regulation T or such withdrawal will not cause an undermargined condition.
 
-COMMONWEALTH FINANCIAL NETWORK
+**COMMONWEALTH FINANCIAL NETWORK**
 
 Account carried with National Financial Services LLC, Member NYSE, SIPC
 
@@ -384,10 +441,14 @@ Page 8 of 10
 
 **Statement for the Period September 1, 2025 to September 30, 2025**
 
-JOHN Q SAMPLE       - Premiere Select Rollover IRA
+JOHN Q SAMPLE        - Premiere Select Rollover IRA
 Account Number:  B19-187999
 
-[logo: SageRock WEALTH PARTNERS]
+[logo: SageRock Wealth Partners]
+
+**SageRock**
+
+WEALTH PARTNERS
 
 Your Account Representative does business as Sagerock Wealth Partners, and offers securities and advisory services through Commonwealth Financial Network®, Member FINRA/SIPC, a Registered Investment Adviser.
 
@@ -421,9 +482,9 @@ Page 9 of 10
 
 <!-- PAGE BREAK -->
 
-**GLOSSARY** **Short Account Balances** - If you have sold securities under the short sale rule, we have, in accordance with regulations, segregated the proceeds from such transactions in your Short Account. Any market increases or decreases from the original sale price will be marked to the market and will be transferred to your Margin Account on a weekly basis. **Market Value** - The Total Market Value has been calculated out to 9 decimal places but the individual unit price is displayed in 5 decimal places. The Total Market Value represents prices obtained from various sources, may be impacted by the frequency in which such prices are reported and such prices are not guaranteed. Prices received from pricing vendors are generally based on current market quotes, but when such quotes are not available the pricing vendors use a variety of techniques to estimate value. These estimates, particularly for **fixed income securities**, may be based on certain minimum principal amounts (e.g. $1 million) and may not reflect all of the factors that affect the value of the security, including liquidity risk. In certain situations, a price may be derived from a single broker quote. The prices provided are not firm bids or offers. Certain securities may reflect "N/A" or "unavailable" where the price for such security is generally not available from a pricing source. The Market Value of a security, including those
+**GLOSSARY** **Short Account Balances** - If you have sold securities under the short sale rule, we have, in accordance with regulations, segregated the proceeds from such transactions in your Short Account. Any market increases or decreases from the original sale price will be marked to the market and will be transferred to your Margin Account on a weekly basis. **Market Value** - The Total Market Value has been calculated out to 9 decimal places but the individual unit price is displayed in 5 decimal places. The Total Market Value represents prices obtained from various sources, may be impacted by the frequency in which such prices are reported and such prices are not guaranteed. Prices received from pricing vendors are generally based on current market quotes, but when such quotes are not available the pricing vendors use a variety of techniques to estimate value. These estimates, particularly for **fixed income securities,** may be based on certain minimum principal amounts (e.g. $1 million) and may not reflect all of the factors that affect the value of the security, including liquidity risk. In certain situations, a price may be derived from a single broker quote. The prices provided are not firm bids or offers. Certain securities may reflect "N/A" or "unavailable" where the price for such security is generally not available from a pricing source. The Market Value of a security, including those
 
-to your Margin Account on a weekly basis. **Market Value** - The Total Market Value has been calculated out to 9 decimal places but the individual unit price is displayed in 5 decimal places. The Total Market Value represents prices obtained from various sources, may be impacted by the frequency in which such prices are reported and such prices are not guaranteed. Prices received from pricing vendors are generally based on current market quotes, but when such quotes are not available the pricing vendors use a variety of techniques to estimate value. These estimates, particularly for **fixed income securities**, may be based on certain minimum principal amounts (e.g. $1 million) and may not reflect all of the factors that affect the value of the security, including liquidity risk. In certain situations, a price may be derived from a single broker quote. The prices provided are not firm bids or offers. Certain securities may reflect "N/A" or "unavailable" where the price for such security is generally not available from a pricing source. The Market Value of a security, including those
+to your Margin Account on a weekly basis. **Market Value** - The Total Market Value has been calculated out to 9 decimal places but the individual unit price is displayed in 5 decimal places. The Total Market Value represents prices obtained from various sources, may be impacted by the frequency in which such prices are reported and such prices are not guaranteed. Prices received from pricing vendors are generally based on current market quotes, but when such quotes are not available the pricing vendors use a variety of techniques to estimate value. These estimates, particularly for **fixed income securities,** may be based on certain minimum principal amounts (e.g. $1 million) and may not reflect all of the factors that affect the value of the security, including liquidity risk. In certain situations, a price may be derived from a single broker quote. The prices provided are not firm bids or offers. Certain securities may reflect "N/A" or "unavailable" where the price for such security is generally not available from a pricing source. The Market Value of a security, including those
 
 priced at par value, may differ from its purchase price and may not closely reflect the value at which the security may be sold or purchased based on various market factors. Investment decisions should be made only after consulting your broker-dealer.
 
@@ -446,10 +507,11 @@ NFS carries your brokerage account and acts as your custodian for funds and secu
 
 **Sales Loads and Fees.** In connection with (i) access to, purchase, sale, exchange or redemption of, and/or maintenance of positions in mutual funds, ETFs and other investment products such as alternative investments or private placements ("funds") or (ii) infrastructure needed to support such funds, some funds, or their investment
 
-**COMMONWEALTH FINANCIAL NETWORK**
+COMMONWEALTH FINANCIAL NETWORK
 
-affiliates, pay your introducing broker dealer and/or NFS sales loads and 12b-1 fees described in the Offering Materials as well as additional compensation for shareholder services, start-up fees, platform support and maintenance, and marketing, engagement and analytics programs. Additional information about the source(s) and amount(s) of compensation as well as other remuneration received by FBS or NFS will be furnished to you upon written request. At time of purchase fund shares may be assigned a load, transaction fee or no transaction fee status. At time of sale, any fees applicable to your transaction will be assessed based on the status assigned to the shares at time of purchase. **Margin.** If you have applied for margin privileges and been approved, you may borrow money from NFS in exchange for pledging the assets in your account as collateral for any outstanding margin loan. The amount you may borrow is based on the value of securities in your margin account, which is identified on your statement. If you have a margin account, this is a combined statement of your margin account and special memorandum account other than your non-purpose margin accounts maintained for you under Section 220.5 of Regulation T issued by the Board of Governors of the Federal Reserve Board. The permanent record of the separate account, as required by Regulation T, is available for your inspection upon request. **NYSE and FINRA.** All transactions are subject to the constitution, rules, regulations, customs, usages, rulings and interpretations of the exchange market and its clearing house, if any, where the transactions are executed, and of the New York Stock Exchange (NYSE) and of the Financial Industry Regulatory Authority ("FINRA"). The FINRA requires that we notify you in writing of the availability of an investor brochure that includes information describing FINRA Regulation's BrokerCheck Program ("Program"). To obtain a brochure or more information about the Program or FINRA Regulation, contact the FINRA Regulation BrokerCheck Program Hotline at (800) 289-9999 or access the FINRA's web site at www.finra.org. **FINRA Rule 4311** requires that your broker-dealer and NFS allocate between them certain functions regarding the administration of your brokerage account. The following is a summary of the allocation services performed by your broker-dealer and NFS. A more complete description is available upon request. **Your broker-dealer is responsible for:** (1) obtaining and verifying brokerage account information and documentation, (2) opening, approving and monitoring your brokerage account, (3) transmitting timely and accurate orders and other instructions to NFS with respect to your brokerage account, (4) determining the suitability of investment recommendations and advice, (5) operating, and supervising your brokerage account and its own activities in compliance with applicable laws and regulations including compliance with margin rules pertaining to your margin account, if applicable, and (6) maintaining required books and records for the services that it performs. **NFS shall, at the direction of your broker-dealer:** (1) execute, clear and settle transactions processed through NFS by your broker-dealer, (2) prepare and send transaction confirmations and periodic statements of your brokerage account (unless your broker-dealer has undertaken to do so). Certain securities pricing and descriptive information may be provided by your broker-dealer or obtained from third parties deemed to be reliable, however, this information has not been verified by NFS, (3) act as custodian for funds and securities received by NFS on your behalf, (4) follow the instructions of your broker-dealer with respect to transactions and the receipt and delivery of funds and securities for your brokerage account, and (5) extend margin credit for purchasing or carrying securities on margin. Your broker-dealer is responsible for ensuring that your brokerage account is in compliance with federal, industry and NFS margin rules, and for advising you of margin requirements. NFS shall maintain the required books and records for the services it performs. **Securities in accounts carried by** NFS are protected in accordance with the Securities Investor Protection Corporation ("SIPC") up to $500,000. The $500,000 total amount of SIPC protection is inclusive of up to $250,000 protection for claims for cash, subject to periodic adjustments for inflation in accordance with terms of the SIPC statute and approval by SIPC's Board of Directors. NFS also has arranged for coverage above these limits. Neither coverage protects against a decline in the market value of securities, nor does either coverage extend to certain securities that are considered ineligible for coverage. For more details on SIPC, or to request a SIPC brochure, visit **www.sipc.org** or call 1-202-371-8300. Funds used to purchase or sweep to a bank deposit are SIPC protected until deposited to a Program Bank at which time funds may be eligible for FDIC insurance. Assets Held Away, commodities, unregistered investment contracts, futures accounts, loaned securities and other investments may not be covered. Precious metals are not covered by SIPC protection. Mutual funds and/or other securities are not backed or guaranteed by any bank, nor are they insured by the FDIC and involve investment risk including possible loss of principal.
-**End of Statement** 722239.10.0
+affiliates, pay your introducing broker dealer and/or NFS sales loads and 12b-1 fees described in the Offering Materials as well as additional compensation for shareholder services, start-up fees, platform support and maintenance, and marketing, engagement and analytics programs. Additional information about the source(s) and amount(s) of compensation as well as other remuneration received by FBS or NFS will be furnished to you upon written request. At time of purchase fund shares may be assigned a load, transaction fee or no transaction fee status. At time of sale, any fees applicable to your transaction will be assessed based on the status assigned to the shares at time of purchase. **Margin.** If you have applied for margin privileges and been approved, you may borrow money from NFS in exchange for pledging the assets in your account as collateral for any outstanding margin loan. The amount you may borrow is based on the value of securities in your margin account, which is identified on your statement. If you have a margin account, this is a combined statement of your margin account and special memorandum account other than your non-purpose margin accounts maintained for you under Section 220.5 of Regulation T issued by the Board of Governors of the Federal Reserve Board. The permanent record of the separate account, as required by Regulation T, is available for your inspection upon request.
+**NYSE and FINRA.** All transactions are subject to the constitution, rules, regulations, customs, usages, rulings and interpretations of the exchange market and its clearing house, if any, where the transactions are executed, and of the New York Stock Exchange (NYSE) and of the Financial Industry Regulatory Authority ("FINRA"). The FINRA requires that we notify you in writing of the availability of an investor brochure that includes information describing FINRA Regulation's BrokerCheck Program ("Program"). To obtain a brochure or more information about the Program or FINRA Regulation, contact the FINRA Regulation BrokerCheck Program Hotline at (800) 289-9999 or access the FINRA's web site at www.finra.org. **FINRA Rule 4311** requires that your broker-dealer and NFS allocate between them certain functions regarding the administration of your brokerage account. The following is a summary of the allocation services performed by your broker-dealer and NFS. A more complete description is available upon request. **Your broker-dealer is responsible for:** (1) obtaining and verifying brokerage account information and documentation, (2) opening, approving and monitoring your brokerage account, (3) transmitting timely and accurate orders and other instructions to NFS with respect to your brokerage account, (4) determining the suitability of investment recommendations and advice, (5) operating, and supervising your brokerage account and its own activities in compliance with applicable laws and regulations including compliance with margin rules pertaining to your margin account, if applicable, and (6) maintaining required books and records for the services that it performs. **NFS shall, at the direction of your broker-dealer:** (1) execute, clear and settle transactions processed through NFS by your broker-dealer, (2) prepare and send transaction confirmations and periodic statements of your brokerage account (unless your broker-dealer has undertaken to do so). Certain securities pricing and descriptive information may be provided by your broker-dealer or obtained from third parties deemed to be reliable, however, this information has not been verified by NFS, (3) act as custodian for funds and securities received by NFS on your behalf, (4) follow the instructions of your broker-dealer with respect to transactions and the receipt and delivery of funds and securities for your brokerage account, and (5) extend margin credit for purchasing or carrying securities on margin. Your broker-dealer is responsible for ensuring that your brokerage account is in compliance with federal, industry and NFS margin rules, and for advising you of margin requirements. NFS shall maintain the required books and records for the services it performs. **Securities in accounts carried by** NFS are protected in accordance with the Securities Investor Protection Corporation ("SIPC") up to $500,000. The $500,000 total amount of SIPC protection is inclusive of up to $250,000 protection for claims for cash, subject to periodic adjustments for inflation in accordance with terms of the SIPC statute and approval by SIPC's Board of Directors. NFS also has arranged for coverage above these limits. Neither coverage protects against a decline in the market value of securities, nor does either coverage extend to certain securities that are considered ineligible for coverage. For more details on SIPC, or to request a SIPC brochure, visit **www.sipc.org** or call 1-202-371-8300. Funds used to purchase or sweep to a bank deposit are SIPC protected until deposited to a Program Bank at which time funds may be eligible for FDIC insurance. Assets Held Away, commodities, unregistered investment contracts, futures accounts, loaned securities and other investments may not be covered. Precious metals are not covered by SIPC protection. Mutual funds and/or other securities are not backed or guaranteed by any bank, nor are they insured by the FDIC and involve investment risk including possible loss of principal.
+**End of Statement** **722239.10.0**
 
 722239.10.0
 
@@ -461,4 +523,4 @@ S
 
 Page 10 of 10
 
-<!-- doc_id=parse-01m7rx9wchqtw0gjy908k7dnb8 -->
+<!-- doc_id=parse-01mad5q64t4mrrn3a3qze6ewdy -->

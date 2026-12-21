@@ -1,0 +1,107 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 2,
+  "preview_pages": [
+    1,
+    2
+  ],
+  "fields": [
+    {
+      "path": "new_monthly_payment.new_total_monthly_payment",
+      "label": "New monthly mortgage payment",
+      "value": 1448.71,
+      "page": 1,
+      "box": {
+        "xmin": 0.85283,
+        "ymin": 0.46942,
+        "xmax": 0.9056,
+        "ymax": 0.47835
+      },
+      "range": {
+        "end": 1692,
+        "start": 1683
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "new_monthly_payment-new_total_monthly_payment.png"
+    },
+    {
+      "path": "new_monthly_payment.current_escrow_payment",
+      "label": "Current escrow payment",
+      "value": 550.04,
+      "page": 1,
+      "box": {
+        "xmin": 0.76237,
+        "ymin": 0.44485,
+        "xmax": 0.80632,
+        "ymax": 0.45368
+      },
+      "range": {
+        "end": 1536,
+        "start": 1530
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "new_monthly_payment-current_escrow_payment.png"
+    },
+    {
+      "path": "new_monthly_payment.new_escrow_payment",
+      "label": "New escrow payment",
+      "value": 582.83,
+      "page": 1,
+      "box": {
+        "xmin": 0.86296,
+        "ymin": 0.44479,
+        "xmax": 0.90678,
+        "ymax": 0.45371
+      },
+      "range": {
+        "end": 1552,
+        "start": 1546
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "new_monthly_payment-new_escrow_payment.png"
+    },
+    {
+      "path": "escrow_details.shortage_amount",
+      "label": "Shortage amount",
+      "value": 814.27,
+      "page": 1,
+      "box": {
+        "xmin": 0.86296,
+        "ymin": 0.72974,
+        "xmax": 0.90713,
+        "ymax": 0.73861
+      },
+      "range": {
+        "end": 3273,
+        "start": 3267
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "escrow_details-shortage_amount.png"
+    },
+    {
+      "path": "new_annual_escrow_total",
+      "label": "New annual escrow total",
+      "value": 6993.9,
+      "page": 1,
+      "box": {
+        "xmin": 0.85303,
+        "ymin": 0.61498,
+        "xmax": 0.90679,
+        "ymax": 0.62385
+      },
+      "range": {
+        "end": 2564,
+        "start": 2555
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "new_annual_escrow_total.png"
+    }
+  ]
+}

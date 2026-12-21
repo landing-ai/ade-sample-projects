@@ -5,21 +5,17 @@ City of Lake Elmo
 3880 Laverne Ave N
 Lake Elmo, MN 55042
 
-**PROJECT:** LAKE ELMO CITY HALL, FIRE DEPARTMENT
+- **PROJECT:** LAKE ELMO CITY HALL, FIRE DEPARTMENT
 & PUBLIC WORKS FACILITIES REMODEL
 WASHINGTON COUNTY SHERRIFF SUBSTATION
 
-**FROM (CM):**
-HOFFMANN + UHLHORN CONSTRUCTION, INC.
-5555 W 78TH ST, SUITE A
-MINNEAPOLIS, MN 55439
+- **FROM (CM)**:<br>HOFFMANN + UHLHORN CONSTRUCTION, INC.<br>5555 W 78TH ST, SUITE A<br>MINNEAPOLIS, MN 55439
 
 **OVERALL**
 
-- **APPLICATION NO**: 10
-- **PERIOD TO**: 10/31/2022
-
-Distribution to:
+- **APPLICATION NO:**: 10
+- **PERIOD TO:**: 10/31/2022
+- Distribution to:
   - [x] OWNER
   - [ ] ARCHITECT
   - [ ] CONST. MANAGER
@@ -27,7 +23,7 @@ Distribution to:
 
 - **CONTRACT DATE**: [blank]
 
-APPLICATION FOR PAYMENT
+# APPLICATION FOR PAYMENT
 
 <table>
 <tr><td colspan="3">CHANGE ORDER SUMMARY</td><td></td></tr>
@@ -44,7 +40,7 @@ The undersigned Construction Manager certifies that to the best of his knowledge
 
 By: [signature]
 
-Date: 11/2/2022
+- **Date**: 11/2/2022
 
 Application is made for Payment, as shown below,
 
@@ -59,33 +55,28 @@ Application is made for Payment, as shown below,
 <tr><td>a. _5_ % of Completed Work $342,486.33 (Column D+E on G703)</td><td></td></tr>
 <tr><td>b. ___ % of Stored Material $0.00 (Column F on G703)</td><td></td></tr>
 <tr><td>Total Retainage (Line 5a + 5b or Total in Column I of G703)</td><td>$342,486.33</td></tr>
-<tr><td>6. TOTAL EARNED LESS RETAINAGE</td><td>$6,507,239.44</td></tr>
-<tr><td>(Line 4 less Line 5 Total)</td><td></td></tr>
+<tr><td>6. TOTAL EARNED LESS RETAINAGE (Line 4 less Line 5 Total)</td><td>$6,507,239.44</td></tr>
+<tr><td></td><td></td></tr>
 <tr><td>7. LESS PREVIOUS CERTIFICATES FOR PAYMENT (Line 6 from prior Certificate)</td><td>$5,256,552.69</td></tr>
 <tr><td>8. CURRENT PAYMENT DUE</td><td>$1,250,686.75</td></tr>
 <tr><td>9. BALANCE TO FINISH, PLUS RETAINAGE</td><td>$6,895,548.56</td></tr>
 <tr><td>(Line 3 less Line 6)</td><td></td></tr>
 </table>
 
-- **State of**: MINNESOTA
-- **County of**: Anoka County
-- **Subscribed and sworn to before me this**: 11/2/2022
-- **Notary Public**: N. Public
-- **My Commission expires**: 30-Jun-25
+State of: MINNESOTA    County of:    Anoka County
+Subscribed and sworn to before me this    11/2/2022
+Notary Public: [signature]
+My Commission expires:    30-Jun-25
 
 ARCHITECT'S CERTIFICATE FOR PAYMENT
 
 In Accordance with the Contract Documents, based on on-site observations and the data comprising the above application, the Architect certifies to the Owner that to the best of the Architect's knowledge, information and belief the Work has progressed as indicated, the quality of the Work is in accordance with the Contract Documents, and the Contractors are entitled to payment of the Amounts Certified.
 
-- **AMOUNT CERTIFIED**: $
-
+**AMOUNT CERTIFIED** $
 *(Attach explaination if amount certified differs from the amount applied for).*
+ARCHITECT:
 
-- **ARCHITECT**: [blank]
-
-- **By**: [e-signature] A. Example
-
-- **Date**: 2022-11-08
+By: [signature] Date: 2022-11-08
 
 <!-- PAGE BREAK -->
 
@@ -131,8 +122,8 @@ AIA Document G723,APPLICATION AND CERTIFICATE FOR PAYMENT, containing Contractor
 <tr><td>#3100</td><td>Earthwork &amp; Site Utilities</td><td>575,790.00</td><td>4,795.00</td><td>580,585.00</td><td>426,603.50</td><td>0.00</td><td>426,603.50</td><td>73%</td><td>153,981.50</td><td>21,330.18</td></tr>
 <tr><td>#3210</td><td>Asphalt Paving</td><td>317,200.00</td><td>0.00</td><td>317,200.00</td><td>12,209.00</td><td>0.00</td><td>12,209.00</td><td>4%</td><td>304,991.00</td><td>610.45</td></tr>
 <tr><td>#3290</td><td>Landscaping &amp; Fencing</td><td>144,630.00</td><td>0.00</td><td>144,630.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0%</td><td>144,630.00</td><td>0.00</td></tr>
-<tr><td>#TBD</td><td>Hoist</td><td>12,000.00</td><td>0.00</td><td>12,000.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0%</td><td>12,000.00</td><td></td></tr>
+<tr><td>#TBD</td><td>Hoist</td><td>12,000.00</td><td>0.00</td><td>12,000.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0%</td><td>12,000.00</td><td>0.00</td></tr>
 <tr><td></td><td>TOTAL CONTRACT AMOUNTS</td><td>13,402,788.00</td><td>0.00</td><td>13,402,788.00</td><td>5,533,213.39</td><td>1,316,512.38</td><td>6,849,725.77</td><td>51%</td><td>6,553,062.23</td><td>342,486.33</td></tr>
 </table>
 
-<!-- doc_id=parse-01m7rsytxy2r1svv53h3nv9w40 -->
+<!-- doc_id=parse-01mad4aadhvnd80xhch3smjd1k -->

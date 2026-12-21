@@ -10,23 +10,23 @@
   ],
   "fields": [
     {
-      "path": "ein",
-      "label": "Employer Identification Number",
-      "value": "88-8888888",
+      "path": "issuer.agency",
+      "label": "Issuing agency",
+      "value": "Internal Revenue Service",
       "page": 1,
       "box": {
-        "xmin": 0.61941,
-        "ymin": 0.15927,
-        "xmax": 0.71385,
-        "ymax": 0.17185
+        "xmin": 0.13237,
+        "ymin": 0.08139,
+        "xmax": 0.36504,
+        "ymax": 0.09397
       },
       "range": {
-        "end": 234,
-        "start": 224
+        "end": 81,
+        "start": 57
       },
       "occurrence": 0,
       "matched": true,
-      "image": "ein.png"
+      "image": "issuer-agency.png"
     },
     {
       "path": "entity.legal_name",
@@ -40,50 +40,50 @@
         "ymax": 0.23382
       },
       "range": {
-        "end": 491,
-        "start": 469
+        "end": 435,
+        "start": 413
       },
       "occurrence": 0,
       "matched": true,
       "image": "entity-legal_name.png"
     },
     {
-      "path": "notice.notice_number",
-      "label": "Notice number",
-      "value": "CP 575 A",
+      "path": "issuer.office_address",
+      "label": "IRS office address",
+      "value": "CINCINNATI OH 45999-0023",
       "page": 1,
       "box": {
-        "xmin": 0.83979,
-        "ymin": 0.21048,
-        "xmax": 0.91309,
-        "ymax": 0.22305
+        "xmin": 0.13237,
+        "ymin": 0.09397,
+        "xmax": 0.37937,
+        "ymax": 0.10654
       },
       "range": {
-        "end": 289,
-        "start": 281
+        "end": 106,
+        "start": 82
       },
       "occurrence": 0,
       "matched": true,
-      "image": "notice-notice_number.png"
+      "image": "issuer-office_address.png"
     },
     {
-      "path": "notice.form",
-      "label": "Application form",
-      "value": "SS-4",
+      "path": "required_filings[0].due_date",
+      "label": "First filing due date",
+      "value": "12/12/2525",
       "page": 1,
       "box": {
-        "xmin": 0.68176,
-        "ymin": 0.18533,
-        "xmax": 0.72094,
-        "ymax": 0.1979
+        "xmin": 0.59921,
+        "ymin": 0.66321,
+        "xmax": 0.6956,
+        "ymax": 0.67578
       },
       "range": {
-        "end": 251,
-        "start": 247
+        "end": 1700,
+        "start": 1690
       },
       "occurrence": 0,
       "matched": true,
-      "image": "notice-form.png"
+      "image": "required_filings-0-due_date.png"
     },
     {
       "path": "required_filings[0].form",
@@ -97,8 +97,8 @@
         "ymax": 0.67578
       },
       "range": {
-        "end": 1744,
-        "start": 1735
+        "end": 1688,
+        "start": 1679
       },
       "occurrence": 0,
       "matched": true,

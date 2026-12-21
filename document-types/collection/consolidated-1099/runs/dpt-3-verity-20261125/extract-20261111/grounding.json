@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 4,
+  "page_count": 13,
+  "preview_pages": [
+    1,
+    4,
+    5,
+    8
+  ],
+  "fields": [
+    {
+      "path": "form_1099_b.details[1].description_of_property",
+      "label": "Security sold",
+      "value": "AMERICAN CAP INC BUILDER A",
+      "page": 4,
+      "box": {
+        "xmin": 0.04997,
+        "ymin": 0.5812,
+        "xmax": 0.2226,
+        "ymax": 0.59456
+      },
+      "range": {
+        "end": 10259,
+        "start": 10233
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "form_1099_b-details-1-description_of_property.png"
+    },
+    {
+      "path": "form_1099_b.details[1].date_acquired",
+      "label": "Date acquired",
+      "value": "2023-09-02",
+      "page": 4,
+      "box": {
+        "xmin": 0.25136,
+        "ymin": 0.60032,
+        "xmax": 0.30807,
+        "ymax": 0.61318
+      },
+      "range": {
+        "end": 10337,
+        "start": 10327
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "form_1099_b-details-1-date_acquired.png"
+    },
+    {
+      "path": "form_1099_b.details[1].proceeds",
+      "label": "Gross proceeds",
+      "value": 3071.56,
+      "page": 4,
+      "box": {
+        "xmin": 0.45179,
+        "ymin": 0.60023,
+        "xmax": 0.49615,
+        "ymax": 0.61415
+      },
+      "range": {
+        "end": 10373,
+        "start": 10365
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "form_1099_b-details-1-proceeds.png"
+    },
+    {
+      "path": "form_1099_b.details[1].cost_basis",
+      "label": "Cost basis",
+      "value": 2982.67,
+      "page": 4,
+      "box": {
+        "xmin": 0.54732,
+        "ymin": 0.60024,
+        "xmax": 0.59188,
+        "ymax": 0.61418
+      },
+      "range": {
+        "end": 10390,
+        "start": 10382
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "form_1099_b-details-1-cost_basis.png"
+    },
+    {
+      "path": "form_1099_b.details[1].gain_or_loss",
+      "label": "Gain or loss",
+      "value": 88.89,
+      "page": 4,
+      "box": {
+        "xmin": 0.65408,
+        "ymin": 0.60025,
+        "xmax": 0.68249,
+        "ymax": 0.61292
+      },
+      "range": {
+        "end": 10404,
+        "start": 10399
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "form_1099_b-details-1-gain_or_loss.png"
+    }
+  ]
+}

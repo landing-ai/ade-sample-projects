@@ -1,4 +1,4 @@
-[logo: Lenno]
+[logo: Lenovo]
 
 Lenovo
 8001 Development Dr
@@ -6,11 +6,12 @@ Morrisville, NC 27560-7416
 (855) 253-6686
 Ein:52-2449153
 
-<table>
-<tr><td colspan="3">**Direct Deposit Earnings Statement**<br>DD00000000</td></tr>
-<tr><td>Pay Date</td><td>Start Period</td><td>End Period</td></tr>
-<tr><td>02/06/2026</td><td>01/19/2026</td><td>02/01/2026</td></tr>
-</table>
+**Direct Deposit Earnings Statement**
+DD00000000
+
+| Pay Date | Start Period | End Period |
+|---|---|---|
+| 02/06/2026 | 01/19/2026 | 02/01/2026 |
 
 Jane Q Sample
 100 Main St
@@ -38,7 +39,7 @@ Anytown, NC 00000
 <table>
 <tr><td colspan="3">Direct Deposit Information</td></tr>
 <tr><td>Bank</td><td>Account</td><td>Amount</td></tr>
-<tr><td>XXXXXXXXX</td><td>XXXXXXXXXX</td><td>$3,706.22</td></tr>
+<tr><td>XXXXXXXXXX</td><td>XXXXXXXXXX</td><td>$3,706.22</td></tr>
 </table>
 
 <table>
@@ -48,7 +49,7 @@ Anytown, NC 00000
 <tr><td>Gross pay YTD*</td><td>$15,414.60</td></tr>
 </table>
 
-### Miscellaneous
+## Miscellaneous
 
 - **Employee ID**: 0000
 - **Employee SSN**: XXX-XX-0000
@@ -57,4 +58,4 @@ Anytown, NC 00000
 
 **\* Amount includes Business Expenses. Taxes are not calculated on expenses.**
 
-<!-- doc_id=parse-01m7ryb6v4mtet61r7hz7zctpk -->
+<!-- doc_id=parse-01mad64d82428ve8b9vz8pzvg9 -->

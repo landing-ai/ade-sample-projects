@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 3,
+  "page_count": 8,
+  "preview_pages": [
+    1,
+    2,
+    3,
+    7
+  ],
+  "fields": [
+    {
+      "path": "loan_and_property.loan_amount",
+      "label": "Loan amount",
+      "value": 404500.0,
+      "page": 3,
+      "box": {
+        "xmin": 0.02941,
+        "ymin": 0.38545,
+        "xmax": 0.73813,
+        "ymax": 0.39714
+      },
+      "range": {
+        "end": 9933,
+        "start": 9861
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "loan_and_property-loan_amount.png"
+    },
+    {
+      "path": "loan_and_property.loan_purpose",
+      "label": "Loan purpose",
+      "value": "Refinance",
+      "page": 3,
+      "box": {
+        "xmin": 0.55246,
+        "ymin": 0.38596,
+        "xmax": 0.61114,
+        "ymax": 0.39519
+      },
+      "range": {
+        "end": 9988,
+        "start": 9979
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "loan_and_property-loan_purpose.png"
+    },
+    {
+      "path": "loan_and_property.property_value",
+      "label": "Property value",
+      "value": 608200.0,
+      "page": 3,
+      "box": {
+        "xmin": 0.15696,
+        "ymin": 0.43571,
+        "xmax": 0.55188,
+        "ymax": 0.44715
+      },
+      "range": {
+        "end": 10139,
+        "start": 10094
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "loan_and_property-property_value.png"
+    },
+    {
+      "path": "loan_and_property.occupancy",
+      "label": "Occupancy",
+      "value": "Primary Residence",
+      "page": 3,
+      "box": {
+        "xmin": 0.17157,
+        "ymin": 0.45299,
+        "xmax": 0.28141,
+        "ymax": 0.46388
+      },
+      "range": {
+        "end": 10171,
+        "start": 10154
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "loan_and_property-occupancy.png"
+    },
+    {
+      "path": "loan_and_property.number_of_units",
+      "label": "Number of units",
+      "value": 1,
+      "page": 3,
+      "box": {
+        "xmin": 0.26186,
+        "ymin": 0.43656,
+        "xmax": 0.26985,
+        "ymax": 0.44447
+      },
+      "range": {
+        "end": 10111,
+        "start": 10110
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "loan_and_property-number_of_units.png"
+    }
+  ]
+}

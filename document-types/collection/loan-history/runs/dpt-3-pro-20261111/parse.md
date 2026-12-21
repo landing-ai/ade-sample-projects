@@ -1,19 +1,17 @@
 YOUR SERVICING COMPANY NAME
 
-# LOAN PAYMENT HISTORY
+**LOAN PAYMENT HISTORY**
 
 1234 Main St
 
 **Date Range: 02/19/2010 - 12/19/2014**
 
-- **Loan#**: C-2
-- **Borrower#**: B20000006
-- **Borrower**: Irene Impound
+- **Loan#**: C-2<br>- **Borrower#**: B20000006<br>- **Borrower**: Irene Impound
 
 South San Francisco, CA 94549
 
 <table>
-<tr><td>Date Due</td><td>Date Received</td><td>Pmt #</td><td>Ref #</td><td>Principal Balance</td><td>Total Received</td><td>Principal</td><td>Interest</td><td>Impound</td><td>Late Fee</td><td>Fees</td><td>Other Payments</td><td>Reversed/NSF</td></tr>
+<tr><td>Date Due</td><td>Date Received</td><td>Pmt #</td><td>Ref #</td><td>Principal Balance</td><td>Total Received</td><td>Principal</td><td>Interest</td><td>Impound</td><td>Late Fee</td><td>Fees</td><td>Other Payments</td><td>Reversed /NSF</td></tr>
 <tr><td>02/01/2010</td><td>02/21/2010</td><td>0.3</td><td>1001</td><td>50000.00</td><td>236.13</td><td>0.00</td><td>236.13</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>False</td></tr>
 <tr><td>03/01/2010</td><td>03/05/2010</td><td>1.0</td><td>1001</td><td>49977.88</td><td>538.79</td><td>22.12</td><td>416.67</td><td>100.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>False</td></tr>
 <tr><td>04/01/2010</td><td>04/16/2010</td><td>2.0</td><td>4510</td><td>49955.57</td><td>582.67</td><td>22.31</td><td>416.48</td><td>100.00</td><td>43.88</td><td>0.00</td><td>0.00</td><td>False</td></tr>
@@ -60,9 +58,7 @@ YOUR SERVICING COMPANY NAME
 
 **Date Range: 02/19/2010 - 12/19/2014**
 
-- **Loan#**: C-2
-- **Borrower#**: B20000006
-- **Borrower**: Irene Impound
+- **Loan#**: C-2<br>- **Borrower#**: B20000006<br>- **Borrower**: Irene Impound
 
 South San Francisco, CA 94549
 
@@ -102,4 +98,4 @@ South San Francisco, CA 94549
 
 Page: 2/2
 
-<!-- doc_id=parse-01m7rxwm0cck58rve4h8jt3ngw -->
+<!-- doc_id=parse-01mad5y02zbcf1c4jx7vsxsy2e -->

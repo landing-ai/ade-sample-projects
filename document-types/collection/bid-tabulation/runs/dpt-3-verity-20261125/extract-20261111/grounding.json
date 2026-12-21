@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 4,
+  "preview_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "fields": [
+    {
+      "path": "engineers_estimate.total_base_bid",
+      "label": "Engineer's Estimate total base bid",
+      "value": 1186195.0,
+      "page": 1,
+      "box": {
+        "xmin": 0.45742,
+        "ymin": 0.78393,
+        "xmax": 0.51476,
+        "ymax": 0.79856
+      },
+      "range": {
+        "end": 5653,
+        "start": 5640
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "engineers_estimate-total_base_bid.png"
+    },
+    {
+      "path": "bidders[0].name",
+      "label": "Low bidder",
+      "value": "Yarberry Companies, Inc.",
+      "page": 1,
+      "box": {
+        "xmin": 0.51842,
+        "ymin": 0.21234,
+        "xmax": 0.6197,
+        "ymax": 0.2269
+      },
+      "range": {
+        "end": 486,
+        "start": 462
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "bidders-0-name.png"
+    },
+    {
+      "path": "bidders[0].total_base_bid",
+      "label": "Low bidder total base bid",
+      "value": 1117809.0,
+      "page": 1,
+      "box": {
+        "xmin": 0.59465,
+        "ymin": 0.78397,
+        "xmax": 0.65212,
+        "ymax": 0.79878
+      },
+      "range": {
+        "end": 5684,
+        "start": 5671
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "bidders-0-total_base_bid.png"
+    },
+    {
+      "path": "bidders[0].bid_bond",
+      "label": "Low bidder bid bond received",
+      "value": "Yes",
+      "page": 1,
+      "box": {
+        "xmin": 0.57802,
+        "ymin": 0.29201,
+        "xmax": 0.59322,
+        "ymax": 0.30452
+      },
+      "range": {
+        "end": 814,
+        "start": 811
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "bidders-0-bid_bond.png"
+    },
+    {
+      "path": "bid_schedules[0].line_items[2].engineers_estimate_unit_price",
+      "label": "Engineer's unit price for item 3 (railroad casing pipe)",
+      "value": 623.0,
+      "page": 1,
+      "box": {
+        "xmin": 0.41385,
+        "ymin": 0.49383,
+        "xmax": 0.44633,
+        "ymax": 0.50749
+      },
+      "range": {
+        "end": 2144,
+        "start": 2139
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "bid_schedules-0-line_items-2-engineers_estimate_unit_price.png"
+    }
+  ]
+}

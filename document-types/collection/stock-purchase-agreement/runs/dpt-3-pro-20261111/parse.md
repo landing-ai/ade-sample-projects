@@ -1,4 +1,4 @@
-**DAMON R. TALLEY, P.S.C.**
+# DAMON R. TALLEY, P.S.C.
 
 112 N. LINCOLN BLVD.
 P.O. BOX 150
@@ -9,7 +9,7 @@ HODGENVILLE, KENTUCKY 42748
 
 **DAMON R. TALLEY**
 
-# Attorney at Law
+## Attorney at Law
 
 August 1, 2005
 
@@ -17,13 +17,13 @@ Ms. Beth O'Donnell
 Executive Director
 Public Service Commission
 P.O. Box 615
-Frankfort, KY  40602
+Frankfort, KY 40602
 
 [stamp: RECEIVED
 AUG 2. 2005
 PUBLIC SERVICE COMMISSION]
 
-RE: Case No. 2005- 00323
+RE: Case No. 2005-<u>00323</u>
 Transfer Application
 Proposed Transfer of Stock from Nuon Global Solutions USA BV to Hydro Star, LLC
 
@@ -36,8 +36,7 @@ Please have your office acknowledge receipt of the Joint Application and let me 
 Yours truly,
 DAMON R. TALLEY, P.S.C.
 [signature]
-DAMON R. TALLEY, ATTORNEY FOR
-JOINT APPLICANTS
+DAMON R. TALLEY, ATTORNEY FOR JOINT APPLICANTS
 
 DRT:ms
 Enclosures
@@ -53,13 +52,15 @@ BEFORE THE PUBLIC SERVICE COMMISSION OF KENTUCKY
 
 FRANKFORT, KENTUCKY
 
-[stamp: RECEIVED
-AUG 2. 2005
-PUBLIC SERVICE COMMISSION]
+[stamp: RECEIVED]
+
+AUG 2, 2005
+
+PUBLIC SERVICE COMMISSION
 
 IN THE MATTER OF:
 
-THE JOINT APPLICATION OF Ꞁ
+THE JOINT APPLICATION OF )
 NUON GLOBAL SOLUTIONS USA, BV, )
 HYDRO STAR, LLC, UTILITIES, INC. )
 AND WATER SERVICE CORPORATION )
@@ -72,7 +73,7 @@ KRS 278.020 (5) AND (6) AND )
 
 CASE No. 2005- 00323
 
-* * * * * * * * * * * * * * * * * * * *
+* ** * ** * ** * ** * ** * ** * ** * ** * ** *
 
 The Joint Applicants, Nuon Global Solutions USA B.V. ("Nuon BV"), Hydro Star, LLC ("Hydro Star"), Utilities, Inc., and its Kentucky utility subsidiary, Water Service Corporation of Kentucky ("Water Service"), respectfully request that the Public Service Commission of Kentucky ("Commission") approve a Stock Purchase Agreement ("Agreement"), dated as of May 14, 2005 among Hydro Star, LLC, a Delaware limited liability Company, and Nuon Global Solutions USA B.V., pursuant to the provisions of KRS 278.020(5) and (6), 807 KAR 5:001, Section 8, and all other applicable rules and regulations of the Commission.
 
@@ -160,11 +161,13 @@ B. Granting the Joint Applicants such other relief as the Commission deems appro
 
 <!-- PAGE BREAK -->
 
-Respectfully submitted this 1<sup>st</sup> day of [signature], 2005.
+Respectfully submitted this [15t] day of [August], 2005.
 
-DAMON R. TALLEY, P.S.C.
-BY: [signature]
-DAMON R. TALLEY
+**DAMON R. TALLEY, P.S.C.**
+
+**BY:** [signature]
+
+**DAMON R. TALLEY**
 
 **DAMON R. TALLEY, P.S.C.**
 **P.O. BOX 150**
@@ -191,15 +194,15 @@ BY:
 James L. Camaren
 
 STATE OF ILLINOIS
+
 COUNTY OF COOK
 
 SUBSCRIBED AND SWORN to before me by James L. Camaren, as
 
 Chief Executive Officer of UTILITIES, INC., for and on behalf of the Corporation on this <u>29<sup>th</sup></u> day of July, 2005.
 
-My Commission Expires:
+My Commission Expires: [signature]
 
-[signature]
 6/30/07
 
 [seal: OFFICIAL SEAL JOY ROSEN NOTARY PUBLIC - STATE OF ILLINOIS MY COMMISSION EXPIRES:06/3/2007]
@@ -208,7 +211,7 @@ My Commission Expires:
 
 <!-- PAGE BREAK -->
 
-[stamp: VERIFICATION]
+VERIFICATION
 
 The Affiant, James L. Camaren, being first duly sworn, deposes and states: (1) that he is the Chief Executive Officer of Water Service Corporation of Kentucky an applicant in this case; (2) that he is authorized to make this verification on behalf of this applicant; (3) that he has read the forgoing Petition and has noted the contents thereof; and (4) that the contents of the Petition relating to Water Service Corporation of Kentucky, are true and accurate to the best of his knowledge and belief.
 
@@ -221,18 +224,12 @@ James L. Camaren
 STATE OF ILLINOIS
 COUNTY OF COOK
 
-SUBSCRIBED AND SWORN to before me by James L. Camaren, as Chief Executive Officer of Water Service Corporation of Kentucky, for and on behalf of the Corporation on this 29TH day of July, 2005.
+SUBSCRIBED AND SWORN to before me by James L. Camaren, as Chief Executive Officer of Water Service Corporation of Kentucky, for and on behalf of the Corporation on this <u>29<sup>TH</sup></u> day of July, 2005.
 
-My Commission Expires:
-
-[signature]
-
+My Commission Expires: [signature]
 6/30/07
 
-[seal: OFFICIAL SEAL
-JOY ROSEN
-NOTARY PUBLIC - STATE OF ILLINOIS
-MY COMMISSION EXPIRES:06/30/07]
+[seal: OFFICIAL SEAL JOY ROSEN NOTARY PUBLIC - STATE OF ILLINOIS MY COMMISSION EXPIRES:06/30/07]
 
 12
 
@@ -254,13 +251,11 @@ MY COMMISSION EXPIRES:06/30/07]
 
 <!-- PAGE BREAK -->
 
-**EXHIBIT 1**
+EXHIBIT 1
 
 <!-- PAGE BREAK -->
 
-Seal of the Netherlands Professional Association of Civil Law Notaries
-
-Letterhead of Allen & Overy
+[logo: Letterhead of Allen & Overy]
 
 Handwritten:
 
@@ -284,11 +279,10 @@ Its registered offices are in Amsterdam, the Netherlands.
 
 <!-- PAGE BREAK -->
 
-Article 2. Goal.
-2.1
+Article 2. Goal. 2.1
 
 2.1
-The Company has as its goal(s), (assisting with) the incorporations of, collaborating with, participating in, managing and (co-) managing, as well as supervising, and providing guarantees and/or other sureties, or acting as a guarantor or prime co-debtor or providing collateral of a debt or other liability, taking over and financing enterprises and companies incorporated both within the Netherlands as well as outside the Netherlands, which enterprises and companies provide for the needs for (durable) energy), water and other goods and services in the field of energy and the environment, and/or conducting activities affiliated therewith, all this in the broadest senses of the words.
+The Company has as its goal(s), (assisting with) the incorporations of, collaborating with, participating in, managing and (co-) managing, as well as supervising, and providing guarantees and/or other sureties, or acting as a guarantor or prime co-debtor or providing collateral of a debt or other liability, taking over and financing enterprises and companies incorporated both within the Netherlands as well as outside the Netherlands, which enterprises and companies provide for the needs for (durable) energy, water and other goods and services in the field of energy and the environment, and/or conducting activities affiliated therewith, all this in the broadest senses of the words.
 2.2
 The Company is authorized to conduct all actions which would expedite or might expedite its achieving its goal(s).
 Article 3. Authorized capital.
@@ -316,43 +310,33 @@ Each and every shareholder shall, upon the issue of shares, retain a preferentia
 
 <!-- PAGE BREAK -->
 
-5.4
-The same preferential right shall be retained by shareholders when granting rights to take shares.
+5.4 The same preferential right shall be retained by shareholders when granting rights to take shares.
 
-5.5
-The preferential right may, each time a share is issued, be limited, or excluded, by the corporate body designated and authorized to issue shares.
+5.5 The preferential right may, each time a share is issued, be limited, or excluded, by the corporate body designated and authorized to issue shares.
 
-5.6
-Upon the issue of each share, the entire nominal amount thereof shall be required to be paid up.
+5.6 Upon the issue of each share, the entire nominal amount thereof shall be required to be paid up.
+
 Article 6. Own shares.
 
-6.1
-The Company may acquire fully paid up shares in its own capital or certificates thereof, in compliance with that determined in this connection by the law.
+6.1 The Company may acquire fully paid up shares in its own capital or certificates thereof, in compliance with that determined in this connection by the law.
 
-6.2
-The alienation of shares held by the capital in its own capital, of certificates thereof, shall be conducted pursuant to a resolution adopted by Management which shall have been approved by the general meeting of shareholders.
-A resolution to alienate shares shall also include the terms and conditions thereof.
-Alienation of shares held by the company in its own capital shall also be conducted in compliance with that determined in article 5 of these Articles of Association concerning shared issue.
+6.2 The alienation of shares held by the capital in its own capital, of certificates thereof, shall be conducted pursuant to a resolution adopted by Management which shall have been approved by the general meeting of shareholders. A resolution to alienate shares shall also include the terms and conditions thereof. Alienation of shares held by the company in its own capital shall also be conducted in compliance with that determined in article 5 of these Articles of Association concerning shared issue.
+
 Article 7. The transfer of shares. Shareholders' rights. Limited rights. Share Certificates.
 
-7.1
-The transfer of shares, and the transfer of a limited right connected therewith, requires a deed being executed by a civil law notary with a practice in the Netherlands, to which deed those involved are parties.
+7.1 The transfer of shares, and the transfer of a limited right connected therewith, requires a deed being executed by a civil law notary with a practice in the Netherlands, to which deed those involved are parties.
 
-7.2
-Aside from when the Company itself is a party to the lawful act in question, the rights connected with and arising out of the share may solely be exercised once the Company shall have acknowledged the lawful act in question, or once the deed in question shall have been served on the Company pursuant to that determined in this connection by the law.
+7.2 Aside from when the Company itself is a party to the lawful act in question, the rights connected with and arising out of the share may solely be exercised once the Company shall have acknowledged the lawful act in question, or once the deed in question shall have been served on the Company pursuant to that determined in this connection by the law.
 
-7.3
-Should a right of usufruct have been established on a share, voting rights may not be attributed to the usufructuary. The usufructuary shall not be granted those rights which the law attributes to the holders of certificates issued with the co-operation of the Company.
+7.3 Should a right of usufruct have been established on a share, voting rights may not be attributed to the usufructuary. The usufructuary shall not be granted those rights which the law attributes to the holders of certificates issued with the co-operation of the Company.
 
-7.4
-No right of lien may be established on shares.
+7.4 No right of lien may be established on shares.
 
-7.5
-The Company shall not co-operate with the issue of share certificates.
+7.5 The Company shall not co-operate with the issue of share certificates.
+
 Article 8. Blocking stipulation.
 
-8.1
-A shareholder which wishes to alienate one or more shares shall be bound to offer those shares first, pursuant to that determined further in this article to its fellow shareholders. This obligation to offer shares for sale to fellow shareholders shall not however apply should all
+8.1 A shareholder which wishes to alienate one or more shares shall be bound to offer those shares first, pursuant to that determined further in this article to its fellow shareholders. This obligation to offer shares for sale to fellow shareholders shall not however apply should all
 
 3
 
@@ -361,9 +345,7 @@ A shareholder which wishes to alienate one or more shares shall be bound to offe
 shareholders have granted their approval in writing for the alienation in question, which approval shall solely be valid for a period of three months. Neither shall this obligation to offer the shares for sale to fellow shareholders apply should the shareholder in question be bound pursuant to the law to transfer its shares to a previous shareholder.
 
 8.2
-
 The price for which the shares may be acquired by other shareholders shall be determined by the party offering the share or shares for sale and by its fellow shareholders. Should they fail to reach agreement, the price shall be determined by an independent expert, who shall be appointed at the request of the most reasonable party by the President of the District Court of Amsterdam, the Netherlands, unless parties reached agreement among themselves as to the appointment of an expert. The expert referred to in the previous sentence shall be authorized to peruse all the books and documents of the Company and to acquire and collate all the information necessary for that expert to determine the price of the share(s) in question.
-
 8.3
 
 Should fellow shareholders collectively, wish to acquire more shares than offered, the shares offered shall be disbursed among them as far as shall be possible, in proportion with the shareholdings the aspiring purchasers already have. Pursuant to this rule and regulations, no party may even acquire more shares than the number for which an application was made. 3-4
@@ -387,89 +369,83 @@ Should it be determined that pursuant to that determined in the previous section
 <!-- PAGE BREAK -->
 
 Article 9. Management
+
 9.1
+
 Management of the Company shall consist of one or more Directors.
+
 9.2
+
 The Directors shall be appointed by the general meeting of shareholders.
+
 9.3
+
 Each Director may at any and all times be suspended or dismissed by the general meeting of shareholders. For the duration of a suspension, the Director in question shall retain his rights to his emoluments.
+
 9.4.
+
 Each suspension may be prolonged one or more times but in total may not last longer than three months. Should no decision have been reached after the expiry of that time period concerning the rescindment of the suspension, or dismissal of the Director, the suspension shall terminate.
+
 9.5
+
 The emoluments and further terms of service of each Director shall be determined by the general meeting of shareholder.
+
 Article 10. Management tasks. Division of tasks. Decision-making.
+
 10.1
+
 Aside from the limitations which are imposed by the Articles of Association, Management shall be charged with the management of the Company.
+
 10.2
+
 Should Management consist of more than one Director, Management shall draw up Management Rules and Regulation whereby, among other things, further rules and regulations shall be made effective concerning the division of tasks and decision-making for Management. Management Rules and Regulations, as well as any amendment made thereunto, shall require the approval of the general meeting of shareholders.
+
 Article 11. Representation.
+
 11.1
+
 Management shall be authorized to represent the Company. The authorization to represent the Company shall also be attributed to each Director.
+
 11.2
+
 Management may appoint functionaries with general or limited authorizations to represent the Company. Each of them may represent the Company in compliance with the limits imposed on their entitlements to represent the Company. Their titles shall be determined by Management.
+
 11.3
-Should a conflict of interests prevail between the Company and a Director acting in a private capacity, the Company shall be represented by one of the remaining Directors. Should solely one Director have been appointed, the Company shall be represented by a person appointed to this end by the general meeting of shareholders. Such a person may also be the Director with whom a conflict of interests prevails. Should a Director have an interest which is in conflict in some other manner than described with the interest of the Company, he shall nevertheless, like each other Director, remain authorized to represent the Company.
+
+11.3 Should a conflict of interests prevail between the Company and a Director acting in a private capacity, the Company shall be represented by one of the remaining Directors. Should solely one Director have been appointed, the Company shall be represented by a person appointed to this end by the general meeting of shareholders. Such a person may also be the Director with whom a conflict of interests prevails. Should a Director have an interest which is in conflict in some other manner than described with the interest of the Company, he shall nevertheless, like each other Director, remain authorized to represent the Company.
 
 5
 
 <!-- PAGE BREAK -->
 
 Article 12. Approving the resolutions adopted by Management.
-
 12.1
-
 Without prejudice to that determined elsewhere in the Articles of Association in this connection, the approval of the general meeting of shareholders shall be required for approving resolutions adopted by Management concerning:
-
 a.
-
 determining a long-term, many year policy plan, as well as any amendments to be made thereunto;
-
 b.
-
 determining a business plan, including the budget which incorporates an investment plan and a financing plan, as well as any amendment to be made thereunto;
-
 c.
-
 providing monetary loans, as well as drawing down on loans, to the extent that this shall not have been provided for in the financing plan referred to in sub-section b.;
-
 d.
-
 (dis-) investments to the extent this shall not have been provided for in the financing plan referred to in sub-section b.;
-
 e.
-
 durable direct or indirect collaboration with an other enterprise and breaking off or terminating any such collaboration;
-
 f.
-
 direct or indirect participation in the capital of an other enterprise and making any amendment to and terminating any such participation;
-
 g.
-
 managing other enterprises and companies;
-
 h.
-
 terminating the employment of a considerable number of employees at the same time or within a short time period;
-
 i.
-
 making a drastic change to the labour terms and conditions of a considerable number of employees;
-
 j.
-
 determining and amending the fees and rates applied by the company and general affiliation and supply terms and conditions;
-
 k.
-
 submitting an application for suspension of payments;
-
 l.
-
 filing for bankruptcy;
-
 m.
-
 acquiring, alienating, encumbering, renting, letting and in any other manner acquiring the use of or granting the use of registered goods to the extent this shall not have been provided for in the investment plan referred to in sub-section b, and should a minimum amount be concerned which shall have been determined in this connection by the general meeting of shareholders which shall have been the subject of a notice issued by it to Management;
 
 6
@@ -489,7 +465,7 @@ undertaking large-scale reorganizations within the company;
 s.
 appointing functionaries as referred to in article 11.2 and determining the scope of their authority as well as their titles;
 t.
-conducting legal actions either as the plaintiff or as the defendants, including arbitration proceedings, requesting binding advice and entering into deeds of compromise – should the interest of the case exceed an amount which shall have been determined by the general meeting of shareholders and this shall have been the subject of a written notice issued by it to Management; no approval shall be required to petition the Courts for an order freezing the assets of a third party or for making summary proceedings pending, or making legal proceedings pending before the Court of the First Instance, or instituting appellate actions;
+conducting legal actions either as the plaintiff or as the defendants, including arbitration proceedings, requesting binding advice and entering into deeds of compromise - should the interest of the case exceed an amount which shall have been determined by the general meeting of shareholders and this shall have been the subject of a written notice issued by it to Management; no approval shall be required to petition the Courts for an order freezing the assets of a third party or for making summary proceedings pending, or making legal proceedings pending before the Court of the First Instance, or instituting appellate actions;
 u.
 conducting all lawful acts, other than referred to in the foregoing, the amount or value of which exceeds that amount which shall have been determined by the general meeting of shareholders and which shall have been the subject of a written notice issued by it to Management, in which connection, interconnected acts shall be deemed to be one single act, other than in the frame of reference of customary transactions for company operations as shall be determined by the general meeting of shareholders;
 v.
@@ -503,20 +479,18 @@ The general meeting of shareholders may determine that a resolution as referred 
 
 <!-- PAGE BREAK -->
 
-determined by the general meeting of shareholders which shall have been the subject of a written notice issued by it to Management.
-12.4
+determined by the general meeting of shareholders which shall have been the subject of a written notice issued by it to Management. 12.4
 
 For the application of article 12.1, a resolution adopted by Management to enter into an act or acts shall be equated with a resolution adopted by Management to seek approval of a decision from any body of the company in which the company participates, should the latter resolution be subject to that approval.
 12.5
 
 Management shall conduct itself in compliance with concern-wide policy as this is made known by the legal entity of which the company is a dependent company in the sense of article 152, Book 2 of the Civil Code of the Netherlands and hence shall carry out the instructions issued by that legal entity.
 12.6
-The body of a company that is a dependent company shall ...
+The check of an employee of a physician is at the attention for the attention of
 
 The lack of approval as referred to in this article shall not undermine the authorization of Management or the Directors to represent the company.
 
-Article 13. Being absent or being prevented from attending to business.
-Should a Director be absent or be prevented from attending to business, the other Directors or the remaining Director shall be temporarily charged with the management of the company. Should all the Directors be absent or be prevented from attending to business or should the sole Director be absent or be prevented from attending to business, the one or more persons designated by the general meeting of shareholders to this end shall be temporarily charged
+Article 13. Being absent or being prevented from attending to business. Should a Director be absent or be prevented from attending to business, the other Directors or the remaining Director shall be temporarily charged with the management of the company. Should all the Directors be absent or be prevented from attending to business or should the sole Director be absent or be prevented from attending to business, the one or more persons designated by the general meeting of shareholders to this end shall be temporarily charged
 
 with the management of the company.
 Article 14. Financial Year. Annual Accounts.
@@ -534,8 +508,7 @@ Article 15. Profits
 The profits shall be placed at the disposal of the general meeting of shareholders.
 15.2
 
-Payments made from profits shall solely be effected up to and no more than the disbursable part of the company's own equity.
-15.3
+Payments made from profits shall solely be effected up to and no more than the disbursable part of the company's own equity. 15.3
 
 Payments made from profits shall be made after the Annual Accounts shall have been ratified which Annual Accounts demonstrate that any such payments shall be deemed to be admissible.
 
@@ -544,8 +517,7 @@ Payments made from profits shall be made after the Annual Accounts shall have be
 <!-- PAGE BREAK -->
 
 15.4 The general meeting may resolve to declare and pay an interim dividend providing this shall be effected in compliance with that determined in section 2.
-Article 16. Annual Meetings. Other meetings.
-Annually, within six months after the expiry of the financial year, the general meeting of shareholders shall be held at which the Annual Accounts shall be dealt with and ratified.
+Article 16. Annual Meetings. Other meetings. Annually, within six months after the expiry of the financial year, the general meeting of shareholders shall be held at which the Annual Accounts shall be dealt with and ratified.
 16.2
 
 Other general meetings of shareholders shall be held as frequently as Management or a shareholder shall consider necessary.
@@ -560,21 +532,19 @@ For as long as the entire issue capital of the company shall be represented at a
 
 16.5
 
-Management shall be a notary of the decisions taken. Should Management not be a notary, ...
+Management shall be present at the decisions taken. Should Management not be present, a
 
 Management shall keep notes of the decisions taken. Should Management not be represented at a meeting, then by or on behalf of the Chairman of the meeting, a copy of the decisions reached shall be sent to Management as soon as possible after the meeting. The notes shall be lodged at the office of the company for the perusal of shareholders. Any shareholder who requests a copy or extract of those notes shall be provided with them for no more than the cost price thereof.
 16.6
 
-The general meeting shall be held at a venue where the company has its registered offices.
-16.7
+The general meeting shall be held at a venue where the company has its registered offices. 16.7
 
 The general meeting of shareholders shall appoint its own Chairman. Until that time, the chairmanship of the meeting shall be temporarily in the hand of a Director, or in default thereof, the most senior person who is present at the meeting.
 16.8
 Each share gives its holder the right to cast one vote.
 16.9
 
-To the extent that the law does not prescribe any larger majority, all decisions shall be taken by means of an absolute majority of votes cast.
-Article 17. Making decisions outside meetings. Notes.
+To the extent that the law does not prescribe any larger majority, all decisions shall be taken by means of an absolute majority of votes cast. Article 17. Making decisions outside meetings. Notes.
 
 17.1 Decisions made by shareholders may also be reached in writing instead of at general meetings of shareholders providing written resolutions shall be adopted unanimously on the part of all enfranchised shareholders. Written decision-making shall include that using all customary channels of communication whereby messages are received in writing.
 
@@ -586,7 +556,7 @@ Article 17. Making decisions outside meetings. Notes.
 
 Closing stipulation.
 In conclusion, the undersigned declared:
-As of this amendment to the Articles of Association becoming effective, the issued capital of the company shall be converted into such a number of shares, with a nominal value of one hundred Euros (EUROS 100.00) as shall agree with the result of the fraction which shall have the denominator of forty thousand (40,000) and the numerator of two hundred and twenty thousand and three hundred and seventy one (220,371), in which rounding up to whole shares shall be carried out, so that as of the time of this amendment becoming effective to the Articles of Association, the issued capital of the company shall amount to eighteen thousand and two hundred Euros (Euros 18,200.00), divided into one hundred and eighty two shares, each of one hundred Euros (Euros 100.00). The difference between the currently paid up amount expressed in Euros and the issued amount after re-denominration, amounts to forty eight Euros and seventy nine Euro cents (Euros 48.79). This amount shall be deposited, and charged to the free reserves, and if should the free reserves not be sufficient, shall be deposited as soon as possible after this day by the shareholder.
+As of this amendment to the Articles of Association becoming effective, the issued capital of the company shall be converted into such a number of shares, with a nominal value of one hundred Euros (EUROS 100.00) as shall agree with the result of the fraction which shall have the denominator of forty thousand (40,000) and the numerator of two hundred and twenty thousand and three hundred and seventy one (220,371), in which rounding up to whole shares shall be carried out, so that as of the time of this amendment becoming effective to the Articles of Association, the issued capital of the company shall amount to eighteen thousand and two hundred Euros (Euros 18,200.00), divided into one hundred and eighty two shares, each of one hundred Euros (Euros 100.00). The difference between the currently paid up amount expressed in Euros and the issued amount after re-denomination, amounts to forty eight Euros and seventy nine Euro cents (Euros 48.79). This amount shall be deposited, and charged to the free reserves, and if should the free reserves not be sufficient, shall be deposited as soon as possible after this day by the shareholder.
 Declaration of non-objection.
 
 In connection with the foregoing amendment to the Articles of Association, a Ministerial declaration of non-objection was granted on the thirteenth day of March in the year two thousand and two, under number B.V. 585.523, which is shown by a written declaration from the Ministry of Justice which is appended hereunto (Appendix 1).
@@ -609,19 +579,15 @@ Seal
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">PAGE 1
-
-
-
-<description>Large stylized italic script wordmark reading "Delaware" in dark gray with a shaded, embossed-looking fill, spanning most of the width. A thin horizontal rule runs beneath it. To the right, small bold monospaced text reads "PAGE 1" in italic. Below the rule, centered italic serif text reads "The First State" in dark gray.</description></figure>
+[logo: Delaware The First State]
 
 *I, HARRIET SMITH WINDSOR, SECRETARY OF STATE OF THE STATE OF DELAWARE, DO HEREBY CERTIFY THE ATTACHED IS A TRUE AND CORRECT COPY OF THE CERTIFICATE OF FORMATION OF "HYDRO STAR, LLC", FILED IN THIS OFFICE ON THE THIRTEENTH DAY OF MAY, A.D. 2005, AT 1:06 O'CLOCK P.M.*
 
 [seal: SECRETARY'S OFFICE 1793 DELAWARE 1865]
 
-[seal: Secretary's Office, 1787 Delaware 1865]
+[seal: SECRETARY'S OFFICE 1787 DELAWARE 1965]
 
-[seal: SECRETARY'S OFFICE 1787 DELAWARE 1865]
+[seal: Secretary's Office, 1787 Delaware 1955]
 
 [signature]
 Harriet Smith Windsor, Secretary of State
@@ -629,8 +595,8 @@ Harriet Smith Windsor, Secretary of State
 
 *DATE: 07-18-05*
 
-3969082   8100
-050593084
+- 3969082   8100
+- 050593084
 
 <!-- PAGE BREAK -->
 
@@ -641,11 +607,11 @@ Delivered 01:11 PM 05/13/2005
 FILED 01:06 PM 05/13/2005
 SRV 050392811 - 3969082 FILE
 
-**CERTIFICATE OF FORMATION**
+# CERTIFICATE OF FORMATION
 
-**OF**
+# OF
 
-**HYDRO STAR, LLC**
+# HYDRO STAR, LLC
 
 1. The name of the limited liability company is Hydro Star, LLC.
 
@@ -668,11 +634,11 @@ Shannon McManus, Authorized Person
 
 <u>Execution Copy</u>
 
-**STOCK PURCHASE AGREEMENT**
+# **STOCK PURCHASE AGREEMENT**
 
-**BETWEEN**
+# **BETWEEN**
 
-**HYDRO STAR, LLC**
+# **HYDRO STAR, LLC**
 
 **AND**
 
@@ -696,7 +662,7 @@ WHEREAS, Seller desires to sell to Buyer, and Buyer desires to buy from Seller, 
 
 NOW, THEREFORE, in consideration of the mutual representations, warranties, covenants and agreements, and upon the terms and subject to the conditions, hereinafter set forth, the parties hereto hereby agree as follows:
 
-**ARTICLE I**
+# ARTICLE I
 
 **PURCHASE AND SALE**
 
@@ -712,15 +678,15 @@ NOW, THEREFORE, in consideration of the mutual representations, warranties, cove
 
 1.04. <u>Instruments of Transfer</u>. At the Closing, Seller shall deliver to Buyer a certificate or certificates for the Stock, together with duly executed instruments of transfer and assignment sufficient to vest in Buyer all right, title and interest in and to the Stock.
 
-1.05. <u>Parent Guaranty</u>. (a) As a material inducement for Buyer to enter into this Agreement and consummate the transactions contemplated hereby, on the date hereof, Seller has delivered to, and for the benefit of, Buyer a guaranty, in the form attached hereto as Exhibit A, duly executed by n.v. Nuon, a Dutch privately-held utility and ultimate parent company of Seller, unconditionally guarantying the prompt payment and performance when due of all of the obligations of Seller under this Agreement.
+1.05. <u>Parent Guaranty.</u> (a) As a material inducement for Buyer to enter into this Agreement and consummate the transactions contemplated hereby, on the date hereof, Seller has delivered to, and for the benefit of, Buyer a guaranty, in the form attached hereto as Exhibit A, duly executed by n.v. Nuon, a Dutch privately-held utility and ultimate parent company of Seller, unconditionally guarantying the prompt payment and performance when due of all of the obligations of Seller under this Agreement.
 
-(b) As a material inducement for Seller to enter into this Agreement and consummate the transactions contemplated hereby, on the date hereof, Buyer has delivered to, and for the benefit of, Seller a guaranty, in the form attached hereto as Exhibit B, duly executed by American International Group, Inc., a Delaware corporation, parent company of Buyer, unconditionally guaranteeing the prompt payment and performance when due of all of the obligations of Buyer under this Agreement.
+(b) As a material inducement for Seller to enter into this Agreement and consummate the transactions contemplated hereby, on the date hereof, Buyer has delivered to, and for the benefit of, Seller a guaranty, in the form attached hereto as Exhibit B, duly executed by American International Group, Inc., a Delaware corporation, parent company of Buyer, unconditionally guaranteeing the prompt payment and performance when due of all the obligations of Buyer under this Agreement.
 
-1.06. <u>Earnest Money</u>. Within five (5) business days after the mutual execution of this Agreement by Seller and Buyer, Buyer will (a) deliver to an escrow agent mutually satisfactory to Buyer and Seller, both acting reasonably (the "<u>Escrow Agent</u>"), or (b) deliver to Seller a letter of credit, in either case in the amount of $10,000,000 (the "<u>Earnest Money</u>"). The Buyer and Seller shall jointly provide instructions to the Escrow Agent to hold the Earnest Money and release same (i) if this Agreement is terminated and the Termination Fee (as defined in Section 10.03) is payable by Buyer, under the terms of Section 10.03, to Seller in satisfaction of the Termination Fee upon the termination of this Agreement or (ii) to Buyer upon the earlier to occur of the Closing or termination of this Agreement under any circumstances other than those described in Section 10.03 that give rise to the obligation to pay the Termination Fee. To the extent the Earnest Money is cash pursuant to (a) above, the Escrow Agent shall hold the Earnest Money in an interest-bearing account reasonably satisfactory to Seller and Buyer. All interest which accrues on the Earnest Money shall constitute a portion of the Earnest Money and shall be disbursed with the Earnest Money as provided elsewhere herein. If Buyer elects to deliver a letter of credit to Seller pursuant to this Section 1.06, Buyer shall deliver an irrevocable letter of credit (the "L/C") in the sum of $10,000,000, which shall be in form and substance reasonably satisfactory to Seller, naming Seller as beneficiary, as security for the payment of the Termination Fee. Buyer agrees to cause the issuer to renew the L/C, in the same form from time to time during the term of this Agreement, at least 30 days prior to the expiration of the L/C or any renewal thereof so that an L/C issued by the issuer to Seller shall be in force and effect through the term of this Agreement and for at least 30 days after any termination.
+1.06. <u>Earnest Money</u>. Within five (5) business days after the mutual execution of this Agreement by Seller and Buyer, Buyer will (a) deliver to an escrow agent mutually satisfactory to Buyer and Seller, both acting reasonably (the "<u>Escrow Agent</u>"), or (b) deliver to Seller a letter of credit, in either case in the amount of $10,000,000 (the "<u>Earnest Money</u>"). The Buyer and Seller shall jointly provide instructions to the Escrow Agent to hold the Earnest Money and release same (i) if this Agreement is terminated and the Termination Fee (as defined in Section 10.03) is payable by Buyer, under the terms of Section 10.03, to Seller in satisfaction of the Termination Fee upon the termination of this Agreement or (ii) to Buyer upon the earlier to occur of the Closing or termination of this Agreement under any circumstances other than those described in Section 10.03 that give rise to the obligation to pay the Termination Fee. To the extent the Earnest Money is cash pursuant to (a) above, the Escrow Agent shall hold the Earnest Money in an interest-bearing account reasonably satisfactory to Seller and Buyer. All interest which accrues on the Earnest Money shall constitute a portion of the Earnest Money and shall be disbursed with the Earnest Money as provided elsewhere herein. If Buyer elects to deliver a letter of credit to Seller pursuant to this Section 1.06, Buyer shall deliver an irrevocable letter of credit (the "<u>L/C</u>") in the sum of $10,000,000, which shall be in form and substance reasonably satisfactory to Seller, naming Seller as beneficiary, as security for the payment of the Termination Fee. Buyer agrees to cause the issuer to renew the L/C, in the same form from time to time during the term of this Agreement, at least 30 days prior to the expiration of the L/C or any renewal thereof so that an L/C issued by the issuer to Seller shall be in force and effect through the term of this Agreement and for at least 30 days after any termination.
 
 1.07. <u>Closing Sequence</u>. (a) On the Cbsing Date, the payment of the Purchase Price and the consummation of the transactions contemplated by this Agreement will occur in accordance with the provisions of this Section 1.07 and in the specific order set forth below:
 
-(i) Seller shall cause the Company to borror from Buyer (or an affiliate or third party lender designated by Buyer), on reasonable terms determined by the Buyer, an aggregate amount (the "<u>Loan Proceeds</u>") determined by Buyer that is not greater than the Seller Loan Amount;
+(i) Seller shall cause the Company to borrow from Buyer (or an affiliate or third party lender designated by Buyer), on reasonable terms determined by the Buyer, an aggregate amount (the "<u>Loan Proceeds</u>") determined by Buyer that is not greater than the Seller Loan Amount;
 
 3
 
@@ -756,11 +722,11 @@ NOW, THEREFORE, in consideration of the mutual representations, warranties, cove
 
 "<u>Seller Loan Amount</u>" means, as of the Closing Date, (x) the then aggregate accrued and unpaid interest on the NEWI Loans and the NGWS Loan plus (y) the then outstanding principal balance of the NEWI Loans.
 
-# ARTICLE II
+**ARTICLE II**
 
-## REPRESENTATIONS AND WARRANTIES OF SELLER
+**REPRESENTATIONS AND WARRANTIES OF SELLER**
 
-Except as set forth on the disclosure schedule delivered by Seller to Buyer prior to the execution of this Agreement (the "Seller Disclosure Schedule"), Seller represents and warrants to Buyer as follows:
+Except as set forth on the disclosure schedule delivered by Seller to Buyer prior to the execution of this Agreement (the "<u>Seller Disclosure Schedule</u>"), Seller represents and warrants to Buyer as follows:
 
 2.01. <u>Organization of Seller</u>. Seller is a private limited liability company duly organized, validly existing and in good standing under the laws of the jurisdiction of its organization and has all requisite company power and authority to carry on its business as it is now being conducted and to execute, deliver and perform this Agreement and to consummate the transactions contemplated hereby.
 
@@ -836,7 +802,7 @@ in Section 2.12(a) or Section 2.12(b) of the Seller Disclosure Schedule, there i
 
 and its Subsidiaries provide water and wastewater service, except where the failure to be so authorized or hold such franchise would not reasonably be expected, individually or in the aggregate, to have a Material Adverse Effect.
 
-2.14. <u>Environmental Matters.</u> (a) Notwithstanding any other provision in this Agreement, this <u>Section 2.14</u> contains the exclusive representations of the Seller concerning Environmental Matters.
+2.14. <u>Environmental Matters</u>. (a) Notwithstanding any other provision in this Agreement, this <u>Section 2.14</u> contains the exclusive representations of the Seller concerning Environmental Matters.
 
 (b) Except as disclosed in Section 2.14 of the Seller Disclosure Schedule, each of the Company and its Subsidiaries are in compliance and, since Seller has owned the Company, have been in compliance with all applicable Environmental Laws, except for such noncompliance that, individually or in the aggregate, would not reasonably be expected to have a Material Adverse Effect.
 
@@ -878,7 +844,7 @@ and its Subsidiaries provide water and wastewater service, except where the fail
 
 (h) Except as set forth in Section 2.15(h) of the Seller Disclosure Schedule, the consummation of the transactions contemplated by this Agreement will not (i) entitle any Employee to severance pay, (ii) accelerate the time of payment or vesting or trigger any payment of compensation or benefits under, increase the amount payable or trigger any other material obligation pursuant to, any of the Company Benefit Plans or the Benefit Arrangements, except for obligations that individually or in the aggregate, would not reasonably be expected to have a a Material Adverse Effect or (iii) result in any breach or violation of, or a default under any of the Company Benefit Plans or the Benefit Arrangements. Except as set forth in Section 2.15(h) of the Seller Disclosure Schedule, there has not been nor will there be any "parachute payment" as defined in Section 280G of the Code with respect to any Employee prior to Closing or as a result of the transactions contemplated by this Agreement.
 
-2.16. __Taxes__.
+2.16. <u>Taxes</u>.
 
 (a) To the knowledge of Seller, all material Tax Returns required to be filed by or with respect to the Company and/or any of its Subsidiaries have been filed and all such Tax Returns were correct and complete in all material respects. All material Taxes required to be paid thereon with respect to the Company and the Subsidiaries have been paid in full. To the Company's knowledge, there are no liens for Taxes (other than for current Taxes not yet due and payable) on the assets and properties of the Company and the Subsidiaries.
 
@@ -912,11 +878,11 @@ and its Subsidiaries provide water and wastewater service, except where the fail
 
 2.19. <u>Affiliate Transactions</u>. Except as disclosed in Section 2.19 of the Seller Disclosure Schedule, there are no material agreements, contracts or other binding obligations or arrangements between Seller or any of its affiliates (other than the Company and its Subsidiaries) on the one hand and the Company or any of its Subsidiaries, on the other hand.
 
-2.20. <u>Representations and Warranties of Seller Exclusive</u>. Seller makes and has made no representations or warranties, express or implied, except as set forth in this Agreement. No representation or warranty of Seller shall be deemed to be made or enlarged as a result of disclosures made or information provided by Seller to Buyer during the course of Buyer's "due diligence" investigation of Seller, the Company or the Subsidiaries. Matters reflected in the Seller Disclosure Schedule are not necessarily limited to matters required by this Agreement to be reflected in the Seller Disclosure Schedule. Such matters are set forth for informational purposes and do not necessarily include other matters of a similar nature.
+2.20. <u>Representations and Warranties of Seller Exclusive</u>. Seller makes and has made no representations or warranties, express or implied, except as set forth in this Agreement. No representation or warranty of Seller shall be deemed to be made or enlarged as a result of disclosures made or information provided by Seller to Buyer during the course of Buyer's "due diligence" investigation of Seller, the Company or the Subsidiaries. Matters reflected n the Seller Disclosure Schedule are not necessarily limited to matters required by this Agreement to be reflected in the Seller Disclosure Schedule. Such matters are set forth for informational purposes and do not necessarily include other matters of a similar nature.
 
 **ARTICLE III**
 
-## **REPRESENTATIONS AND WARRANTIES OF BUYER**
+**REPRESENTATIONS AND WARRANTIES OF BUYER**
 
 Except as set forth on the disclosure schedule delivered by Buyer to Seller prior to the execution of this Agreement (the 'Buyer Disclosure Schedule'), Buyer hereby represents and warrants to Seller as follows:
 
@@ -986,9 +952,9 @@ warrants, calls or rights to acquire any such shares or other interests, except 
 
 (iv) sell, lease, license, sell and leaseback, mortgage or otherwise encumber or subject to any Encumbrance or otherwise dispose of any real property, or any other properties or assets or any interest therein that are material, individually or in the aggregate, other than:
 
-(A) the sale of any property or assets that the Company or one of the Subsidiaries is legally required, or under bona fide threat of condemnation or similar proceedings, to sell to any Governmental Authority so long as the Company sells such property or assets to such Governmental Authority in a manner consistent with past practice; or
+- **(A)** the sale of any property or assets that the Company or one of the Subsidiaries is legally required, or under bona fide threat of condemnation or similar proceedings, to sell to any Governmental Authority so long as the Company sells such property or assets to such Governmental Authority in a manner consistent with past practice; or
 
-(B) the grant of easements, rights of way and Encumbrances in the ordinary course of business consistent with past practice, or in connection with secured Indebtedness of the Company or any of its Subsidiaries permitted by Section 4.02(b)(v) and consistent with past practice;
+- **(B)** the grant of easements, rights of way and Encumbrances in the ordinary course of business consistent with past practice, or in connection with secured Indebtedness of the Company or any of its Subsidiaries permitted by Section 4.02(b)(v) and consistent with past practice;
 
 (v) incur any Indebtedness or guarantee any Indebtedness of another person or issue or sell any debt securities or options, warrants, calls or other rights to acquire any debt securities of the Company or any of its Subsidiaries if, after giving effect to such incurrence, guarantee, issuance or sale, the total consolidated Indebtedness of Utilities Inc. and the other Subsidiaries, net of cash and cash equivalents, exceeds $185,000,000;
 
@@ -1038,13 +1004,13 @@ agreement or document is terminated pursuant to its terms in the ordinary course
 
 <!-- PAGE BREAK -->
 
-and retained earnings and of cash flows of the Company and the Subsidiaries for the period then ended (also, an "Additional Financial Statement").
+and retained earnings and of cash flows of the Company and the Subsidiaries for the period then ended (also, an "<u>Additional Financial Statement</u>").
 
-4.06. Access to Information. Prior to the Closing, upon reasonable advance notice, Seller shall cause the Company and each of its Subsidiaries to, afford to Buyer and to the officers, employees, accountants, counsel, and other representatives or advisors of Buyer (i) reasonable access, during normal business hours to all their respective properties, books, contracts, commitments and records as shall be reasonably requested and, during such period, Seller shall cause the Company and each of its Subsidiaries to furnish promptly to Buyer all information concerning the business and operations of the Company and its Subsidiaries as Buyer may reasonably request and (ii) reasonable support and assistance during normal business hours from the management and other supervisory personnel of the Company and its Subsidiaries. Buyer agrees that such investigations shall be conducted, and such support and assistance shall be provided, in a manner as not to interfere unreasonably with the personnel or operations of the Company or its Subsidiaries. Notwithstanding anything contained herein to the contrary, Seller shall not be required to provide or cause the Company or its subsidiaries to provide to Buyer (i) any information to the extent that providing such information would result in a breach of any confidentiality agreement with a third party or a waiver of attorney/client privilege, (ii) any sale processes, strategic valuation analyses and similar sale valuation material (including such material as may be reflected in any board minutes) that was prepared specifically in connection with the sale of the Company or (iii) any access to the properties of the Company or its Subsidiaries for the purpose of enabling Buyer or its representatives to conduct any environmental-related tests or soil borings. Buyer agrees to hold all information provided to it or its representatives confidential in accordance with the terms of the confidentiality agreement previously executed by the parties, which remain in full force and effect.
+4.06. __Access to Information__. Prior to the Closing, upon reasonable advance notice, Seller shall cause the Company and each of its Subsidiaries to, afford to Buyer and to the officers, employees, accountants, counsel, and other representatives or advisors of Buyer (i) reasonable access, during normal business hours to all their respective properties, books, contracts, commitments and records as shall be reasonably requested and, during such period, Seller shall cause the Company and each of its Subsidiaries to furnish promptly to Buyer all information concerning the business and operations of the Company and its Subsidiaries as Buyer may reasonably request and (ii) reasonable support and assistance during normal business hours from the management and other supervisory personnel of the Company and its Subsidiaries. Buyer agrees that such investigations shall be conducted, and such support and assistance shall be provided, in a manner as not to interfere unreasonably with the personnel or operations of the Company or its Subsidiaries. Notwithstanding anything contained herein to the contrary, Seller shall not be required to provide or cause the Company or its subsidiaries to provide to Buyer (i) any information to the extent that providing such information would result in a breach of any confidentiality agreement with a third party or a waiver of attorney/client privilege, (ii) any sale processes, strategic valuation analyses and similar sale valuation material (including such material as may be reflected in any board minutes) that was prepared specifically in connection with the sale of the Company or (iii) any access to the properties of the Company or its Subsidiaries for the purpose of enabling Buyer or its representatives to conduct any environmental-related tests or soil borings. Buyer agrees to hold all information provided to it or its representatives confidential in accordance with the terms of the confidentiality agreement previously executed by the parties, which remain in full force and effect.
 
 **ARTICLE V**
 
-# **COVENANTS OF BUYER**
+**COVENANTS OF BUYER**
 
 Buyer hereby covenants and agrees with Seller as follows:
 
@@ -1060,9 +1026,9 @@ filing, (ii) give reasonable consideration to all comments provided by Seller, a
 
 (a) Buyer shall not, and shall cause the Company and the Subsidiaries not to, dispose of or destroy any of the books and records of the Company or the Subsidiaries (collectively, the "<u>Books and Records</u>") relating to periods prior to the Closing without first offering to turn over possession thereof to Seller by written notice to Seller at least thirty days prior to the proposed date of such disposition or destruction.
 
-(b) Buyer shall, and shall cause the Company and the Subsidiaries to, allow Seller and its employees and agents reasonable access to all Books and Records relating to periods prior to the Closing during normal working hours at the Company's principal place of business or at any location where any Books and Records are stored to the extent such access is reasonably required by Seller or any of its affiliates in anticipation of, or preparation for, existing or future Proceedings, Tax Returns or other matters, and Seller shall have the right, at its own expense, to make copies of any Books and Records; <u>provided</u>, <u>however</u>, that any such access or copying shall be had or done in such a manner so as not to interfere with the normal conduct of the Company's business.
+(b) Buyer shall, and shall cause the Company and the Subsidiaries to, allow Seller and its employees and agents reasonable access to all Books and Records relating to periods prior to the Closing during normal working hours at the Company's principal place of business or at any location where any Books and Records are stored to the extent such access is reasonably required by Seller or any of its affiliates in anticipation of, or preparation for, existing or future Proceedings, Tax Returns or other matters, and Seller shall have the right, at its own expense, to make copies of any Books and Records; <u>provided, however</u>, that any such access or copying shall be had or done in such a manner so as not to interfere with the normal conduct of the Company's business.
 
-(c) Buyer shall, and shall cause the Company and the Subsidiaries to, make available to Seller upon written request (i) copies of any Books and Records, (ii) Buyer's, the Company's and the Subsidiaries' personnel to assist Seller in locating and obtaining any Books and Records, and (iii) any of Buyer's, the Company's and the Subsidiaries' personnel whose assistance or participation is reasonably required by Seller or any of its affiliates in anticipation of, or preparation for, existing or future Proceedings, Tax Returns or other matters in which Seller or any of its affiliates is involved, <u>provided</u>, <u>however</u>, that any such access or copying shall be had or done in such a manner so as not to interfere with the normal conduct of the Company's business. Seller shall reimburse Buyer, the Company or the Subsidiaries for the reasonable out-of-pocket expenses incurred by any of them in performing the covenants contained in this Section 5.02(c).
+(c) Buyer shall, and shall cause the Company and the Subsidiaries to, make available to Seller upon written request (i) copies of any Books and Records, (ii) Buyer's, the Company's and the Subsidiaries' personnel to assist Seller in locating and obtaining any Books and Records, and (iii) any of Buyer's, the Company's and the Subsidiaries' personnel whose assistance or participation is reasonably required by Seller or any of its affiliates in anticipation of, or preparation for, existing or future Proceedings, Tax Returns or other matters in which Seller or any of its affiliates is involved, <u>provided, however</u>, that any such access or copying shall be had or done in such a manner so as not to interfere with the normal conduct of the Company's business. Seller shall reimburse Buyer, the Company or the Subsidiaries for the reasonable out-of-pocket expenses incurred by any of them in performing the covenants contained in this Section 5.02(c).
 
 (d) The foregoing provisions of this Section 5.02 shall be in addition to the obligations of Buyer under Articles VI and XI hereof.
 
@@ -1074,9 +1040,9 @@ filing, (ii) give reasonable consideration to all comments provided by Seller, a
 
 directly or indirectly (a) acquire or agree to acquire or publicly disclose any acquisition, in one transaction or a series of transactions, including by way of any merger, consolidation, tender offer, exchange offer, binding share exchange, business combination, recapitalization, liquidation, dissolution, joint venture or similar transaction, of (i) any United States water utility or wastewater utility business that is regulated by a PUC or is owned or operated by a municipality or local Governmental Authority or (ii) any business that would, upon the consummation of such acquisition, (x) cause Buyer or any of its subsidiaries to be required to register as a holding company under the Holding Company Act or (y) subject Buyer or any of its subsidiaries to regulation under the Holding Company Act in a manner that would raise substantive questions with respect to the ownership by any of them of any water or wastewater business or (b) take any other action that would reasonably be expected to (i) materially impede or delay obtaining any Buyer Required Consent or Seller Required Consent or the satisfaction of the conditions set forth in Sections 7.02 or 7.03 or (ii) otherwise materially impede or delay the consummation of the transactions contemplated hereby.
 
-5.04. __Liabilities__. Buyer understands and agrees that, from and after the Closing, and except for any obligations expressly incurred by Seller in its capacity as seller of the Stock hereunder (including, without limitation, under Sections 6.02, 11.02 and 11.08) (collectively, "<u>Seller Obligations</u>"), neither Seller nor any of its affiliates (including, without limitation, Nuon Global Solutions USA B.V. and n.v. Nuon) (provided, however, that n.v. Nuon shall be responsible for those obligations expressly incurred by it pursuant to the Guaranty delivered in accordance with Section 1.05 hereof) shall have any liability or responsibility for any liability or obligation of or arising out of or relating to the Company or the Subsidiaries or the operation or ownership by Seller (or any of its predecessors) of the Company and the Subsidiaries (including as to Environmental Claims), of whatever kind or nature, whether contingent or absolute, whether arising prior to or on or after, and whether determined or indeterminable on, the Closing Date (such liabilities and obligations, except for the Seller Obligations, being collectively referred to as the "<u>Liabilities</u>").
+5.04. <u>Liabilities</u>. Buyer understands and agrees that, from and after the Closing, and except for any obligations expressly incurred by Seller in its capacity as seller of the Stock hereunder (including, without limitation, under Sections 6.02, 11.02 and 11.08) (collectively, "<u>Seller Obligations</u>"), neither Seller nor any of its affiliates (including, without limitation, Nuon Global Solutions USA B.V. and n.v. Nuon) (provided, however, that n.v. Nuon shall be responsible for those obligations expressly incurred by it pursuant to the Guaranty delivered in accordance with Section 1.05 hereof) shall have any liability or responsibility for any liability or obligation of or arising out of or relating to the Company or the Subsidiaries or the operation or ownership by Seller (or any of its predecessors) of the Company and the Subsidiaries (including as to Environmental Claims), of whatever kind or nature, whether contingent or absolute, whether arising prior to or on or after, and whether determined or indeterminable on, the Closing Date (such liabilities and obligations, except for the Seller Obligations, being collectively referred to as the "<u>Liabilities</u>").
 
-5.05. <u>Buyer's Knowledge of Business; Seller's Representations Modified by Buyer's Knowledge</u>. To the knowledge of Buyer, as of the date hereof, Seller's representations and warranties made in this Agreement are true and correct. Buyer hereby agrees that, to the extent any representation or warranty of Seller made herein is, to the knowledge of Buyer acquired prior to the date of this Agreement, untrue or incorrect, if Buyer elects to close, (i) Buyer will have no rights under this Agreement by reason of such untruth or inaccuracy and (ii) any such representation or warranty by Seller shall be deemed to be amended to the extent necessary to render it consistent with such knowledge of Buyer.
+5.05. __Buyer's Knowledge of Business; Seller's Representations Modified by Buyer's Knowledge__. To the knowledge of Buyer, as of the date hereof, Seller's representations and warranties made in this Agreement are true and correct. Buyer hereby agrees that, to the extent any representation or warranty of Seller made herein is, to the knowledge of Buyer acquired prior to the date of this Agreement, untrue or incorrect, if Buyer elects to close, (i) Buyer will have no rights under this Agreement by reason of such untruth or inaccuracy and (ii) any such representation or warranty by Seller shall be deemed to be amended to the extent necessary to render it consistent with such knowledge of Buyer.
 
 5.06. <u>Further Assurances</u>. At any time or from time to time after the Closing, Buyer shall, at the request of Seller and at Seller's expense, execute and deliver any further instruments or documents and take all such further action as Seller may reasonably request in order to evidence the consummation of the transactions contemplated hereby.
 
@@ -1089,12 +1055,11 @@ directly or indirectly (a) acquire or agree to acquire or publicly disclose any 
 # ADDITIONAL COVENANTS
 
 6.01. <u>Tax Matters</u>.
-
 (a) <u>Definitions</u>.
 
 "<u>Code</u>" means the Internal Revenue Code of 1986, as amended, or any successor Applicable Law.
 
-“<u>Seller Pre-Closing Tax Return</u>” means any Tax Return that is due after the Closing Date, including all applicable extensions, that is required to be filed by or with respect to the Company or any of its Subsidiaries with respect to any Tax period or portions thereof ending on or before the Closing Date.
+"<u>Seller Pre-Closing Tax Return</u>" means any Tax Return that is due after the Closing Date, including all applicable extensions, that is required to be filed by or with respect to the Company or any of its Subsidiaries with respect to any Tax period or portions thereof ending on or before the Closing Date.
 
 "<u>Straddle Period</u>" means a Tax period or year commencing before and ending after the Closing Date.
 
@@ -1120,7 +1085,7 @@ fees and expenses of such accounting firm and its determination as to the amount
 
 (f) <u>Confidentiality</u>. Any information shared in connection with Taxes shall be kept confidential, except as may otherwise be necessary in connection with the filing of Tax Returns or reports, refund claims, Tax audits, Tax claims and Tax litigation, or as required by Applicable Law.
 
-(g) <u>Audits</u>. The Seller and the Buyer shall provide prompt written notice to the other of any pending or threatened Tax audit, assessment or proceeding that it becomes aware of related to the Company and its Subsidiaries for whole or partial periods for which it is indemnified by the other party hereunder. Such notice shall contain factual information (to the extent known) describing the asserted Tax liability in reasonable detail and shall be accompanied by copies of any notice or other document received from or with any Tax authority in respect of any such matters. If an indemnified party has knowledge of an asserted Tax liability with respect
+(g) __Audits__. The Seller and the Buyer shall provide prompt written notice to the other of any pending or threatened Tax audit, assessment or proceeding that it becomes aware of related to the Company and its Subsidiaries for whole or partial periods for which it is indemnified by the other party hereunder. Such notice shall contain factual information (to the extent known) describing the asserted Tax liability in reasonable detail and shall be accompanied by copies of any notice or other document received from or with any Tax authority in respect of any such matters. If an indemnified party has knowledge of an asserted Tax liability with respect
 
 26
 
@@ -1140,9 +1105,9 @@ to a matter for which it is to be indemnified hereunder and such party fails to 
 
 for all purposes under this Agreement as having been paid to Seller, (C) Buyer shall waive the condition imposed by this Section 6.01(j), (D) Seller shall notify Buyer immediately upon receipt of a certificate issued by the Internal Revenue Service either certifying or denying that no withholding is required under section 1445 of the Code and (E) Buyer shall within five business days of such notification release from escrow the amount so deducted or withheld to the Seller or the Internal Revenue Service, as applicable, and release from escrow the interest earned on the amount so deducted or withheld to the Seller.
 
-6.02. <u>Intercompany Accounts; Payment Fund</u>. Except as set forth in Section 6.02 of the Seller Disclosure Schedule, all agreements, contracts or other binding obligations or arrangements between Seller or any of its affiliates (other than the Company and its Subsidiaries), on the one hand, and the Company or any of its Subsidiaries, on the other hand, will be terminated at or prior to Closing with no ongoing liabilities or obligations to Buyer, the Company or any Subsidiary with respect thereto. Seller has disclosed to Buyer under Section 2.04(c) of the Seller Disclosure Schedule that (i) as of the date of this Agreement, the Company has approximately $406,722 in cash (plus accrued interest thereon, the 'Fund Cash") which represents the remaining balance of the Payment Fund (as defined in the Agreement and Plan of Merger, dated as of March 21, 2001 among n.v. Nuon, Nuon Acquisition Sub, Inc. and Utilities, Inc.) and (ii) the Payment Fund represents the merger consideration held for the benefit of former holders (including their heirs and assignees, each a '<u>Holder</u>") of Utilities, Inc. common stock who have not to date surrendered their stock certificates for payment. Buyer and Seller agree that (A) prior to the Closing, the Company is permitted to distribute the Fund Cash to Seller or to apply the Fund Cash to repay a portion of the NGWS Loan (the '<u>Fund Distribution</u>") and (B) Seller shall indemnify Buyer and its affiliates and their respective officers, directors, employees, shareholders and agents and hold each of them harmless from and against all Losses which are incurred or suffered by any of them arising out of any claim, Proceeding or Litigation by any Holder in respect of such Payment Fund.
+6.02. *Intercompany Accounts; Payment Fund*. Except as set forth in Section 6.02 of the Seller Disclosure Schedule, all agreements, contracts or other binding obligations or arrangements between Seller or any of its affiliates (other than the Company and its Subsidiaries), on the one hand, and the Company or any of its Subsidiaries, on the other hand, will be terminated at or prior to Closing with no ongoing liabilities or obligations to Buyer, the Company or any Subsidiary with respect thereto. Seller has disclosed to Buyer under Section 2.04(c) of the Seller Disclosure Schedule that (i) as of the date of this Agreement, the Company has approximately $406,722 in cash (plus accrued interest thereon, the 'Fund Cash") which represents the remaining balance of the Payment Fund (as defined in the Agreement and Plan of Merger, dated as of March 21, 2001 among n.v. Nuon, Nuon Acquisition Sub, Inc. and Utilities, Inc.) and (ii) the Payment Fund represents the merger consideration held for the benefit of former holders (including their heirs and assignees, each a 'Holder") of Utilities, Inc. common stock who have not to date surrendered their stock certificates for payment. Buyer and Seller agree that (A) prior to the Closing, the Company is permitted to distribute the Fund Cash to Seller or to apply the Fund Cash to repay a portion of the NGWS Loan (the 'Fund Distribution") and (B) Seller shall indemnify Buyer and its affiliates and their respective officers, directors, employees, shareholders and agents and hold each of them harmless from and against all Losses which are incurred or suffered by any of them arising out of any claim, Proceeding or Litigation by any Holder in respect of such Payment Fund.
 
-6.03. <u>Notice of Developments; Supplements to Schedules</u>. Prior to the Closing, each party shall (i) provide the other party with written notice as soon as practicable upon becoming aware that any representation or warranty made by such party in this Agreement is inaccurate in any material respect and (ii) supplement, modify, update or amend its respective Seller Disclosure Schedule or Buyer Disclosure Schedule, as appropriate (any such supplement, modification, update or amendment, a 'Schedule Update'); <u>provided</u>, however, that, except as provided in the next sentence, no Schedule Update shall be taken into account in determining (i) whether any representation or warranty has been breached for purposes of any claims for indemnification or (ii) whether the conditions to Closing set forth in Section 7.01 or 8.01 have been satisfied. Notwithstanding anything to the contrary, the Seller Disclosure Schedule shall be deemed to be supplemented, modified, update or amended to reflect any activities permitted under Section 4.02(b) or otherwise consented to in writing by Buyer and, as so supplemented, modified, updated or amended, shall be taken into account in determining (i) whether any representation or warranty has been breached for purposes of any claims for indemnification or (ii) whether the condition to Closing set forth in Section 7.01 has been satisfied.
+6.03. <u>Notice of Developments; Supplements to Schedules</u>. Prior to the Closing, each party shall (i) provide the other party with written notice as soon as practicable upon becoming aware that any representation or warranty made by such party in this Agreement is inaccurate in any material respect and (ii) supplement, modify, update or amend its respective Seller Disclosure Schedule or Buyer Disclosure Schedule, as appropriate (any such supplement, modification, update or amendment, a '<u>Schedule Update</u>'); <u>provided</u>, however, that, except as provided in the next sentence, no Schedule Update shall be taken into account in determining (i) whether any representation or warranty has been breached for purposes of any claims for indemnification or (ii) whether the conditions to Closing set forth in Section 7.01 or 8.01 have been satisfied. Notwithstanding anything to the contrary, the Seller Disclosure Schedule shall be deemed to be supplemented, modified, update or amended to reflect any activities permitted under Section 4.02(b) or otherwise consented to in writing by Buyer and, as so supplemented, modified, updated or amended, shall be taken into account in determining (i) whether any representation or warranty has been breached for purposes of any claims for indemnification or (ii) whether the condition to Closing set forth in Section 7.01 has been satisfied.
 
 6.04. <u>Use of Name</u>. Buyer hereby acknowledges that the name "Nuon", and all names, marks and logos similar to or incorporating such name (the "<u>Seller Marks</u>") are owned exclusively by Seller and/or its affiliates, and that, any and all rights of the Company or the Subsidiaries to use the Seller Marks shall terminate as of the Closing and shall immediately
 
@@ -1162,7 +1127,7 @@ The obligation of Buyer to purchase the Stock shall be subject to the satisfacti
 
 7.02. <u>No Prohibition</u>. No Applicable Law or Judgment shall be in effect which prohibits Buyer from consummating the transactions contemplated hereby.
 
-7.03. <u>Governmental Consents</u>. The applicable waiting period under the HSR Act shall have expired or been terminated and the Seller Required Consents and the Buyer Required Consents shall have been obtained prior to the Closing Date and shall have become Final Orders (if applicable) and shall be in effect on the Closing Date. Any reference in this Agreement to the "obtaining" of any such Seller Required Consents or Buyer Required Consents shall mean making such declarations, filings, registrations, giving such notice, obtaining such authorizations, orders, consents or approvals and having such waiting periods expire as are, in each case, necessary to avoid a violation of Applicable Law. A "Final Order" for purposes of this Agreement means action by the relevant Governmental Authority (i) which has not been reversed, stayed, enjoined, set aside, annulled or suspended and (ii) with respect to which any waiting period prescribed by Applicable Law or Judgment before the transactions contemplated hereby may be consummated has expired, and as to which all conditions to be satisfied before the consummation of such transactions prescribed by Applicable Law or Judgment have been satisfied.
+7.03. Governmental Consents. The applicable waiting period under the HSR Act shall have expired or been terminated and the Seller Required Consents and the Buyer Required Consents shall have been obtained prior to the Closing Date and shall have become Final Orders (if applicable) and shall be in effect on the Closing Date. Any reference in this Agreement to the "obtaining" of any such Seller Required Consents or Buyer Required Consents shall mean making such declarations, filings, registrations, giving such notice, obtaining such authorizations, orders, consents or approvals and having such waiting periods expire as are, in each case, necessary to avoid a violation of Applicable Law. A "Final Order" for purposes of this Agreement means action by the relevant Governmental Authority (i) which has not been reversed, stayed, enjoined, set aside, annulled or suspended and (ii) with respect to which any waiting period prescribed by Applicable Law or Judgment before the transactions contemplated hereby may be consummated has expired, and as to which all conditions to be satisfied before the consumption of such transactions prescribed by Applicable Law or Judgment have been satisfied.
 
 29
 
@@ -1170,13 +1135,13 @@ The obligation of Buyer to purchase the Stock shall be subject to the satisfacti
 
 7.04. <u>Resignation of Directors</u>. Pieter Jobsis and Merel van Deursen shall have executed letters of resignation resigning as members of the Board of Directors of the Company and any of the Subsidiaries effective as of the Closing Date and shall have delivered such letters to the Company and Buyer.
 
-# ARTICLE VIII
+**ARTICLE VIII**
 
-## CONDITIONS TO SELLER'S OBLIGATIONS
+**CONDITIONS TO SELLER'S OBLIGATIONS**
 
 The obligation of Seller to sell the Stock shall be subject to the satisfaction (or waiver) on or prior to the Closing Date of all of the following conditions:
 
-8.01. <u>Representations, Warranties and Covenants of Buyer</u>. Buyer shall have complied in all material respects with its agreements and covenats contained herein to be performed on or prior to the Closing Date, and the representations and warranties of Buyer contained herein shall be true in all material respects on and as of the date of this Agreement and the Closing Date with the same effect as though made on and as of the Closing Date, except to the extent that any such representations and warranties were made as of a specified date and as to such representations and warranties the same shall continue on the Closing Date to have been true in all material respects as of the specified date; <u>provided</u>, that with respect to the foregoing, there shall be no effect given to any supplement to the Buyer Disclosure Schedules. Seller shall have received a certificate of Buyer, dated as of the Closing Date and signed by a duly authorized officer of Buyer, certifying as to the fulfillment of the conditions set forth in this Section 8.01 (the "<u>Buyer's Certificate</u>").
+8.01. <u>Representations, Warranties and Covenants of Buyer</u>. Buyer shall have complied in all material respects with its agreements and covenants contained herein to be performed on or prior to the Closing Date, and the representations and warranties of Buyer contained herein shall be true in all material respects on and as of the date of this Agreement and the Closing Date with the same effect as though made on and as of the Closing Date, except to the extent that any such representations and warranties were made as of a specified date and as to such representations and warranties the same shall continue on the Closing Date to have been true in all material respects as of the specified date; <u>provided</u>, that with respect to the foregoing, there shall be no effect given to any supplement to the Buyer Disclosure Schedules. Seller shall have received a certificate of Buyer, dated as of the Closing Date and signed by a duly authorized officer of Buyer, certifying as to the fulfillment of the conditions set forth in this Section 8.01 (the "<u>Buyer's Certificate</u>").
 
 8.02. <u>No Prohibition</u>. No Applicable Law or Judgment shall be in effect which prohibits Seller from consummating the transactions contemplated hereby.
 
@@ -1186,7 +1151,7 @@ The obligation of Seller to sell the Stock shall be subject to the satisfaction 
 
 **EMPLOYMENT AND EMPLOYEE BENEFITS ARRANGEMENTS**
 
-9.01. <u>Definitions</u>. For all purposes under this Agreement (a) the term "Business" shall mean individually and collectively (i) the Company and its Subsidiaries and (ii) Seller and its affiliates and any predecessor to any of the foregoing but only with respect to the Company.
+9.01. <u>Definitions</u>. For all purposes under this Agreement (a) the term "<u>Business</u>" shall mean individually and collectively (i) the Company and its Subsidiaries and (ii) Seller and its affiliates and any predecessor to any of the foregoing but only with respect to the Company.
 
 (b) The term "<u>Employees</u>" shall mean all current employees (including those on layoff, disability or leave of absence, whether paid or unpaid), former employees and retired employees of the Business, and the term "<u>Employee</u>" shall mean any of the Employees.
 
@@ -1224,7 +1189,7 @@ respective Articles of Incorporation or By-laws, it will cause the Company and t
 
 # ARTICLE X
 
-**TERMINATION PRIOR TO CLOSING**
+# **TERMINATION PRIOR TO CLOSING**
 
 10.01. <u>Termination</u>. This Agreement may be terminated at any time prior to the Closing:
 
@@ -1248,7 +1213,7 @@ funds in U.S. dollars to an account in the United States designated by Seller wi
 
 **MISCELLANEOUS**
 
-11.01. <u>Survival.</u> Except as otherwise set forth in this Section 11.01, the representations and warranties made in this Agreement shall survive the Closing until the first anniversary thereof and shall thereupon expire together with any right to indemnification for breach thereof (except to the extent a written notice asserting a claim for breach of any such representation or warranty shall have been given prior to such date to the party which made such representation or warranty, in which case such representation and warranty shall survive, to the extent of such claim only, until such claim is resolved, whether or not the amount of the damages or expenses resulting from such breach has been finally determined at the time the notice is given, if, but only in the case of a claim made by Buyer by reason of a third party claim, the written notice is accompanied by a copy of the written notice of the third party claimant and (ii) in the case of any claim made by Buyer other than by reason of a third party claim, some damages or expense shall have been incurred in good faith at or prior to the date of such notice; and provided that any notice asserting a claim for breach of any of the representations and warranties contained in Sections 2.12 or 2.14 (or in the Seller's Certificate insofar as it pertains to Sections 2.12 or 2.14) shall not be effective notice unless accompanied by (a) written notice from the applicable regulatory authority, or, if there has been a claim made against Buyer by a third party, the written notice of the third party claimant, alleging the existence of the conditions on which such claim is based or (b) a written report from a nationally recognized environmental consulting firm, the fees and expenses of which firm shall be borne solely by Buyer, confirming, in reasonable detail, the existence of the conditions on which such claim is based). The representations and warranties contained in Sections 2.01, 2.04, 2.06 and 2.16 (and in the Seller's Certificate insofar as it pertains to such sections) shall survive the Closing until the expiration of the applicable statute of limitations, and the representations and warranties contained in Section 2.14 (and in the Seller's Certificate insofar as it pertains to such sections) shall survive the Closing until the third anniversary thereof. The covenants and agreements contained herein (other than the covenant and agreement to indemnify against breaches of representations and warranties, which shall expire as set forth in the first sentence of this Section 11.01, but including the indemnification obligations contained in Section 5.04) shall survive the Closing until the expiration of the applicable statute of limitations.
+11.01. Survival. Except as otherwise set forth in this Section 11.01, the representations and warranties made in this Agreement shall survive the Closing until the first anniversary thereof and shall thereupon expire together with any right to indemnification for breach thereof (except to the extent a written notice asserting a claim for breach of any such representation or warranty shall have been given prior to such date to the party which made such representation or warranty, in which case such representation and warranty shall survive, to the extent of such claim only, until such claim is resolved, whether or not the amount of the damages or expenses resulting from such breach has been finally determined at the time the notice is given, if, but only if, in the case of a claim made by Buyer by reason of a third party claim, the written notice is accompanied by a copy of the written notice of the third party claimant and (ii) in the case of any claim made by Buyer other than by reason of a third party claim, some damages or expense shall have been incurred in good faith at or prior to the date of such notice; and provided that any notice asserting a claim for breach of any of the representations and warranties contained in Sections 2.12 or 2.14 (or in the Seller's Certificate insofar as it pertains to Sections 2.12 or 2.14) shall not be effective notice unless accompanied by (a) written notice from the applicable regulatory authority, or, if there has been a claim made against Buyer by a third party, the written notice of the third party claimant, alleging the existence of the conditions on which such claim is based or (b) a written report from a nationally recognized environmental consulting firm, the fees and expenses of which firm shall be borne solely by Buyer, confirming, in reasonable detail, the existence of the conditions on which such claim is based). The representations and warranties contained in Sections 2.01, 2.04, 2.06 and 2.16 (and in the Seller's Certificate insofar as it pertains to such sections) shall survive the Closing until the expiration of the applicable statute of limitations, and the representations and warranties contained in Section 2.14 (and in the Seller's Certificate insofar as it pertains to such sections) shall survive the Closing until the third anniversary thereof. The covenants and agreements contained herein (other than the covenant and agreement to indemnify against breaches of representations and warranties, which shall expire as set forth in the first sentence of this Section 11.01, but including the indemnification obligations contained in Section 5.04) shall survive the Closing until the expiration of the applicable statute of limitations.
 
 11.02. <u>Indemnification</u>. (a) If the Closing shall occur, Seller shall indemnify Buyer and its affiliates (including the Company and the Subsidiaries) and their respective officers, directors, employees, shareholders and agents and hold each of them harmless from and against all
 
@@ -1266,11 +1231,11 @@ liability, loss, damage, claim (including third party claims, whether or not mer
 
 indemnification claims under clause (i) of this Section 11.02(b) unless and until the amount which Seller and its affiliates and their respective officers, directors, employees, shareholders and agents are entitled to recover in respect of such claims exceeds, in the aggregate, the Deductible, in which event (subject to clause (3) below) the entire amount which Seller and its affiliates and their respective officers, directors, employees, shareholders and agents are entitled to recover in respect of such claims less the Deductible shall be payable; and (3) the maximum amount recoverable by Seller and its affiliates and their respective officers, directors, employees, shareholders and agents for indemnification claims under clause (i) of this Section 11.02(b) shall in the aggregate be equal to the Cap.
 
-(c) (i) In the event that any party shall incur or suffer any Losses in respect of which indemnification may be sought by such party pursuant to the provisions of this Section 11.02, the party seeking to be indemnified hereunder (the "<u>Indemnitee</u>") shall assert a claim for indemnification by written notice (a "<u>Notice</u>") to the party from whom indemnification is sought (the "<u>Indemnitor</u>") stating the nature and basis of such claim, and, if such claim is with respect to a third party claim or an environmental claim, accompanied by the documentation set forth in Section 11.01. In the case of Losses arising by reason of any third party claim, the Notice shall be given within 30 days of the date on which the Indemnitee first became aware of the filing or other written assertion of any such claim against the Indemnitee, but the failure of the Indemnitee to give the Notice within such time period shall not relieve the Indemnitor of any liability that the Indemnitor may have to the Indemnitee except to the extent that the Indemnitor is prejudiced thereby.
+(c) (i) In the event that any party shall incur or suffer any Losses in respect of which indemnification may be sought by such party pursuant to the provisions of this Section 11.02, the party seeking to be indemnified hereunder (the "Indemnitee") shall assert a claim for indemnification by written notice (a "Notice") to the party from whom indemnification is sought (the "Indemnitor") stating the nature and basis of such claim, and, if such claim is with respect to a third party claim or an environmental claim, accompanied by the documentation set forth in Section 11.01. In the case of Losses arising by reason of any third party claim, the Notice shall be given within 30 days of the date on which the Indemnitee first became aware of the filing or other written assertion of any such claim against the Indemnitee, but the failure of the Indemnitee to give the Notice within such time period shall not relieve the Indemnitor of any liability that the Indemnitor may have to the Indemnitee except to the extent that the Indemnitor is prejudiced thereby.
 
 (ii) The Indemnitee shall provide to the Indemnitor on request all information and documentation reasonably necessary to support and verify any Losses which the Indemnitee believes give rise to a claim for indemnification hereunder and shall give the Indemnitor reasonable access, on a confidential basis, to all books, records and personnel in the possession or under the control of the Indemnitee which would have bearing on such claim.
 
-(iii) In the case of third party claims for which indemnification is sought, the Indemnitor shall have the option, and with respect to such claims that represent or are in respect of any of the Liabilities (as defined in Section 5.04) ("<u>Liabilities Claims</u>") shall have the obligation, (x) to conduct any proceedings or negotiations in connection therewith, (y) to take all other steps to settle or defend any such claim (provided that the Indemnitor shall not settle any such claim or consent to the entry of any Judgment without the consent of the Indemnitee (which consent shall not be unreasonably withheld or delayed)) and (z) to employ counsel reasonably satisfactory to the Indemnitee to contest any such claim or liability in the name of the Indemnitee or otherwise. In any event, the Indemnitee shall be entitled to participate at its own expense and by its own counsel in any proceedings relating to any third party claim. The Indemnitor shall, within 45 days of receipt of the Notice, notify the Indemnitee of (or, in the case of a Liabilities Claim, confirm to the Indemnitee) whether or not it intends to assume the defense of such claim. Until the Indemnitee has received notice of the Indemnitor's election whether to (or, in the case of a Liabilities Claim, the Indemnitor's confirmation of its intention to) defend any claim, the Indemnitee shall take reasonable steps to defend (but may not settle) such claim. Except for Liabilities Claims, as to which this sentence shall not be applicable, if the Indemnitor shall decline to assume the defense of any such claim, or shall fail to notify the Indemnitee within 45 days after receipt of the Notice of the Indemnitor's election to defend such claim, the Indemnitee shall defend against such claim (provided that the Indemnitee shall not settle such claim without
+(iii) In the case of third party claims for which indemnification is sought, the Indemnitor shall have the option, and with respect to such claims that represent or are in respect of any of the Liabilities (as defined in Section 5.04) ("Liabilities Claims") shall have the obligation, (x) to conduct any proceedings or negotiations in connection therewith, (y) to take all other steps to settle or defend any such claim (provided that the Indemnitor shall not settle any such claim or consent to the entry of any Judgment without the consent of the Indemnitee (which consent shall not be unreasonably withheld or delayed)) and (z) to employ counsel reasonably satisfactory to the Indemnitee to contest any such claim or liability in the name of the Indemnitee or otherwise. In any event, the Indemnitee shall be entitled to participate at its own expense and by its own counsel in any proceedings relating to any third party claim. The Indemnitor shall, within 45 days of receipt of the Notice, notify the Indemnitee of (or, in the case of a Liabilities Claim, confirm to the Indemnitee) whether or not it intends to assume the defense of such claim. Until the Indemnitee has received notice of the Indemnitor's election whether to (or, in the case of a Liabilities Claim, the Indemnitor's confirmation of its intention to) defend any claim, the Indemnitee shall take reasonable steps to defend (but may not settle) such claim. Except for Liabilities Claims, as to which this sentence shall not be applicable, if the Indemnitor shall decline to assume the defense of any such claim, or shall fail to notify the Indemnitee within 45 days after receipt of the Notice of the Indemnitor's election to defend such claim, the Indemnitee shall defend against such claim (provided that the Indemnitee shall not settle such claim without
 
 36
 
@@ -1310,9 +1275,9 @@ the Subsidiaries are owned or operated after the Closing in the manner owned or 
 
 11.04. <u>Entire Agreement; No Third Party Beneficiaries</u>. This Agreement (together with the Seller Disclosure Schedule and the Buyer Disclosure Schedule) (a) constitutes the entire agreement, and supersedes all prior agreements and understandings, both written and oral, of the parties with respect to the subject matter hereof and (b) except for Section 9.04(b) and (c), is not intended to confer upon any person other than the parties hereto (and their respective successors and assigns) any rights or remedies
 
-11.05. <u>Successors and Assigns</u>. The terms and conditions of this Agreement shall inure to the benefit of and be binding upon the respective successors and assigns of the parties hereto; <u>provided, however</u>, that this Agreement or any rights or obligations hereunder may not be assigned by either Seller or Buyer without the prior written consent of the other party, except that Buyer may, at its election and without the consent of Seller (i) assign this Agreement to any affiliate of such party or (ii) make a security assignment to any lender providing financing in respect of Buyer's acquisition of the Stock, that (x) no such assignment of this Agreement or any of the rights or obligations hereunder shall relieve Buyer of its obligations under this Agreement, and (y) in the case of an assignment contemplated by clause (i) above, such assignee shall execute a counterpart of this Agreement agreeing to be bound by the provisions hereof as "Buyer," and agreeing to be jointly and severally liable with the assignor and any other assignee for all of the obligations of the assignor hereunder.
+11.05. <u>Successors and Assigns</u>. The terms and conditions of this Agreement shall inure to the benefit of and be binding upon the respective successors and assigns of the parties hereto; <u>provided</u>, <u>however</u>, that this Agreement or any rights or obligations hereunder may not be assigned by either Seller or Buyer without the prior written consent of the other party, except that Buyer may, at its election and without the consent of Seller (i) assign this Agreement to any affiliate of such party or (ii) make a security assignment to any lender providing financing in respect of Buyer's acquisition of the Stock, that (x) no such assignment of this Agreement or any of the rights or obligations hereunder shall relieve Buyer of its obligations under this Agreement, and (y) in the case of an assignment contemplated by clause (i) above, such assignee shall execute a counterpart of this Agreement agreeing to be bound by the provisions hereof as "Buyer," and agreeing to be jointly and severally liable with the assignor and any other assignee for all of the obligations of the assignor hereunder.
 
-11.06. <u>Headings; Construction</u>. The headings of the Articles, Sections and paragraphs of this Agreement are inserted for convenience only and shall not be deemed to constitute part of this Agreement or to affect the construction hereof. When a reference is made in this Agreement to an Article or a Section, such reference shall be to an Article or a Section of this Agreement unless otherwise indicated. Whenever the words "include," "includes" or "including" are used in this Agreement, they shall be deemed to be followed by the words "without limitation." The terms "hereof" or "herein" and words of similar import shall be construed to refer to this Agreement in its entirety, including the Seller Disclosure Schedule and the Buyer Disclosure Schedule. The phrase "made available" in this Agreement shall mean that the information referred to has been made available if requested by the party to whom such information is to be made available. Reference to "dollars" or "$" shall mean United States dollars. This Agreement shall be construed without regard to any presumption or rule requiring construction or interpretation against the drafting party or causing any instrument to be drafted.
+11.06. <u>Headings; Construction</u> The headings of the Articles, Sections and paragraphs of this Agreement are inserted for convenience only and shall not be deemed to constitute part of this Agreement or to affect the construction hereof. When a reference is made in this Agreement to an Article or a Section, such reference shall be to an Article or a Section of this Agreement unless otherwise indicated. Whenever the words "include," "includes" or "including" are used in this Agreement, they shall be deemed to be followed by the words "without limitation." The terms "hereof" or "herein" and words of similar import shall be construed to refer to this Agreement in its entirety, including the Seller Disclosure Schedule and the Buyer Disclosure Schedule. The phrase "made available" in this Agreement shall mean that the information referred to has been made available if requested by the party to whom such information is to be made available. Reference to "dollars" or "$" shall mean United States dollars. This Agreement shall be construed without regard to any presumption or rule requiring construction or interpretation against the drafting party or causing any instrument to be drafted.
 
 11.07. <u>Modification and Waiver</u>. No amendment, modification or alteration of the terms or provisions of this Agreement shall be binding unless the same shall be in writing and duly executed by the parties hereto, except that any of the terms or provisions of this Agreement may be waived in writing at any time by the party which is entitled to the benefits of such waived terms or provisions. No waiver of any of the provisions of this Agreement shall be deemed to or shall constitute a waiver of any other provision hereof (whether or not similar). No delay on the part of any party in exercising any right, power or privilege hereunder shall operate as a waiver thereof.
 
@@ -1350,9 +1315,9 @@ the Subsidiaries are owned or operated after the Closing in the manner owned or 
 
 (j) "Pension Plan" is any Company Benefit Plan maintained by the Company or its Subsidiaries that is subject to Title IV of ERISA.
 
-(k) “person” means an individual, corporation, partnership, joint venture, association, trust, limited liability company, Governmental Authority, unincorporated organization or other entity;
+(k) "person" means an individual, corporation, partnership, joint venture, association, trust, limited liability company, Governmental Authority, unincorporated organization or other entity;
 
-(l) “Proceeding” means any claim, action, proceeding, writ, injunction, citation, lawsuit, arbitration or investigation (other than any Rate Case);
+(l) "Proceeding" means any claim, action, proceeding, writ, injunction, citation, lawsuit, arbitration or investigation (other than any Rate Case);
 
 (m) "Rate Case" means any filing or proceeding before any PUC relating to any change or potential change in the rate base or in the rates or surcharges charged by Utilities, Inc. or the Subsidiaries for water, wastewater or reuse services.
 
@@ -1439,19 +1404,16 @@ or at such other address for a party as shall be specified by like notice.
 
 IN WITNESS WHEREOF, each of the parties hereto has caused this Agreement to be Executed on its behalf as of the date first above written.
 
-[signature]
 **NUON GLOBAL SOLUTIONS USA B.V.**
 
-By ______________________
+By [signature]
 Name: G. Pieter Jöbsis
 Title: Chief Executive Officer
 
 **HYDRO STAR, LLC**
 
 By [signature]
-
 Name: John M. Stokes
-
 Title: President
 
 44
@@ -1476,9 +1438,7 @@ Title: Chief Executive Officer
 
 <!-- PAGE BREAK -->
 
-# CERTIFICATIONS RECORD
-Kentucky
-2005
+# CERTIFICATIONS RECORD Kentucky 2005
 
 EXHIBIT 4
 
@@ -1503,4 +1463,4 @@ Page 1 of 1
 
 <!-- PAGE BREAK -->
 
-<!-- doc_id=parse-01m7rz3jy7cdc90eep38w2t1tx -->
+<!-- doc_id=parse-01mad6k6az7j965wqmmf752hrc -->

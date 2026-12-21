@@ -1,8 +1,8 @@
 ***Contains Nonbinding Recommendations***
 
-# Deciding When to Submit a 510(k) for a Change to an Existing Device
+# **Deciding When to Submit a 510(k) for a Change to an Existing Device**
 
-# **Guidance for Industry and Food and Drug Administration Staff**
+# Guidance for Industry and Food and Drug Administration Staff
 
 **Document issued on October 25, 2017.**
 
@@ -17,10 +17,7 @@ For questions about this document regarding CBER-regulated devices, contact the 
 **U.S. Department of Health and Human Services**
 **Food and Drug Administration**
 
-<figure type="ILLUSTRATION">U.S. FOOD & DRUG ADMINISTRATION
-
-
-<description>Logo of the U.S. Food and Drug Administration. A solid black square on the left contains white uppercase letters "FDA" in bold sans-serif. To its right, the text "U.S. FOOD & DRUG" appears in large bold black uppercase sans-serif, with "ADMINISTRATION" below it in smaller black uppercase letters with wide letter spacing, left-aligned on a white background.</description></figure>
+[logo: FDA U.S. FOOD & DRUG ADMINISTRATION]
 
 **Center for Devices and Radiological Health**
 **Center for Biologics Evaluation and Research**
@@ -31,26 +28,86 @@ For questions about this document regarding CBER-regulated devices, contact the 
 
 **Contains Nonbinding Recommendations**
 
-Note that the first question is whether the change is being made with the intent to significantly improve the safety or effectiveness of the device, for example, to significantly improve clinical outcomes, to mitigate a known risk, in response to adverse events, etc. (Figure 1 – Main Flowchart). If so, the change likely could significantly affect safety or effectiveness and submission of a new 510(k) is likely required. If not, you should continue to follow the logic scheme shown in Figure 1, below.
+Note that the first question is whether the change is being made with the intent to significantly improve the safety or effectiveness of the device, for example, to significantly improve clinical outcomes, to mitigate a known risk, in response to adverse events, etc. (Figure 1 - Main Flowchart). If so, the change likely could significantly affect safety or effectiveness and submission of a new 510(k) is likely required. If not, you should continue to follow the logic scheme shown in Figure 1, below.
 
-<figure type="FLOWCHART">Figure 1 - Main Flowchart
+<figure type="FLOWCHART">
+Figure 1 - Main Flowchart
 
+```diagram/mermaid
+flowchart TD
+n1{"Change made with intent to significantly improve the safety or effectiveness of the device"}
+n2["New 510(k)"]
+n3{"Labeling change?"}
+n4(("Go to Chart A"))
+n5{"Technology, engineering, or performance change?"}
+n6(("Go to Chart B,<br>or Chart D if IVD"))
+n7{"Materials change?"}
+n8(("Go to Chart C,<br>or Chart D if IVD"))
+n9["Documentation"]
+n10(("Refer to Section E as directed by the text for additional recommendations on use of risk assessment."))
+n11["Reminder: Flowcharts are provided as a visual aid, but do not capture all necessary considerations. Refer to accompanying text when using this flowchart."]
+n1 -->|Yes| n2
+n1 -->|No| n3
+n3 -->|Yes| n4
+n3 -->|No| n5
+n5 -->|Yes| n6
+n5 -->|No| n7
+n7 -->|Yes| n8
+n7 -->|No| n9
+```
 
-<description>Main decision flowchart with text in reading order. Top-left: diamond decision block "Change made with intent to significantly improve the safety or effectiveness of the device". Arrow labeled "Yes" points right to an oval end block "New 510(k)". Arrow labeled "No" points down to diamond "Labeling change?". From it, arrow labeled "Yes" points right to circle "Go to Chart A"; arrow labeled "No" points down to diamond "Technology, engineering, or performance change?". From it, arrow labeled "Yes" points right to circle "Go to Chart B, or Chart D if IVD"; arrow labeled "No" points down to diamond "Materials change?". From it, arrow labeled "Yes" points right to circle "Go to Chart C, or Chart D if IVD"; arrow labeled "No" points down to oval end block "Documentation". Top-right: rectangular note "Reminder: Flowcharts are provided as a visual aid, but do not capture all necessary considerations. Refer to accompanying text when using this flowchart." Bottom-right: circle note "Refer to Section E as directed by the text for additional recommendations on use of risk assessment." Connections: Decision1 -Yes-> New 510(k); Decision1 -No-> Labeling change?; Labeling change? -Yes-> Go to Chart A; Labeling change? -No-> Technology, engineering, or performance change?; Technology... -Yes-> Go to Chart B or Chart D if IVD; Technology... -No-> Materials change?; Materials change? -Yes-> Go to Chart C or Chart D if IVD; Materials change? -No-> Documentation.</description></figure>
+<description>Flowchart.</description></figure>
 
 12
 
 <!-- PAGE BREAK -->
 
-<figure type="FLOWCHART">Contains Nonbinding Recommendations
-
+<figure type="FLOWCHART">
 Figure 2 - Flowchart A: Labeling Changes
 
+```diagram/mermaid
+flowchart TD
+n1["From Main Chart"]
+n2["A1<br>Is it a change in the indications for use statement?"]
+n3["A1.1<br>Is it a change from a device labeled for single use only to a device labeled as reusable?"]
+n4["A2<br>Does the change add or delete a contraindication?"]
+n5["A1.2<br>Is it a change from Rx to over the counter OTC use?"]
+n6["A3<br>Is it a change in the warnings or precautions?"]
+n7["A4<br>Could it affect the directions for use?"]
+n8["New 510(k)"]
+n9["Documentation"]
+n10["A1.3<br>Is it a change to the device name or to solely improve readability or clarity?"]
+n11["A1.4<br>Does the change describe a new disease, condition, or pt pop that the device is intended in diagnosing, treating, preventing, curing or mitigating?"]
+n12["A1.5<br>Does a risk-based assessment identify any new risks or significantly modified existing risks"]
+n13["New 510(k) (If only adding a contraindication, submit CBE 510(k))"]
+n1 --> n2
+n2 -->|Yes| n3
+n2 -->|No| n4
+n3 -->|Yes| n8
+n3 -->|No| n5
+n5 -->|Yes| n8
+n5 -->|No| n10
+n4 -->|Yes| n13
+n4 -->|No| n6
+n6 -->|Yes| n2
+n6 -->|No| n7
+n7 -->|Yes| n2
+n7 -->|No| n9
+n10 -->|Yes| n9
+n10 -->|No| n11
+n11 -->|Yes| n13
+n11 -->|No| n12
+n12 -->|Yes| n13
+n12 -->|No| n9
+```
 
+Contains Nonbinding Recommendations
 
-<description>Flowchart A: Labeling Changes. Blocks: [START] rounded rectangle 'From Main Chart' at top center, with arrow down to [A1] diamond 'A1 Is it a change in the indications for use statement?'. Note box at top left: 'Reminder: Flowcharts are provided as a visual aid, but do not capture all necessary considerations. Refer to accompanying text when using this flowchart.' Circle at top right: 'Refer to Section E as directed by the text for additional recommendations on use of risk assessment.' [A1.1] diamond 'Is it a change from a device labeled for single use only to a device labeled as reusable?'. [A1.2] diamond 'Is it a change from Rx to over the counter OTC use?'. [A1.3] diamond 'Is it a change to the device name or to solely improve readability or clarity?'. [A1.4] diamond 'Does the change describe a new disease, condition, or pt pop that the device is intended in diagnosing, treating, preventing, curing or mitigating?'. [A1.5] diamond 'Does a risk-based assessment identify any new risks or significantly modified existing risks'. [A2] diamond 'Does the change add or delete a contraindication?'. [A3] diamond 'Is it a change in the warnings or precautions?'. [A4] diamond 'Could it affect the directions for use?'. Terminal rounded boxes: 'New 510(k)' (right, middle), 'New 510(k) (If only adding a contraindication, submit CBE 510(k))' (bottom left), and 'Documentation' (center bottom).
+Reminder: Flowcharts are provided as a visual aid, but do not capture all necessary considerations. Refer to accompanying text when using this flowchart.
 
-Connections: From Main Chart --> A1. A1 --Yes--> A1.1. A1 --No--> A2. A1.1 --Yes--> A1.2 is not directly; A1.1 --Yes--> New 510(k). A1.1 --No--> A1.2. A1.2 --Yes--> New 510(k)? Arrow from A1.2 Yes points left to A1.1 Yes line leading to New 510(k). A1.2 --No--> A1.3. A1.3 --Yes--> Documentation. A1.3 --No--> A1.4. A1.4 --Yes--> New 510(k) (bottom left). A1.4 --No--> A1.5. A1.5 --Yes--> New 510(k) (bottom left). A1.5 --No--> Documentation. A2 --Yes--> New 510(k) (bottom left). A2 --No--> A3. A3 --Yes--> A1 (loop back up to A1.1 input line). A3 --No--> A4. A4 --Yes--> A1 (loop back). A4 --No--> Documentation.</description></figure>
+Refer to Section E as directed by the text for additional recommendations on use of risk assessment.
+
+<description>Process flowchart with a reminder box and a standalone note circle; it has no connections. The flow runs top to bottom with decision diamonds for A1 through A1.5 and several terminal outcomes.</description></figure>
 
 16
 
@@ -58,7 +115,61 @@ Connections: From Main Chart --> A1. A1 --Yes--> A1.1. A1 --No--> A2. A1.1 --Yes
 
 ***Contains Nonbinding Recommendations***
 
-<figure type="FLOWCHART">Flowchart: 510(k) change decision logic (Chart B). Blocks: [From Main Chart] (oval start) -> [B1 Is the device an IVD?] (diamond). B1 Yes -> [Go to Chart D] (oval); B1 No -> [B2 Is it a control mechanism, operating principle, or energy type change?]. B2 Yes -> [New 510(k)] (oval); B2 No -> [B3 Is it a change in sterilization, cleaning, or disinfection?]. B3 Yes -> [B3.1 Is it a change to a Cat. B or novel method, does it lower the SAL, or is it a change to how the device is provided?]; B3 No -> [B4 Is there a change in packaging or expiration dating?]. B3.1 Yes -> [New 510(k)]; B3.1 No -> [B3.2 Could the change significantly affect performance/biocompatibility?]. B3.2 Yes -> [New 510(k)]; B3.2 No -> [Documentation] (oval). B4 Yes -> [B4.1 Is the same method or protocol, described in previous 510(k), used to support change?]; B4 No -> [B5 Is it any other change in design (e.g., dimensions, performance specifications, wireless communications, components or accessories, patient/user interface)?]. B4.1 Yes -> [Documentation]; B4.1 No -> [New 510(k)]. B5 Yes -> [B5.1 Does the change significantly affect the use of the device?]; B5 No -> [Documentation]. B5.1 Yes -> [New 510(k)]; B5.1 No -> [B5.2 Does a risk assessment identify any new or significantly modified risks?]. B5.2 Yes -> [New 510(k)]; B5.2 No -> [B5.3 Is clinical data necessary?]. B5.3 Yes -> [New 510(k)]; B5.3 No -> [B5.4 Any unexpected issues from V&V activities?]. B5.4 Yes -> [New 510(k)]; B5.4 No -> [Documentation]. Connections: From Main Chart -> B1; B1 -Yes-> Go to Chart D; B1 -No-> B2; B2 -No-> B3; B3 -No-> B4; B4 -No-> B5; all other arrows as listed above. Text box (rectangle, not a flow block): 'Reminder: Flowcharts are provided as a visual aid, but do not capture all necessary considerations. Refer to accompanying text when using this flowchart.' Circle note: 'Refer to Section E as directed by the text for additional recommendations on use of risk assessment.' Labels: Yes/No on each decision branch.</figure>
+<figure type="FLOWCHART">
+
+```diagram/mermaid
+flowchart TD
+n1["From Main Chart"]
+n2["B1<br>Is the device an IVD?"]
+n3["Go to Chart D"]
+n4["B2<br>Is it a control mechanism, operating principle, or energy type change?"]
+n5["New 510(k)"]
+n6["B3<br>Is it a change in sterilization, cleaning, or disinfection?"]
+n7["B3.1<br>Is it a change to a Cat. B or novel method, does it lower the SAL, or is it a change to how the device is provided?"]
+n8["B3.2<br>Could the change significantly affect performance/biocompatibility?"]
+n9["B4<br>Is there a change in packaging or expiration dating?"]
+n10["B4.1<br>Is the same method or protocol, described in previous 510(k), used to support change?"]
+n11["Documentation"]
+n12["B5<br>Is it any other change in design (e.g., dimensions, performance specifications, wireless communications, components or accessories, patient/user interface)?"]
+n13["B5.1<br>Does the change significantly affect the use of the device?"]
+n14["Documentation"]
+n15["B5.2<br>Does a risk assessment identify any new or significantly modified risks?"]
+n16["B5.3<br>Is clinical data necessary?"]
+n17["B5.4<br>Any unexpected issues from V&V activities?"]
+n1 --> n2
+n2 -->|Yes| n3
+n2 -->|No| n4
+n4 -->|Yes| n5
+n4 -->|Yes| n7
+n4 -->|No| n6
+n6 -->|Yes| n7
+n6 -->|No| n9
+n7 -->|No| n8
+n8 -->|Yes| n5
+n8 -->|No| n11
+n9 -->|Yes| n10
+n9 -->|No| n12
+n10 -->|No| n5
+n10 -->|Yes| n11
+n12 -->|Yes| n13
+n12 -->|No| n14
+n13 -->|Yes| n5
+n13 -->|No| n15
+n15 -->|Yes| n5
+n15 -->|No| n16
+n16 -->|Yes| n5
+n16 -->|No| n17
+n17 -->|Yes| n5
+n17 -->|No| n14
+```
+
+Reminder: Flowcharts are provided as a visual aid, but do not capture all necessary considerations. Refer to accompanying text when using this flowchart.
+
+Refer to Section E as directed by the text for additional recommendations on use of risk assessment.
+
+Process flowchart of IVD and design-change decision steps (B1 to B5.4), with no printed title; the flow runs top to bottom with a Yes/No branch at each decision.
+
+<description>Flowchart.</description></figure>
 
 **Figure 3 - Flowchart B: Technology, Engineering, and Performance Changes**
 
@@ -68,38 +179,42 @@ Connections: From Main Chart --> A1. A1 --Yes--> A1.1. A1 --No--> A2. A1.1 --Yes
 
 ***Contains Nonbinding Recommendations***
 
-<figure type="FLOWCHART">Flowchart: Material change decision logic
-1. Directory of Nodes (Blocks)
-[START] (Rounded terminator): "From Main Chart"
-[C1] (Diamond / Decision): "C1 Is the device an IVD?"
-[CHART_D] (Rounded terminator): "Go to Chart D"
-[C2] (Diamond / Decision): "C2 Change in material type, formulation, chemical composition, or the material's processing?"
-[DOC_1] (Rounded terminator): "Documentation"
-[C3] (Diamond / Decision): "C3 Will the changed material directly or indirectly contact body tissues or fluids?"
-[C4] (Diamond / Decision): "C4 Does a risk assessment identify any new or increased biocompatibility concerns?"
-[C4.1] (Diamond / Decision): "C4.1 Has the manufacturer used the same material in a similar legally marketed device (including formulation, processing, type and duration of contact, etc.)?"
-[NEW_510k] (Rounded terminator): "New 510(k)"
-[C5] (Diamond / Decision): "C5 Could the change affect performance specifications?"
-[B5] (Rounded terminator): "Go to B5"
-[NOTE] (Rectangle / Annotation): "Reminder: Flowcharts are provided as a visual aid, but do not capture all necessary considerations. Refer to accompanying text when using this flowchart."
-[SECTION_E] (Circle / Annotation): "Refer to Section E as directed by the text for additional recommendations on use of risk assessment."
-2. Connections (In & Out Flows)
-[START] ----> [C1]
-[C1] ----> [CHART_D] (Yes)
-[C1] ----> [C2] (No)
-[C2] ----> [C3] (Yes)
-[C2] ----> [DOC_1] (No)
-[C3] ----> [C4] (Yes)
-[C3] ----> [C5] (No)
-[C4] ----> [C4.1] (Yes)
-[C4] ----> [C5] (No)
-[C4.1] ----> [C5] (Yes)
-[C4.1] ----> [NEW_510k] (No)
-[C5] ----> [B5] (Yes)
-[C5] ----> [DOC_1] (No)</figure>
+<figure type="FLOWCHART">
+```diagram/mermaid
+flowchart TD
+n1["From Main Chart"]
+n2["C1<br>Is the device an IVD?"]
+n3["Go to Chart D"]
+n4["C2<br>Change in material type, formulation, chemical composition, or the material’s processing?"]
+n5["C3<br>Will the changed material directly or indirectly contact body tissues or fluids?"]
+n6["Documentation"]
+n7["C4<br>Does a risk assessment identify any new or increased biocompatibility concerns?"]
+n8["C5<br>Could the change affect performance specifications?"]
+n9["Go to B5"]
+n10["Reminder: Flowcharts are provided as a visual aid, but do not capture all necessary considerations. Refer to accompanying text when using this flowchart."]
+n11["Refer to Section E as directed by the text for additional recommendations on use of risk assessment."]
+n12["C4.1<br>Has the manufacturer used the same material in a similar legally marketed device (including formulation, processing, type and duration of contact, etc.)?"]
+n13["New 510(k)"]
+n1 --> n2
+n2 -->|Yes| n3
+n2 -->|No| n4
+n4 -->|Yes| n5
+n4 -->|No| n6
+n5 -->|Yes| n7
+n5 -->|No| n8
+n7 -->|Yes| n12
+n7 -->|No| n8
+n12 -->|No| n13
+n12 -->|Yes| n8
+n8 -->|No| n6
+n8 -->|Yes| n9
+```
+
+<description>Process flowchart with no printed title. Two boxed notes (Reminder and Refer to Section E) are not connected to any node.</description>
+</figure>
 
 **Figure 4 - Flowchart C: Materials Changes**
 
 33
 
-<!-- doc_id=parse-01m7rw2nvb1y34t303ydgprrg7 -->
+<!-- doc_id=parse-01mad5771zr6h96ppbvtpaagy7 -->

@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 2,
+  "page_count": 5,
+  "preview_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "fields": [
+    {
+      "path": "comparable_sales[0].sale_date",
+      "label": "Sale #1 date",
+      "value": "10/14",
+      "page": 2,
+      "box": {
+        "xmin": 0.38346,
+        "ymin": 0.18396,
+        "xmax": 0.42332,
+        "ymax": 0.19495
+      },
+      "range": {
+        "end": 4673,
+        "start": 4668
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "comparable_sales-0-sale_date.png"
+    },
+    {
+      "path": "comparable_sales[0].acres",
+      "label": "Sale #1 acres",
+      "value": 9781,
+      "page": 2,
+      "box": {
+        "xmin": 0.38232,
+        "ymin": 0.1994,
+        "xmax": 0.42117,
+        "ymax": 0.21122
+      },
+      "range": {
+        "end": 4802,
+        "start": 4797
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "comparable_sales-0-acres.png"
+    },
+    {
+      "path": "comparable_sales[0].sale_price",
+      "label": "Sale #1 price",
+      "value": 4050000,
+      "page": 2,
+      "box": {
+        "xmin": 0.36635,
+        "ymin": 0.21434,
+        "xmax": 0.43897,
+        "ymax": 0.22642
+      },
+      "range": {
+        "end": 4925,
+        "start": 4916
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "comparable_sales-0-sale_price.png"
+    },
+    {
+      "path": "comparable_sales[0].net_adjustments",
+      "label": "Net adjustment per acre",
+      "value": 58,
+      "page": 2,
+      "box": {
+        "xmin": 0.39384,
+        "ymin": 0.66886,
+        "xmax": 0.4118,
+        "ymax": 0.67954
+      },
+      "range": {
+        "end": 8025,
+        "start": 8023
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "comparable_sales-0-net_adjustments.png"
+    },
+    {
+      "path": "comparable_sales[0].adjusted_price_per_acre",
+      "label": "Adjusted price per acre",
+      "value": 472,
+      "page": 2,
+      "box": {
+        "xmin": 0.3891,
+        "ymin": 0.68409,
+        "xmax": 0.41594,
+        "ymax": 0.6949
+      },
+      "range": {
+        "end": 8122,
+        "start": 8119
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "comparable_sales-0-adjusted_price_per_acre.png"
+    }
+  ]
+}

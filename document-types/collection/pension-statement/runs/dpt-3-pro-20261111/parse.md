@@ -29,8 +29,8 @@ Albany, NY 12244
 <table>
 <tr><td colspan="4">NET PAY DISTRIBUTION</td></tr>
 <tr><td></td><td>Account Type</td><td>Account Number</td><td>Deposit Amount</td></tr>
-<tr><td>Advice #000000000846041</td><td>Checking</td><td>XXXXXXX1234</td><td>1,088.26</td></tr>
+<tr><td>Advice #000000000846041</td><td>Checking</td><td>XXXXXXXX1234</td><td>1,088.26</td></tr>
 <tr><td>Total</td><td></td><td></td><td>1,088.26</td></tr>
 </table>
 
-<!-- doc_id=parse-01m7rybetb6f2qb9gy9tfz9vyj -->
+<!-- doc_id=parse-01mad64hpwwmqygegsazpy2mgk -->

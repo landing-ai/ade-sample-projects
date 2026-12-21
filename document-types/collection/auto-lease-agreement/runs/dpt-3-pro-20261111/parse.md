@@ -1,54 +1,77 @@
-**LAW HFS-UCL-FL-e-14 1/21**
+**LAW** **HFS-UCL-FL-e-14 1/21**
 **CLOSED END MOTOR VEHICLE LEASE**
 (WITH ARBITRATION PROVISION)
 
 Lease Date: 12/03/2024
 
-<table>
-<tr><td>Lessor Name and Business Address</td><td>Lessee Name and Address</td><td>Co-Lessee Name and Address</td></tr>
-<tr><td>AUTONATION HONDA MIAMI LAKES<br>5925 N.W. 167TH STREET<br>MIAMI, FL 33015-4310</td><td>JOHN Q SAMPLE<br>100 MAIN ST<br>HIALEAH, FL 33015<br><br>County: MIAMI-DADE</td><td>JANE Q SAMPLE<br>200 OAK ST<br>HIALEAH, FL 33010<br>County: MIAMI-DADE</td></tr>
-</table>
+| Lessor Name and Business Address | Lessee Name and Address | Co-Lessee Name and Address |
+|---|---|---|
+| AUTONATION HONDA MIAMI LAKES
+5925 N.W. 167TH STREET
+MIAMI, FL 33015-4310 | JOHN Q SAMPLE
+100 MAIN ST
+HIALEAH, FL 33015
 
-<table>
-<tr><td>Lessee Billing Address (if different than above)</td><td>Vehicle Garaging Address (if different than above)</td><td></td></tr>
-<tr><td>N/A</td><td>N/A</td><td></td></tr>
-<tr><td></td><td>County: N/A</td><td>Principal Driver: N/A<br>(if business use)</td></tr>
-</table>
+County: MIAMI-DADE | JANE Q SAMPLE
+200 OAK ST
+HIALEAH, FL 33010
+
+County: MIAMI-DADE |
+
+- **Lessee Billing Address (if different than above)**: N/A
+- **Vehicle Garaging Address (if different than above)**: N/A
+- **County**: N/A
+- **Principal Driver**: N/A<br>(if business use)
 
 In this Lease, "you" and "your" mean the lessee and co-lessee. "We," "us" and "our" mean the Lessor named above, and any assignee of this Lease.
 
 - [x] If this box is checked, Lessor will assign this Lease and sell the Vehicle to Honda Lease Trust ("Assignee") and Honda Financial Services ("HFS") helped arrange this Lease. Each of you who signs the Lease is jointly and severally liable to us for all Lease obligations. You are leasing the Vehicle described below (the "Vehicle") from us. You agree to pay all amounts due under the Lease and fulfill all your obligations under the Lease. In this Lease, "e" means an estimate. The Consumer Leasing Act Disclosures shown below are also terms of this Lease. You are leasing the Vehicle and have no ownership rights in the Vehicle unless you exercise your purchase option.
 
-**Monthly Payment Lease:** If your payment schedule shows monthly scheduled payments in Item 3A, your Lease is a monthly payment lease.
+- **Monthly Payment Lease:** If your payment schedule shows monthly scheduled payments in Item 3A, your Lease is a monthly payment lease.
 
-**Single Payment Lease:** If your payment schedule shows a single scheduled payment in Item 3B, your Lease is a single payment lease.
+- **Single Payment Lease:** If your payment schedule shows a single scheduled payment in Item 3B, your Lease is a single payment lease.
 
-<table>
-<tr><td colspan="8">1. The Vehicle</td></tr>
-<tr><td>New/Used</td><td>Year</td><td>Make</td><td>Model</td><td>Body Style</td><td>Vehicle ID #</td><td>Odometer</td><td>Primary Use</td></tr>
-<tr><td>NEW</td><td>2025</td><td>Honda</td><td>Civic Sedan</td><td>Sport CVT Sdn</td><td>2HGFE2F59SH687480</td><td>8</td><td>Personal, unless otherwise indicated below<br>[ ] business [ ] agricultural</td></tr>
-<tr><td colspan="8">Vehicle Prior Use (as checked): [ ] Demonstrator [ ] Factory Official [ ] Rental [ ] Taxi or Livery</td></tr>
-</table>
+**1. The Vehicle**
 
-<table>
-<tr><td colspan="4">**CONSUMER LEASING ACT DISCLOSURES**</td></tr>
-<tr><td>2. Amount Due at</td><td>3. Scheduled Payments</td><td>4. Other Charges (not part of your scheduled payment)</td><td>5. Total of Payments</td></tr>
-<tr><td>Lease Signing or</td><td>A. Your first monthly payment of $ 435.04 is due</td><td></td><td rowspan="3">(The amount you will have paid by the end of the Lease)</td></tr>
-<tr><td>Delivery</td><td>on 12/03/2024, followed by 35 monthly</td><td rowspan="3">**A.** Turn-In fee (if you do not purchase the Vehicle and we do not waive the fee under Item 25(t)) $ 350.00<br>**B.** N/A $ N/A</td></tr>
-<tr><td></td><td>payments of $ 435.04, due on the 3rd</td></tr>
-<tr><td>(Itemized in Item 6)</td><td>of each month.</td><td></td></tr>
-<tr><td></td><td rowspan="2">**B.** Your single payment of $ N/A ___ is due on N/A ___</td><td>C. N/A $ N/A</td><td rowspan="2">$ 16,576.40</td></tr>
-<tr><td></td><td></td></tr>
-<tr><td>$ 1,000.00</td><td>C. The Total of your Scheduled Payments is $ 15,661.44 .</td><td>D. Total $ 350.00</td><td>(2 + 3C + 4D − 6A3 − 6A4 − 6A5)</td></tr>
-</table>
+| New/Used | Year | Make | Model | Body Style | Vehicle ID # | Odometer | Primary Use |
+|---|---|---|---|---|---|---|---|
+| NEW | 2025 | Honda | Civic Sedan | Sport CVT Sdn | 2HGFE2F59SH687480 | 8 | **Personal, unless otherwise indicated below**
+- [ ] business
+- [ ] agricultural |
+
+- **Vehicle Prior Use (as checked)**:
+  - [ ] Demonstrator
+  - [ ] Factory Official
+  - [ ] Rental
+  - [ ] Taxi or Livery
+
+**CONSUMER LEASING ACT DISCLOSURES**
+
+- **2. Amount Due at Lease Signing or Delivery**: $ 1,000.00
+
+(Itemized in Item 6)
+
+- **3. Scheduled Payments**:
+  - **A.** Your first monthly payment of $ 435.04 is due on 12/03/2024, followed by 35 monthly payments of $ 435.04, due on the 3rd of each month.
+  - **B.** Your single payment of $ N/A is due on N/A.
+  - **C.** The Total of your Scheduled Payments is $ 15,661.44.
+
+- **4. Other Charges** (not part of your scheduled payment):
+  - **A.** Turn-In fee (if you do not purchase the Vehicle and we do not waive the fee under Item 25(t)) $ 350.00
+  - **B.** N/A $ N/A
+  - **C.** N/A $ N/A
+  - **D.** Total $ 350.00
+
+- **5. Total of Payments** (The amount you will have paid by the end of the Lease): $ 16,576.40
+(2 + 3C + 4D - 6A3 - 6A4 - 6A5)
 
 <table>
 <tr><td colspan="4">6. Itemization of Amount Due at Lease Signing or Delivery</td></tr>
 <tr><td>A. Amount Due at Lease Signing or Delivery:</td><td></td><td colspan="2">**B. How the Amount Due at Lease Signing or Delivery will be paid:**</td></tr>
-<tr><td>1. Capitalized cost reduction (amount paid in cash)</td><td>$ 101.29</td><td></td><td></td></tr>
-<tr><td>Sales/use tax on amount paid in cash</td><td>$ 7.09</td><td>1. Net trade-in allowance</td><td>$ 0.00</td></tr>
-<tr><td>2. Capitalized cost reduction (credit for net trade-in allowance)</td><td>$ N/A</td><td></td><td></td></tr>
-<tr><td>Sales/use tax on credit for net trade-in allowance</td><td>$ N/A</td><td>2. Rebates and noncash credits</td><td>$ N/A</td></tr>
+<tr><td>1. Capitalized cost reduction (amount paid in cash)</td><td>$ ___ 101.29</td><td></td><td></td></tr>
+<tr><td>Sales/use tax on amount paid in cash</td><td>$ ___ 7.09</td><td>1. Net trade-in allowance</td><td>$ 0.00</td></tr>
+<tr><td>2. Capitalized cost reduction (credit for net trade-in allowance)</td><td>$ ___ N/A</td><td></td><td></td></tr>
+<tr><td>Sales/use tax on credit for net trade-in allowance</td><td>$ ___ N/A</td><td>2. Rebates and noncash credits</td><td>$ N/A</td></tr>
 <tr><td>3. First monthly payment</td><td>$ 435.04</td><td></td><td></td></tr>
 <tr><td>4. Single scheduled payment</td><td>$ N/A</td><td>3. Amount to be paid in cash</td><td>$ 1,000.00</td></tr>
 <tr><td>5. Refundable security deposit</td><td>$ N/A</td><td></td><td></td></tr>
@@ -65,9 +88,9 @@ In this Lease, "you" and "your" mean the lessee and co-lessee. "We," "us" and "o
 **7. Your scheduled payment is determined as shown below:**
 
 - **A. Gross capitalized cost.** The agreed upon value of the Vehicle ($ 26,949.00) and any items you pay over the lease term (such as service contracts, insurance, and outstanding prior credit or lease balance): $ 28,539.00
-- **B. Capitalized cost reduction.** The amount of any net trade-in allowance, rebate, noncash credit, or cash you pay that reduces the gross capitalized cost: − $ 101.29
+- **B. Capitalized cost reduction.** The amount of any net trade-in allowance, rebate, noncash credit, or cash you pay that reduces the gross capitalized cost: - $ 101.29
 - **C. Adjusted capitalized cost.** The amount used in calculating your base scheduled payment: = $ 28,437.71
-- **D. Residual value.** The value of the Vehicle at the end of the Lease used in calculating your base scheduled payment: − $ 18,070.00
+- **D. Residual value.** The value of the Vehicle at the end of the Lease used in calculating your base scheduled payment: - $ 18,070.00
 - **E. Depreciation and any amortized amounts.** The amount charged for the Vehicle's decline in value through normal use and for other items paid over the lease term: = $ 10,367.71
 - **F. Rent charge.** The amount charged in addition to the depreciation and any amortized amounts: + $ 4,269.17
 - **G. Total of base scheduled payments.** The depreciation and any amortized amounts plus the rent charge: = $ 14,636.88
@@ -96,29 +119,43 @@ This is not the Authoritative Copy.
 
 <!-- PAGE BREAK -->
 
-<table>
-<tr><td colspan="3">11. The Trade-In Vehicle</td></tr>
-<tr><td>Year N/A</td><td>A. Gross Amount of Trade-In Allowance</td><td>$ N/A</td></tr>
-<tr><td>Make N/A</td><td>B. Less Trade-In Payoff</td><td>– $ N/A</td></tr>
-<tr><td>Model N/A</td><td>C. Net Trade-In Allowance (If less than 0 then enter 0)</td><td>= $ 0.00</td></tr>
-</table>
+**11. The Trade-In Vehicle**
 
-<table>
-<tr><td colspan="4">12. Itemization of Gross Capitalized Cost</td></tr>
-<tr><td>A. Agreed upon value of the Vehicle:</td><td>$ 26,949.00</td><td>L. N/A</td><td>$ N/A</td></tr>
-<tr><td>Other amounts included in the gross capitalized cost:</td><td></td><td>M. N/A</td><td>$ N/A</td></tr>
-<tr><td>B. Taxes</td><td>$ N/A</td><td>Optional Insurance, Products, and Services:</td><td></td></tr>
-<tr><td>C. Title, license, and registration fees</td><td>$ N/A</td><td>N. N/A</td><td>$ N/A</td></tr>
-<tr><td>D. Lease acquisition fee</td><td>$ 595.00</td><td>O. N/A</td><td>$ N/A</td></tr>
-<tr><td>E. Administration fee</td><td>$ N/A</td><td>P. N/A</td><td>$ N/A</td></tr>
-<tr><td>F. Prior credit or lease balance</td><td>$ N/A</td><td>Q. N/A</td><td>$ N/A</td></tr>
-<tr><td>G. Predelivery service charge**</td><td>$ N/A</td><td>R. N/A</td><td>$ N/A</td></tr>
-<tr><td>H. Electronic registration fee**</td><td>$ N/A</td><td>S. N/A</td><td>$ N/A</td></tr>
-<tr><td>I. Delivery Handling Charges</td><td>$ 995.00</td><td>T. N/A</td><td>$ N/A</td></tr>
-<tr><td>J. N/A</td><td>$ N/A</td><td>U. N/A</td><td>$ N/A</td></tr>
-<tr><td>K. N/A</td><td>$ N/A</td><td rowspan="2">V. Total Gross Capitalized Cost:</td><td>$ 28,539.00</td></tr>
-<tr><td colspan="2">**This charge represents costs and profit to the dealer for items such as inspecting, cleaning, and adjusting vehicles, and preparing documents related to the sale.</td><td></td></tr>
-</table>
+- **Year**: N/A
+- **Make**: N/A
+- **Model**: N/A
+- **A. Gross Amount of Trade-In Allowance**: $ N/A
+- **B. Less Trade-In Payoff**: - $ N/A
+- **C. Net Trade-In Allowance (If less than 0 then enter 0)**: = $ 0.00
+
+**12. Itemization of Gross Capitalized Cost**
+
+- **A. Agreed upon value of the Vehicle**: $ 26,949.00
+- Other amounts included in the gross capitalized cost:
+- **B. Taxes**: $ N/A
+- **C. Title, license, and registration fees**: $ N/A
+- **D. Lease acquisition fee**: $ 595.00
+- **E. Administration fee**: $ N/A
+- **F. Prior credit or lease balance**: $ N/A
+- **G. Predelivery service charge\*\***: $ N/A
+- **H. Electronic registration fee\*\***: $ N/A
+- **I. Delivery Handling Charges**: $ 995.00
+- **J. N/A**: $ N/A
+- **K. N/A**: $ N/A
+- **L. N/A**: $ N/A
+- **M. N/A**: $ N/A
+- Optional Insurance, Products, and Services:
+- **N. N/A**: $ N/A
+- **O. N/A**: $ N/A
+- **P. N/A**: $ N/A
+- **Q. N/A**: $ N/A
+- **R. N/A**: $ N/A
+- **S. N/A**: $ N/A
+- **T. N/A**: $ N/A
+- **U. N/A**: $ N/A
+- **V. Total Gross Capitalized Cost**: $ 28,539.00
+
+\*\*This charge represents costs and profit to the dealer for items such as inspecting, cleaning, and adjusting vehicles, and preparing documents related to the sale.
 
 **13. Official Fees and Taxes.** The total amount you will pay for official and license fees, registration, title and taxes over the term of your Lease, whether included in your scheduled payments or assessed otherwise: $ 3,423.21 (e). The actual total of fees and taxes may be different than this estimate based on changes in the tax or fee rates and the value of the Vehicle when the fee or tax is determined.
 
@@ -128,7 +165,7 @@ You will not have to pay a late charge if the only amount that is late is a late
 
 **15. Returned Payment and Unpaid Fines and Fees.** You will also pay a returned payment charge of $ 25.00 for any check, instrument or electronic funds debit that is returned unpaid for any reason, if the law allows it. If you don't pay a fine, penalty, toll, or parking ticket and we elect to pay it, you will reimburse us for the amount paid plus a $ 25.00 Administrative Fee per incident, if the law allows it.
 
-IDER THIS LEASE, WE MAY RETAKE THE VEHICLE.
+DER THIS LEASE, WE MAY RETAKE THE VEHICLE.
 
 **16. Warranties.** The Vehicle is subject to the manufacturer's standard warranty, unless this box is checked: [ ]
 
@@ -148,25 +185,25 @@ Except as prohibited by law, the following sentence applies. **WE DISCLAIM ANY W
 
 If we make a written warranty covering the Vehicle or, within 90 days of the Lease Date we enter into a service contract covering the Vehicle, this disclaimer will not affect any implied warranties during the term of the warranty or service contract.
 
-## 17. OPTIONAL INSURANCE, PRODUCTS, AND SERVICES
+**17. OPTIONAL INSURANCE, PRODUCTS, AND SERVICES**
 
 You are not required to buy any of the following optional insurance, products, or services to enter into the Lease. The term of any optional insurance, product, or service will be the lease term, unless a different term is shown below. If you decide you want to purchase insurance or an optional product or service, review the terms of the contract, policy, or certificate that describes the insurance, product, or service before you initial below. A completed copy of the contract, policy, or certificate will be given to you as soon as practicable. **By initialing below, you indicate that you want to buy the optional insurance, products, or services indicated. If the cost shown below is not shown as part of the Itemization of Amount Due at Lease Signing or Delivery (Item 6), it has been added to the Gross Capitalized Cost (Item 12).**
 
 <table>
 <tr><td>Optional Insurance, Product or Service</td><td>Term/Coverage</td><td>Price</td><td>Name of Provider</td><td>Approval</td></tr>
-<tr><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>Lessee Initials ___ N/A N/A ___</td></tr>
-<tr><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>Lessee Initials ___ N/A N/A ___</td></tr>
-<tr><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>Lessee Initials ___ N/A N/A ___</td></tr>
-<tr><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>Lessee Initials ___ N/A N/A ___</td></tr>
+<tr><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>Lessee Initials N/A N/A</td></tr>
+<tr><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>Lessee Initials N/A N/A</td></tr>
+<tr><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>Lessee Initials N/A N/A</td></tr>
+<tr><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>Lessee Initials N/A N/A</td></tr>
 <tr><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>Lessee Initials N/A N/A</td></tr>
 <tr><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>Lessee Initials N/A N/A</td></tr>
 <tr><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>Lessee Initials N/A N/A</td></tr>
 <tr><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>Lessee Initials N/A N/A</td></tr>
 </table>
 
-## 18. EXTRA MILEAGE
+### 18. EXTRA MILEAGE
 
-You are purchasing N/A extra miles per year at a rate of $ N/A per mile. The extra miles are included in the amount shown in Item 8 "Excessive Wear and Use." [ ] If this box is checked, you will receive a credit for unused purchased extra miles if this Lease ends on or after the start of the last monthly period (see Item 20A). This credit will equal N/A cents per purchased unused mile times each mile under N/A , up to the N/A total extra miles you purchased. You will not receive this credit for unused purchased miles if this Lease ends before the start of the last monthly period, the Vehicle is destroyed, you purchase the Vehicle, or you are in default.
+You are purchasing N/A extra miles per year at a rate of $ N/A per mile. The extra miles are included in the amount shown in Item 8 "Excessive Wear and Use." [ ] If this box is checked, you will receive a credit for unused purchased extra miles if this Lease ends on or after the start of the last monthly period (see Item 20A). This credit will equal N/A cents per purchased unused mile times each mile under N/A, up to the N/A total extra miles you purchased. You will not receive this credit for unused purchased miles if this Lease ends before the start of the last monthly period, the Vehicle is destroyed, you purchase the Vehicle, or you are in default.
 
 **19. TYPES AND AMOUNTS OF REQUIRED INSURANCE COVERAGE**
 You must maintain the following types and minimum amounts of insurance: $ 10,000.00 per person for bodily injury; $ 20,000.00 per accident for bodily injury; $ 50,000.00 per accident for property damage. If the minimum amounts of insurance required by the state in which the Vehicle is garaged are higher than amounts stated in this Lease, you agree to maintain insurance that meets the minimum state requirements. You agree to maintain collision, fire, theft, and comprehensive coverage with a maximum deductible of $ 1,000.00. See Item 25(a) for additional insurance provisions. You confirm that insurance policies that meet the requirements described in this Lease are in force on the date of this Lease.
@@ -176,13 +213,22 @@ You must maintain the following types and minimum amounts of insurance: $ 10,000
 - **Agent Phone Number**: (800) 274-4499
 - **Agent's Address**: 6300 WILSON MILLS DR, MAYFIELD VILLAGE, OH 44143
 
-<table>
-<tr><td>20. LAST MONTHLY PERIOD AND LEASE TERM</td><td>21. HOW THIS LEASE CAN BE CHANGED</td></tr>
-<tr><td>A. The start of the last monthly period for a monthly payment lease is the due date for the last monthly payment. For a single payment lease, the start of the last monthly period is the date that is one month before the scheduled lease end.</td><td>This Lease contains the entire agreement between you and us relating to this Lease. Any change to the Lease must be in writing and both you and we must sign it. No oral changes are binding. Lessee Signs X J Sample</td></tr>
-<tr><td>B. The scheduled lease term is 36 months.</td><td>Co-Lessee Signs X Jane Sample</td></tr>
-<tr><td colspan="2">**22. EXCESS WEAR WAIVER**</td></tr>
-<tr><td colspan="2">We will waive excess wear charges (Item 25(c)) in an amount up to $ 500.00 if, at the time this Lease ends, you are not in default under the terms of this Lease (Item 23).</td></tr>
-</table>
+## 20. LAST MONTHLY PERIOD AND LEASE TERM
+
+**A.** The start of the last monthly period for a monthly payment lease is the due date for the last monthly payment. For a single payment lease, the start of the last monthly period is the date that is one month before the scheduled lease end.
+
+**B.** The scheduled lease term is 36 months.
+
+## 21. HOW THIS LEASE CAN BE CHANGED
+
+This Lease contains the entire agreement between you and us relating to this Lease. Any change to the Lease must be in writing and both you and we must sign it. No oral changes are binding.
+
+- **Lessee Signs X**: J Sample
+- **Co-Lessee Signs X**: Jane Sample
+
+## 22. EXCESS WEAR WAIVER
+
+We will waive excess wear charges (Item 25(c)) in an amount up to $ 500.00 if, at the time this Lease ends, you are not in default under the terms of this Lease (Item 23).
 
 *HFS-UCL-FL-e-14 1/21 v1* Page 2 of 5
 
@@ -190,15 +236,15 @@ This is not the Authoritative Copy.
 
 <!-- PAGE BREAK -->
 
-### 23. DEFAULT, REPOSSESSION AND OTHER REMEDIES
+**23. DEFAULT, REPOSSESSION AND OTHER REMEDIES**
 
 <u>You will be in default if:</u>
 
-  • You do not pay any payment on the scheduled due date; or
+• You do not pay any payment on the scheduled due date; or
 
-  • <u>You do any of the following:</u> • You do not pay any other amount due under this Lease when we ask that you pay it; • You provide any false or misleading information in any Lease application; • You fail to maintain required insurance; • You lose possession of the Vehicle by confiscation, forfeiture or other involuntary transfer whether or not the Vehicle is the subject of judicial or administrative proceedings; • <u>You assign the Lease or transfer the Vehicle without our prior written permission, or attempt to do either:</u> • You start a bankruptcy, receivership, or insolvency proceeding or one is started against you or your property; • You do anything that endangers the Vehicle or your ability to pay your Lease obligations; • You fail to return the Vehicle when required to do so under this Lease; • You fail to meet any other obligation under this Lease; • You do anything the law says is a default.
+• <u>You do any of the following:</u> • You do not pay any other amount due under this Lease when we ask that you pay it; • You provide any false or misleading information in any Lease application; • You fail to maintain required insurance; • You lose possession of the Vehicle by confiscation, forfeiture or other involuntary transfer whether or not the Vehicle is the subject of judicial or administrative proceedings; • <u>You assign the Lease or transfer the Vehicle without our prior written permission, or attempt to do either:</u> • You start a bankruptcy, receivership, or insolvency proceeding or one is started against you or your property; • You do anything that endangers the Vehicle or your ability to pay your Lease obligations; • You fail to return the Vehicle when required to do so under this Lease; • You fail to meet any other obligation under this Lease; • You do anything the law says is a default.
 
-If you are in default, after providing any notice and waiting any time the law requires, we may do any of the following: • End this Lease early and require you to pay the amount due at early termination; • Take any action we believe is required to protect our interest in the Vehicle (for example buying insurance) and our action will not cure your default; • Add any amounts we spend taking these actions to your Lease obligation and charge rent on the amount added, or at our option, ask you to pay these amounts right away; • If the Vehicle is equipped with electronic tracking technology, use it to find the Vehicle; • Cancel any optional insurance, products, and services included with this Lease and apply any refund to your Lease obligations (you hereby instruct any provider of such insurance, products, and services to pay you any refund or credit due on early cancellation); • Take (repossess) the Vehicle wherever we find it and enter any property where the Vehicle may be to do so; • Sue you for damages or to get the Vehicle back; • Pursue any other remedy the law gives us.
+If you are in default, after providing any notice and waiting any time the law requires, we may do any of the following: • End this Lease early and require you to pay the amount due at early termination; • Take any action we believe is required to protect our interest in the Vehicle (for example buying insurance) and our action will not cure your default; • Add any amounts we spend taking these actions to your Lease obligation and charge rent on the amount added, or at our option, ask you to pay these amounts right away; • If the Vehicle is equipped with electronic tracking technology, use it to find the Vehicle; • Cancel any optional insurance, products, and services included with this Lease and apply any refund to your Lease obligations (you hereby instruct any provider of such insurance, products, and services to pay us any refund or credit due on early cancellation); • Take (repossess) the Vehicle wherever we find it and enter any property where the Vehicle may be to do so; • Sue you for damages or to get the Vehicle back; • Pursue any other remedy the law gives us.
 
 We will exercise our rights without breach of the peace, at reasonable times and places, in a reasonable way, as the law allows. We may use the license plates on the Vehicle to move it to a storage place. After repossessing the Vehicle, we will hold it free of any rights you may have under this Lease, subject to any right the law gives you to cure the default or recover the Vehicle. We may take and store any personal items that are in the Vehicle. If you do not ask for these items back, we may dispose of them as the law allows. You will pay our reasonable expenses of taking these actions as the law allows. These expenses may include expenses of taking and storing the Vehicle, attorney's fees, collection costs, and court costs.
 
@@ -222,7 +268,7 @@ In addition to the amounts described above, you will also owe us the Item 4A Tur
 
 **Monthly Payment Lease.** The Adjusted Lease Balance equals the difference between: (1) The Item 7C Adjusted Capitalized Cost; and (2) all depreciation and amortized amounts in the base scheduled payments that have become due. Each Item 7I Base Scheduled Payment consists of • a rent charge portion; and • a portion allocable to depreciation and any amortized amounts. Although the amount of your Item 7I Base Scheduled Payment does not change, different portions of each Base Scheduled Payment are allocated to • rent charge; and • depreciation and any amortized amounts. The portion of a Base Scheduled Payment that is allocated to depreciation and any amortized amounts is equal to the Base Scheduled Payment minus the rent charge for that month. We use the Constant Yield Method to figure the rent charge portion of each Base Scheduled Payment. Under the "Constant Yield Method," the rent charge for each scheduled period is earned in advance by multiplying the constant rate implicit in this Lease times the Balance Subject to Rent Charge as it declines during the lease term. At any given time during the lease term, the "Balance Subject to Rent Charge" is the difference between the Item 7C Adjusted Capitalized Cost and the sum of: (i) all depreciation and amortized amounts accrued during the previous monthly periods, and (ii) any Base Scheduled Payment paid at Lease signing or delivery. The scheduled rent charge calculations are based on the assumption that we will receive your scheduled payments on their exact due dates and that the Lease goes to its full term.
 
-**Single Payment Lease.** The Adjusted Lease Balance at the beginning of the Lease equals: (i) The Item 7C Adjusted Capitalized Cost; minus (ii) the Item 7I Base Scheduled Payment. At the beginning of each month, the Adjusted Lease Balance increases by the rent charge for that month. We use the Constant Yield Method to figure the rent charge for each monthly period. Under the "Constant Yield Method" the rent charge for each monthly period is earned in advance by multiplying the constant rate implicit in this Lease times the Balance Subject to Rent Charge as it increases during the lease term. At any given time during the lease term, the "Balance Subject to Rent Charge" equals: (i) the Item 7C Adjusted Capitalized Cost; minus (ii) the Item 7I Base Scheduled Payment; plus (iii) all rent charges accrued during previous monthly periods. The rent charge calculations are based on the assumption that the Lease goes to its full term.
+**Single Payment Lease.** The Adjusted Lease Balance at the beginning of the Lease equals: (i) The Item 7C Adjusted Capitalized Cost; minus (ii) the Item 7I Base Scheduled Payment. At the beginning of each month, the Adjusted Lease Balance increases by the rent charge for that month. We use the Constant Yield Method to figure the rent charge for each month period. Under the "Constant Yield Method" the rent charge for each monthly period is earned in advance by multiplying the constant rate implicit in this Lease times the Balance Subject to Rent Charge as it increases during the lease term. At any given time during the lease term, the "Balance Subject to Rent Charge" equals: (i) the Item 7C Adjusted Capitalized Cost; minus (ii) the Item 7I Base Scheduled Payment; plus (iii) all rent charges accrued during previous monthly periods. The rent charge calculations are based on the assumption that the Lease goes to its full term.
 
 **Definition of Fair Market Wholesale Value.** Unless you exercise your independent appraisal right (see below) or you and we agree on another amount, the Fair Market Wholesale Value of the Vehicle is, at our option: • the price we receive for the Vehicle at disposition; • the highest offer we receive for disposition of the Vehicle; • or the wholesale fair market value of the Vehicle.
 
@@ -240,7 +286,7 @@ In addition to the amounts described above, you will also owe us the Item 4A Tur
 
 **Monthly Payment Lease.**
 
-If the Vehicle is a Total Loss that is not the result of your fraudulent, criminal, or other intentional wrongful act and we receive a settlement under an insurance policy that complies with the requirements of this Lease (see Items 19 and 25(a)), you will have gap protection, which means:
+If the Vehicle is a Total Loss that is not the result of your fraudulent, criminal, or intentional wrongful act and we receive a settlement under an insurance policy that complies with the requirements of this Lease (see Items 19 and 25(a)), you will have gap protection, which means:
 
 We will deduct the Additional Credits (see Item 25(s)) from the Adjusted Lease Balance (see Item 24) to compute a net lease balance (the "Net Lease Balance").
 
@@ -274,27 +320,19 @@ This is not the Authoritative Copy.
 
 <!-- PAGE BREAK -->
 
-* (c) **Standards for Wear and Use.** You agree to pay an excess mileage charge as indicated in Item 8 and an excess wear charge, at the early end of this Lease to the extent provided for in Item 24 or at the scheduled lease end, minus the amount, if any, of the excess wear charge waived under Item 22. Excess wear is wear beyond the minor wear reasonably expected to result from ordinary use of the Vehicle, assuming you maintain the Vehicle as this Lease requires (Item 25(g)) and use the Vehicle as this Lease permits (Item 25(i)). The excess wear charge will be our actual or estimated cost of repairing any excess wear. (We do not have to make the repairs.) Repairs, including tires, must be made with original equipment manufacturer's parts or those of equal quality and performance. These include but are not limited to those necessary to repair or replace: • painting or lettering the Vehicle or modifying its VIN; • accessories, equipment, or parts that have been added, removed, damaged or modified (including missing keys or remote entry devices) without our prior written permission; • road damage, chips, scratches, cracks, plugs, tinting, staining, corrosion or damage to the glass, paint, body, bumpers, suspension, engine, powertrain, frame, wheels, floor coverings, seats or any other part of the interior; • mechanical or electrical malfunction, upholstery, interior or trunkliner damage, stains or tears, dented trim or molding, or damage from water, sand, or freezing; • inoperable lights; • tires that have sidewall plugs, gouges, cuts or exposed cords or are not part of a matching set of five tires or of unequal quality to the originals (or four with a spare of quality and type as the original); • one or more tires with less than 1/8 inch of tread remaining at the shallowest point; • any condition that renders the Vehicle unsafe, incapable of passing any required inspection or makes the Vehicle run noisy, rough or unsafely; and • any other wear beyond normal wear. The failure to adequately maintain or repair the Vehicle may be considered excess wear. You will not owe a charge for excess mileage or excess wear if you purchase the Vehicle.
-
-* (d) **Security Deposit.** If you paid a security deposit this paragraph applies. Unless required by law, we do not keep the security deposit separate in a bank or earmarked on our books. We may apply some or all of the security deposit to any amounts you owe under this Lease, or, if you exercise your purchase option, to the price of the Vehicle. Any unused security deposit will be returned to you at the end of the Lease. We have no fiduciary duty to you with respect to the security deposit unless such duty is imposed by law. No interest, increase, or profit on the security deposit will accrue or be paid to you.
-
-* (e) **Option to Purchase Vehicle.** You have the option to buy the Vehicle at any time from a party designated by us. If you do, you agree to re-register and re-title the Vehicle in your name no later than 30 days from the time you purchase it. If you fail to do so, we reserve the right to cancel the registration. Before the scheduled lease end, the price will be the Adjusted Lease Balance (see Item 24) plus the Item 9 purchase option price minus the Item 7D Residual Value. At the scheduled lease end, the price will be the Item 9 purchase option price. At either time, you must also pay the Additional Amounts Due and we will apply the Additional Credits to the amount you owe (see Item 25(i)). Under this Lease, you will only be considered to have purchased the Vehicle if we assign the Vehicle's title directly to you.
-
-* (f) **Return of the Vehicle.** If you do not exercise your purchase option, you will return the Vehicle to us at a place we designate when this Lease ends. You agree to make the Vehicle available for inspection at our request. When you return the Vehicle, you must give us a completed, signed odometer disclosure statement. If you keep the Vehicle after the scheduled lease end, unless you return it within any grace period we offer, you will pay us at the beginning of each month for any part of a month you keep the Vehicle, an amount equal to:
+- **(c)** **Standards for Wear and Use.** You agree to pay an excess mileage charge as indicated in Item 8 and an excess wear charge, at the early end of this Lease to the extent provided for in Item 24 or at the scheduled lease end, minus the amount, if any, of the excess wear charge waived under Item 22. Excess wear is wear beyond the minor wear reasonably expected to result from ordinary use of the Vehicle, assuming you maintain the Vehicle as this Lease requires (Item 25(g)) and use the Vehicle as this Lease permits (Item 25(i)). The excess wear charge will be our actual or estimated cost of repairing any excess wear. (We do not have to make the repairs.) Repairs, including tires, must be made with original equipment manufacturer's parts or those of equal quality and performance. These include but are not limited to those necessary to repair or replace: • painting or lettering the Vehicle or modifying its VIN; • accessories, equipment, or parts that have been added, removed, damaged or modified (including missing keys or remote entry devices) without our prior written permission; • road damage, chips, scratches, cracks, plugs, tinting, staining, corrosion or damage to the glass, paint, body, bumpers, suspension, engine, powertrain, frame, wheels, floor coverings, seats or any other part of the interior; • mechanical or electrical malfunction, upholstery, interior or trunk/liner damage, stains or tears, dented trim or molding, or damage from water, sand, or freezing; • inoperable lights; • tires that have sidewall gouges, gouges, cuts or exposed cords or are not part of a matching set of five tires or of unequal quality to the originals (or four with a spare of quality and type as the original); • one or more tires with less than 1/8 inch of tread remaining at the shallowest point; • any condition that renders the Vehicle unsafe, incapable of passing any required inspection or makes the Vehicle run noisy, rough or unsafely; and • any other wear beyond normal wear. The failure to adequately maintain or repair the Vehicle may be considered excess wear. You will not owe a charge for excess mileage or excess wear if you purchase the Vehicle.
+- **(d)** **Security Deposit.** If you paid a security deposit this paragraph applies. Unless required by law, we do not keep the security deposit separate in a bank or earmarked on our books. We may apply some or all of the security deposit to any amounts you owe under this Lease, or, if you exercise your purchase option, to the price of the Vehicle. Any unused security deposit will be returned to you at the end of the Lease. We have no fiduciary duty to you with respect to the security deposit unless such duty is imposed by law. No interest, increase, or profit on the security deposit will accrue or be paid to you.
+- **(e)** **Option to Purchase Vehicle.** You have the option to buy the Vehicle at any time from a party designated by us. If you do, you agree to re-register and re-title the Vehicle in your name no later than 30 days from the time you purchase it. If you fail to do so, we reserve the right to cancel the registration. Before the scheduled lease end, the price will be the Adjusted Lease Balance (See Item 24) plus the Item 9 purchase option price minus the Item 7D Residual Value. At the scheduled lease end, the price will be the Item 9 purchase option price. At either time, you must also pay the Additional Amounts Due and we will apply the Additional Credits to the amount you owe (see Item 25(s)). Under this Lease, you will only be considered to have purchased the Vehicle if we assign the Vehicle's title directly to you.
+- **(f)** **Return of the Vehicle.** If you do not exercise your purchase option, you will return the Vehicle to us at a place we designate when this Lease ends. You agree to make the Vehicle available for inspection at our request. When you return the Vehicle, you must give us a completed, signed odometer disclosure statement. If you keep the Vehicle after the scheduled lease end, unless you return it within any grace period we offer, you will pay us at the beginning of each month for any part of a month you keep the Vehicle, an amount equal to:
   - For a monthly payment lease, the Item 7M Total Scheduled Payment.
   - For a single payment lease, the Item 7M Total Scheduled Payment divided by the number of months in the lease term (Item 20B).
 
 Your payment does not permit you to keep the Vehicle unless you get our permission in advance.
-
-* (g) **Maintenance.** You will maintain the Vehicle in good working order and repair. You will pay all operating costs, such as gasoline, oil, and replacement tires. You will, at your expense, service the Vehicle according to the owner's manual maintenance schedule. If the Vehicle is recalled, you will have the recall repairs or service performed. You will use original equipment manufacturer's parts or those of equal value, quality, and performance in the maintenance and service of the Vehicle. We may but are not required to provide you with a replacement vehicle for any reason. You will maintain and keep in the Vehicle a record of all maintenance performed on the Vehicle. This maintenance record will be available to us at any time, and will be provided to us at the end of the Lease.
-
-* (h) **Registration, Parking Tickets, Tolls and Taxes.** You must keep the Vehicle currently registered. You must pay all parking tickets, tolls and traffic fines relating to the Vehicle. If you do not pay such tickets, tolls and fines, we may do so for you, and you will pay us upon demand. We may add the amount to what you owe us if you do not pay us when we make demand. You must pay when due or reimburse us **if we pay for you, all government charges, fees and taxes whether assessed on you**, us, or the Vehicle. You will not have to pay our income taxes. If you do not pay the charges, fees and taxes, and interest or penalties are assessed (unless the interest or penalties are a result of our negligence), you must pay the interest or penalties when due or reimburse us if we pay them. **You must pay personal property taxes, ad valorem, sales, use or similar taxes assessed on the Vehicle, whether such fees or taxes are billed during or after the lease term, and whether you are billed for them by the government or whether we pay them and bill you for them or include the amount of such taxes as part of your scheduled payment.** We may change your scheduled payment if taxes change. If you don't pay a fine, penalty, toll or parking ticket and we elect to pay it, you will reimburse us for the amount paid plus the Item 15 Administrative Fee.
-
-* (i) **Use of the Vehicle.** You will keep the Vehicle free from any liens or claims. You have the risk of loss, and are responsible for the Vehicle's damage or destruction. You will not: • Use the Vehicle illegally, improperly such as for towing that exceeds the manufacturer's towing recommendations, or for hire, such as for providing taxi services or for business purpose ridesharing; • Without our prior written consent, alter or install equipment that makes the Vehicle unsafe or unlawful to operate; • Use the Vehicle in a manner that your insurance policy prohibits or in a way that produces unusually high depreciation; • Allow unlicensed drivers to drive the Vehicle; • Use the Vehicle for more than 30 days outside the state where you originally registered the Vehicle without prior written notice to us and our prior written consent; • Take the Vehicle out of the United States without our prior written consent; • Use the Vehicle in high performance driving events, auto racing of any kind, high performance schools, or any similar activities; • Use the Vehicle for off-road travel or activities unless the Vehicle is a sport utility vehicle; or • Change the Vehicle without our prior written consent. You will not let anyone else do any of these things.
-
-* (j) **Indemnification.** We are not responsible for any injuries, damages, expenses or claims, including claims for attorney fees or under the strict liability doctrine, caused by the maintenance, condition, or operation or use of the Vehicle. You agree to indemnify and hold us (and our assignees, successors, agents, and insurers) harmless for all such injuries, damages, expenses and claims.
-
-* (k) **Assignment of Returned Premiums and Other Amounts.** You assign to us any unearned returned premiums or charges or other amounts relating to insurance or any optional product or service sold in connection with this Lease and returned or paid to us. We will use these amounts to reduce amounts you owe under the Lease. You will earn no interest, increase, or profit with respect to such property.
+- **(g)** **Maintenance.** You will maintain the Vehicle in good working order and repair. You will pay all operating costs, such as gasoline, oil, and replacement tires. You will, at your expense, service the Vehicle according to the owner's manual maintenance schedule. If the Vehicle is recalled, you will have the recall repairs or service performed. You will use original equipment manufacturer's parts or those of equal value, quality, and performance in the maintenance and service of the Vehicle. We may but are not required to provide you with a replacement vehicle for any reason. You will maintain and keep in the Vehicle a record of all maintenance performed on the Vehicle. This maintenance record will be available to us at any time, and will be provided to us at the end of the Lease.
+- **(h)** **Registration, Parking Tickets, Tolls and Taxes.** You must keep the Vehicle currently registered. You must pay all parking tickets, tolls and traffic fines relating to the Vehicle. If you do not pay such tickets, tolls and fines, we may do so for you, and you will pay us upon demand. We may add the amount to what you owe us if you do not pay us when we make demand. You must pay when due or reimburse us **if we pay for you, all government charges, fees and taxes whether assessed on you**, us, or the Vehicle. You will not have to pay our income taxes. If you do not pay the charges, fees and taxes, and interest or penalties are assessed (unless the interest or penalties are a result of our negligence), you must pay the interest or penalties when due or reimburse us if we pay them. **You must pay personal property taxes, ad valorem, sales, use or similar taxes assessed on the Vehicle, whether such fees or taxes are billed during or after the lease term, and whether you are billed for them by the government or whether we pay them and bill you for them or include the amount of such taxes as part of your scheduled payment.** We may change your scheduled payment if taxes change. If you don't pay a fine, penalty, toll or parking ticket and we elect to pay it, you will reimburse us for the amount paid plus the Item 15 Administrative Fee.
+- **(i)** **Use of the Vehicle.** You will keep the Vehicle free from any liens or claims. You have the risk of loss, and are responsible for the Vehicle's damage or destruction. You will not: • Use the Vehicle illegally, improperly such as for towing that exceeds the manufacturer's towing recommendations, or for hire, such as for providing taxi services or for business purpose ridesharing; • Without our prior written consent, alter or install equipment that makes the Vehicle unsafe or unlawful to operate; • Use the Vehicle in a manner that your insurance policy prohibits or in a way that produces unusually high depreciation; • Allow unlicensed drivers to drive the Vehicle; • Use the Vehicle for more than 30 days outside the state where you originally registered the Vehicle without prior written notice to us and our prior written consent; • Take the Vehicle out of the United States without our prior written consent; • Use the Vehicle in high performance driving events, auto racing of any kind, high performance schools, or any similar activities; • Use the Vehicle for off-road travel or activities unless the Vehicle is a sport utility vehicle; or • Change the Vehicle without our prior written consent. You will not let anyone else do any of these things.
+- **(j)** **Indemnification.** We are not responsible for any injuries, damages, expenses or claims, including claims for attorney fees or under the strict liability doctrine, caused by the maintenance, condition, or operation or use of the Vehicle. You agree to indemnify and hold us (and our assignees, successors, agents, and insurers) harmless for all such injuries, damages, expenses and claims.
+- **(k)** **Assignment of Returned Premiums and Other Amounts.** You assign to us any unearned returned premiums or charges or other amounts relating to insurance or any optional product or service sold in connection with this Lease and returned or paid to us. We will use these amounts to reduce amounts you owe under the Lease. You will earn no interest, increase, or profit with respect to such property.
 
 - **(l)** **Your Odometer Obligations.** You will maintain the odometer of the Vehicle so that it always reflects the Vehicle's actual mileage. If the odometer is at any time inoperable, you will provide us with reasonable evidence of the Vehicle's actual mileage. If you are unable to do so, you will pay us our reasonable estimate of any reduction of the Vehicle's fair market value caused by the inability to determine the Vehicle's actual mileage. You will provide us with an odometer certification at any time we request one. We may request more than one certification during the term of this Lease.
 
@@ -316,7 +354,7 @@ Your payment does not permit you to keep the Vehicle unless you get our permissi
 
 - **(t)** **Turn-In Fee Waiver.** The Item 4A Turn-In Fee will be waived if, at the time this Lease ends, you enter into a motor vehicle lease or installment sale contract that the dealer assigns to Honda Financial Services.
 
-- **(u)** **Liability Upon Termination at Scheduled Lease End or On or After the Start of Last Monthly Period.** Upon return of the Vehicle, you will pay us the total of the following amounts: • the Item 4A Turn-In Fee unless this fee is waived under Item 25(t); • excess mileage charge for any miles in excess of the permitted mileage during the scheduled lease term at the rate per mile shown in Item 8; • excess wear charge (Item 25(c)); • any amounts due under Item 25(f) because you failed to return the Vehicle on time; • the Additional Amounts Due (see Item 25(s)). We will apply the Additional Credits to the amount you owe (see Item 25(s)).
+- **(u)** **Liability Upon Termination at Scheduled Lease End or On or After the Start of Last Monthly Period.** Upon return of the Vehicle, you will pay us the total of the following amounts: • the Item 4A Turn-In Fee unless this fee is waived under Item 25(t); • an excess mileage charge for any miles in excess of the permitted mileage during the scheduled lease term at the rate per mile shown in Item 8; • any excess wear charge (Item 25(c)); • any amounts due under Item 25(f) because you failed to return the Vehicle on time; • the Additional Amounts Due (see Item 25(s)). We will apply the Additional Credits to the amount you owe (see Item 25(s)).
 
 - **(v)** **Settlement of Insurance Claims.** If there is any damage or loss to the Vehicle, you agree that we or our agent may settle any insurance claim or sign your name on any title or registration or on any check or draft we receive for that Vehicle damage or loss.
 
@@ -350,14 +388,15 @@ e. While the vehicle is in your possession, all terms of this Lease, including t
 
 **26. ARBITRATION PROVISION**
 
-**ARBITRATION PROVISION**
-**PLEASE REVIEW - IMPORTANT - AFFECTS YOUR LEGAL RIGHTS**
+ARBITRATION PROVISION
 
-1. **EITHER YOU OR WE MAY CHOOSE TO HAVE ANY DISPUTE BETWEEN US DECIDED BY ARBITRATION AND NOT IN COURT OR BY JURY TRIAL.**
+PLEASE REVIEW - IMPORTANT - AFFECTS YOUR LEGAL RIGHTS
 
-2. **IF A DISPUTE IS ARBITRATED, YOU WILL GIVE UP YOUR RIGHT TO PARTICIPATE AS A CLASS REPRESENTATIVE OR CLASS MEMBER ON ANY CLASS CLAIM YOU MAY HAVE AGAINST US INCLUDING ANY RIGHT TO CLASS ARBITRATION OR ANY CONSOLIDATION OF INDIVIDUAL ARBITRATIONS.**
+1. EITHER YOU OR WE MAY CHOOSE TO HAVE ANY DISPUTE BETWEEN US DECIDED BY ARBITRATION AND NOT IN COURT OR BY JURY TRIAL.
 
-3. **DISCOVERY AND RIGHTS TO APPEAL IN ARBITRATION ARE GENERALLY MORE LIMITED THAN IN A LAWSUIT, AND OTHER RIGHTS THAT YOU AND WE WOULD HAVE IN COURT MAY NOT BE AVAILABLE IN ARBITRATION.**
+2. IF A DISPUTE IS ARBITRATED, YOU WILL GIVE UP YOUR RIGHT TO PARTICIPATE AS A CLASS REPRESENTATIVE OR CLASS MEMBER ON ANY CLASS CLAIM YOU MAY HAVE AGAINST US INCLUDING ANY RIGHT TO CLASS ARBITRATION OR ANY CONSOLIDATION OF INDIVIDUAL ARBITRATIONS.
+
+3. DISCOVERY AND RIGHTS TO APPEAL IN ARBITRATION ARE GENERALLY MORE LIMITED THAN IN A LAWSUIT, AND OTHER RIGHTS THAT YOU AND WE WOULD HAVE IN COURT MAY NOT BE AVAILABLE IN ARBITRATION.
 
 Any claim or dispute, whether in contract, tort, statute or otherwise (including the interpretation and scope of this Arbitration Provision, and the arbitrability of the claim or dispute), between you and us or our parents, subsidiaries, affiliates, employees, officers, agents, representatives, predecessors, successors or assigns, (individually and collectively "us" or "our") which arises out of or relates to your credit application, origination or servicing of this Lease, the manufacture, delivery, condition, or performance of this Vehicle, any representations, omissions, or warranties, or any resulting transaction or relationship (including any such relationship with third parties who do not sign this Lease) shall, at your or our election, be resolved by neutral, binding arbitration and not by a court action. If federal law provides that a claim or dispute is not subject to binding arbitration, this Arbitration Provision shall not apply to such claim or dispute. Any claim or dispute is to be arbitrated by a single arbitrator on an individual basis and not as a class action. You expressly waive any right you may have to arbitrate a class action. You may choose the American Arbitration Association (www.adr.org), JAMS (www.jamsadr.com), National Arbitration and Mediation (www.namadr.com), or any other organization to conduct the arbitration subject to our approval. You may get a copy of the rules of an arbitration organization by contacting the organization or visiting its website.
 
@@ -374,46 +413,56 @@ Pursuant to the terms of that certain agreement between Lessor and the Assignee 
 
 **Agreement to Arbitrate:** By signing below, you agree that, pursuant to the Arbitration Provision, Item 26 above, you or we may elect to resolve any dispute by neutral, binding arbitration and not by a court action. See the Arbitration Provision for additional information concerning the agreement to arbitrate.
 
-Lessee Signs X [signature]    Co-Lessee Signs X [signature]
+Lessee Signs X [signature] J Sample
 
-**LESSOR'S RIGHT TO CANCEL - If Lessor is unable to assign this Lease within N/A days, the provisions of the Lessor's Right to Cancel section above will apply. If you fail to return the vehicle within 48 hours after receipt of the notice of cancellation, you agree to pay Lessor a charge of $ N/A per day from the date of cancellation until the vehicle is returned or repossessed.
+Co-Lessee Signs X [signature] Jane Sample
 
-**THIS IS A LEASE AGREEMENT. THIS IS NOT A PURCHASE AGREEMENT. PLEASE REVIEW THESE MATTERS CAREFULLY AND SEEK INDEPENDENT PROFESSIONAL ADVICE IF YOU HAVE ANY QUESTIONS CONCERNING THIS TRANSACTION. YOU ARE ENTITLED TO AN EXACT COPY OF THE AGREEMENT YOU SIGN.**
+**LESSOR'S RIGHT TO CANCEL - If Lessor is unable to assign this Lease within N/A days, the provisions of the Lessor's Right to Cancel section above will apply. If you fail to return the vehicle within 48 hours after receipt of the notice of cancellation, you agree to pay Lessor a charge of $ N/A per day from the date of cancellation until the vehicle is returned or repossessed.**
+
+THIS IS A LEASE AGREEMENT. THIS IS NOT A PURCHASE AGREEMENT. PLEASE REVIEW THESE MATTERS CAREFULLY AND SEEK INDEPENDENT PROFESSIONAL ADVICE IF YOU HAVE ANY QUESTIONS CONCERNING THIS TRANSACTION. YOU ARE ENTITLED TO AN EXACT COPY OF THE AGREEMENT YOU SIGN.
 
 NOTICE TO THE LESSEE: DO NOT SIGN THIS LEASE BEFORE YOU READ IT OR IN BLANK. YOU ARE ENTITLED TO A COPY OF THIS LEASE WHEN YOU SIGN IT. KEEP IT TO PROTECT YOUR LEGAL RIGHTS.
 
 YOU AGREE TO THE TERMS OF THIS LEASE. YOU ACKNOWLEDGE YOU HAVE EXAMINED THE VEHICLE, THAT THE VEHICLE IS EQUIPPED AS YOU WANT, AND THAT IT IS IN GOOD CONDITION. YOU ACCEPT THE VEHICLE FOR ALL PURPOSES OF THE LEASE. YOU UNDERSTAND THAT YOU HAVE NO OWNERSHIP RIGHTS IN THE VEHICLE UNLESS YOU EXERCISE YOUR OPTION TO PURCHASE THE VEHICLE. YOU CONFIRM THAT BEFORE YOU SIGNED THIS LEASE, WE GAVE IT TO YOU, AND YOU WERE FREE TO TAKE IT AND REVIEW IT. YOU ACKNOWLEDGE THAT YOU READ ALL PAGES OF THIS LEASE, INCLUDING THE ARBITRATION PROVISION ABOVE (ITEM 26), BEFORE SIGNING BELOW. YOU CONFIRM THAT YOU RECEIVED A COMPLETELY FILLED-IN COPY WHEN YOU SIGNED THIS LEASE.
 
-<table>
-<tr><td colspan="3">LESSEE SIGNATURES</td></tr>
-<tr><td>Lessee Signature J Sample Date 12/03/2024</td><td>Co-Lessee Signature Jane Sample</td><td>Date 12/03/2024</td></tr>
-<tr><td>Type/Print Lessee Name JOHN Q SAMPLE</td><td colspan="2">Type/Print Co-Lessee Name JANE Q SAMPLE</td></tr>
-<tr><td>Commercial Lessee N/A</td><td colspan="2">Date N/A By N/A</td></tr>
-<tr><td>Type/Print Name N/A</td><td colspan="2">Type/Print Title N/A</td></tr>
-</table>
+**LESSEE SIGNATURES**
+
+- **Lessee Signature**: J Sample
+- **Date**: 12/03/2024
+- **Co-Lessee Signature**: Jane Sample
+- **Date**: 12/03/2024
+- **Type/Print Lessee Name**: JOHN Q SAMPLE
+- **Type/Print Co-Lessee Name**: JANE Q SAMPLE
+- **Commercial Lessee**: N/A
+- **Date**: N/A
+- **By**: N/A
+- **Type/Print Name**: N/A
+- **Type/Print Title**: N/A
 
 **GUARANTY:** To induce us to lease the Vehicle to Lessee, each person who signs as a Guarantor individually guarantees the payment of this Lease. If Lessee fails to pay any money owing on this Lease, each Guarantor must pay it when asked. Each Guarantor will be liable for the total amount owing even if other persons also sign as Guarantor, and even if Lessee has a complete defense to Guarantor's demand for reimbursement. Each Guarantor agrees to be liable even if we do one or more of the following: (1) give the Lessee more time to pay one or more payments; (2) give a full or partial release to any other Guarantor; (3) accept less from the Lessee than the total amount owing; or (4) otherwise reach a settlement relating to this Lease or extend the Lease. Each Guarantor acknowledges receipt of a completed copy of this Lease and Guaranty at the time of signing.
 
 To the extent permitted by applicable law, Guarantor waives notice of acceptance of this Guaranty, notice of the Lessee's non-payment, non-performance, and default; and notices of the amount owing at any time, and of any demands upon the Lessee.
 
-**Guarantor Signature X**: N/A [blank]    **Date**: N/A    **Type/Print Guarantor Name**: N/A
+- **Guarantor Signature X**: N/A  **Date**: N/A  **Type/Print Guarantor Name**: N/A
 
-**Guarantor Address**: N/A
+- **Guarantor Address**: N/A
 
-<table>
-<tr><td colspan="2">LESSOR'S ACCEPTANCE</td></tr>
-<tr><td colspan="2">The Lessor's authorized signature indicates the Lessor has accepted the terms, conditions and obligations of this Lease.</td></tr>
-<tr><td>Lessor Name: AUTONATION HONDA MIAMI LAKES<br>Assignee Name: Honda Lease Trust</td><td>By: P Example<br>Type/Print Name: Pat Example<br>Type/Print Title: Cfs manager</td></tr>
-</table>
+**LESSOR'S ACCEPTANCE**
+The Lessor's authorized signature indicates the Lessor has accepted the terms, conditions and obligations of this Lease.
+
+- **Lessor Name**: AUTONATION HONDA MIAMI LAKES<br>- **Assignee Name**: Honda Lease Trust
+- **By**: [signature] P Example
+- **Type/Print Name**: Pat Example
+- **Type/Print Title**: Cfs manager
 
 **ILAW** FORM NO. HFS-UCL-FL-e-14 (REV. 1/21)
 ©2021 The Reynolds and Reynolds Company
 
-©2021 The Reynolds and Reynolds Company
+©1977 The Reynolds and Reynolds Company
 THERE ARE NO WARRANTIES, EXPRESS OR IMPLIED, AS TO CONTENT OR FITNESS FOR PURPOSE OF THIS FORM. CONSULT YOUR OWN LEGAL COUNSEL.
 
 *HFS-UCL-FL-e-14 1/21 v1* Page 5 of 5
 
 This is not the Authoritative Copy.
 
-<!-- doc_id=parse-01m7rt5ns1nps5ec89y6m25sw3 -->
+<!-- doc_id=parse-01mad4dmxb7w85pr3jf6gkgdn1 -->

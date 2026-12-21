@@ -36,9 +36,8 @@
   ],
   "fields": [
     {
-      "path": "participants.total_beginning_of_year",
-      "label": "Participants at start of year (line 5)",
-      "occurrence": 0
+      "path": "participants.active_beginning_of_year",
+      "label": "Active participants (beginning of year)"
     },
     {
       "path": "participants.active_end_of_year",
@@ -46,14 +45,12 @@
       "occurrence": 0
     },
     {
-      "path": "participants.total_end_of_year",
-      "label": "Total participants (6f)",
-      "occurrence": 0
+      "path": "participants.with_account_balances_beginning_of_year",
+      "label": "Participants with account balances (beginning of year)"
     },
     {
-      "path": "participants.with_account_balances_end_of_year",
-      "label": "Participants with account balances (6g(2))",
-      "occurrence": 0
+      "path": "pension_feature_codes[0]",
+      "label": "Pension feature code"
     },
     {
       "path": "schedules_attached[1]",
@@ -78,8 +75,8 @@
       "path": "runs/dpt-3-pro-20261111/extract-20261111",
       "pages": 24,
       "service_tier": "standard",
-      "parse_credits": 32.3,
-      "extract_credits": 19.5
+      "parse_credits": 30.1,
+      "extract_credits": 17.8
     },
     {
       "parse_model": "dpt-3-verity-20261111",
@@ -89,6 +86,15 @@
       "service_tier": "standard",
       "parse_credits": 11.7,
       "extract_credits": 19.4
+    },
+    {
+      "parse_model": "dpt-3-verity-20261125",
+      "extract_model": "extract-20261111",
+      "path": "runs/dpt-3-verity-20261125/extract-20261111",
+      "pages": 24,
+      "service_tier": "standard",
+      "parse_credits": 12.4,
+      "extract_credits": 20.8
     }
   ]
 }

@@ -1,0 +1,108 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 3,
+  "preview_pages": [
+    1,
+    2,
+    3
+  ],
+  "fields": [
+    {
+      "path": "nfip_community.community_name",
+      "label": "NFIP community",
+      "value": "JACKSON, TOWNSHIP OF",
+      "page": 1,
+      "box": {
+        "xmin": 0.10447,
+        "ymin": 0.32271,
+        "xmax": 0.26624,
+        "ymax": 0.33304
+      },
+      "range": {
+        "end": 1037,
+        "start": 1017
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "nfip_community-community_name.png"
+    },
+    {
+      "path": "nfip_community.community_number",
+      "label": "NFIP community number",
+      "value": "340375",
+      "page": 1,
+      "box": {
+        "xmin": 0.7861,
+        "ymin": 0.32317,
+        "xmax": 0.82993,
+        "ymax": 0.33226
+      },
+      "range": {
+        "end": 1133,
+        "start": 1127
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "nfip_community-community_number.png"
+    },
+    {
+      "path": "nfip_map.map_panel_number",
+      "label": "Map panel number",
+      "value": "34029C0160F",
+      "page": 1,
+      "box": {
+        "xmin": 0.14303,
+        "ymin": 0.39613,
+        "xmax": 0.22636,
+        "ymax": 0.40525
+      },
+      "range": {
+        "end": 1368,
+        "start": 1357
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "nfip_map-map_panel_number.png"
+    },
+    {
+      "path": "in_special_flood_hazard_area",
+      "label": "In special flood hazard area",
+      "value": "NO",
+      "page": 1,
+      "box": {
+        "xmin": 0.93484,
+        "ymin": 0.58118,
+        "xmax": 0.95693,
+        "ymax": 0.59127
+      },
+      "range": {
+        "end": 2299,
+        "start": 2297
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "in_special_flood_hazard_area.png"
+    },
+    {
+      "path": "determination_date",
+      "label": "Date of determination",
+      "value": "September 05, 2023",
+      "page": 1,
+      "box": {
+        "xmin": 0.79855,
+        "ymin": 0.89658,
+        "xmax": 0.91689,
+        "ymax": 0.90756
+      },
+      "range": {
+        "end": 3829,
+        "start": 3811
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "determination_date.png"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 3,
+  "preview_pages": [
+    1,
+    2,
+    3
+  ],
+  "fields": [
+    {
+      "path": "motor_carrier.name",
+      "label": "Motor carrier",
+      "value": "BCT, INC.",
+      "page": 1,
+      "box": {
+        "xmin": 0.21547,
+        "ymin": 0.33767,
+        "xmax": 0.3015,
+        "ymax": 0.3478
+      },
+      "range": {
+        "end": 1725,
+        "start": 1716
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "motor_carrier-name.png"
+    },
+    {
+      "path": "motor_carrier.state_or_province",
+      "label": "Motor carrier state",
+      "value": "Idaho",
+      "page": 1,
+      "box": {
+        "xmin": 0.1741,
+        "ymin": 0.36393,
+        "xmax": 0.22195,
+        "ymax": 0.37355
+      },
+      "range": {
+        "end": 1756,
+        "start": 1751
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "motor_carrier-state_or_province.png"
+    },
+    {
+      "path": "amending_policy_number",
+      "label": "Amending policy number",
+      "value": "WF011842",
+      "page": 1,
+      "box": {
+        "xmin": 0.31628,
+        "ymin": 0.41621,
+        "xmax": 0.39398,
+        "ymax": 0.4256
+      },
+      "range": {
+        "end": 1891,
+        "start": 1883
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "amending_policy_number.png"
+    },
+    {
+      "path": "insurance_company",
+      "label": "Insurance company",
+      "value": "Northland Insurance Company",
+      "page": 1,
+      "box": {
+        "xmin": 0.34102,
+        "ymin": 0.43885,
+        "xmax": 0.60608,
+        "ymax": 0.4499
+      },
+      "range": {
+        "end": 1974,
+        "start": 1947
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "insurance_company.png"
+    },
+    {
+      "path": "coverage.primary_limit_per_accident",
+      "label": "Primary limit per accident",
+      "value": "750,000",
+      "page": 1,
+      "box": {
+        "xmin": 0.67128,
+        "ymin": 0.5657,
+        "xmax": 0.73975,
+        "ymax": 0.57716
+      },
+      "range": {
+        "end": 2229,
+        "start": 2222
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "coverage-primary_limit_per_accident.png"
+    }
+  ]
+}

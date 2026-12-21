@@ -56,47 +56,43 @@ Page 4
 
 # 1. Key Findings
 
-<figure type="ILLUSTRATION"><description>Abstract vector illustration inside a thin black rectangular border. Two bent stripe pairs form a V-like angular shape. An upper gray stripe and a bright green stripe run diagonally from the top edge down-left to a shared vertex near the left-middle, then the gray stripe continues as a dark charcoal stripe and the green stripe as a darker forest-green stripe going down-right to the bottom edge. Stripes are parallel, separated by thin white gaps, and taper in width with the lower-right green stripe widening toward the bottom-right corner.</description></figure>
+<figure type="ILLUSTRATION">
+
+<description>Abstract illustration with no printed text. Four thick diagonal bands form two bent strokes meeting at a shared vertex near the lower left: a grey band and a bright green band run up to the top edge, and a dark grey band and a darker green band run down and to the right to the bottom edge. The bands sit inside a thin black border.</description>
+</figure>
 
 Page 5
 
 <!-- PAGE BREAK -->
 
-# Key Findings
+## Key Findings
 
-**1 Company Overview**
-
+1. **Company Overview**
 The Company was acquired in 2020 with the purpose of specializing in Fixed Broadband wireless internet service in various locations. The Company is a collection of four internet service providers. The Company is owned by xxxxxxx.
 
-**2 EBITDA Addbacks**
-
+2. **EBITDA Addbacks**
 Please see QE Summary tab for more on the EBITDA Add backs.
 
-**3 Gross Profit and Margin analysis**
-
+3. **Gross Profit and Margin analysis**
 The Company had a net revenue of $8.7M in 2022 which decreased to $8.2M in TTM Jan25. The gross margin of the company decreased from 78% to 75% from 2022 to TTM Jan25. Per the seller, some of the main factors that contributed to this decrease were increased operating costs and improvements to network infrastructure. The Company added multiple fiber circuits, dual-homed its networks, and launched a few new sites in 2024. These changes take time to take effect in order to offset COGS.
 
-**4 Revenue Streams and Revenue Recognition**
-
+4. **Revenue Streams and Revenue Recognition**
 "The Company has three streams of revenue, which include customer premise, network access, and miscellaneous revenue. All companies are on accrual basis. Revenue is recognized based on Sonar 'fractional debits' data, meaning revenue from invoices is spread over the period services are rendered. Any credits are reversed from revenue in the period when such credits were raised. Payments collected for future service periods are reflected as a current liability in Customer deposits. Expenses are recognized as incurred. All companies maintain accruals for regular expenses in case vendor bills don't arrive by period-end. Customer premises equipment is capitalized to fixed assets regardless of costs. Customers with over $100 delinquent who have been uncooperative are sent to collections. Billing Agents make significant effort to connect with delinquent customers to adopt payment plans. Figures below $100 are written off. In 2024, the Company switched to reporting revenue and tower costs on a gross basis. This resulted in higher revenue and costs reflected in 2024 compared to what was seen in the past with other accounting practices. According to the seller, this only had an effect of $13K."
 
-**5 Average NWC**
-
+5. **Average NWC**
 The NWC for the company has fluctuated over time. The six month average for NWC is ($297K). NWC has decreased over time, largely due to increases in current liabilities. We have determined to not consider cash and cash equivalents, as well as debt-like items, as this is a cash-free and debt-free transaction. We removed accrued interest expenses and settlement payments from current liabilities and removed intercompany activity.
 
-**6 Inventory**
-
+6. **Inventory**
 The Company capitalizes inventory. As of 03/07/2025, it has $764K of inventory among the four sites.
 
-**7 AP**
-
+7. **AP**
 Vendor 1 was paid by checks via BILL, but those checks were never cleared by the vendor and were subsequently canceled by BILL. These bills likely will need to be paid at some point. Vendor 2 performed work related to the state fiber grant, which was never fulfilled. This work is subject to being written off.
 
 Page 6
 
 <!-- PAGE BREAK -->
 
-Key Findings (cont.)
+# Key Findings (cont.)
 
 8 **Adjusted EBITDA**
 The company's adjusted EBITDA decreased from 2022 to TTM Jan25 it went from $2.7M to $1.7M. This change was largely driven by a decrease in sales and an increase in COGS as a percentage of sales.
@@ -131,7 +127,9 @@ Page 7
 
 # 2. Quality of Earnings
 
-<figure type="ILLUSTRATION"><description>A tall vertical rectangular frame containing an abstract graphic of two parallel bands forming a bent, angular shape. An upper section runs from the top edge of the frame diagonally down to a sharp vertex near the lower-left, with a gray band on the left and a bright green band on the right, separated by a thin white gap. From that vertex, a lower section angles down and to the right: a dark charcoal-gray band on the left and a darker green band on the right, also separated by a thin white gap, with the lower-right green band exiting the bottom-right corner of the frame.</description></figure>
+<figure type="DIAGRAM">
+
+<description>Abstract diagram with no printed text: two dark-grey and two green bands form a bent path, running steeply up from a lower-left vertex and down to the lower-right edge, with the green band sitting alongside the grey band on each segment. Decorative graphic, no labels or values.</description></figure>
 
 Page 8
 
@@ -202,9 +200,9 @@ Page 9
 <tr><td>Previous Owner</td><td>-</td><td>74,685</td><td>113,260</td><td>105,102</td></tr>
 <tr><td>Total Management Adjustments</td><td>-</td><td>1,271,122</td><td>824,244</td><td>820,085</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>**Management Adjusted EBITDA**</td><td>**591,637**</td><td>**1,529,064**</td><td>**1,494,054**</td><td>**1,439,967**</td></tr>
+<tr><td>Management Adjusted EBITDA</td><td>591,637</td><td>1,529,064</td><td>1,494,054</td><td>1,439,967</td></tr>
 <tr><td>CIM Check</td><td></td><td colspan="3"></td></tr>
-<tr><td>**Due Diligence Adjustments**</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Due Diligence Adjustments</td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Management Fee</td><td>2,421,859</td><td>493,584</td><td>-</td><td>-</td></tr>
 <tr><td>Expense not on PL</td><td>(346,121)</td><td>(134,141)</td><td>(94,818)</td><td>(86,277)</td></tr>
 <tr><td>Unused Vacation Payoff</td><td>-</td><td>-</td><td>-</td><td>55,000</td></tr>
@@ -237,7 +235,10 @@ Page 10
 
 # 3. P&L Overview
 
-<figure type="ILLUSTRATION"><description>A tall rectangular frame containing two angled bent strip shapes forming a V-like or elbow form. Upper segment: a dark gray strip and a bright green strip run nearly parallel from the top edge downward and slightly leftward, separated by a thin white gap. At around the middle-lower left point (near the left edge, about two-thirds down), the strips bend sharply: the gray strip bends to a point at the left, and the green strip bends to a point at the center-left. Lower segment: a dark charcoal strip and a darker green strip extend from the bend point down and to the right, with the charcoal strip reaching the bottom edge near the center and the green strip reaching the bottom-right corner, separated by a thin white gap.</description></figure>
+<figure type="ILLUSTRATION">
+
+<description>Abstract graphic of four tapering bands with no printed text. Two long bands run from the top edge down to a shared bend near the lower left: a grey band on the left and a bright green band beside it. Below the bend, a dark grey band and a darker green band fan out to the bottom edge and right.</description>
+</figure>
 
 Page 11
 
@@ -276,7 +277,7 @@ Page 11
 <tr><td>Income taxes</td><td>-</td><td></td><td>-</td><td>-</td><td></td><td>0%</td><td>0%</td><td>0%</td><td>0%</td></tr>
 </table>
 
-The financials show a company struggling with profitability despite relatively stable revenues. Revenue has hovered around $8.2M–$8.6M, but gross margins have decreased from 80% to 75%, indicating rising COGS or pricing pressure.
+The financials show a company struggling with profitability despite relatively stable revenues. Revenue has hovered around $8.2M-$8.6M, but gross margins have decreased from 80% to 75%, indicating rising COGS or pricing pressure.
 
 EBITDA has declined sharply from 31% in 2022 to 20% TTM Jan 2025, reflecting both operational inefficiencies and cost creep in certain areas. Notably, payroll expenses were significantly reduced early on but have since stabilized.
 
@@ -290,9 +291,30 @@ Page 12
 
 # Recast EBITDA Bridge
 
-<figure type="CHART">Recast Bridge. Legend: Increase, Decrease, Total. 
+<figure type="CHART">
+Recast Bridge
 
-<description>Waterfall chart titled Recast Bridge showing the walk from FY22 EBITDA to TTM25 EBITDA. Green bars mark increases, red bars mark decreases, and dark green bars mark totals. Values are labeled on each bar. The sequence runs FY22 EBITDA 2,667,375, then Revenue (362,483), COGS 203,650, OPEX (618,576), Other 1,060, FY23 EBITDA 1,891,025, Revenue (96,614), COGS (347,085), OPEX 200,049, Other (2,259), FY24 EBITDA 1,645,116, Revenue 16,447, COGS 1,074, OPEX (7,744), Other (521), and ends at TTM25 EBITDA 1,654,372. The y-axis runs from 0 to 3,000,000 in steps of 500,000.</description> <table><tr><th>Category</th><th>Value</th></tr><tr><td>FY22 EBITDA</td><td>2,667,375</td></tr><tr><td>Revenue</td><td>(362,483)</td></tr><tr><td>COGS</td><td>203,650</td></tr><tr><td>OPEX</td><td>(618,576)</td></tr><tr><td>Other...</td><td>1,060</td></tr><tr><td>FY23 EBITDA</td><td>1,891,025</td></tr><tr><td>Revenue</td><td>(96,614)</td></tr><tr><td>COGS</td><td>(347,085)</td></tr><tr><td>OPEX</td><td>200,049</td></tr><tr><td>Other...</td><td>(2,259)</td></tr><tr><td>FY24 EBITDA</td><td>1,645,116</td></tr><tr><td>Revenue</td><td>16,447</td></tr><tr><td>COGS</td><td>1,074</td></tr><tr><td>OPEX</td><td>(7,744)</td></tr><tr><td>Other...</td><td>(521)</td></tr><tr><td>TTM25 EBITDA</td><td>1,654,372</td></tr></table></figure>
+<table>
+<tr><td>FY22 EBITDA</td><td>2,667,375</td></tr>
+<tr><td>Revenue</td><td>(362,483)</td></tr>
+<tr><td>COGS</td><td>203,650</td></tr>
+<tr><td>OPEX</td><td>(618,576)</td></tr>
+<tr><td>Other...</td><td>1,060</td></tr>
+<tr><td>FY23 EBITDA</td><td>1,891,025</td></tr>
+<tr><td>Revenue</td><td>(96,614)</td></tr>
+<tr><td>COGS</td><td>(347,085)</td></tr>
+<tr><td>OPEX</td><td>200,049</td></tr>
+<tr><td>Other...</td><td>(2,259)</td></tr>
+<tr><td>FY24 EBITDA</td><td>1,645,116</td></tr>
+<tr><td>Revenue</td><td>16,447</td></tr>
+<tr><td>COGS</td><td>1,074</td></tr>
+<tr><td>OPEX</td><td>(7,744)</td></tr>
+<tr><td>Other...</td><td>(521)</td></tr>
+<tr><td>TTM25 EBITDA</td><td>1,654,372</td></tr>
+</table>
+
+<description>Waterfall chart. Dark green bars are totals (FY22, FY23, FY24 and TTM25 EBITDA), green steps are increases and red steps are decreases, each floating from the previous level. Value axis runs from 0 to 3,000,000.</description>
+</figure>
 
 Biggest EBITDA drop was from FY22 to FY23, mainly due to a $619K OPEX increase and $362K revenue decline.
 
@@ -306,7 +328,10 @@ Page 13
 
 # 4. Revenue Trends
 
-<figure type="ILLUSTRATION"><description>A tall vertical graphic on a white background within a thin black border. Two pairs of parallel bands form a bent shape: an upper segment runs from the top edge down and slightly left to a vertex near the lower-left, where it bends sharply to the lower-right. The upper pair consists of a dark gray band on the left and a bright green band on the right, separated by a thin white gap. The lower pair consists of a dark charcoal band on the left and a darker green band on the right, also separated by a thin white gap, which fan out toward the bottom edge of the frame.</description></figure>
+<figure type="ILLUSTRATION">
+
+<description>Abstract graphic with no printed text. Two parallel bent bands, one grey and one green, run from the top edge down to an elbow near the lower left, then diverge toward the bottom edge: the grey band to the lower centre in dark grey, the green band to the bottom-right corner in dark green.</description>
+</figure>
 
 Page 14
 
@@ -314,7 +339,7 @@ Page 14
 
 ## Revenue Trends
 
-**Seasonality**
+Seasonality
 
 760,000
 740,000
@@ -330,11 +355,27 @@ January February March April May June July August September October November Dec
 
 2022 2023 2024 2025
 
-<figure type="CHART">GM %
-<table><thead><tr><th>Month</th><th>2022</th><th>2023</th><th>2024</th><th>2025</th></tr></thead><tbody><tr><td>January</td><td>80%</td><td>83%</td><td>76%</td><td>~80%</td></tr><tr><td>February</td><td>82%</td><td>79%</td><td>77%</td><td>~80%</td></tr><tr><td>March</td><td>76%</td><td>82%</td><td>80%</td><td>~80%</td></tr><tr><td>April</td><td>82%</td><td>83%</td><td>76%</td><td>~80%</td></tr><tr><td>May</td><td>79%</td><td>79%</td><td>73%</td><td>~80%</td></tr><tr><td>June</td><td>80%</td><td>80%</td><td>77%</td><td>~80%</td></tr><tr><td>July</td><td>82%</td><td>81%</td><td>78%</td><td>~80%</td></tr><tr><td>August</td><td>81%</td><td>82%</td><td>74%</td><td>~80%</td></tr><tr><td>September</td><td>84%</td><td>83%</td><td>77%</td><td>~80%</td></tr><tr><td>October</td><td>83%</td><td>81%</td><td>77%</td><td>~80%</td></tr><tr><td>November</td><td>83%</td><td>80%</td><td>76%</td><td>~80%</td></tr><tr><td>December</td><td>92%</td><td>78%</td><td>77%</td><td>~80%</td></tr></tbody></table>
+<figure type="CHART">
+GM %
 
+<table>
+<tr><td></td><td>2022</td><td>2023</td><td>2024</td><td>2025</td></tr>
+<tr><td>January</td><td>~81%</td><td>~83%</td><td>~76%</td><td>~80%</td></tr>
+<tr><td>February</td><td>~82%</td><td>~80%</td><td>~77%</td><td>~79%</td></tr>
+<tr><td>March</td><td>~76%</td><td>~82%</td><td>~78%</td><td>~79%</td></tr>
+<tr><td>April</td><td>~79%</td><td>~83%</td><td>~76%</td><td>~79%</td></tr>
+<tr><td>May</td><td>~80%</td><td>~79%</td><td>~73%</td><td>~80%</td></tr>
+<tr><td>June</td><td>~80%</td><td>~79%</td><td>~76%</td><td>~80%</td></tr>
+<tr><td>July</td><td>~82%</td><td>~80%</td><td>~77%</td><td>~80%</td></tr>
+<tr><td>August</td><td>~80%</td><td>~81%</td><td>~74%</td><td>~80%</td></tr>
+<tr><td>September</td><td>~83%</td><td>~82%</td><td>~77%</td><td>~80%</td></tr>
+<tr><td>October</td><td>~82%</td><td>~81%</td><td>~77%</td><td>~80%</td></tr>
+<tr><td>November</td><td>~83%</td><td>~79%</td><td>~76%</td><td>~79%</td></tr>
+<tr><td>December</td><td>~92%</td><td>~77%</td><td>~76%</td><td>~78%</td></tr>
+</table>
 
-<description>Line chart titled "GM %" with y-axis from 0% to 100% in 20% steps and months January through December on the x-axis. Four series are shown in shades of green with a legend below the chart: 2022 (darkest green), 2023 (medium green), 2024 (yellow-green), and 2025 (teal). All series cluster tightly between roughly 73% and 84%, with 2022 rising sharply to about 92% in December. The 2025 teal line is mostly hidden behind the other series at about 80%. The 2024 series dips to its lowest point near 73% in May and August.</description></figure>
+<description>Line chart with four series across months, value axis 0% to 100% in 20% steps. The 2022 line is darkest and jumps to about 92% in December. The 2025 teal line is mostly hidden behind the other lines, sitting near 80% throughout, so its values are approximate.</description>
+</figure>
 
 <table>
 <tr><td>Q1</td><td>Q2</td><td>Q3</td><td>Q4</td></tr>
@@ -352,7 +393,10 @@ Page 15
 
 # 5. Cogs Analysis
 
-<figure type="ILLUSTRATION"><description>A tall rectangular frame containing two parallel bent stripes forming a V-like shape. The upper section has a dark gray stripe on the left and a bright green stripe on the right, both running diagonally from the top edge down and to the left, meeting near the lower-left at about two-thirds of the frame height. Below the bend, a dark charcoal stripe on the left and a darker green stripe on the right extend diagonally down and to the right, exiting the bottom edge of the frame, with a thin white gap separating each pair of stripes.</description></figure>
+<figure type="ILLUSTRATION">
+
+<description>Abstract graphic with no printed text: two bent bands, one grey and one green, run from the top edge down to a joint near the lower left, then split into a dark grey band and a darker green band that exit the bottom edge to the right and left.</description>
+</figure>
 
 Page 16
 
@@ -361,7 +405,7 @@ Page 16
 # Vendor Analysis
 
 <table>
-<tr><td>2022</td><td>2023</td><td>2024</td><td>TTM Jan 2025</td><td></td><td>2022</td><td>2023</td><td>2024</td><td>TTM Jan 2025</td></tr>
+<tr><td>2022</td><td>2023</td><td>2024</td><td>TTM Jan 2025</td><td></td><td>2022</td><td>2023</td><td>2024</td><td>TTM Jan 202</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>202</td></tr>
 <tr><td colspan="9">Top ten</td></tr>
 <tr><td>5,797,917</td><td>8,512,565</td><td>8,287,589</td><td>8,231,319</td><td></td><td>56%</td><td>78%</td><td>76%</td><td>76%</td></tr>
@@ -386,7 +430,10 @@ Page 17
 
 # 6. BS Analysis
 
-<figure type="ILLUSTRATION"><description>A tall, narrow rectangular frame containing an abstract graphic of two pairs of parallel angled bands meeting at a sharp bend. The upper section has a dark gray band on the left and a bright green band on the right, both running from the top edge down and slanting left to a shared vertex near the lower-left third of the frame, separated by a thin white gap. Below the vertex, a dark charcoal band runs down and to the right to the bottom edge, and a darker green band runs down and to the right to the bottom-right corner, again separated by a thin white gap. The shapes are flat, solid-colored, and have no text.</description></figure>
+<figure type="ILLUSTRATION">
+
+<description>Abstract illustration with no printed text. Two parallel bent bands, one grey and one bright green, rise from a bend near the lower left and run up to the top edge. Below the bend, darker grey and dark green bands run down and to the right, forming a V-shaped fold.</description>
+</figure>
 
 Page 18
 
@@ -502,13 +549,16 @@ Page 21
 
 # 7. Reconciliations
 
-<figure type="ILLUSTRATION"><description>A tall vertical white rectangular frame containing two pairs of bent parallel bands forming a V-like angle. An upper pair of long slanted bands starts at the top edge: a dark gray band on the left and a bright green band on the right, separated by a thin white gap. Both run downward and slightly leftward to a vertex near the lower-left at about one-third of the way from the bottom. Below the vertex, a dark charcoal band extends down-right to the bottom edge on the left, and a darker green band extends down-right to the bottom-right corner, separated by a thin white gap. The shapes are flat solid colors with no text.</description></figure>
+<figure type="ILLUSTRATION">
+
+<description>Abstract graphic with no printed text. Two parallel bands run from the top edge down to a bend near the lower left, then split into two diverging bands toward the bottom right: grey and green above, dark grey and dark green below. Colours are grey and green shades on a white background inside a thin black border.</description>
+</figure>
 
 Page 22
 
 <!-- PAGE BREAK -->
 
-# Proof of Cash
+Proof of Cash
 
 <table>
 <tr><td>USD</td><td>Mar-22</td><td>Apr-22</td><td>May-22</td><td>Jun-22</td><td>Jul-22</td><td>Aug-22</td><td>Sep-22</td><td>Oct-22</td><td>Nov-22</td><td>Dec-22</td><td>Jan-23</td><td>Feb-23</td><td>Total</td></tr>
@@ -585,7 +635,7 @@ Page 24
 
 <!-- PAGE BREAK -->
 
-# Payroll Tie Out
+Payroll Tie Out
 
 <table>
 <tr><td>Employee</td><td>Salary</td></tr>
@@ -635,8 +685,12 @@ Page 25
 
 Thank you for choosing to work with QOE Prep. If you have any questions about this report please don't hesitate to contact Caleb@qoeprep.com
 
-<figure type="ILLUSTRATION"><description>A vertical rectangular frame with a thin black border contains two pairs of parallel bent bands forming an angled, elbow-like shape. The upper section has a dark gray band and a bright green band running parallel from the top edge down and slightly left to a bend point near the lower-left third of the frame, with a thin white gap between them. The lower section has a darker charcoal band and a darker green band continuing from the bend point diagonally down and to the right, exiting at the bottom edge and right edge, with a thin white gap separating them.</description></figure>
+<figure type="DIAGRAM">
+Abstract diagram with no printed labels.
+
+<description>Illustration of two pairs of parallel bands forming bent shapes: a grey band and a light green band run from the top edge down to a joint near the lower left-middle, then the dark grey and dark green bands continue diagonally down to the bottom edge. No text, axes or values are shown.</description>
+</figure>
 
 Page 26
 
-<!-- doc_id=parse-01m7rynzhb1w4m217tgwwdzcw8 -->
+<!-- doc_id=parse-01mad6bankyrd34x55gr0fw2w5 -->

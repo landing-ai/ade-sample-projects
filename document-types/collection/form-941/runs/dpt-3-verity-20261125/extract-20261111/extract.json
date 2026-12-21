@@ -1,0 +1,822 @@
+{
+  "extraction": {
+    "employer": {
+      "city": "FAKE CITY",
+      "ein": "12-3456789",
+      "name": "SAMPLE NAME",
+      "state": "NY",
+      "street_address": "123 ANY STREET APT 123",
+      "trade_name": "SAMPLE TRADE LLC",
+      "zip_code": "12345"
+    },
+    "form_revision": "Rev. March 2023",
+    "form_year": 2023,
+    "paid_preparer": {
+      "date": "2023-03-31",
+      "firm_address": "123 ANY SOUTH STREET APT 11, ANY CITY, NY 12345-6789",
+      "firm_ein": "12-3456789",
+      "firm_name": "SAMPLE FIRM LLC",
+      "name": "SMITH SAMPLE",
+      "phone": "222-222-2222",
+      "ptin": "P01234567",
+      "self_employed": false
+    },
+    "part_1": {
+      "additional_medicare_wages_and_tips": {
+        "tax": 9,
+        "wages": 1000
+      },
+      "adjustment_fractions_of_cents": null,
+      "adjustment_sick_pay": 250,
+      "adjustment_tips_and_group_term_life": 180,
+      "balance_due": 9695,
+      "federal_income_tax_withheld": 10000,
+      "no_wages_subject_to_ss_or_medicare": false,
+      "nonrefundable_leave_credit_april_to_october_2021": 180,
+      "nonrefundable_leave_credit_before_april_2021": 140,
+      "number_of_employees": 100,
+      "overpayment": null,
+      "overpayment_disposition": null,
+      "qualified_family_leave_wages": {
+        "tax": 62,
+        "wages": 1000
+      },
+      "qualified_sick_leave_wages": {
+        "tax": 62,
+        "wages": 1000
+      },
+      "qualified_small_business_research_credit": 500,
+      "refundable_leave_credit_april_to_october_2021": 75,
+      "refundable_leave_credit_before_april_2021": 75,
+      "section_3121q_tax": null,
+      "taxable_medicare_wages_and_tips": {
+        "tax": 29,
+        "wages": 1000
+      },
+      "taxable_social_security_tips": {
+        "tax": 124,
+        "wages": 1000
+      },
+      "taxable_social_security_wages": {
+        "tax": 124,
+        "wages": 1000
+      },
+      "total_deposits": 175,
+      "total_deposits_and_refundable_credits": 325,
+      "total_nonrefundable_credits": 820,
+      "total_social_security_and_medicare_taxes": 410,
+      "total_taxes_after_adjustments": 10840,
+      "total_taxes_after_adjustments_and_credits": 10020,
+      "total_taxes_before_adjustments": 10410,
+      "wages_tips_other_compensation": 10000
+    },
+    "part_2": {
+      "depositor_type": "semiweekly",
+      "month_1_liability": null,
+      "month_2_liability": null,
+      "month_3_liability": null,
+      "total_liability_for_quarter": null
+    },
+    "part_3": {
+      "business_closed": false,
+      "final_wages_date": null,
+      "seasonal_employer": true
+    },
+    "quarter": 1,
+    "signature": {
+      "date": "2023-03-31",
+      "daytime_phone": "333-444-5555",
+      "printed_name": "SAMPLE NAME",
+      "signed": true,
+      "title": "MANAGER"
+    },
+    "third_party_designee": {
+      "allowed": true,
+      "name": "JOHN SAMPLE",
+      "phone": "333-444-5555"
+    }
+  },
+  "extraction_metadata": {
+    "employer": {
+      "city": {
+        "ranges": [
+          {
+            "end": 628,
+            "start": 619
+          }
+        ],
+        "value": "FAKE CITY"
+      },
+      "ein": {
+        "ranges": [
+          {
+            "end": 3537,
+            "start": 3525
+          }
+        ],
+        "value": "12-3456789"
+      },
+      "name": {
+        "ranges": [
+          {
+            "end": 506,
+            "start": 495
+          }
+        ],
+        "value": "SAMPLE NAME"
+      },
+      "state": {
+        "ranges": [
+          {
+            "end": 632,
+            "start": 630
+          }
+        ],
+        "value": "NY"
+      },
+      "street_address": {
+        "ranges": [
+          {
+            "end": 570,
+            "start": 556
+          },
+          {
+            "end": 579,
+            "start": 572
+          }
+        ],
+        "value": "123 ANY STREET APT 123"
+      },
+      "trade_name": {
+        "ranges": [
+          {
+            "end": 545,
+            "start": 529
+          }
+        ],
+        "value": "SAMPLE TRADE LLC"
+      },
+      "zip_code": {
+        "ranges": [
+          {
+            "end": 639,
+            "start": 634
+          }
+        ],
+        "value": "12345"
+      }
+    },
+    "form_revision": {
+      "ranges": [
+        {
+          "end": 102,
+          "start": 87
+        }
+      ],
+      "value": "Rev. March 2023"
+    },
+    "form_year": {
+      "ranges": [
+        {
+          "end": 12,
+          "start": 8
+        }
+      ],
+      "value": 2023
+    },
+    "paid_preparer": {
+      "date": {
+        "ranges": [
+          {
+            "end": 3774,
+            "start": 3696
+          }
+        ],
+        "value": "2023-03-31"
+      },
+      "firm_address": {
+        "ranges": [
+          {
+            "end": 9675,
+            "start": 9648
+          },
+          {
+            "end": 9690,
+            "start": 9682
+          },
+          {
+            "end": 9701,
+            "start": 9699
+          },
+          {
+            "end": 9840,
+            "start": 9830
+          }
+        ],
+        "value": "123 ANY SOUTH STREET APT 11, ANY CITY, NY 12345-6789"
+      },
+      "firm_ein": {
+        "ranges": [
+          {
+            "end": 9797,
+            "start": 9787
+          }
+        ],
+        "value": "12-3456789"
+      },
+      "firm_name": {
+        "ranges": [
+          {
+            "end": 9638,
+            "start": 9623
+          }
+        ],
+        "value": "SAMPLE FIRM LLC"
+      },
+      "name": {
+        "ranges": [
+          {
+            "end": 9537,
+            "start": 9532
+          },
+          {
+            "end": 9545,
+            "start": 9539
+          }
+        ],
+        "value": "SMITH SAMPLE"
+      },
+      "phone": {
+        "ranges": [
+          {
+            "end": 9818,
+            "start": 9806
+          }
+        ],
+        "value": "222-222-2222"
+      },
+      "ptin": {
+        "ranges": [
+          {
+            "end": 9760,
+            "start": 9751
+          }
+        ],
+        "value": "P01234567"
+      },
+      "self_employed": {
+        "ranges": [
+          {
+            "end": 9744,
+            "start": 9739
+          },
+          {
+            "end": 9738,
+            "start": 9703
+          }
+        ],
+        "value": false
+      }
+    },
+    "part_1": {
+      "additional_medicare_wages_and_tips": {
+        "tax": {
+          "ranges": [
+            {
+              "end": 1750,
+              "start": 1749
+            }
+          ],
+          "value": 9
+        },
+        "wages": {
+          "ranges": [
+            {
+              "end": 1736,
+              "start": 1726
+            }
+          ],
+          "value": 1000
+        }
+      },
+      "adjustment_fractions_of_cents": {
+        "ranges": null,
+        "value": null
+      },
+      "adjustment_sick_pay": {
+        "ranges": [
+          {
+            "end": 2570,
+            "start": 2567
+          },
+          {
+            "end": 2575,
+            "start": 2571
+          }
+        ],
+        "value": 250
+      },
+      "adjustment_tips_and_group_term_life": {
+        "ranges": [
+          {
+            "end": 2667,
+            "start": 2664
+          }
+        ],
+        "value": 180
+      },
+      "balance_due": {
+        "ranges": [
+          {
+            "end": 5277,
+            "start": 5272
+          },
+          {
+            "end": 5281,
+            "start": 5279
+          }
+        ],
+        "value": 9695
+      },
+      "federal_income_tax_withheld": {
+        "ranges": [
+          {
+            "end": 1156,
+            "start": 1065
+          },
+          {
+            "end": 1162,
+            "start": 1158
+          }
+        ],
+        "value": 10000
+      },
+      "no_wages_subject_to_ss_or_medicare": {
+        "ranges": [
+          {
+            "end": 1254,
+            "start": 1164
+          },
+          {
+            "end": 1278,
+            "start": 1255
+          }
+        ],
+        "value": false
+      },
+      "nonrefundable_leave_credit_april_to_october_2021": {
+        "ranges": [
+          {
+            "end": 3778,
+            "start": 3775
+          },
+          {
+            "end": 3783,
+            "start": 3779
+          }
+        ],
+        "value": 180
+      },
+      "nonrefundable_leave_credit_before_april_2021": {
+        "ranges": [
+          {
+            "end": 3059,
+            "start": 3056
+          }
+        ],
+        "value": 140
+      },
+      "number_of_employees": {
+        "ranges": [
+          {
+            "end": 975,
+            "start": 972
+          }
+        ],
+        "value": 100
+      },
+      "overpayment": {
+        "ranges": null,
+        "value": null
+      },
+      "overpayment_disposition": {
+        "ranges": null,
+        "value": null
+      },
+      "qualified_family_leave_wages": {
+        "tax": {
+          "ranges": [
+            {
+              "end": 1504,
+              "start": 1502
+            }
+          ],
+          "value": 62
+        },
+        "wages": {
+          "ranges": [
+            {
+              "end": 1489,
+              "start": 1479
+            },
+            {
+              "end": 1477,
+              "start": 1438
+            }
+          ],
+          "value": 1000
+        }
+      },
+      "qualified_sick_leave_wages": {
+        "tax": {
+          "ranges": [
+            {
+              "end": 1431,
+              "start": 1429
+            }
+          ],
+          "value": 62
+        },
+        "wages": {
+          "ranges": [
+            {
+              "end": 1416,
+              "start": 1369
+            }
+          ],
+          "value": 1000
+        }
+      },
+      "qualified_small_business_research_credit": {
+        "ranges": [
+          {
+            "end": 2884,
+            "start": 2881
+          },
+          {
+            "end": 2889,
+            "start": 2885
+          }
+        ],
+        "value": 500
+      },
+      "refundable_leave_credit_april_to_october_2021": {
+        "ranges": [
+          {
+            "end": 4830,
+            "start": 4828
+          },
+          {
+            "end": 4834,
+            "start": 4832
+          }
+        ],
+        "value": 75
+      },
+      "refundable_leave_credit_before_april_2021": {
+        "ranges": [
+          {
+            "end": 4572,
+            "start": 4570
+          },
+          {
+            "end": 4576,
+            "start": 4574
+          }
+        ],
+        "value": 75
+      },
+      "section_3121q_tax": {
+        "ranges": null,
+        "value": null
+      },
+      "taxable_medicare_wages_and_tips": {
+        "tax": {
+          "ranges": [
+            {
+              "end": 1645,
+              "start": 1643
+            },
+            {
+              "end": 1651,
+              "start": 1649
+            }
+          ],
+          "value": 29
+        },
+        "wages": {
+          "ranges": [
+            {
+              "end": 1630,
+              "start": 1584
+            }
+          ],
+          "value": 1000
+        }
+      },
+      "taxable_social_security_tips": {
+        "tax": {
+          "ranges": [
+            {
+              "end": 1577,
+              "start": 1574
+            }
+          ],
+          "value": 124
+        },
+        "wages": {
+          "ranges": [
+            {
+              "end": 1561,
+              "start": 1551
+            },
+            {
+              "end": 1549,
+              "start": 1515
+            }
+          ],
+          "value": 1000
+        }
+      },
+      "taxable_social_security_wages": {
+        "tax": {
+          "ranges": [
+            {
+              "end": 1362,
+              "start": 1359
+            }
+          ],
+          "value": 124
+        },
+        "wages": {
+          "ranges": [
+            {
+              "end": 1347,
+              "start": 1299
+            }
+          ],
+          "value": 1000
+        }
+      },
+      "total_deposits": {
+        "ranges": [
+          {
+            "end": 4325,
+            "start": 4322
+          }
+        ],
+        "value": 175
+      },
+      "total_deposits_and_refundable_credits": {
+        "ranges": [
+          {
+            "end": 5009,
+            "start": 5006
+          },
+          {
+            "end": 5013,
+            "start": 5011
+          }
+        ],
+        "value": 325
+      },
+      "total_nonrefundable_credits": {
+        "ranges": [
+          {
+            "end": 4008,
+            "start": 4005
+          },
+          {
+            "end": 4012,
+            "start": 4010
+          }
+        ],
+        "value": 820
+      },
+      "total_social_security_and_medicare_taxes": {
+        "ranges": [
+          {
+            "end": 2204,
+            "start": 2201
+          },
+          {
+            "end": 2209,
+            "start": 2205
+          }
+        ],
+        "value": 410
+      },
+      "total_taxes_after_adjustments": {
+        "ranges": [
+          {
+            "end": 2766,
+            "start": 2760
+          },
+          {
+            "end": 2772,
+            "start": 2768
+          }
+        ],
+        "value": 10840
+      },
+      "total_taxes_after_adjustments_and_credits": {
+        "ranges": [
+          {
+            "end": 4117,
+            "start": 4111
+          },
+          {
+            "end": 4123,
+            "start": 4119
+          }
+        ],
+        "value": 10020
+      },
+      "total_taxes_before_adjustments": {
+        "ranges": [
+          {
+            "end": 2400,
+            "start": 2305
+          }
+        ],
+        "value": 10410
+      },
+      "wages_tips_other_compensation": {
+        "ranges": [
+          {
+            "end": 1057,
+            "start": 1051
+          }
+        ],
+        "value": 10000
+      }
+    },
+    "part_2": {
+      "depositor_type": {
+        "ranges": [
+          {
+            "end": 6466,
+            "start": 6456
+          },
+          {
+            "end": 6444,
+            "start": 6439
+          }
+        ],
+        "value": "semiweekly"
+      },
+      "month_1_liability": {
+        "ranges": null,
+        "value": null
+      },
+      "month_2_liability": {
+        "ranges": null,
+        "value": null
+      },
+      "month_3_liability": {
+        "ranges": null,
+        "value": null
+      },
+      "total_liability_for_quarter": {
+        "ranges": null,
+        "value": null
+      }
+    },
+    "part_3": {
+      "business_closed": {
+        "ranges": [
+          {
+            "end": 7147,
+            "start": 7126
+          },
+          {
+            "end": 7124,
+            "start": 7049
+          }
+        ],
+        "value": false
+      },
+      "final_wages_date": {
+        "ranges": null,
+        "value": null
+      },
+      "seasonal_employer": {
+        "ranges": [
+          {
+            "end": 7369,
+            "start": 7249
+          }
+        ],
+        "value": true
+      }
+    },
+    "quarter": {
+      "ranges": [
+        {
+          "end": 218,
+          "start": 217
+        },
+        {
+          "end": 216,
+          "start": 211
+        }
+      ],
+      "value": 1
+    },
+    "signature": {
+      "date": {
+        "ranges": [
+          {
+            "end": 3774,
+            "start": 3696
+          }
+        ],
+        "value": "2023-03-31"
+      },
+      "daytime_phone": {
+        "ranges": [
+          {
+            "end": 9489,
+            "start": 9477
+          }
+        ],
+        "value": "333-444-5555"
+      },
+      "printed_name": {
+        "ranges": [
+          {
+            "end": 9426,
+            "start": 9415
+          }
+        ],
+        "value": "SAMPLE NAME"
+      },
+      "signed": {
+        "ranges": null,
+        "value": true
+      },
+      "title": {
+        "ranges": [
+          {
+            "end": 9434,
+            "start": 9427
+          }
+        ],
+        "value": "MANAGER"
+      }
+    },
+    "third_party_designee": {
+      "allowed": {
+        "ranges": [
+          {
+            "end": 8823,
+            "start": 8768
+          }
+        ],
+        "value": true
+      },
+      "name": {
+        "ranges": [
+          {
+            "end": 8823,
+            "start": 8812
+          }
+        ],
+        "value": "JOHN SAMPLE"
+      },
+      "phone": {
+        "ranges": [
+          {
+            "end": 8837,
+            "start": 8825
+          }
+        ],
+        "value": "333-444-5555"
+      }
+    }
+  },
+  "markdown": "941 for 2023: Employer's QUARTERLY Federal Tax Return\n\n950122\nOMB No. 1545-0029\n\nForm\n(Rev. March 2023)\n\nUTI\n\nDepartment of the Treasury - Internal Revenue Service\n\nReport for this Quarter of 2023\n(Check one.)\n\n- [x]\n1: January, February, March\n\n- [ ] 2: April, May, June\n\n- [ ] 3: July, August, September\n\n- [ ] 4: October, November, December\n\nGo .. . instructions : and ..\nthe latest information.\n\nEmployer identification number (EIN) 1\n\n2\n\n-\n\n3\n\n4\n\n5\n\n6\n\n7\n\n8\n\n9\n\nName (not your trade name)\n\nSAMPLE NAME\n\nTrade name (if any)\n\nSAMPLE TRADE LLC\n\nAddress\n\n123 ANY STREET\n\nAPT 123\n\nNumber\n\nStreet\n\nSuite or room number\n\nFAKE CITY\n\nNY\n\n12345\n\nCity\n\nState\n\nZIP code\n\nForeign country name\n\nForeign province/county\n\nForeign postal code\n\nPart 1:\n\nAnswer these questions for this quarter.\n\n1 Number of employees who received wages, tips, or other compensation for the pay period\nincluding: Mar. 12 (Quarter 1), June 12 (Quarter 2), Sept. 12 (Quarter 3), or Dec. 12 (Quarter 4) 1\n100\n\n2 Wages, tips, and other compensation - - . . - . . . . . - . . . . . . 2\n10,000\n\n▪ 00\n\n3 Federal income tax withheld from wages, tips, and other compensation . . . . . . 3 10,000\n\n▪ 00\n\n4 If no wages, tips, and other compensation are subject to social security or Medicare tax\nCheck and go to line 6.\n\nColumn 1\nColumn 2\n\n5a Taxable social security wages* . . 1,000 ▪ 00\n\n× 0.124 =\n124 ▪ 00\n\n5a (i) Qualified sick leave wages* - 1,000 ▪ 00\n\n× 0.062 =\n\n62 u 00\n\n5a (ii) Qualified family leave wages* .\n\n1,000 ▪ 00\n\n× 0.062 =\n\n62 . 00\n\n5b\n\nTaxable social security tips . . .\n\n1,000 ▪ 00\n\n× 0.124 =\n\n124 ▪ 00\n\n5c Taxable Medicare wages & tips. . 1,000 ▪ 00\n\n× 0.029 =\n\n29 ▪\n\n00\n\n5d\n\nTaxable wages & tips subject to\nAdditional Medicare Tax withholding\n\n1,000 ▪ 00\n\n× 0.009 =\n\n9 ▪ 00\n\n*Include taxable qualified sick and\nfamily leave wages paid in this\nquarter of 2023 for leave taken\nafter March 31, 2021, and before\nOctober 1, 2021, on line 5a. Use\nlines 5a(i) and 5a(ii) only for taxable\nqualified sick and family leave\nwages paid in this quarter of 2023\nfor leave taken after March 31,\n2020, and before April 1, 2021.\n\n5e\nTotal social security and Medicare taxes. Add Column 2 from lines 5a, 5a(i), 5a(ii), 5b, 5c, and 5d\n5e\n410\n▪ 00\n\n5f Section 3121(q) Notice and Demand-Tax due on unreported tips (see instructions) . . 5f\n\n▪\n\n6 Total taxes before adjustments. Add lines 3, 5e, and 5f - . - . . . . . . . - . 6 10,410 ▪ 00\n\n7 Current quarter's adjustment for fractions of cents . . . . . . . . . . . . - 7\n\n▪\n\n8 Current quarter's adjustment for sick pay . . . . . . . . . - . . - . . -\n\n8 250\n▪ 00\n\n9 Current quarter's adjustments for tips and group-term life insurance . . . . . . . 9 180 ▪ 00\n\n10 Total taxes after adjustments. Combine lines 6 through 9 . - . . . . . . . . . 10\n\n10,840\n\n▪ 00\n\n11a Qualified small business payroll tax credit for increasing research activities. Attach Form 8974\n\n11a\n\n500\n▪ 00\n\n11b Nonrefundable portion of credit for qualified sick and family leave wages for leave taken\nbefore April 1, 2021 - . . . . . . . . . - . . - . . - . . - . . - 11b 140 ▪ 00\n\n11c Reserved for future use . . . . . . - . . . . . - . . - . . - . . - 11c\n\n▪\n\nYou MUST complete all three pages of Form 941 and SIGN it.\n\nFor Privacy Act and Paperwork Reduction Act Notice, see the back of the Payment Voucher.\n\nCat. No. 17001Z\n\nForm 941 (Rev. 3-2023)\n\nRead the separate instructions before you complete Form 941. Type or print within the boxes.\n\n<!-- PAGE BREAK -->\n\n9 5125\n\nName (not your trade name)\n\nEmployer identification number (EIN)\n12 - 3456789\n\nPart 1:\n\nAnswer these questions for this quarter. (continued)\n\n11d Nonrefundable portion of credit for qualified sick and family leave wages for leave taken\nafter March 31, 2021, and before October 1, 2021 . . . - . . - . . - . . . 11d\n180\n▪ 00\n\n11e Reserved for future use - . . . - . . - . - - . . . . - . . - . . - 11e\n\n11f Reserved for future use . . . . - . . - . - - . -\n\n11g Total nonrefundable credits. Add lines 11a, 11b, and 11d . . . . . . . . . . . 11g\n\n820\n\n00\n\n12 Total taxes after adjustments and nonrefundable credits. Subtract line 11g from line 10 . 12\n\n10,020\n\n▪ 00\n\n13a Total deposits for this quarter, including overpayment applied from a prior quarter and\noverpayments applied from Form 941-X, 941-X (PR), 944-X, or 944-X (SP) filed in the current quarter 13a\n\n175 00\n\n13b Reserved for future use . . . . . . . . . . . . . . . . . . . . . . 13b\n\n13c Refundable portion of credit for qualified sick and family leave wages for leave taken\nbefore April 1, 2021 . - . . . . . . . . . . . . . . . . . . . . . 13c\n\n75\n\n00\n\n13d Reserved for future use . . . . . . . . . . . . . . . . . . . . . . 13d\n\n13e Refundable portion of credit for qualified sick and family leave wages for leave taken\nafter March 31, 2021, and before October 1, 2021 . - . . - . . - . . . . . . 13e\n\n75\n\n00\n\n13f Reserved for future use - . . - . . - . . - . . . . . . . . . . . . 13f\n\n13g Total deposits and refundable credits. Add lines 13a, 13c, and 13e . . . . . . . .\n\n13g\n\n325\n\n00\n\n13h Reserved for future use - . . - . . - . . - . . . . . . . . . . . . 13h\n\n13i Reserved for future use - - . - - . - - . . - . - . . . . . . . . . 13i\n\n14 Balance due. If line 12 is more than line 13g, enter the difference and see instructions . . .\n\n14\n\n9,695\n\n00\n\n15 Overpayment. If line 13g is more than line 12, enter the difference\n\nCheck one:\n\nApply to next return.\n\nSend a refund.\n\nPart 2:\n\nTell us about your deposit schedule and tax liability for this quarter.\n\nIf you're unsure about whether you're a monthly schedule depositor or a semiweekly schedule depositor, see section 11 of Pub. 15.\n\n16 Check one:\n\n- [ ]\nLine 12 on this return is less than $2,500 or line 12 on the return for the prior quarter was less than $2,500,\nand you didn't incur a $100,000 next-day deposit obligation during the current quarter. If line 12 for the prior\nquarter was less than $2,500 but line 12 on this return is $100,000 or more, you must provide a record of your\nfederal tax liability. If you're a monthly schedule depositor, complete the deposit schedule below; if you're a\nsemiweekly schedule depositor, attach Schedule B (Form 941). Go to Part 3.\n\n- [ ] You were a monthly schedule depositor for the entire quarter. Enter your tax liability for each month and total\nliability for the quarter, then go to Part 3.\n\nTax liability:\n\nMonth 1\n\n▪\n\nMonth 2\n\n▪\n\nMonth 3\n\n▪\n\nTotal liability for quarter\n▪\n\nTotal must equal line 12.\n\n- [x]\nYou were a semiweekly schedule depositor for any part of this quarter. Complete Schedule B (Form 941),\nReport of Tax Liability for Semiweekly Schedule Depositors, and attach it to Form 941. Go to Part 3.\n\nYou MUST complete all three pages of Form 941 and SIGN it.\n\nPage 2\n\nForm 941 (Rev. 3-2023)\n\nSAMPLE NAME\n\n<!-- PAGE BREAK -->\n\n9 [blank] 922\n\n<table><tr><td>Name (not your trade name)</td><td>Employer identification number (EIN)</td></tr><tr><td>SAMPLE NAME</td><td>12 - 3456789</td></tr></table>\n\nPart 3:\n\nTell us about your business. If a question does NOT apply to your business, leave it blank.\n\n17 If your business has closed or you stopped paying wages . ..............\n\n- [ ] Check here, and\nenter the final date you paid wages / / ; also attach a statement to your return. See instructions.\n\n18 If you're a seasonal employer and you don't have to file a return for every quarter of the year . . . [x] Check here.\n\n19 Qualified health plan expenses allocable to qualified sick leave wages for leave taken before April 1, 2021\n\n19\n100\n▪ 00\n\n20 Qualified health plan expenses allocable to qualified family leave wages for leave taken before April 1, 2021\n\n20\n100\n▪ 00\n\n21 Reserved for future use . . . . . . . . . . . . . . . . . . . . . .\n21\n\n▪\n\n22 Reserved for future use . . . . . . . . . . . . . . . . . . . . . . 22\n\n▪\n\n23 Qualified sick leave wages for leave taken after March 31, 2021, and before October 1, 2021\n\n23\n\n100\n▪ 00\n\n24 Qualified health plan expenses allocable to qualified sick leave wages reported on line 23\n\n24\n\n100\n\n▪ 00\n\n25 Amounts under certain collectively bargained agreements allocable to qualified sick\nleave wages reported on line 23 . . - . . - . . - . . - . . - . . - .\n\n25\n\n100\n\n▪ 00\n\n26 Qualified family leave wages for leave taken after March 31, 2021, and before October 1, 2021\n\n26\n\n100\n▪ 00\n\n27 Qualified health plan expenses allocable to qualified family leave wages reported on line 26\n27 100\n\n▪ 00\n\n28 Amounts under certain collectively bargained agreements allocable to qualified family\nleave wages reported on line 26 . . . . . . . . . . . . . . . . . . . 28\n\n100\n\n▪ 00\n\nPart 4:\n\nMay we speak with your third-party designee?\n\nDo you want to allow an employee, a paid tax preparer, or another person to discuss this return with the IRS? See the instructions\nfor details.\n\n- [x] Yes. Designee's name and phone number JOHN SAMPLE\n\n333-444-5555\n\nSelect a 5-digit personal identification number (PIN) to use when talking to the IRS. 1 2 3 4 5\n- [ ] No.\n\nPart 5:\n\nSign here. You MUST complete all three pages of Form 941 and SIGN it.\n\nUnder penalties of perjury, I declare that I have examined this return, including accompanying schedules and statements, and to the best of my knowledge\nand belief, it is true, correct, and complete. Declaration of preparer (other than taxpayer) is based on all information of which preparer has any knowledge.\n\nSign your\nname here\n\nSample Name\n\nPrint your\nname here\nPrint your\ntitle here\nSAMPLE NAME\nMANAGER\n\nDate 03 / 31 / 2023\n\nBest daytime phone\n\n333-444-5555\n\nPaid Preparer Use Only\n\nPreparer's name\n\nSMITH\n\nSAMPLE\n\nPreparer's signature\nSamole Smith\n\nFirm's name (or yours\nif self-employed)\n\nSAMPLE FIRM LLC\n\nAddress\n123 ANY SOUTH STREET APT 11\n\nCity\nANY CITY\n\nState\n\nNY\n\nCheck if you're self-employed - . .\n- [ ]\n\nPTIN\nP01234567\n\nDate 03 / 31 / 2023\n\nEIN\n12-3456789\n\nPhone\n\n222-222-2222\n\nZIP code\n\n12345-6789\n\nPage 3\n\nForm 941 (Rev. 3-2023)\n\n<!-- doc_id=parse-01mad7wxyrj3nhy7eqz19047yt -->",
+  "metadata": {
+    "job_id": "extract-01mad7xyfqrqgt7qr30yb9ddyh",
+    "version": null,
+    "model_version": "extract-20261111",
+    "duration_ms": 87017,
+    "doc_id": "parse-01mad7wxyrj3nhy7eqz19047yt",
+    "credit_usage": 0.0,
+    "billing": {
+      "service_tier": "standard",
+      "total_credits": 4.2,
+      "input_markdown_chars": null,
+      "output_extraction_chars": null
+    },
+    "input_markdown_chars": 9922,
+    "output_extraction_chars": 2151,
+    "range_units": "unicode_codepoints",
+    "openapi_spec": "https://api.ade.landing.ai/openapi.json",
+    "filename": "inline_markdown.md",
+    "org_id": "u3z0u1hn4acl"
+  },
+  "output_ref": null,
+  "schema_violation_error": null,
+  "warnings": []
+}

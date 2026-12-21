@@ -17,9 +17,8 @@
   "feature_page": 1,
   "fields": [
     {
-      "path": "ein",
-      "label": "Employer Identification Number",
-      "occurrence": 0
+      "path": "issuer.agency",
+      "label": "Issuing agency"
     },
     {
       "path": "entity.legal_name",
@@ -27,14 +26,12 @@
       "occurrence": 0
     },
     {
-      "path": "notice.notice_number",
-      "label": "Notice number",
-      "occurrence": 0
+      "path": "issuer.office_address",
+      "label": "IRS office address"
     },
     {
-      "path": "notice.form",
-      "label": "Application form",
-      "occurrence": 0
+      "path": "required_filings[0].due_date",
+      "label": "First filing due date"
     },
     {
       "path": "required_filings[0].form",
@@ -60,12 +57,21 @@
       "pages": 3,
       "service_tier": "standard",
       "parse_credits": 3.1,
-      "extract_credits": 1.8
+      "extract_credits": 1.7
     },
     {
       "parse_model": "dpt-3-verity-20261111",
       "extract_model": "extract-20261111",
       "path": "runs/dpt-3-verity-20261111/extract-20261111",
+      "pages": 3,
+      "service_tier": "standard",
+      "parse_credits": 1.1,
+      "extract_credits": 1.7
+    },
+    {
+      "parse_model": "dpt-3-verity-20261125",
+      "extract_model": "extract-20261111",
+      "path": "runs/dpt-3-verity-20261125/extract-20261111",
       "pages": 3,
       "service_tier": "standard",
       "parse_credits": 1.1,

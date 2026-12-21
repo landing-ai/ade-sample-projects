@@ -1,15 +1,20 @@
 # Service Instructions
 
 # APG/GPG 14 SEER
-# Gas Electric Package Units
-# with R-410A Refrigerant
-# & Accessories
+Gas Electric Package Units
+with R-410A Refrigerant
+& Accessories
 
-<figure type="ILLUSTRATION">Intertek ETL listed mark (C ETL US, LISTED) with the word Intertek beneath it, located at the upper right. 
+<figure type="DIAGRAM">
+ETL Listed C US Intertek
 
-<description>Line drawing of a rooftop packaged HVAC unit, box-shaped with a flat top panel. A large circular fan guard with radial wire grille sits near the top left of the roof. The front-left panel has two vertical access panels with rounded corners, and two angled duct hoods or louvered outlets protrude from the left-center face. Two round pipe fittings sit at the bottom left of the front face. On the right side, two large rectangular openings with flanged frames are cut into the side panel, one lower and one higher. A small round port is on the vertical seam at the center front. The unit sits on a plain rectangular base rail.</description></figure>
+<description>Line drawing of a rooftop packaged HVAC unit with a fan guard grille on top, access panels on the sides, and two rectangular ductwork openings on the right side. The ETL Listed mark with Intertek appears at the upper right.</description>
+</figure>
 
-This Forced Air Central Unit Design Complies With Requirements Embodied in The American National Standard / National Standard of Canada Shown Below. **ANSI Z21.47•CSA-2.3 Central Furnaces**
+This Forced Air Central Unit Design Complies With
+Requirements Embodied in The American National
+Standard / National Standard of Canada Shown Below.
+**ANSI Z21.47•CSA-2.3 Central Furnaces**
 
 This manual is to be used by qualified, professionally trained HVAC technicians only. Goodman does not assume any responsibility for property damage or personal injury due to improper service procedures or services performed by an unqualified person.
 
@@ -26,21 +31,23 @@ COOLING ANALYSIS CHART
 
 <table>
 <tr><td>Complaint</td><td colspan="7">No Cooling</td><td colspan="9">Unsatisfactory Cooling System Operating Pressures</td><td rowspan="2">Test Method<br>Remedy</td><td rowspan="2">See Service Procedure Ref.</td></tr>
-<tr><td>POSSIBLE CAUSE<br>DOTS IN ANALYSIS GUIDE INDICATE "POSSIBLE CAUSE"</td><td>System will not start</td><td>Compressor will not start - fan runs</td><td>Comp. and Cond. Fan will not start</td><td>Evaporator fan will not start</td><td>Condenser fan will not start</td><td>Compressor runs - goes off on overload</td><td>Compressor cycles on overload</td><td>System runs continuously - little cooling</td><td>Too cool and then too warm</td><td>Not cool enough on warm days</td><td>Certain areas too cool, others too warm</td><td>Compressor is noisy</td><td>Low suction pressure</td><td>Low head pressure</td><td>High suction pressure</td><td>High head pressure</td></tr>
-<tr><td>Power Failure</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Voltage</td><td>S-1</td></tr>
+<tr><td>POSSIBLE CAUSE
+
+DOTS IN ANALYSIS GUIDE INDICATE "POSSIBLE CAUSE"</td><td>System will not start</td><td>Compressor will not start - fan runs</td><td>Comp. and Cond. Fan will not start</td><td>Evaporator fan will not start</td><td>Condenser fan will not start</td><td>Compressor runs - goes off on overload</td><td>Compressor cycles on overload</td><td>System runs continuously - little cooling</td><td>Too cool and then too warm</td><td>Not cool enough on warm days</td><td>Certain areas too cool, others too warm</td><td>Compressor is noisy</td><td>Low suction pressure</td><td>Low head pressure</td><td>High suction pressure</td><td>High head pressure</td></tr>
+<tr><td>Power Failure</td><td>•</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Voltage</td><td>S-1</td></tr>
 <tr><td>Blow n Fuse</td><td>●</td><td></td><td>●</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Inspect Fuse Size &amp; Type</td><td>S-4</td></tr>
 <tr><td>Loose Connection</td><td>●</td><td></td><td></td><td>●</td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Inspect Connection - Tighten</td><td>S-2</td></tr>
 <tr><td>Shorted or Broken Wires</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Circuits With Ohmmeter</td><td>S-3</td></tr>
 <tr><td>Open Overload</td><td></td><td>●</td><td></td><td>●</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Continuity of Overload</td><td>S-17A</td></tr>
-<tr><td>Faulty Thermostat</td><td>●</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td>[image: black dot]</td><td>[image: black dot]</td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test continuity of Thermostat &amp; Wiring</td><td>S-3</td></tr>
-<tr><td>Faulty Transformer</td><td>●</td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Check control circuit w ith voltmeter</td><td>S-4</td></tr>
+<tr><td>Faulty Thermostat</td><td>●</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td>●</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test continuity of Thermostat &amp; Wiring</td><td>S-3</td></tr>
+<tr><td>Faulty Transformer</td><td>●</td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Check control circuit with voltmeter</td><td>S-4</td></tr>
 <tr><td>Shorted or Open Capacitor</td><td></td><td>●</td><td></td><td></td><td>●</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Capacitor</td><td>S-15</td></tr>
 <tr><td>Shorted or Grounded Compressor</td><td></td><td>●</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Motor Windings</td><td>S-17B</td></tr>
 <tr><td>Compressor Stuck</td><td>●</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Use Test Cord</td><td>S-17D</td></tr>
 <tr><td>Faulty Compressor Contactor</td><td>●</td><td>●</td><td></td><td></td><td>●</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test continuity of Coil &amp; Contacts</td><td>S-7, S-8</td></tr>
 <tr><td>2nd Stage Compressor Not Energized</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>●</td><td></td><td></td><td></td><td>●</td><td>●</td><td></td><td>Test Unloader Solenoid (2 stage compressor only)</td><td>S-17C</td></tr>
 <tr><td>Faulty Ignition Control</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Ignition Control</td><td>S-313</td></tr>
-<tr><td>Open Control Circuit</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Control Circuit w ith Voltmeter</td><td>S-4</td></tr>
+<tr><td>Open Control Circuit</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Control Circuit with Voltmeter</td><td>S-4</td></tr>
 <tr><td>Low Voltage</td><td></td><td>●</td><td></td><td></td><td></td><td>●</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Voltage</td><td>S-1</td></tr>
 <tr><td>Faulty Evap. Fan Motor</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td>Repair or Replace</td><td>S-16</td></tr>
 <tr><td>Shorted or Grounded Fan Motor</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>●</td><td>Test Motor Windings</td><td>S-16</td></tr>
@@ -50,7 +57,7 @@ COOLING ANALYSIS CHART
 <tr><td>Dirty Air Filter</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>●</td><td>●</td><td></td><td>●</td><td></td><td></td><td></td><td>Inspect Filter-Clean or Replace</td><td></td></tr>
 <tr><td>Dirty Indoor Coil</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>●</td><td>●</td><td></td><td>●</td><td></td><td></td><td></td><td>Inspect Coil - Clean</td><td></td></tr>
 <tr><td>Not enough air across Indoor Coil</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>●</td><td>●</td><td></td><td>●</td><td></td><td></td><td></td><td>Speed Blow er, Check Duct Static Press</td><td>S-200</td></tr>
-<tr><td>Too much air across Indoor Coil</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>Reduce Blow er Speed</td><td>S-200</td></tr>
+<tr><td>Too much air across Indoor Coil</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>Reduce Blower Speed</td><td>S-200</td></tr>
 <tr><td>Overcharge of Refrigerant</td><td></td><td></td><td></td><td></td><td></td><td>●</td><td>●</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td>●</td><td>●</td><td>Recover Part of Charge</td><td>S-113</td></tr>
 <tr><td>Dirty Outdoor Coil</td><td></td><td></td><td></td><td></td><td></td><td>●</td><td>●</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td>●</td><td>Inspect Coil - Clean</td><td></td></tr>
 <tr><td>Noncondensibles</td><td></td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td>●</td><td>Recover Charge, Evacuate, Recharge</td><td>S-114</td></tr>
@@ -76,13 +83,13 @@ COOLING ANALYSIS CHART
 
 # SERVICING
 
-# GAS HEATING ANALYSIS CHART
+**GAS HEATING ANALYSIS CHART**
 
 <table>
 <tr><td>Complaint</td><td colspan="3">No Heat</td><td colspan="6">Unsatisfactory Heat</td><td rowspan="2">Test Method<br>Remedy</td><td rowspan="2">See Service Procedure Reference</td></tr>
 <tr><td>POSSIBLE CAUSE
 
-DOTS IN ANALYSIS GUIDE INDICATE "POSSIBLE CAUSE"</td><td>System Will Not Start</td><td>Burner Won't Ignite</td><td>Burner Ignites-Locks Out</td><td>Burner Shuts Off prior to T'Stat being Satasfied</td><td>Short Cycles</td><td>Long Cycles</td><td>Soot and /or Fumes</td><td>To Much Heat</td><td>Not Enough Heat</td></tr>
+DOTS IN ANALYSIS GUIDE INDICATE "POSSIBLE CAUSE"</td><td>System Will Not Start</td><td>Burner Won't Ignite</td><td>Burner Ignites-Locks Out</td><td>Burner Shuts Off prior to T'Stat being Satasfie</td><td>Short Cycles</td><td>Long Cycles</td><td>Soot and /or Fumes</td><td>To Much Heat</td><td>Not Enough Heat</td></tr>
 <tr><td>Power Failure</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Voltage</td><td>S-1</td></tr>
 <tr><td>Blow n Fuse</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Voltage</td><td>S-4</td></tr>
 <tr><td>Loose Connection</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Check Wiring</td><td>S-2</td></tr>
@@ -97,7 +104,7 @@ DOTS IN ANALYSIS GUIDE INDICATE "POSSIBLE CAUSE"</td><td>System Will Not Start</
 <tr><td>Faulty Flame Sensor</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Flame Sensor</td><td>S-314</td></tr>
 <tr><td>Faulty Ignition Control</td><td>●</td><td>●</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Control</td><td>S-313</td></tr>
 <tr><td>Gas Valve or Gas Supply Shut Off</td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Turn Valves to On Position</td><td>S-304</td></tr>
-<tr><td>Faulty Induced Draft Blower</td><td>●</td><td>●</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td>Test Blow er</td><td>S-303</td></tr>
+<tr><td>Faulty Induced Draft Blower</td><td>●</td><td>●</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td>Test Blower</td><td>S-303</td></tr>
 <tr><td>Dirty Flame Sensor, Low uA</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>Clean Flame Sensor</td><td>S-314</td></tr>
 <tr><td>Flame Sensor not in Flame, Low uA</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test/Adjust Position of Flame Sensor</td><td>S-314</td></tr>
 <tr><td>Faulty Gas Valve</td><td></td><td>●</td><td></td><td></td><td></td><td></td><td>[image: black circle]</td><td></td><td>[image: black circle]</td><td>Replace Gas Valve</td><td>S-304</td></tr>
@@ -124,27 +131,27 @@ DOTS IN ANALYSIS GUIDE INDICATE "POSSIBLE CAUSE"</td><td>System Will Not Start</
 
 # SERVICING
 
-**Table of Contents**
+Table of Contents
 
 <table>
-<tr><td>S-1</td><td>Checking Voltage ...</td><td>35</td><td>S-105B</td><td>Thermostatic Expansion Valve ...</td><td>45</td></tr>
-<tr><td>S-2</td><td>Checking Wiring ...</td><td>36</td><td>S-106</td><td>Overfeeding ...</td><td>47</td></tr>
+<tr><td>S-1</td><td>Checking Voltage ...................................</td><td>35</td><td>S-105B</td><td>Thermostatic Expansion Valve ...</td><td>45</td></tr>
+<tr><td>S-2</td><td>Checking Wiring ...................................</td><td>36</td><td>S-106</td><td>Overfeeding ...</td><td>47</td></tr>
 <tr><td>S-3</td><td>Checking Thermostat, Wiring &amp; Anticipator ..</td><td>36</td><td>S-107</td><td>Underfeeding ...</td><td>47</td></tr>
-<tr><td>S-3A</td><td>Thermostat &amp; Wiring ...</td><td>36</td><td>S-108</td><td>Superheat ...</td><td>47</td></tr>
-<tr><td>S-3B</td><td>Cooling Anticipator ...</td><td>36</td><td>S-109</td><td>Checking Subcooling ...</td><td>49</td></tr>
-<tr><td>S-3C</td><td>Heating Anticipator ...</td><td>36</td><td>S-110</td><td>Checking Expansion Valve Operation ...</td><td>49</td></tr>
-<tr><td>S-4</td><td>Checking Transformer &amp; Control Circuit ...</td><td>37</td><td>S-111</td><td>Fixed Orifice Restriction Devices ...</td><td>49</td></tr>
-<tr><td>S-7</td><td>Checking Contactor and/or Relays ...............</td><td>37</td><td>S-112</td><td>Checking Restricted Liquid Line ...</td><td>50</td></tr>
-<tr><td>S-8</td><td>Checking Contactor Contacts ...........................</td><td>37</td><td>S-113</td><td>Refrigerant Overcharge ...</td><td>50</td></tr>
-<tr><td>S-9</td><td>Checking Fan Relay Contact ............................</td><td>38</td><td>S-114</td><td>Non-condensables ...</td><td>50</td></tr>
-<tr><td>S-12</td><td>Checking High Pressure Control ...................</td><td>38</td><td>S-115</td><td>Compressor Burnout ...</td><td>50</td></tr>
-<tr><td>S-13</td><td>Checking Low Pressure Control ......................</td><td>38</td><td>S-200</td><td>Checking Extednal Static Pressure ...</td><td>51</td></tr>
-<tr><td>S-15</td><td>Checking Capacitor ............................................</td><td>38</td><td>S-201</td><td>Checking Temperature Rise ...</td><td>51</td></tr>
-<tr><td>S-15A</td><td>Resistance Check ............................................</td><td>39</td><td>S-300</td><td>Testing Primary Limit ...</td><td>52</td></tr>
+<tr><td>S-3A</td><td>Thermostat &amp; Wiring ...................................</td><td>36</td><td>S-108</td><td>Superheat ...</td><td>47</td></tr>
+<tr><td>S-3B</td><td>Cooling Anticipator ...................................</td><td>36</td><td>S-109</td><td>Checking Subcooling ...</td><td>49</td></tr>
+<tr><td>S-3C</td><td>Heating Anticipator ...................................</td><td>36</td><td>S-110</td><td>Checking Expansion Valve Operation ...</td><td>49</td></tr>
+<tr><td>S-4</td><td>Checking Transformer &amp; Control Circuit .......</td><td>37</td><td>S-111</td><td>Fixed Orifice Restriction Devices ...</td><td>49</td></tr>
+<tr><td>S-7</td><td>Checking Contactor and/or Relays ...</td><td>37</td><td>S-112</td><td>Checking Restricted Liquid Line ...................</td><td>50</td></tr>
+<tr><td>S-8</td><td>Checking Contactor Contacts ...</td><td>37</td><td>S-113</td><td>Refrigerant Overcharge ...................</td><td>50</td></tr>
+<tr><td>S-9</td><td>Checking Fan Relay Contact ...</td><td>38</td><td>S-114</td><td>Non-condensables ...................</td><td>50</td></tr>
+<tr><td>S-12</td><td>Checking High Pressure Control ...</td><td>38</td><td>S-115</td><td>Compressor Burnout ...................</td><td>50</td></tr>
+<tr><td>S-13</td><td>Checking Low Pressure Control ...</td><td>38</td><td>S-200</td><td>Checking Extedrnal Static Pressure ...................</td><td>51</td></tr>
+<tr><td>S-15</td><td>Checking Capacitor ...</td><td>38</td><td>S-201</td><td>Checking Temperature Rise ...................</td><td>51</td></tr>
+<tr><td>S-15A</td><td>Resistance Check ...</td><td>39</td><td>S-300</td><td>Testing Primary Limit ...................</td><td>52</td></tr>
 <tr><td>S-15B</td><td>Capacitance Check ...</td><td>39</td><td>S-301</td><td>Testing Auxiliary Limit ...</td><td>52</td></tr>
 <tr><td>S-16C</td><td>Checking ECM Motor Windings ...</td><td>40</td><td>S-302</td><td>Checking Flame Rollout Switch ...</td><td>53</td></tr>
 <tr><td>S-16D</td><td>Checking EEM Motors ...</td><td>40</td><td>S-303</td><td>Testing Inducer Motor ...</td><td>54</td></tr>
-<tr><td>S-17</td><td>Checking Compressor Windings ...</td><td>41</td><td>S-304</td><td>Testing Gas Valve</td><td>54</td></tr>
+<tr><td>S-17</td><td>Checking Compressor Windings ...</td><td>41</td><td>S-304</td><td>Testing Gas Valve ...</td><td>54</td></tr>
 <tr><td>S-17A</td><td>Resistance Test ...</td><td>41</td><td>S-305</td><td>Checking Main Burners ...</td><td>55</td></tr>
 <tr><td>S-17B</td><td>Ground Test ...</td><td>42</td><td>S-306</td><td>Checking Orifices ...</td><td>55</td></tr>
 <tr><td>S-17D</td><td>Operation Test ...</td><td>42</td><td>S-307</td><td>Checking Gas Pressure ...</td><td>56</td></tr>
@@ -160,9 +167,7 @@ DOTS IN ANALYSIS GUIDE INDICATE "POSSIBLE CAUSE"</td><td>System Will Not Start</
 **HIGH VOLTAGE!**
 **Disconnect ALL power before servicing or installing this unit. Multiple power sources may be present. Failure to do so may cause property damage, personal injury or death.**
 
-[icon: electric shock hazard hand symbol]
-s
-th.
+[icon: electric shock hazard warning hand with lightning bolt] s th.
 
 34
 
@@ -172,28 +177,30 @@ th.
 
 ## S-1 CHECKING VOLTAGE
 
-⚠ **WARNING**
+⚠ WARNING
 
-**HIGH VOLTAGE!**
-**Disconnect ALL power before servicing or installing this unit. Multiple power sources may be present. Failure to do so may cause property damage, personal injury or death.**
+HIGH VOLTAGE!
+Disconnect ALL power before servicing or installing this unit. Multiple power sources may be present. Failure to do so may cause property damage, personal injury or death.
 
 [icon: hand with electric shock]
 
-1. Remove doors, control panel cover, etc. from unit being tested.
+1. Remove doors, control panel cover, etc. from unit being tested. With power ON:
 
-With power ON:
-
-⚠ WARNING
+WARNING
 Line Voltage now present.
 
 2. Using a voltmeter, measure the voltage across terminals L1 and L2 of the contactor for single phase units, and L3, for 3 phase units.
+
 3. No reading - indicates open wiring, open fuse(s) no power or etc. from unit to fused disconnect service. Repair as needed.
+
 4. With ample voltage at line voltage connectors, energize the unit.
+
 5. Measure the voltage with the unit starting and operating, and determine the unit <u>Locked Rotor Voltage</u>.
 
    **Locked Rotor Voltage** is the actual voltage available at the compressor during starting, locked rotor, or a stalled condition. Measured voltage should be above minimum listed in chart below.
 
    To measure Locked Rotor Voltage attach a voltmeter to the run "R" and common "C" terminals of the compressor, or to the T<sub>1</sub> and T<sub>2</sub> terminals of the contactor. Start the unit and allow the compressor to run for several seconds, then shut down the unit. Immediately attempt to restart the unit while measuring the Locked Rotor Voltage.
+
 6. Voltmeter should read within the voltage tabulation as shown. If the voltage falls below the minimum voltage, check the line wire size. Long runs of undersized wire can cause low voltage. If wire size is adequate, notify the local power company in regards to either low or high voltage.
 
 <table>
@@ -206,44 +213,45 @@ Line Voltage now present.
 Three phase units require a balanced 3 phase power supply to operate. If the percentage of voltage imbalance exceeds 3% the unit must not be operated until the voltage condition is corrected.
 
 **Max. Voltage Deviation**
-
 **% Voltage =** <u>**From Average Voltage**</u> **X 100**
 **Imbalance** **Average Voltage**
-
 To find the percentage of imbalance, measure the incoming power supply.
+L1 - L2 = 240V
+L1 - L3 = 232V Avg. V = <u>710</u> **236.7**
+L2 - L3 = <u>238V</u> 3
+Total 710V
 
-  L1 - L2 = 240V
-  L1 - L3 = 232V          Avg. V = <u>710</u> **236.7**
-  L2 - <u>L3 = 238V</u>                    3
-  Total    710V
-
-To find Max. deviation:          240 - 236.7 = +3.3
+To find Max. deviation:        240 - 236.7 = +3.3
 232 - 236.7 = **-4.7**
 238 - 236.7 = +1.3
 
 Max deviation was 4.7V
 
-% Voltage Imbalance = <u>4.7</u> = **1.99%**
+% Voltage Imbalance = <u>4.7</u>     = **1.99%**
 236.7
 
 If the percentage of imbalance had exceeded 3%, it must be determined if the imbalance is in the incoming power supply or the equipment. To do this rotate the legs of the incoming power and retest voltage as shown below.
 
-<figure type="DIAGRAM">L1 - L2 = 240V
+<figure type="DIAGRAM">
+L1 - L2 = 240V
 L1 - L3 = 227V
 L2 - L3 = 238V
-
 Rotate all 3 incoming legs as shown.
-
 L1 - L2 = 227V
 L1 - L3 = 238V
 L2 - L3 = 240V
+L1
+L2
+L3
+L1
+L2
+L3
 
-
-
-<description>Wiring diagram showing a three-phase device at top with two rows of circular terminal holes in three vertical bays, and three screw terminals labeled L1, L2, L3 at its bottom edge. Below is a rectangular terminal block with three screw terminals labeled L1, L2, L3 at its bottom. Curved black wires connect the top terminals to the bottom block: the L1 wire from top goes to the bottom middle terminal L2 position, the L2 wire goes to the bottom position L3-adjacent terminal, and the L3 wire crosses diagonally down-left to bottom-left terminal L1, showing the legs rotated. The top text block lists voltages before rotation, and the bottom text block lists voltages after rotation.</description></figure>
+<description>Wiring diagram with two three-phase terminal blocks, the upper one with three rows of circular terminals and the lower one with three terminals. Each block's terminals are labelled L1, L2, L3. The wires from the upper terminals cross over to the lower terminals: upper L1 runs to lower L2, upper L2 runs to lower L3, and upper L3 runs diagonally to lower L1. The upper voltage readings are the pre-rotation values and the lower readings are the post-rotation values.</description>
+</figure>
 
 By the voltage readings we see that the imbalance rotated or traveled with the switching of the incoming legs. Therefore the imbalance lies within the incoming power supply.
 
 35
 
-<!-- doc_id=parse-01m7ryza0kwdmj2cqg35rwydq4 -->
+<!-- doc_id=parse-01mad6gnnjtek9tqqasesdrbmg -->

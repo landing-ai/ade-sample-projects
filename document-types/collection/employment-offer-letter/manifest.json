@@ -55,11 +55,7 @@
   "fields": [
     {
       "path": "offer.designation",
-      "label": "Designation",
-      "occurrence": {
-        "pro": 0,
-        "verity": 1
-      }
+      "label": "Designation"
     },
     {
       "path": "offer.place_of_posting",
@@ -100,7 +96,7 @@
       "pages": 5,
       "service_tier": "standard",
       "parse_credits": 5.3,
-      "extract_credits": 3.9
+      "extract_credits": 4.0
     },
     {
       "parse_model": "dpt-3-verity-20261111",
@@ -110,6 +106,15 @@
       "service_tier": "standard",
       "parse_credits": 1.9,
       "extract_credits": 4.0
+    },
+    {
+      "parse_model": "dpt-3-verity-20261125",
+      "extract_model": "extract-20261111",
+      "path": "runs/dpt-3-verity-20261125/extract-20261111",
+      "pages": 5,
+      "service_tier": "standard",
+      "parse_credits": 1.9,
+      "extract_credits": 3.9
     }
   ]
 }

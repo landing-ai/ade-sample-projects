@@ -11,12 +11,12 @@ Greenville, SC 29607
 <tr><td>E</td><td>384881 KS BUTTER</td><td>10.39 E</td></tr>
 <tr><td></td><td>SUBTOTAL</td><td>38.48</td></tr>
 <tr><td></td><td>TAX</td><td>0.00</td></tr>
-<tr><td></td><td>**** TOTAL</td><td>38.48</td></tr>
+<tr><td></td><td>**** TOTAL</td><td></td></tr>
 </table>
 
 XXXXXXXXXXXX2398 CHIP Read
 AID: A0000000031010
-Seq# 9927 App#: 86123C
+Seq#: 9927 App#: 86123C
 Costco Visa Resp: APPROVED
 Tran ID#: 909000009927...
 Merchant ID: 991005
@@ -25,6 +25,6 @@ APPROVED - Purchase
 AMOUNT: $38.48
 03/31/2019 10:31 1005 9 45 56
 
-Costco Visa 38.48
+- Costco Visa 38.48
 
-<!-- doc_id=parse-01m7rwqrgs9p5j0g0hbk6d52hb -->
+<!-- doc_id=parse-01mad5gh1gbn7nnee7tn5btsst -->

@@ -1,11 +1,11 @@
 Case 26-10409-LSS    Doc 296-1    Filed 07/24/26    Page 1 of 64
 
-***Execution Version***
+*Execution Version*
 
 **DISCLOSURE SCHEDULES**
-to
+**to**
 **ASSET PURCHASE AGREEMENT**
-by and among
+**by and among**
 **FINCH THERAPEUTICS GROUP, INC.,**
 **FINCH THERAPEUTICS, INC.,**
 **FINCH THERAPEUTICS HOLDINGS LLC, and**
@@ -25,9 +25,9 @@ by and among
 
 Case 26-10409-LSS    Doc 296-1    Filed 07/24/26    Page 2 of 64
 
-**<u>DISCLOSURE SCHEDULES</u>**
+# **<u>DISCLOSURE SCHEDULES</u>**
 
-Reference is hereby made to that certain Asset Purchase Agreement (the “<u>Agreement</u>”), dated as of July 20, 2026, by and among Finch Therapeutics Group, Inc., a Delaware corporation, Finch Therapeutics, Inc., a Delaware corporation, Finch Therapeutics Holdings LLC, a Delaware limited liability company, and Finch Research and Development LLC, a Delaware limited liability company (each a “<u>Seller</u>” and collectively, the “<u>Sellers</u>”), and Ferring Asset Holding LLC, a Delaware limited liability company (the “<u>Purchaser</u>” and, together with Sellers, the “<u>Parties</u>”). Included herein are the schedules to the Agreement (collectively, the “<u>Disclosure Schedules</u>”). Capitalized terms used herein and not otherwise defined shall have the meanings set forth in the Agreement.
+Reference is hereby made to that certain Asset Purchase Agreement (the "<u>Agreement</u>"), dated as of July 20, 2026, by and among Finch Therapeutics Group, Inc., a Delaware corporation, Finch Therapeutics, Inc., a Delaware corporation, Finch Therapeutics Holdings LLC, a Delaware limited liability company, and Finch Research and Development LLC, a Delaware limited liability company (each a "<u>Seller</u>" and collectively, the "<u>Sellers</u>"), and Ferring Asset Holding LLC, a Delaware limited liability company (the "<u>Purchaser</u>" and, together with Sellers, the "<u>Parties</u>"). Included herein are the schedules to the Agreement (collectively, the "<u>Disclosure Schedules</u>"). Capitalized terms used herein and not otherwise defined shall have the meanings set forth in the Agreement.
 
 These Disclosure Schedules are qualified in their entirety by reference to the Agreement, and are not intended to constitute, and shall not be construed as constituting, representations and warranties of Sellers, except to the extent provided in the Agreement.
 
@@ -37,14 +37,13 @@ The schedules attached hereto form an integral part of the Disclosure Schedules.
 
 Case 26-10409-LSS Doc 296-1 Filed 07/24/26 Page 3 of 64
 
-# <u>Schedule 1.1(b)</u>
-
-## Assigned Agreements
+**<u>Schedule 1.1(b)</u>**
+**Assigned Agreements**
 
 <table>
 <tr><td>Contract or Lease Counterparty(ies)</td><td>Title/Description of Contract or Lease</td></tr>
-<tr><td>Regents of the University of Minnesota<br>c/o Technology Commercialization<br>200 Oak St SE, Ste 280<br>Minneapolis, MN 55455<br>Regents of the University of Minnesota<br>295 W Bank Office Bldg.<br>1300 S 2nd St<br>Minneapolis, MN 55454<br>Attn: Jane Sample<br>Regents of the University of Minnesota<br>Office of the General Counsel<br>360 McNamara Alumni Center<br>200 Oak Street SE<br>Minneapolis, MN 55455<br>Attn: Director, Transactional Law Services</td><td>Amended and Restated Exclusive License Agreement (together with all amendments, supplements, modifications, addenda, schedules, and exhibits thereto)</td></tr>
-<tr><td>Skysong Innovations, LLC<br>d/b/a Arizona Technology Enterprises<br>1475 N Scottsdale Rd, Ste 200<br>Scottsdale, AZ 85257<br>Attn: Chief Executive Officer<br>John Sample, VP and Chief Patent Counsel<br>Alex Q. Sample</td><td>Exclusive License Agreement (together with all amendments, supplements, modifications, addenda, schedules, and exhibits thereto)</td></tr>
+<tr><td>Regents of the University of Minnesota c/o Technology Commercialization 200 Oak St SE, Ste 280 Minneapolis, MN 55455<br>Regents of the University of Minnesota 295 W Bank Office Bldg. 1300 S 2nd St Minneapolis, MN 55454 Attn: Jane Sample<br>Regents of the University of Minnesota Office of the General Counsel 360 McNamara Alumni Center 200 Oak Street SE Minneapolis, MN 55455 Attn: Director, Transactional Law Services</td><td>Amended and Restated Exclusive License Agreement (together with all amendments, supplements, modifications, addenda, schedules, and exhibits thereto)</td></tr>
+<tr><td>Skysong Innovations, LLC<br>d/b/a Arizona Technology Enterprises 1475 N Scottsdale Rd, Ste 200 Scottsdale, AZ 85257 Attn: Chief Executive Officer<br>John Sample, VP and Chief Patent Counsel<br>Alex Q. Sample</td><td>Exclusive License Agreement (together with all amendments, supplements, modifications, addenda, schedules, and exhibits thereto)</td></tr>
 </table>
 
 <!-- PAGE BREAK -->
@@ -53,7 +52,7 @@ Case 26-10409-LSS Doc 296-1 Filed 07/24/26 Page 4 of 64
 
 # <u>Schedule 1.1(e)</u>
 
-## **Intellectual Property**
+## Intellectual Property
 
 <u>Patents</u>
 
@@ -84,7 +83,7 @@ Case 26-10409-LSS    Doc 296-1    Filed 07/24/26    Page 56 of 64
 
   1. www.finchtherapeutics.com
 
-# **Software**
+## **Software**
 
 None.
 
@@ -92,18 +91,18 @@ None.
 
 Case 26-10409-LSS Doc 296-1 Filed 07/24/26 Page 57 of 64
 
-Schedule 1.2(c)
+<u>**Schedule 1.2(c)**</u>
 
-Excluded Insurance Policies
+**Excluded Insurance Policies**
 
 <table>
 <tr><td>Type of Coverage</td><td>Insurer</td><td>Policy Number</td><td>Policy Term</td></tr>
-<tr><td><u>Global Package Policy</u><br>Commercial Property<br>General Liability<br>Employee Benefits Liability</td><td>Great Northern Insurance Company (Chubb)</td><td>3604-39-95</td><td>9/22/2025 – 9/22/2026</td></tr>
-<tr><td>Automobile</td><td>Federal Insurance Company</td><td>73595419</td><td>9/22/2025 – 9/22/2026</td></tr>
-<tr><td>Workers' Compensation</td><td>Federal Insurance Company</td><td>71757541</td><td>9/22/2025 – 9/22/2026</td></tr>
-<tr><td>Umbrella Liability</td><td>Federal Insurance Company</td><td>93648026</td><td>9/22/2025 – 9/22/2026</td></tr>
-<tr><td>Products Liability</td><td>Federal Insurance Company</td><td>93648026</td><td>9/22/2025 – 9/22/2026</td></tr>
-<tr><td>Environmental Liability</td><td>Tokia Marine Specialty via PHLY E&amp;S</td><td>PPK2323261</td><td>9/22/2025 – 9/22/2026</td></tr>
+<tr><td><u>Global Package Policy</u><br>Commercial Property<br>General Liability<br>Employee Benefits Liability</td><td>Great Northern Insurance Company (Chubb)</td><td>3604-39-95</td><td>9/22/2025 - 9/22/2026</td></tr>
+<tr><td>Automobile</td><td>Federal Insurance Company</td><td>73595419</td><td>9/22/2025 - 9/22/2026</td></tr>
+<tr><td>Workers' Compensation</td><td>Federal Insurance Company</td><td>71757541</td><td>9/22/2025 - 9/22/2026</td></tr>
+<tr><td>Umbrella Liability</td><td>Federal Insurance Company</td><td>93648026</td><td>9/22/2025 - 9/22/2026</td></tr>
+<tr><td>Products Liability</td><td>Federal Insurance Company</td><td>93648026</td><td>9/22/2025 - 9/22/2026</td></tr>
+<tr><td>Environmental Liability</td><td>Tokia Marine Specialty via PHLY E&amp;S</td><td>PPK2323261</td><td>9/22/2025 - 9/22/2026</td></tr>
 <tr><td>Primary D&amp;O $5M</td><td>National Union Fire Insurance Company of Pittsburgh PA;<br>American International Group, Inc</td><td>06-584-17-94</td><td>3/19/2026 - 3/19/2028</td></tr>
 <tr><td>Excess D&amp;O $5M xs $5M</td><td>Berkshire Hathaway Specialty Insurance Company; Berkshire Hathaway Insurance Group</td><td>47-EPC-327338-03</td><td>3/19/2026 - 3/19/2028</td></tr>
 <tr><td>Excess D&amp;O $5M xs $10M</td><td>Allied World Specialty Insurance Company (f/k/a Darwin National Assurance Company); Allied World Assurance Group</td><td>0312-7858</td><td>3/19/2026 - 3/19/2028</td></tr>
@@ -134,7 +133,6 @@ Case 26-10409-LSS Doc 296-1 Filed 07/24/26 Page 58 of 64
 Case 26-10409-LSS    Doc 296-1    Filed 07/24/26    Page 59 of 64
 
 <u>**Schedule 1.2(m)**</u>
-
 **Additional Excluded Assets**
 
 1. Any biological material and related data sets currently warehoused by Sellers.
@@ -143,9 +141,9 @@ Case 26-10409-LSS    Doc 296-1    Filed 07/24/26    Page 59 of 64
 
 <!-- PAGE BREAK -->
 
-Case 26-10409-LSS    Doc 296-1    Filed 07/24/26    Page 60 of 64
+Case 26-10409-LSS Doc 296-1 Filed 07/24/26 Page 60 of 64
 
-<u>**Schedule 4.1(a)**</u>
+# <u>Schedule 4.1(a)</u>
 
 **Seller Jurisdictions**
 
@@ -173,15 +171,14 @@ Case 26-10409-LSS Doc 296-1 Filed 07/24/26 Page 61 of 64
 
 Case 26-10409-LSS Doc 296-1 Filed 07/24/26 Page 62 of 64
 
-<u>**Schedule 4.1(g)**</u>
-
+**<u>Schedule 4.1(g)</u>**
 **Litigation Disclosures**
 
 1. None.
 
 <!-- PAGE BREAK -->
 
-Case 26-10409-LSS    Doc 296-1    Filed 07/24/26    Page 63 of 64
+Case 26-10409-LSS Doc 296-1 Filed 07/24/26 Page 63 of 64
 
 <u>**Schedule 4.1(h)**</u>
 
@@ -195,8 +192,8 @@ Case 26-10409-LSS    Doc 296-1    Filed 07/24/26    Page 64 of 64
 
 # <u>Schedule 4.1(i)</u>
 
-## **Assigned Agreements**
+**Assigned Agreements**
 
-1.   None.
+1. None.
 
-<!-- doc_id=parse-01m7rvrdt3h6q24xzpqk9w6ae6 -->
+<!-- doc_id=parse-01mad5374ary73pnxd06m8jede -->

@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 51,
+  "page_count": 93,
+  "preview_pages": [
+    1,
+    51,
+    53,
+    55
+  ],
+  "fields": [
+    {
+      "path": "income_statement[0].revenue",
+      "label": "Revenue",
+      "value": 215938,
+      "page": 51,
+      "box": {
+        "xmin": 0.58491,
+        "ymin": 0.15617,
+        "xmax": 0.6977,
+        "ymax": 0.16643
+      },
+      "range": {
+        "end": 249461,
+        "start": 249452
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "income_statement-0-revenue.png"
+    },
+    {
+      "path": "income_statement[0].gross_profit",
+      "label": "Gross profit",
+      "value": 153463,
+      "page": 51,
+      "box": {
+        "xmin": 0.6506,
+        "ymin": 0.18508,
+        "xmax": 0.69766,
+        "ymax": 0.19439
+      },
+      "range": {
+        "end": 249620,
+        "start": 249613
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "income_statement-0-gross_profit.png"
+    },
+    {
+      "path": "income_statement[0].operating_income",
+      "label": "Operating income",
+      "value": 130387,
+      "page": 51,
+      "box": {
+        "xmin": 0.65057,
+        "ymin": 0.25565,
+        "xmax": 0.69771,
+        "ymax": 0.2653
+      },
+      "range": {
+        "end": 250014,
+        "start": 250007
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "income_statement-0-operating_income.png"
+    },
+    {
+      "path": "income_statement[0].net_income",
+      "label": "Net income",
+      "value": 120067,
+      "page": 51,
+      "box": {
+        "xmin": 0.58488,
+        "ymin": 0.35406,
+        "xmax": 0.69739,
+        "ymax": 0.3644
+      },
+      "range": {
+        "end": 250564,
+        "start": 250555
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "income_statement-0-net_income.png"
+    },
+    {
+      "path": "income_statement[0].diluted_eps",
+      "label": "Diluted EPS",
+      "value": 4.9,
+      "page": 51,
+      "box": {
+        "xmin": 0.67171,
+        "ymin": 0.41427,
+        "xmax": 0.69769,
+        "ymax": 0.42315
+      },
+      "range": {
+        "end": 250819,
+        "start": 250816
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "income_statement-0-diluted_eps.png"
+    }
+  ]
+}

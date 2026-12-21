@@ -34,12 +34,14 @@
     {
       "path": "stock.number_of_shares",
       "label": "Shares sold",
-      "occurrence": 0
+      "occurrence": 0,
+      "large_box": "Grounded to the clause that states it; the box spans the clause"
     },
     {
       "path": "purchase_price",
       "label": "Purchase price",
-      "occurrence": 0
+      "occurrence": 0,
+      "large_box": "Grounded to the clause that states it; the box spans the clause"
     }
   ],
   "preview_pages": [
@@ -65,8 +67,8 @@
       "path": "runs/dpt-3-pro-20261111/extract-20261111",
       "pages": 78,
       "service_tier": "standard",
-      "parse_credits": 87.2,
-      "extract_credits": 40.9
+      "parse_credits": 87.1,
+      "extract_credits": 40.6
     }
   ]
 }

@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 9,
+  "page_count": 25,
+  "preview_pages": [
+    1,
+    9,
+    12,
+    16
+  ],
+  "fields": [
+    {
+      "path": "ebitda_bridge.periods[3].reported_ebitda",
+      "label": "Reported EBITDA (TTM)",
+      "value": 619882.0,
+      "page": 9,
+      "box": {
+        "xmin": 0.49434,
+        "ymin": 0.35706,
+        "xmax": 0.52802,
+        "ymax": 0.36853
+      },
+      "range": {
+        "end": 11527,
+        "start": 11520
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "ebitda_bridge-periods-3-reported_ebitda.png"
+    },
+    {
+      "path": "ebitda_bridge.periods[3].total_management_adjustments",
+      "label": "Total management adjustments (TTM)",
+      "value": 820085.0,
+      "page": 9,
+      "box": {
+        "xmin": 0.49448,
+        "ymin": 0.48368,
+        "xmax": 0.52836,
+        "ymax": 0.49507
+      },
+      "range": {
+        "end": 12145,
+        "start": 12138
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "ebitda_bridge-periods-3-total_management_adjustments.png"
+    },
+    {
+      "path": "ebitda_bridge.adjustments[9].ttm_amount",
+      "label": "Legal settlement add-back (TTM)",
+      "value": 285000.0,
+      "page": 9,
+      "box": {
+        "xmin": 0.49433,
+        "ymin": 0.62552,
+        "xmax": 0.52821,
+        "ymax": 0.63687
+      },
+      "range": {
+        "end": 12914,
+        "start": 12907
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "ebitda_bridge-adjustments-9-ttm_amount.png"
+    },
+    {
+      "path": "ebitda_bridge.periods[3].adjusted_ebitda",
+      "label": "Adjusted EBITDA (TTM)",
+      "value": 1654372.0,
+      "page": 9,
+      "box": {
+        "xmin": 0.48684,
+        "ymin": 0.65863,
+        "xmax": 0.52811,
+        "ymax": 0.67011
+      },
+      "range": {
+        "end": 13134,
+        "start": 13125
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "ebitda_bridge-periods-3-adjusted_ebitda.png"
+    },
+    {
+      "path": "ebitda_bridge.periods[3].adjusted_ebitda_margin_percent",
+      "label": "Adjusted EBITDA margin (TTM)",
+      "value": 20.1,
+      "page": 9,
+      "box": {
+        "xmin": 0.50365,
+        "ymin": 0.70929,
+        "xmax": 0.52922,
+        "ymax": 0.71963
+      },
+      "range": {
+        "end": 13380,
+        "start": 13376
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "ebitda_bridge-periods-3-adjusted_ebitda_margin_percent.png"
+    }
+  ]
+}

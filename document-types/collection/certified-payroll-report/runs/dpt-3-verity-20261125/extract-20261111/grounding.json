@@ -1,0 +1,107 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 2,
+  "preview_pages": [
+    1,
+    2
+  ],
+  "fields": [
+    {
+      "path": "project.name",
+      "label": "Project name",
+      "value": "Rock Creek Middle School",
+      "page": 1,
+      "box": {
+        "xmin": 0.09894,
+        "ymin": 0.1387,
+        "xmax": 0.23325,
+        "ymax": 0.15084
+      },
+      "range": {
+        "end": 401,
+        "start": 377
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "project-name.png"
+    },
+    {
+      "path": "payroll_number",
+      "label": "Payroll number",
+      "value": "3",
+      "page": 1,
+      "box": {
+        "xmin": 0.54855,
+        "ymin": 0.08507,
+        "xmax": 0.55402,
+        "ymax": 0.09696
+      },
+      "range": {
+        "end": 188,
+        "start": 187
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "payroll_number.png"
+    },
+    {
+      "path": "workers[2].total_straight_time_hours",
+      "label": "Straight-time hours",
+      "value": 3.0,
+      "page": 1,
+      "box": {
+        "xmin": 0.46904,
+        "ymin": 0.66866,
+        "xmax": 0.47412,
+        "ymax": 0.67978
+      },
+      "range": {
+        "end": 4935,
+        "start": 4934
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "workers-2-total_straight_time_hours.png"
+    },
+    {
+      "path": "workers[2].gross_wages_all_work",
+      "label": "Gross wages (all work)",
+      "value": 1163.75,
+      "page": 1,
+      "box": {
+        "xmin": 0.58521,
+        "ymin": 0.63074,
+        "xmax": 0.64678,
+        "ymax": 0.71891
+      },
+      "range": {
+        "end": 4582,
+        "start": 4565
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "workers-2-gross_wages_all_work.png"
+    },
+    {
+      "path": "workers[2].net_wages_paid",
+      "label": "Net wages paid",
+      "value": 872.81,
+      "page": 1,
+      "box": {
+        "xmin": 0.74064,
+        "ymin": 0.6685,
+        "xmax": 0.77781,
+        "ymax": 0.68208
+      },
+      "range": {
+        "end": 4638,
+        "start": 4632
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "workers-2-net_wages_paid.png"
+    }
+  ]
+}

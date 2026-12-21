@@ -1,0 +1,107 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 2,
+  "preview_pages": [
+    1,
+    2
+  ],
+  "fields": [
+    {
+      "path": "project_name",
+      "label": "Project",
+      "value": "TURNBULL SCHOOL MUSIC ROOM ADDITION",
+      "page": 1,
+      "box": {
+        "xmin": 0.88369,
+        "ymin": 0.84041,
+        "xmax": 0.97397,
+        "ymax": 0.84603
+      },
+      "range": {
+        "end": 10023,
+        "start": 9988
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "project_name.png"
+    },
+    {
+      "path": "fabricator.contract_number",
+      "label": "Fabricator contract number",
+      "value": "CP9667F",
+      "page": 1,
+      "box": {
+        "xmin": 0.92558,
+        "ymin": 0.96093,
+        "xmax": 0.94311,
+        "ymax": 0.96647
+      },
+      "range": {
+        "end": 10427,
+        "start": 10420
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "fabricator-contract_number.png"
+    },
+    {
+      "path": "sheets[0].engineer_review.status",
+      "label": "Engineer review status",
+      "value": "REVIEWED AS NOTED",
+      "page": 1,
+      "box": {
+        "xmin": 0.85951,
+        "ymin": 0.78285,
+        "xmax": 0.89384,
+        "ymax": 0.78709
+      },
+      "range": {
+        "end": 6999,
+        "start": 6982
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "sheets-0-engineer_review-status.png"
+    },
+    {
+      "path": "sheets[0].bar_list[0].quantity",
+      "label": "Bar quantity (first bar list row)",
+      "value": 32,
+      "page": 1,
+      "box": {
+        "xmin": 0.43474,
+        "ymin": 0.69745,
+        "xmax": 0.43932,
+        "ymax": 0.70385
+      },
+      "range": {
+        "end": 1479,
+        "start": 1477
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "sheets-0-bar_list-0-quantity.png"
+    },
+    {
+      "path": "sheets[0].bar_list[0].bar_mark",
+      "label": "Bar mark (first bar list row)",
+      "value": "A5",
+      "page": 1,
+      "box": {
+        "xmin": 0.47461,
+        "ymin": 0.69758,
+        "xmax": 0.47914,
+        "ymax": 0.70378
+      },
+      "range": {
+        "end": 1511,
+        "start": 1509
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "sheets-0-bar_list-0-bar_mark.png"
+    }
+  ]
+}

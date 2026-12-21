@@ -5,7 +5,7 @@
 
 **Basic Lease Information**
 
-<u>Defined Terms</u>: <u>Information</u>:
+<u>Defined Terms</u>: <u>Information:</u>
 
 - **Lease Date**: February 25 , 2021
 
@@ -22,22 +22,24 @@
 <table>
 <tr><td></td><td>Full Calendar Months of Term</td><td>Monthly Base Rent</td><td>Monthly Rate Per Square Foot *</td></tr>
 <tr><td></td><td>Month 01</td><td>$ 0.00</td><td>$ 0.00</td></tr>
-<tr><td></td><td>Month 02 – Month 12</td><td>$ 16,800.00**</td><td>$ 4.00</td></tr>
-<tr><td></td><td>Month 13 – Month 24</td><td>$ 17,304.00</td><td>$ 4.12</td></tr>
-<tr><td></td><td>Month 25 – Month 36</td><td>$ 17,823.12</td><td>$ 4.24</td></tr>
-<tr><td></td><td>Month 37 – Month 48</td><td>$ 18,357.81</td><td>$ 4.37</td></tr>
+<tr><td></td><td>Month 02 - Month 12</td><td>$ 16,800.00**</td><td>$ 4.00</td></tr>
+<tr><td></td><td>Month 13 - Month 24</td><td>$ 17,304.00</td><td>$ 4.12</td></tr>
+<tr><td></td><td>Month 25 - Month 36</td><td>$ 17,823.12</td><td>$ 4.24</td></tr>
+<tr><td></td><td>Month 37 - Month 48</td><td>$ 18,357.81</td><td>$ 4.37</td></tr>
 </table>
 
 ** The Base Rent for any partial month at the commencement of the Term shall be calculated using this rate.
 
-As set forth above, Tenant shall not be required to pay the Monthly Base Rent for the first full month of the Term of the Lease (“**Rent Waiver Period**” ).
+As set forth above, Tenant shall not be required to pay the Monthly Base Rent for the first full month of the Term of the Lease ("**Rent Waiver Period**" ).
 
 Notwithstanding the foregoing to the contrary, if an Event of Default shall at any time be declared under the Lease, the foregoing rent waiver shall be deemed revoked, and any and all Monthly Base Rent, payment of which has been waived under this Lease, shall be deemed reinstated and shall become immediately due and payable (based upon the Monthly Base Rent payable for the month immediately following such Rent Waiver Period) upon demand by Landlord, and without impairing any other rights and remedies of Landlord resulting from said default.
 
 - **Use**: General office and research and development as permitted under the current zoning for the Property and for no other use.
 
 - **Security Deposit**: $73,431.24
+
 - **Broker for Tenant**: Zacuto Group
+
 - **Broker for Landlord**: Sequoia Realty Services (Anthony Kamm)
 
-<!-- doc_id=parse-01m7rv16tchhfs0ye35m69t5vk -->
+<!-- doc_id=parse-01mad4skx1y6sp32bxd5mv9tt4 -->

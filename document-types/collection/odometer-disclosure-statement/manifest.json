@@ -55,7 +55,8 @@
     {
       "path": "odometer.reading_miles",
       "label": "Odometer reading (miles)",
-      "occurrence": 0
+      "occurrence": 0,
+      "large_box": "Grounded to the clause that states it; the box spans the clause"
     },
     {
       "path": "odometer.odometer_digits",
@@ -92,6 +93,15 @@
       "parse_model": "dpt-3-verity-20261111",
       "extract_model": "extract-20261111",
       "path": "runs/dpt-3-verity-20261111/extract-20261111",
+      "pages": 1,
+      "service_tier": "standard",
+      "parse_credits": 0.5,
+      "extract_credits": 1.3
+    },
+    {
+      "parse_model": "dpt-3-verity-20261125",
+      "extract_model": "extract-20261111",
+      "path": "runs/dpt-3-verity-20261125/extract-20261111",
       "pages": 1,
       "service_tier": "standard",
       "parse_credits": 0.5,

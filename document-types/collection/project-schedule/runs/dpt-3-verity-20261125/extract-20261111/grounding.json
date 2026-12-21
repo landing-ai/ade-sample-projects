@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 10,
+  "page_count": 18,
+  "preview_pages": [
+    2,
+    10,
+    12,
+    17
+  ],
+  "fields": [
+    {
+      "path": "project_summary.budgeted_total_cost",
+      "label": "Project budgeted total cost",
+      "value": 59127675.84,
+      "page": 10,
+      "box": {
+        "xmin": 0.41764,
+        "ymin": 0.10755,
+        "xmax": 0.46354,
+        "ymax": 0.11837
+      },
+      "range": {
+        "end": 27564,
+        "start": 27550
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "project_summary-budgeted_total_cost.png"
+    },
+    {
+      "path": "milestones[2].start",
+      "label": "Notice to Proceed (MS-1200) start",
+      "value": "08-15-22",
+      "page": 10,
+      "box": {
+        "xmin": 0.49767,
+        "ymin": 0.21771,
+        "xmax": 0.52452,
+        "ymax": 0.2267
+      },
+      "range": {
+        "end": 28354,
+        "start": 28346
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "milestones-2-start.png"
+    },
+    {
+      "path": "milestones[8].finish",
+      "label": "Open New Slip Ramp (MS-1500) finish",
+      "value": "12-05-23",
+      "page": 10,
+      "box": {
+        "xmin": 0.53749,
+        "ymin": 0.31957,
+        "xmax": 0.56421,
+        "ymax": 0.32844
+      },
+      "range": {
+        "end": 29183,
+        "start": 29175
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "milestones-8-finish.png"
+    },
+    {
+      "path": "milestones[8].activity_id",
+      "label": "Activity id",
+      "value": "MS-1500",
+      "page": 10,
+      "box": {
+        "xmin": 0.08253,
+        "ymin": 0.31961,
+        "xmax": 0.10933,
+        "ymax": 0.32844
+      },
+      "range": {
+        "end": 29095,
+        "start": 29088
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "milestones-8-activity_id.png"
+    },
+    {
+      "path": "milestones[7].total_float_days",
+      "label": "Open Pedestrian Facility (MS-1450) total float",
+      "value": 367,
+      "page": 10,
+      "box": {
+        "xmin": 0.58001,
+        "ymin": 0.30253,
+        "xmax": 0.59116,
+        "ymax": 0.31147
+      },
+      "range": {
+        "end": 29070,
+        "start": 29067
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "milestones-7-total_float_days.png"
+    }
+  ]
+}

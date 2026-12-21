@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 4,
+  "page_count": 30,
+  "preview_pages": [
+    4,
+    10,
+    20,
+    29
+  ],
+  "fields": [
+    {
+      "path": "roof_findings[5].category",
+      "label": "Recommendation category (item 3.2)",
+      "value": "IMPROVE",
+      "page": 4,
+      "box": {
+        "xmin": 0.09815,
+        "ymin": 0.78646,
+        "xmax": 0.16432,
+        "ymax": 0.79571
+      },
+      "range": {
+        "end": 9480,
+        "start": 9473
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "roof_findings-5-category.png"
+    },
+    {
+      "path": "roof_findings[1].category",
+      "label": "Recommendation category (item 2.2)",
+      "value": "IMPROVE",
+      "page": 4,
+      "box": {
+        "xmin": 0.09806,
+        "ymin": 0.45224,
+        "xmax": 0.16424,
+        "ymax": 0.46175
+      },
+      "range": {
+        "end": 8367,
+        "start": 8360
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "roof_findings-1-category.png"
+    },
+    {
+      "path": "roof_findings[2].category",
+      "label": "Recommendation category (item 2.3)",
+      "value": "MAINTENANCE",
+      "page": 4,
+      "box": {
+        "xmin": 0.09821,
+        "ymin": 0.47721,
+        "xmax": 0.20206,
+        "ymax": 0.48691
+      },
+      "range": {
+        "end": 8619,
+        "start": 8608
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "roof_findings-2-category.png"
+    },
+    {
+      "path": "roof_findings[3].item_number",
+      "label": "Damaged shingles item",
+      "value": "2.4",
+      "page": 4,
+      "box": {
+        "xmin": 0.06883,
+        "ymin": 0.50264,
+        "xmax": 0.09319,
+        "ymax": 0.51192
+      },
+      "range": {
+        "end": 8846,
+        "start": 8843
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "roof_findings-3-item_number.png"
+    },
+    {
+      "path": "roof_findings[3].location",
+      "label": "Damaged shingles location",
+      "value": "front upper left side",
+      "page": 4,
+      "box": {
+        "xmin": 0.43226,
+        "ymin": 0.5146,
+        "xmax": 0.56545,
+        "ymax": 0.52645
+      },
+      "range": {
+        "end": 9043,
+        "start": 9022
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "roof_findings-3-location.png"
+    }
+  ]
+}

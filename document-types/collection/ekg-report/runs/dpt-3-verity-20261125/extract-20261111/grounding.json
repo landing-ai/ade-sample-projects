@@ -1,0 +1,106 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 1,
+  "preview_pages": [
+    1
+  ],
+  "fields": [
+    {
+      "path": "measurements.heart_rate_bpm",
+      "label": "Heart rate (bpm)",
+      "value": 80,
+      "page": 1,
+      "box": {
+        "xmin": 0.5108,
+        "ymin": 0.09546,
+        "xmax": 0.52144,
+        "ymax": 0.10623
+      },
+      "range": {
+        "end": 282,
+        "start": 280
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "measurements-heart_rate_bpm.png"
+    },
+    {
+      "path": "measurements.pr_interval_ms",
+      "label": "PR interval (ms)",
+      "value": 186,
+      "page": 1,
+      "box": {
+        "xmin": 0.51113,
+        "ymin": 0.12409,
+        "xmax": 0.52689,
+        "ymax": 0.13447
+      },
+      "range": {
+        "end": 408,
+        "start": 405
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "measurements-pr_interval_ms.png"
+    },
+    {
+      "path": "measurements.qrs_duration_ms",
+      "label": "QRS duration (ms)",
+      "value": 100,
+      "page": 1,
+      "box": {
+        "xmin": 0.51112,
+        "ymin": 0.13826,
+        "xmax": 0.52686,
+        "ymax": 0.14858
+      },
+      "range": {
+        "end": 471,
+        "start": 468
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "measurements-qrs_duration_ms.png"
+    },
+    {
+      "path": "measurements.qtc_interval_ms",
+      "label": "QTc interval (ms)",
+      "value": 416,
+      "page": 1,
+      "box": {
+        "xmin": 0.51058,
+        "ymin": 0.16606,
+        "xmax": 0.52686,
+        "ymax": 0.17675
+      },
+      "range": {
+        "end": 522,
+        "start": 519
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "measurements-qtc_interval_ms.png"
+    },
+    {
+      "path": "interpretation.statements[1].text",
+      "label": "Interpretation statement",
+      "value": "Anteroseptal infarction, probably old",
+      "page": 1,
+      "box": {
+        "xmin": 0.59191,
+        "ymin": 0.10743,
+        "xmax": 0.74441,
+        "ymax": 0.12038
+      },
+      "range": {
+        "end": 389,
+        "start": 352
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "interpretation-statements-1-text.png"
+    }
+  ]
+}

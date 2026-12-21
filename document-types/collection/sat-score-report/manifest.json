@@ -34,17 +34,20 @@
     {
       "path": "total_score.score",
       "label": "Total score",
-      "occurrence": 0
+      "occurrence": 0,
+      "large_box": "Scores are read from the score-panel graphic; both models box the panel (Pro since dpt-3-pro-20261111 as updated in Dec 2026)"
     },
     {
       "path": "section_scores[0].score",
       "label": "Reading and Writing score",
-      "occurrence": 0
+      "occurrence": 0,
+      "large_box": "Scores are read from the score-panel graphic; both models box the panel (Pro since dpt-3-pro-20261111 as updated in Dec 2026)"
     },
     {
       "path": "section_scores[1].score",
       "label": "Math score",
-      "occurrence": 0
+      "occurrence": 0,
+      "large_box": "Scores are read from the score-panel graphic; both models box the panel (Pro since dpt-3-pro-20261111 as updated in Dec 2026)"
     },
     {
       "path": "test.test_date",
@@ -69,7 +72,7 @@
       "path": "runs/dpt-3-pro-20261111/extract-20261111",
       "pages": 1,
       "service_tier": "standard",
-      "parse_credits": 1.0,
+      "parse_credits": 1.1,
       "extract_credits": 2.1
     },
     {
@@ -80,6 +83,15 @@
       "service_tier": "standard",
       "parse_credits": 0.5,
       "extract_credits": 2.2
+    },
+    {
+      "parse_model": "dpt-3-verity-20261125",
+      "extract_model": "extract-20261111",
+      "path": "runs/dpt-3-verity-20261125/extract-20261111",
+      "pages": 1,
+      "service_tier": "standard",
+      "parse_credits": 0.4,
+      "extract_credits": 2.0
     }
   ]
 }

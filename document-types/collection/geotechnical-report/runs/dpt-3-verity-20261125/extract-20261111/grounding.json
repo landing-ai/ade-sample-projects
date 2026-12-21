@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 6,
+  "page_count": 14,
+  "preview_pages": [
+    1,
+    4,
+    6,
+    13
+  ],
+  "fields": [
+    {
+      "path": "borings[0].auger_type",
+      "label": "Auger type",
+      "value": "6-5/8\" O.D. Hollow Stem Auger",
+      "page": 6,
+      "box": {
+        "xmin": 0.19576,
+        "ymin": 0.24701,
+        "xmax": 0.48026,
+        "ymax": 0.26302
+      },
+      "range": {
+        "end": 3112,
+        "start": 3083
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "borings-0-auger_type.png"
+    },
+    {
+      "path": "borings[0].surface_elevation_ft",
+      "label": "Surface elevation (ft AMSL)",
+      "value": 183,
+      "page": 6,
+      "box": {
+        "xmin": 0.8021,
+        "ymin": 0.2331,
+        "xmax": 0.83468,
+        "ymax": 0.2459
+      },
+      "range": {
+        "end": 3201,
+        "start": 3198
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "borings-0-surface_elevation_ft.png"
+    },
+    {
+      "path": "borings[0].groundwater_first_encountered_ft",
+      "label": "Groundwater first encountered (ft)",
+      "value": 18.2,
+      "page": 6,
+      "box": {
+        "xmin": 0.81613,
+        "ymin": 0.27585,
+        "xmax": 0.8542,
+        "ymax": 0.28857
+      },
+      "range": {
+        "end": 3273,
+        "start": 3269
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "borings-0-groundwater_first_encountered_ft.png"
+    },
+    {
+      "path": "borings[0].samples[0].uscs",
+      "label": "First sample USCS class",
+      "value": "SM",
+      "page": 6,
+      "box": {
+        "xmin": 0.38708,
+        "ymin": 0.35459,
+        "xmax": 0.41055,
+        "ymax": 0.36515
+      },
+      "range": {
+        "end": 3562,
+        "start": 3560
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "borings-0-samples-0-uscs.png"
+    },
+    {
+      "path": "borings[0].samples[0].n_value_blows_per_ft",
+      "label": "First sample N-value (blows/ft)",
+      "value": 27,
+      "page": 6,
+      "box": {
+        "xmin": 0.86549,
+        "ymin": 0.35405,
+        "xmax": 0.88117,
+        "ymax": 0.3621
+      },
+      "range": {
+        "end": 3761,
+        "start": 3759
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "borings-0-samples-0-n_value_blows_per_ft.png"
+    }
+  ]
+}

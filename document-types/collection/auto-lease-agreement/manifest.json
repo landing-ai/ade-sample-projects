@@ -68,9 +68,8 @@
       "occurrence": 0
     },
     {
-      "path": "payment_calculation.capitalized_cost_reduction",
-      "label": "Capitalized cost reduction",
-      "occurrence": 0
+      "path": "amount_due_itemization.capitalized_cost_reduction_cash",
+      "label": "Capitalized cost reduction (cash)"
     },
     {
       "path": "payment_calculation.adjusted_capitalized_cost",
@@ -105,8 +104,8 @@
       "path": "runs/dpt-3-pro-20261111/extract-20261111",
       "pages": 5,
       "service_tier": "standard",
-      "parse_credits": 18.5,
-      "extract_credits": 14.7
+      "parse_credits": 18.1,
+      "extract_credits": 14.4
     },
     {
       "parse_model": "dpt-3-verity-20261111",
@@ -116,6 +115,15 @@
       "service_tier": "standard",
       "parse_credits": 7.2,
       "extract_credits": 14.8
+    },
+    {
+      "parse_model": "dpt-3-verity-20261125",
+      "extract_model": "extract-20261111",
+      "path": "runs/dpt-3-verity-20261125/extract-20261111",
+      "pages": 5,
+      "service_tier": "standard",
+      "parse_credits": 7.1,
+      "extract_credits": 14.6
     }
   ]
 }

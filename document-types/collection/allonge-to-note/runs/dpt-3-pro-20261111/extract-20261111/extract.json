@@ -4,10 +4,10 @@
     "co_borrower": null,
     "endorsement_type": "specific",
     "endorser": "PennyMac Corp.",
-    "exhibit_reference": "EXHIBIT 1 PAGE 4 OF 5",
+    "exhibit_reference": "Exhibit 1, page 4 of 5",
     "loan_number": null,
     "pay_to_the_order_of": "PennyMac Loan Services, LLC",
-    "principal_balance": 360000.0,
+    "principal_balance": 360000,
     "property_address": "100 SAMPLE AVE, PORTLAND, OR 97000",
     "signer": {
       "is_signed": true,
@@ -49,8 +49,17 @@
       "value": "PennyMac Corp."
     },
     "exhibit_reference": {
-      "ranges": null,
-      "value": "EXHIBIT 1 PAGE 4 OF 5"
+      "ranges": [
+        {
+          "end": 569,
+          "start": 553
+        },
+        {
+          "end": 588,
+          "start": 570
+        }
+      ],
+      "value": "Exhibit 1, page 4 of 5"
     },
     "loan_number": {
       "ranges": null,
@@ -68,11 +77,11 @@
     "principal_balance": {
       "ranges": [
         {
-          "end": 134,
-          "start": 100
+          "end": 132,
+          "start": 126
         }
       ],
-      "value": 360000.0
+      "value": 360000
     },
     "property_address": {
       "ranges": [
@@ -85,14 +94,23 @@
     },
     "signer": {
       "is_signed": {
-        "ranges": null,
+        "ranges": [
+          {
+            "end": 315,
+            "start": 313
+          },
+          {
+            "end": 541,
+            "start": 374
+          }
+        ],
         "value": true
       },
       "name": {
         "ranges": [
           {
-            "end": 353,
-            "start": 331
+            "end": 345,
+            "start": 323
           }
         ],
         "value": "Kateryna Kolysnichenko"
@@ -100,25 +118,30 @@
       "title": {
         "ranges": [
           {
-            "end": 380,
-            "start": 355
+            "end": 372,
+            "start": 347
           }
         ],
         "value": "Authorized Representative"
       }
     },
     "without_recourse": {
-      "ranges": null,
+      "ranges": [
+        {
+          "end": 282,
+          "start": 250
+        }
+      ],
       "value": true
     }
   },
-  "markdown": "ALLONGE TO NOTE\n\n- **LOAN#**: [blank]\n\n- **PROPERTY ADDRESS**: 100 SAMPLE AVE , PORTLAND, OR 97000\n\n- **PRINCIPAL BALANCE**: $360000 .\n\n- **BORROWER**: JOHN Q SAMPLE\n- **CO-BORROWER**: [blank]\n\n- **PAY TO THE ORDER OF**: PennyMac Loan Services, LLC\n\nWITHOUT RECOURSE: PennyMac Corp.\n\n<figure type=\"ILLUSTRATION\">BY ________ TITLE: Kateryna Kolysnichenko, Authorized Representative \n\n<description>A large handwritten cursive signature in black ink, with a long looping stroke that starts at the top right, sweeps down the left side in a wide arc, and curves back at the bottom. A horizontal signature line sits above the printed text, with the signature crossing over the line near its middle.</description></figure>\n\nEXHIBIT 1 (handwritten over a line)\nPAGE 4 OF 5\n\n¦\n\n<!-- doc_id=parse-01m7rsytm7vkemty6c4yb998xd -->",
+  "markdown": "ALLONGE TO NOTE\n\n- **LOAN#**: [blank]\n\n- **PROPERTY ADDRESS**: 100 SAMPLE AVE , PORTLAND, OR 97000\n\n- **PRINCIPAL BALANCE**: $360000 .\n\n- **BORROWER**: JOHN Q SAMPLE\n- **CO-BORROWER**: [blank]\n\n- **PAY TO THE ORDER OF**: PennyMac Loan Services, LLC\n\nWITHOUT RECOURSE: PennyMac Corp.\n\n<figure type=\"ILLUSTRATION\">\nBY\nTITLE: Kateryna Kolysnichenko, Authorized Representative\n\n<description>Signature block. A large handwritten signature sits above the blank line after \"BY\", overlapping the line and extending well below the text.</description>\n</figure>\n\n- **EXHIBIT**: 1\n- **PAGE**: 4 OF 5\n\n¡¡\n\n<!-- doc_id=parse-01mad4aa3mhfq53qjt54kfxe28 -->",
   "metadata": {
-    "job_id": "extract-01m7rszet502ttv00ymz34rqvb",
+    "job_id": "extract-01mad4azvg2zvs13qxx251yrb9",
     "version": null,
     "model_version": "extract-20261111",
-    "duration_ms": 43403,
-    "doc_id": "parse-01m7rsytm7vkemty6c4yb998xd",
+    "duration_ms": 31188,
+    "doc_id": "parse-01mad4aa3mhfq53qjt54kfxe28",
     "credit_usage": 0.0,
     "billing": {
       "service_tier": "standard",
@@ -126,8 +149,8 @@
       "input_markdown_chars": null,
       "output_extraction_chars": null
     },
-    "input_markdown_chars": 817,
-    "output_extraction_chars": 425,
+    "input_markdown_chars": 642,
+    "output_extraction_chars": 424,
     "range_units": "unicode_codepoints",
     "openapi_spec": "https://api.ade.landing.ai/openapi.json",
     "filename": "inline_markdown.md",

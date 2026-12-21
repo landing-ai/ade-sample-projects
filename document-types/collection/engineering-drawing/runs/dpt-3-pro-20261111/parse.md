@@ -1,6 +1,20 @@
-<figure type="DIAGRAM">FACE OF CURB FINISHED GRADE 5" SEE NOTE 1 NYSDOT TYPE (NVF) 16" 8" 4" 6" TYP PLACE CONCRETE BACKING TO BOTTOM OF BASE COURSE CONCRETE BACKING 3500 PSI DRY MIX CONCRETE CONTINUOUS BED COMPACTED SUBGRADE 
+<figure type="DIAGRAM">
+FACE OF CURB
+5"
+FINISHED GRADE
+SEE NOTE 1
+NYSDOT TYPE (NVF)
+16"
+8"
+4"
+6" TYP
+PLACE CONCRETE BACKING TO BOTTOM OF BASE COURSE
+CONCRETE BACKING 3500 PSI
+DRY MIX CONCRETE CONTINUOUS BED
+COMPACTED SUBGRADE
 
-<description>Cross-section detail of a curb foundation. A vertical hatched concrete curb stem, 5 inches wide, rises from a horizontal dry mix concrete continuous bed 4 inches thick, which sits on compacted subgrade shown with crosshatched earth pattern. The top of the curb aligns with a horizontal line labeled FINISHED GRADE, and the curb face is labeled FACE OF CURB with a vertical reference line. A dimension of 16 inches runs from finished grade down to the bed. On the right side, a concrete backing with stippled fill and triangular aggregate marks, labeled CONCRETE BACKING 3500 PSI, has an 8 inch height and a chamfered top edge sloping down toward the right; its base width is 6 inches typical. On the left, the concrete backing fills to the bottom of the base course, shown as stacked layers of asphalt-like and base course hatching, with a dimension labeled SEE NOTE 1 measured from the finished grade line to the top of the base course.</description></figure>
+<description>Cross-section detail of a concrete curb on a dry mix concrete bed. The curb is hatched, with a chamfered top-left corner. Dimensions are 5" wide curb face, 16" total height from finished grade to base, 8" concrete backing height, 4" bed thickness and 6" typical bed projection. Concrete backing sits on the right and left of the curb above the bed, with the left backing running to the bottom of the base course. Labels are printed beside the drawn parts.</description>
+</figure>
 
 <u>NOTES:</u>
 
@@ -8,25 +22,29 @@
 
 NO SCALE |
 
-[logo: ALBANY NEW YORK | EST. 1686]
+[logo: Albany New York | Est. 1686]
 
 Katherine M. Sheehan, Mayor
 Howard M. Goebel P.E. City Engineer
 
-<table>
-<tr><td>CITY OF ALBANY — DEPARTMENT OF ENGINEERING</td></tr>
-<tr><td>DETAIL NAME:<br>GRANITE CURB INSTALLATION DETAIL</td></tr>
-</table>
+# CITY OF ALBANY - DEPARTMENT OF ENGINEERING
 
-<table>
-<tr><td>DETAIL No.<br>C-1</td><td>FILE NAME:<br>C-1.DWG</td><td>DATE ISSUED<br>05/01/02</td><td>REVISION DATE<br>03/26/24</td></tr>
-</table>
+- **DETAIL NAME**: [blank]
+
+## GRANITE CURB INSTALLATION DETAIL
+
+- **DETAIL No.**: C-1
+- **FILE NAME**: C-1.DWG
+- **DATE ISSUED**: 05/01/02
+- **REVISION DATE**: 03/26/24
 
 <!-- PAGE BREAK -->
 
-<figure type="DIAGRAM">2'-0" WEDGE CURB
+<figure type="DIAGRAM">
+2'-0"
+WEDGE CURB
+1-½" TOP COURSE
 FINISHED GRADE (TYP)
-1-1/2" TOP COURSE
 4"
 12"
 TACK COAT (TYP)
@@ -34,10 +52,10 @@ ASPHALT CONCRETE TOP COURSE
 ASPHALT BASE COURSE
 SUBBASE COURSE
 
+<description>Cross-section diagram of a pavement edge with a wedge curb. Hatched layers are asphalt base course and tack coat; a stippled wedge is the asphalt concrete top course tapering up to the curb. Dimension lines show the 2'-0" wedge curb width, a 12" horizontal dimension at the right, and a 4" vertical dimension from the curb top to the finished grade hatch. The subbase course is shown as a stippled block at the bottom.</description>
+</figure>
 
-<description>Cross-section diagram of a pavement edge with a wedge curb. A horizontal layered structure extends from left to right, with a subbase course at the bottom shown as a large stippled rectangle, an asphalt base course above it shown with diagonal hatching, and a thin 1-1/2" top course at the left. A dimension line labeled 2'-0" WEDGE CURB spans the top of a tapered asphalt concrete top course (stippled wedge) that rises from the top course surface to the curb face at the right. At the right edge, a 4" dimension is marked from the finished grade line down to the base level, with a hatched curb section and a finished grade line sloping upward to the right, labeled FINISHED GRADE (TYP). A 12" horizontal dimension is shown along the bottom right of the base layer. A thin tack coat layer (TYP) is indicated between the asphalt layers. Leader lines point to each labeled layer.</description></figure>
-
-# NOTES:
+__NOTES:__
 
 1. MAINTAIN EXISTING TRAVEL LANE(S) WIDTH PER TRAFFIC ENGINEERING.
 
@@ -48,23 +66,30 @@ NO SCALE
 Katherine M. Sheehan, Mayor
 Howard M. Goebel P.E., City Engineer
 
-<table>
-<tr><td colspan="4">CITY OF ALBANY — DEPARTMENT OF ENGINEERING</td></tr>
-<tr><td colspan="4">DETAIL NAME:<br>ASPHALT WEDGE CURB DETAIL</td></tr>
-<tr><td>DETAIL No. C-2</td><td>FILE NAME: C-2.DWG</td><td>DATE ISSUED<br>05/01/02</td><td>REVISION DATE<br>03/26/24</td></tr>
-</table>
+CITY OF ALBANY - DEPARTMENT OF ENGINEERING
+
+- **DETAIL NAME**: [blank]
+
+ASPHALT WEDGE CURB DETAIL
+
+- **DETAIL No.**: C-2
+- **FILE NAME**: C-2.DWG
+- **DATE ISSUED**: 05/01/02
+- **REVISION DATE**: 03/26/24
 
 <!-- PAGE BREAK -->
 
-<figure type="DIAGRAM">ADA DETECTABLE WARNING REFER TO CR-2 AND NYSDOT 608-01 STANDARD SHEETS FOR PLACEMENT AND CONFIGURATION
+<figure type="DIAGRAM">
+ADA DETECTABLE WARNING
+REFER TO CR-2 AND NYSDOT 608-01 STANDARD SHEETS FOR PLACEMENT AND CONFIGURATION
 BROOM FINISH (TYP)
 CURB
 5'-0"
 5'-0"
 5'-0"
 
-
-<description>Line drawing of a curved curb-ramp plan showing three adjacent sloped ramp segments running along a curved curb line at the lower left, each labeled with a black wedge-shaped slope arrow marked 1:12 (the left and right segments show the 1 and 12 labels, the center segment shows 12 with 1 at its base). The left and right segments are hatched with fine parallel broom-finish lines, and the center segment is filled with a field of small oval/circle detectable-warning dots. Each segment is bounded by double-line edges, and dimension lines beneath the curb indicate each segment is 5'-0" wide along the curb. A leader line points from the ADA detectable warning note to the dotted center segment, and another leader line points from the BROOM FINISH (TYP) note to a hatched segment. Curb is labeled with a leader arrow at the upper left.</description></figure>
+<description>Technical drawing of a curb ramp with three sloped ramp sections separated by thin lines, each marked with a black wedge-shaped arrow and a "1" and "2" slope label. The middle section is stippled with raised dome pattern (the detectable warning), while the outer sections are hatched as broom finish. Three dimension strings each read 5'-0", and leader lines point to the curb, the detectable warning and the broom finish.</description>
+</figure>
 
 <u>NOTE:</u>
 
@@ -78,39 +103,49 @@ CURB
 
 5. REFER TO NYSDOT 608-01 STANDARD SHEETS FOR APPLICABLE CURB RAMP LAYOUT FOR EACH INDIVIDUAL CURB RAMP
 
-[logo: ALBANY NEW YORK | EST. 1686]
+[logo: Albany New York | Est. 1686]
 
 Katherine M. Sheehan, Mayor
 Howard M. Goebel P.E., City Engineer
 
-<table>
-<tr><td>CITY OF ALBANY — DEPARTMENT OF ENGINEERING</td></tr>
-<tr><td>DETAIL NAME:<br>ADA CURB RAMP DETAIL</td></tr>
-</table>
+# CITY OF ALBANY - DEPARTMENT OF ENGINEERING
 
-<table>
-<tr><td>DETAIL No. <br>CR-1</td><td>FILE NAME: <br>CR-1.DWG</td><td>DATE ISSUED <br>05/01/02</td><td>REVISION DATE <br>03/08/24</td></tr>
-</table>
+- **DETAIL NAME**: ADA CURB RAMP DETAIL
 
-NO SCALE |
+- **DETAIL No.**: CR-1
+- **FILE NAME**: CR-1.DWG
+- **DATE ISSUED**: 05/01/02
+- **REVISION DATE**: 03/08/24
+
+NO SCALE
 
 <!-- PAGE BREAK -->
 
-<figure type="DIAGRAM">CAST IN PLACE DETECTABLE WARNING SURFACE TILE BY ARMOR TILE OR APPROVED EQUAL
+<figure type="DIAGRAM">
 REMAINING PORTION OF RAMP TO RECEIVE BROOM FINISH IN ACCORDANCE WITH ADA STANDARDS
-WARNING STRIP SHALL EXTEND OVER FULL WIDTH OF RAMP (5'-0" MIN)
-A
-A
+CAST IN PLACE DETECTABLE WARNING SURFACE TILE BY ARMOR TILE OR APPROVED EQUAL
 2'-0" MIN
+A
+A
+WARNING STRIP SHALL EXTEND OVER FULL WIDTH OF RAMP (5'-0" MIN)
 PLAN
 
+<description>Plan drawing of a ramp. The lower band of circular dome pattern is the detectable warning strip, and the upper area of parallel horizontal lines is the broom-finished ramp surface. Section markers "A" point to the strip at both sides. The strip is dimensioned as 2'-0" minimum deep and spans the full ramp width.</description>
+</figure>
 
-<description>Plan view of a rectangular ramp outlined by a thin border. The upper large portion of the ramp is filled with evenly spaced horizontal broom-finish lines, labeled with a leader arrow stating the remaining portion of ramp receives broom finish per ADA standards. The lower portion, about 2'-0" minimum deep and spanning the full ramp width, is filled with a regular grid of small open circles representing the cast-in-place detectable warning surface tile, with a leader labeled with the Armor Tile reference. A dimension line along the bottom spans the full ramp width labeled warning strip shall extend over full width of ramp (5'-0" min). Section cut markers labeled A are shown on the left and right sides at the level of the warning strip. A vertical dimension on the right indicates the 2'-0" minimum depth of the warning strip. The title PLAN is centered below the drawing.</description></figure>
+<figure type="DIAGRAM">
+PLAN
 
-<figure type="DIAGRAM">PLAN
+CAST IN PLACE DETECTABLE WARNING TILE
+NYSDOT ITEM 608.21
 
+4" CONCRETE
 
-<description>Cross-sectional construction detail drawn in black line work showing a cast-in-place detectable warning tile installation. A rectangular detectable warning tile block sits on top, with a row of semicircular dome bumps along its top surface. A leader line from the label "CAST IN PLACE DETECTABLE WARNING TILE NYSDOT ITEM 608.21" points to the top of the tile. Below the tile is a wider rectangular 4" concrete slab, shown with stippled and aggregate hatching. Beneath it is a dashed horizontal line representing the grade or subgrade, with a 6" MIN. CRUSHED STONE base layer of stippled fill extending down and out to both sides. A leader from "4" CONCRETE" points to the concrete slab. A leader from "6" MIN. CRUSHED STONE" points to the stone base on the left. On both left and right ends, sloped sidewalk or pavement edges with stippled fill and small X-marked anchor or joint symbols connect to the tile block. At the far right, a hatched earth or soil symbol sits at the subgrade line.</description></figure>
+6" MIN.
+CRUSHED STONE
+
+<description>Technical cross-section drawing of a detectable warning tile installation. A tile slab with a dome-patterned top sits on a 4" concrete base, over 6" minimum crushed stone; the adjacent sloped concrete edges are shown at both ends. Callouts: the top tile edge → cast in place detectable warning tile (NYSDOT Item 608.21); the lower slab → 4" concrete; the stippled fill below → 6" min. crushed stone; the dashed line → the subgrade or ground level.</description>
+</figure>
 
 <u>NOTES:</u>
 
@@ -127,20 +162,37 @@ NO SCALE
 Katherine M. Sheehan, Mayor
 Howard M. Goebel P.E., City Engineer
 
-<table>
-<tr><td colspan="4">CITY OF ALBANY — DEPARTMENT OF ENGINEERING</td></tr>
-<tr><td colspan="4">DETAIL NAME:<br>ADA DETECTABLE WARNING STRIP DETAIL</td></tr>
-<tr><td>DETAIL No. CR-2</td><td>FILE NAME: CR-2.DWG</td><td>DATE ISSUED 09/16/03</td><td>REVISION DATE 03/08/24</td></tr>
-</table>
+CITY OF ALBANY - DEPARTMENT OF ENGINEERING
 
-# SECTION A—A
+- **DETAIL NAME**: [blank]
+
+ADA DETECTABLE WARNING STRIP DETAIL
+
+- **DETAIL No.**: CR-2
+- **FILE NAME**: CR-2.DWG
+- **DATE ISSUED**: 09/16/03
+- **REVISION DATE**: 03/08/24
+
+# SECTION A-A
 
 <!-- PAGE BREAK -->
 
-<figure type="DIAGRAM">NEW OR EXISTING DRIVEWAY; 6" CONCRETE (SEE DETAIL SW-1); MAX. GRADIENT 1:12 (AND 1:50 CROSS-SLOPE IF WITHIN WALKING PATH); MATCH EXISTING GRADE (TYP); BROOM FINISH (TYP); CONCRETE SIDEWALK; MATCH EXISTING; GRANITE CURBING; 6'-0"; VARIES, MATCH EXISTING DRIVEWAY WIDTH; PAVED ROADWAY
+<figure type="DIAGRAM">
+6" CONCRETE (SEE DETAIL SW-1)
+MAX. GRADIENT 1:12 (AND 1:50 CROSS-SLOPE IF WITHIN WALKING PATH)
+NEW OR EXISTING DRIVEWAY
+MATCH EXISTING GRADE (TYP)
+BROOM FINISH (TYP)
+CONCRETE SIDEWALK
+MATCH EXISTING
+GRANITE CURBING
+6'-0"
+6'-0"
+VARIES, MATCH EXISTING DRIVEWAY WIDTH
+PAVED ROADWAY
 
-
-<description>Isometric construction detail of a curb-cut driveway ramp connecting a paved roadway at the lower left-front to a concrete sidewalk at the upper right. The ramp surface is divided into hatched broom-finished concrete panels separated by thin joint lines, with stippled areas on the flanking sidewalk and ramp returns. Leader lines point to the new or existing driveway, 6-inch concrete thickness with reference to detail SW-1, maximum gradient 1:12 with 1:50 cross-slope note for walking path, matched existing grade, broom finish, granite curbing on the side edges, and a 6'-0" dimension across the panel depth. A bracketed dimension labeled varies, match existing driveway width runs along the front edge of the ramp.</description></figure>
+<description>Technical drawing of a sidewalk driveway ramp (curb cut) in isometric view. Hatched areas are broom-finished concrete; stippled areas are the adjacent concrete sidewalk. Callouts give the slab thickness, maximum gradient and cross-slope, grade matching, finish, and the 6'-0" dimensions across the ramp's sloped faces, with the width matching the existing driveway. The ramp rises from the paved roadway to the sidewalk level, with granite curbing on its sides.</description>
+</figure>
 
 <u>NOTE:</u>
 
@@ -157,16 +209,24 @@ NO SCALE
 Katherine M. Sheehan, Mayor
 Howard M. Goebel P.E., City Engineer
 
-<table>
-<tr><td colspan="4">CITY OF ALBANY — DEPARTMENT OF ENGINEERING</td></tr>
-<tr><td colspan="4">DETAIL NAME:<br>DRIVEWAY/SIDEWALK DROP CURB</td></tr>
-<tr><td>DETAIL No.<br>DW-1</td><td>FILE NAME:<br>DW-1.DWG</td><td>DATE ISSUED<br>05/01/02</td><td>REVISION DATE<br>03/08/24</td></tr>
-</table>
+CITY OF ALBANY - DEPARTMENT OF ENGINEERING
+
+- **DETAIL NAME**: [blank]
+
+DRIVEWAY/SIDEWALK DROP CURB
+
+- **DETAIL No.**: DW-1
+- **FILE NAME**: DW-1.DWG
+- **DATE ISSUED**: 05/01/02
+- **REVISION DATE**: 03/08/24
 
 <!-- PAGE BREAK -->
 
-<figure type="DIAGRAM">EXISTING ASPHALT PAVEMENT (TYP)
-18" LIMITS OF DISTURBANCE 18"
+<figure type="DIAGRAM">
+EXISTING ASPHALT PAVEMENT (TYP)
+18"
+LIMITS OF DISTURBANCE
+18"
 SAWCUT PAVEMENT (TYP)
 2" THICK ASPHALT PAVEMENT TOP COURSE (9.5MM OR 6.5 MM AGGREGATE)
 TACK COAT (TYP.)
@@ -175,32 +235,60 @@ TACK COAT (TYP.)
 EXCAVATION LIMITS
 TRENCH BACKFILL, BACKFILL IN 6" LIFTS, COMPACT PER SPECIFICATIONS
 
+<description>Cross-section detail of a trench patch in asphalt pavement. The top layer is hatched, the middle layer is a concrete foundation, and the lower layer is subbase; the excavation outline is hatched brick-like fill around the trench, which is backfilled. Dimension arrows at the top show 18" on each side of the limits of disturbance, and the leader lines map each label to its layer, with "(TYP)" marks on the existing pavement, sawcut and tack coat. The leader from "TRENCH BACKFILL" points to the open trench below the subbase.</description>
+</figure>
 
-<description>Cross-section construction detail of a pavement trench repair. At the top, a horizontal existing asphalt pavement layer spans the width, labeled on the left with a leader line. Below it, a centered band marked by dimension arrows labeled 18" on the left, LIMITS OF DISTURBANCE across the middle, and 18" on the right, indicating the repair zone. The top layer is a hatched 2" asphalt top course with a sawcut edge at both ends (SAWCUT PAVEMENT (TYP)). Beneath it is an 8" concrete foundation layer with triangular aggregate pattern, and below that a 12" subbase course with dotted stipple fill. A thin tack coat line sits at the interface of the asphalt and existing pavement at the left. The excavated trench is shown below the pavement with hatched brick-like excavation limits on both sides, and the trench interior is labeled as trench backfill compacted in 6" lifts per specifications.</description></figure>
+NOTE:
 
-**NOTE:**
+1. IF LIMITS OF TRENCHING EXCEEDS 50 FEET,
+   CONTRACTOR SHALL COMPLETE CURB TO CURB
+   MILLING PER CITY DETAIL SR-3; UNLESS OTHERWISE
+   ORDERED BY CITY OF ALBANY DEPARTMENT OF GENERAL SERVICES.
 
-1. IF LIMITS OF TRENCHING EXCEEDS 50 FEET, CONTRACTOR SHALL COMPLETE CURB TO CURB MILLING PER CITY DETAIL SR-3; UNLESS OTHERWISE ORDERED BY CITY OF ALBANY DEPARTMENT OF GENERAL SERVICES.
+2. ALL PAVEMENT MARKINGS DISTURBED SHALL BE
+   RESTORED TO THE SATISFACTION OF THE CITY
+   OF ALBANY DIVISION OF TRAFFIC ENGINEERING.
 
-2. ALL PAVEMENT MARKINGS DISTURBED SHALL BE RESTORED TO THE SATISFACTION OF THE CITY OF ALBANY DIVISION OF TRAFFIC ENGINEERING.
+3. ALL JOINTS TO BE SEALED WITH ASPHALT
+   EMULSION (AC-20)
 
-3. ALL JOINTS TO BE SEALED WITH ASPHALT EMULSION (AC-20)
-
-4. ASHPHALT, CONCRETE TACK COAT, TRENCH BACKFILL AND OTHER MATERIALS AND OPERATIONS SHALL CONFORM TO NYSDOT STANDARDS AND SPECIFICATIONS UNLESS NOTED OR DIRECTED OTHERWISE BY THE CITY.
+4. ASHPHALT, CONCRETE TACK COAT, TRENCH BACKFILL AND OTHER
+   MATERIALS AND OPERATIONS SHALL CONFORM TO NYSDOT STANDARDS AND
+   SPECIFICATIONS UNLESS NOTED OR DIRECTED OTHERWISE BY THE CITY.
 
 NO SCALE
 
-<table>
-<tr><td rowspan="3">ALBANY<br>NEW YORK | EST. 1686<br>Katherine M. Sheehan, Mayor<br>Howard M. Goebel P.E., City Engineer</td><td colspan="4">CITY OF ALBANY — DEPARTMENT OF ENGINEERING</td></tr>
-<tr><td colspan="4">DETAIL NAME:<br>STREET RESTORATION DETAIL</td></tr>
-<tr><td>DETAIL No. SR-1</td><td>FILE NAME:<br>SR-1.DWG</td><td>DATE ISSUED<br>05/01/02</td><td>REVISION DATE<br>03/08/24</td></tr>
-</table>
+[logo: ALBANY NEW YORK | EST. 1686]
+
+- **Katherine M. Sheehan, Mayor**
+- **Howard M. Goebel P.E., City Engineer**
+
+CITY OF ALBANY - DEPARTMENT OF ENGINEERING
+
+- **DETAIL NAME**: STREET RESTORATION DETAIL
+
+- **DETAIL No.**: SR-1
+- **FILE NAME**: SR-1.DWG
+- **DATE ISSUED**: 05/01/02
+- **REVISION DATE**: 03/08/24
 
 <!-- PAGE BREAK -->
 
-<figure type="DIAGRAM">EXISTING ASPHALT PAVEMENT (TYP) SEAL ALL JOINTS SAWCUT PAVEMENT (TYP) 18" LIMITS OF DISTURBANCE 18" 10" TEMPORARY 2500 PSI CONCRETE MILL CONCRETE AND REPLACE WITH 2" ASPHALT TOP COURSE AFTER WINTER TIME PERIOD 12" SUBBASE COURSE COMPACT IN 6" LIFTS EXCAVATION LIMITS TRENCH BACKFILL, BACKFILL IN 6" LIFTS, COMPACT PER SPECIFICATIONS 
+<figure type="DIAGRAM">
+EXISTING ASPHALT PAVEMENT (TYP)
+SEAL ALL JOINTS
+SAWCUT PAVEMENT (TYP)
+18"
+LIMITS OF DISTURBANCE
+18"
+10" TEMPORARY 2500 PSI CONCRETE
+MILL CONCRETE AND REPLACE WITH 2" ASPHALT TOP COURSE AFTER WINTER TIME PERIOD
+12" SUBBASE COURSE COMPACT IN 6" LIFTS
+EXCAVATION LIMITS
+TRENCH BACKFILL, BACKFILL IN 6" LIFTS, COMPACT PER SPECIFICATIONS
 
-<description>Cross-section construction detail of a pavement trench repair. A horizontal existing asphalt pavement surface runs across the top, with a sawcut pavement edge marked at both sides of a rectangular repair block. The top layer is a hatched 10" temporary 2500 PSI concrete slab spanning the full width, with an 18" dimension on each side outside a central LIMITS OF DISTURBANCE dimension. Below it, a stippled 12" subbase course fills the rectangular block, flanked by hatched existing ground on both sides. A dashed excavation limit outline extends downward beneath the block, forming a U-shaped trench with trench backfill noted inside it. Leader lines point to each layer and joint, including SEAL ALL JOINTS at the right sawcut edge.</description></figure>
+<description>Cross-section diagram of a pavement trench repair. A hatched 10" concrete layer sits over a dotted 12" subbase, flanked by existing asphalt. A dashed excavation outline extends below the subbase, with trench backfill inside it. Callouts mark the 18" zones on each side of the 'limits of disturbance' span, and the two sides of the concrete layer and the surrounding asphalt are labelled.</description>
+</figure>
 
 <u>NOTES:</u>
 
@@ -215,17 +303,25 @@ NO SCALE
 Katherine M. Sheehan, Mayor
 Howard M. Goebel P.E., City Engineer
 
-<table>
-<tr><td colspan="4">CITY OF ALBANY — DEPARTMENT OF ENGINEERING</td></tr>
-<tr><td colspan="4">DETAIL NAME:<br>STREET RESTORATION — WINTER CONDITIONS<br>NOVEMBER 1 — APRIL 15</td></tr>
-<tr><td>DETAIL No.<br>SR-2</td><td>FILE NAME:<br>SR-2.DWG</td><td>DATE ISSUED<br>05/01/02</td><td>REVISION DATE<br>03/08/24</td></tr>
-</table>
+# CITY OF ALBANY - DEPARTMENT OF ENGINEERING
+
+- **DETAIL NAME**: [blank]
+
+## STREET RESTORATION - WINTER CONDITIONS
+NOVEMBER 1 - APRIL 15
+
+- **DETAIL No.**: SR-2
+- **FILE NAME**: SR-2.DWG
+- **DATE ISSUED**: 05/01/02
+- **REVISION DATE**: 03/08/24
 
 <!-- PAGE BREAK -->
 
-<figure type="DIAGRAM">LIMITS OF ROADWAY
+<figure type="DIAGRAM">
+LIMITS OF ROADWAY
 MILL A MINIMUM OF 2" OF EXISTING TOP COURSE FROM ROADWAY
-LIMITS OF TRENCH EXCAVATION. REFER TO DETAIL SR-1 FOR FULL DEPTH PAVING RESTORATION REQUIREMENTS
+LIMITS OF TRENCH EXCAVATION.
+REFER TO DETAIL SR-1 FOR FULL DEPTH PAVING RESTORATION REQUIREMENTS
 TACK COAT
 2" ASPHALT CONCRETE TOP COURSE
 NOTE:
@@ -233,26 +329,39 @@ NOTE:
 2. ALL JOINTS TO BE SEALED WITH ASPHALT EMULSION (AC-20)
 NO SCALE
 
-
-<description>Cross-sectional engineering detail of a roadway pavement restoration. A dimension line spanning the top labeled LIMITS OF ROADWAY runs between two vertical boundary lines. The roadway surface is a thin hatched band of asphalt, peaked near the center and sloping down toward both edges, bounded on each side by vertical lines representing curbs or adjacent pavement. A dashed outline beneath the surface shows a trench excavation, with a tack coat line along its upper edge. Leader lines point to the hatched 2-inch asphalt concrete top course, the tack coat, the trench limits, and a dimension arrow indicating the milled depth of 2 inches of existing top course. The drawing is in black line work on a white background with no scale.</description></figure>
+<description>Cross-section diagram of a roadway pavement with a trench excavation. The hatched top layer is the asphalt pavement, shown with a crowned profile; the dashed outline below marks the trench limits, with tack coat along its upper edge. Vertical lines at each side mark the edges of the adjoining surface.</description>
+</figure>
 
 [logo: ALBANY NEW YORK | EST. 1686]
 
 Katherine M. Sheehan, Mayor
 Howard M. Goebel P.E., City Engineer
 
-<table>
-<tr><td colspan="4">CITY OF ALBANY — DEPARTMENT OF ENGINEERING</td></tr>
-<tr><td colspan="4">DETAIL NAME:<br>PAVEMENT MILLING AND<br>STREET RESTORATION<br>(REQUIRED LIMITS OF WORK ARE CURB TO CURB)</td></tr>
-<tr><td>DETAIL No. SR-3</td><td>FILE NAME: SR-3.DWG</td><td>DATE ISSUED 05/01/02</td><td>REVISION DATE 03/08/24</td></tr>
-</table>
+CITY OF ALBANY - DEPARTMENT OF ENGINEERING
+
+- **DETAIL NAME**: PAVEMENT MILLING AND<br>STREET RESTORATION<br>(REQUIRED LIMITS OF WORK ARE CURB TO CURB)
+
+- **DETAIL No.**: SR-3
+- **FILE NAME**: SR-3.DWG
+- **DATE ISSUED**: 05/01/02
+- **REVISION DATE**: 03/08/24
 
 <!-- PAGE BREAK -->
 
-<figure type="DIAGRAM">18" MIN LIMITS OF DISTURBANCE 18" MIN RESET PAVERS IN MORTAR SETTING BED, 6"± TOTAL DEPTH, MORTAR PAVER JOINTS WITH NON SHRINK GROUT 8" CONCRETE FOUNDATION CLASS "C" CONCRETE WIRE FABRIC FOR CONCRETE REINFORCEMENT, NYSDOT SPECIFICATION 12" SUBBASE COURSE TRENCH BACKFILL, BACKFILL IN 6" LIFTS, COMPACT PER SPECIFICATIONS EXCAVATION LIMITS EXISTING PAVERS (TYP)
+<figure type="DIAGRAM">
+18" MIN
+LIMITS OF DISTURBANCE
+18" MIN
+EXISTING PAVERS (TYP)
+RESET PAVERS IN MORTAR SETTING BED, 6"± TOTAL DEPTH, MORTAR PAVER JOINTS WITH NON SHRINK GROUT
+WIRE FABRIC FOR CONCRETE REINFORCEMENT, NYSDOT SPECIFICATION
+8" CONCRETE FOUNDATION CLASS "C" CONCRETE
+12" SUBBASE COURSE
+TRENCH BACKFILL, BACKFILL IN 6" LIFTS, COMPACT PER SPECIFICATIONS
+EXCAVATION LIMITS
 
-
-<description>Cross-section detail of a paver restoration. A row of rectangular pavers runs across the top, with the central section labeled LIMITS OF DISTURBANCE and 18" MIN dimension lines marked on each side. Below the pavers is a mortar setting bed, then a horizontal wire fabric reinforcement layer, then an 8" concrete foundation layer, and a 12" subbase course at the bottom. Existing pavers sit at the outer edges with hatched soil on both sides. A dashed excavation limits line encloses the trench beneath the disturbed area, with trench backfill noted within it. Leader lines connect each label to the corresponding layer or boundary.</description></figure>
+<description>Cross-section diagram of a paver reset detail. Pavers sit on a mortar setting bed over a reinforced concrete foundation, above a subbase, with a dashed excavation limit line below the trench. The dimension arrow across the top marks 18" minimum beyond the limits of disturbance on each side. Callouts: 18" MIN → pavers beyond the disturbance zone; LIMITS OF DISTURBANCE → span of reset pavers; EXISTING PAVERS (TYP) → pavers at the outer edges; RESET PAVERS ... → paver layer above the setting bed; WIRE FABRIC ... → horizontal reinforcement line within the concrete foundation; 8" CONCRETE FOUNDATION → the hatched concrete layer below the setting bed; 12" SUBBASE COURSE → the lower granular layer; TRENCH BACKFILL ... → fill inside the excavation; EXCAVATION LIMITS → dashed outline of the excavation.</description>
+</figure>
 
 <u>NOTE:</u>
 
@@ -264,30 +373,38 @@ CLINTON AVENUE: LARK STREET TO HUDSON RIVER
 
 2. CONTRACTOR SHALL NOTIFY CITY ENGINEER'S OFFICE 72 HOURS PRIOR TO COMMENCING RESTORATION FOR INSPECTION OF THE RESTORATION.
 
-3. ALL WORK SHALL BE COMPLETED TO THE SATISFACTION OF THE CITY.    NO SCALE
+3. ALL WORK SHALL BE COMPLETED TO THE SATISFACTION OF THE CITY.  NO SCALE
 
 [logo: ALBANY NEW YORK | EST. 1686]
 
 Katherine M. Sheehan, Mayor
 Howard M. Goebel P.E., City Engineer
 
-<table>
-<tr><td colspan="4">CITY OF ALBANY — DEPARTMENT OF ENGINEERING</td></tr>
-<tr><td colspan="4">DETAIL NAME:<br>STREET RESTORATION — GRANITE/BRICK PAVEMENT WITHIN HISTORIC DISTRICT (EXPOSED COBBLES)</td></tr>
-<tr><td>DETAIL No.<br>SR-4</td><td>FILE NAME:<br>SR-4.DWG</td><td>DATE ISSUED<br>03/21/04</td><td>REVISION DATE<br>03/08/24</td></tr>
-</table>
+CITY OF ALBANY - DEPARTMENT OF ENGINEERING
+
+- **DETAIL NAME**: [blank]
+
+STREET RESTORATION - GRANITE/BRICK
+PAVEMENT WITHIN HISTORIC DISTRICT
+(EXPOSED COBBLES)
+
+- **DETAIL No.**: SR-4
+- **FILE NAME**: SR-4.DWG
+- **DATE ISSUED**: 03/21/04
+- **REVISION DATE**: 03/08/24
 
 <!-- PAGE BREAK -->
 
-<figure type="DIAGRAM">6" FOR DRIVEWAYS AND TRAFFIC AREAS
+<figure type="DIAGRAM">
+6" FOR DRIVEWAYS AND TRAFFIC AREAS
 4" FOR ALL OTHER AREAS
 PANEL LAYOUT AOBE
 PREMOLDED BITUMINOUS EXPANSION JOINT FILLER W/ SEALANT AT 20' O.C.
-6"x6"xW4xW4 REINFORCING MESH AT MID DEPTH
 6" MIN. CRUSHED STONE, TYPE 2
+6"x6"xW4xW4 REINFORCING MESH AT MID DEPTH
 
-
-<description>Cross-sectional construction detail of a concrete slab shown in side elevation. The slab is drawn as a horizontal rectangular band with a thin solid top and bottom outline, containing a horizontal reinforcing mesh line at mid depth marked with small X symbols and scattered aggregate stipple dots. A vertical dimension arrow on the far left, labeled with the thickness notes, points to the slab top and bottom edges. A horizontal dimension line above the slab spans the panel layout length, labeled PANEL LAYOUT AOBE, with vertical tick ends at both sides. At the right end of the panel, a hatched vertical rounded block represents the premolded bituminous expansion joint filler with sealant, with a leader line pointing to it from the upper right text. Below the slab, a dashed line represents the crushed stone base, with stippled dots indicating the stone layer, and a leader from the lower left points to it. At lower right, diagonal hatching represents the compacted subgrade soil beneath the slab. Thin vertical slab-joint lines separate adjacent panels, and a small upward arrow at the lower left of the slab indicates the slab depth dimension.</description></figure>
+<description>Cross-section detail of a concrete pavement slab. Callouts give slab thickness, a panel layout dimension, an expansion joint filler at the right end, and a crushed stone base below. Mesh is drawn at mid depth with X marks at its joints; the joint filler is hatched.</description>
+</figure>
 
 <table>
 <tr><td colspan="3">DESIGN ELEMENT TOLERANCES</td></tr>
@@ -300,7 +417,7 @@ PREMOLDED BITUMINOUS EXPANSION JOINT FILLER W/ SEALANT AT 20' O.C.
 
 <u>NOTE:</u> REFER TO NYSDOT STANDARD SHEETS 608-01.
 
-__NOTES:__
+<u>NOTES:</u>
 
 1. THE CONCRETE USED SHALL BE PORTLAND CEMENT, AIR-ENTRAINED, CLASS "A" CONCRETE WITH AN AIR CONTENT OF 5%, MIN., TO 7%, MAX., AND A SLUMP OF THREE INCHES, MIN., TO FIVE INCHES, MAX. NO FLY ASH AND MIN. 4,000 PSI.
 
@@ -314,25 +431,40 @@ __NOTES:__
 
 NO SCALE
 
-<table>
-<tr><td rowspan="2">[image: Albany New York city logo with orange ornaments] ALBANY NEW YORK | EST. 1686</td><td colspan="4">CITY OF ALBANY — DEPARTMENT OF ENGINEERING</td></tr>
-<tr><td colspan="4">DETAIL NAME:<br>SIDEWALK INSTALLATION DETAIL</td></tr>
-<tr><td>Katherine M. Sheehan, Mayor<br>Howard M. Goebel P.E., City Engineer</td><td>DETAIL No.<br>SW-1</td><td>FILE NAME:<br>SW-1.DWG</td><td>DATE ISSUED<br>05/01/02</td><td>REVISION DATE<br>03/08/24</td></tr>
-</table>
+[logo: ALBANY NEW YORK | EST. 1686]
+
+- **Katherine M. Sheehan, Mayor**
+- **Howard M. Goebel P.E., City Engineer**
+
+CITY OF ALBANY - DEPARTMENT OF ENGINEERING
+
+- **DETAIL NAME**: SIDEWALK INSTALLATION DETAIL
+
+- **DETAIL No.**: SW-1
+- **FILE NAME**: SW-1.DWG
+- **DATE ISSUED**: 05/01/02
+- **REVISION DATE**: 03/08/24
 
 <!-- PAGE BREAK -->
 
-<figure type="DIAGRAM">NOTE:
+<figure type="DIAGRAM">
+CURB LINE
+RAMP
+8' MIN. PER CITY OF ALBANY TRAFFIC ENGINEERING
+6"
+12"
+36"
+WHITE EPOXY REFLECTORIZED PAVEMENT STRIPES
+NOTE:
 
+<description>Technical drawing of a crosswalk with a curb ramp. Dimension callouts: 6" stripe width, 12" stripe width, 36" stripe spacing, and 8' minimum crosswalk width. The ramp is shown as a stippled concrete area at the right, bounded by the curb line. Pavement stripes are black bars drawn as white epoxy reflectorized stripes.</description>
+</figure>
 
-<description>Technical engineering diagram of a crosswalk with curb ramp. A horizontal crosswalk band runs left to right with two thick black horizontal stripe borders (top and bottom) and multiple thick black vertical stripes spaced across it, forming white reflectorized pavement stripes between them. Dimension labels: "6"" at top-left indicating stripe border thickness with a small arrow, "8' MIN. PER CITY OF ALBANY TRAFFIC ENGINEERING" written vertically on the left with a dimension line spanning the crosswalk width, "12"" and "36"" dimension arrows at bottom-left indicating stripe width and spacing. A leader arrow labeled "WHITE EPOXY REFLECTORIZED PAVEMENT STRIPES" points to the lower stripe border. On the right, a stippled concrete ramp shape with a curved curb line labeled "CURB LINE" at upper right; the ramp is labeled "RAMP" with a leader arrow, and it has chamfered corners tapering to the curb on the right side. Two vertical solid lines bound the left edge of the crosswalk and the right edge of the curb area.</description></figure>
-
-__NOTE:__
+<u>NOTE:</u>
 
 1. EPOXY TO COMPLY WITH NYSDOT STANDARDS
 
-2. MUTCD MANUAL, SECTION 3B SHALL BE USED PER CITY OF ALBANY
-TRAFFIC ENGINEERING RECOMMENDATIONS.
+2. MUTCD MANUAL, SECTION 3B SHALL BE USED PER CITY OF ALBANY TRAFFIC ENGINEERING RECOMMENDATIONS.
 
 NO SCALE
 
@@ -341,10 +473,15 @@ NO SCALE
 Katherine M. Sheehan, Mayor
 Howard M. Goebel P.E., City Engineer
 
-<table>
-<tr><td colspan="4">CITY OF ALBANY — DEPARTMENT OF ENGINEERING</td></tr>
-<tr><td colspan="4">DETAIL NAME:<br>CROSSWALK DETAIL</td></tr>
-<tr><td>DETAIL No. CW-1</td><td>FILE NAME: CW-1.DWG</td><td>DATE ISSUED 12/9/03</td><td>REVISION DATE 03/08/24</td></tr>
-</table>
+CITY OF ALBANY - DEPARTMENT OF ENGINEERING
 
-<!-- doc_id=parse-01m7rvy0c1mb6hxnedzemww2k7 -->
+- **DETAIL NAME**: [blank]
+
+CROSSWALK DETAIL
+
+- **DETAIL No.**: CW-1
+- **FILE NAME**: CW-1.DWG
+- **DATE ISSUED**: 12/9/03
+- **REVISION DATE**: 03/08/24
+
+<!-- doc_id=parse-01mad55vz2fpmy3f50wc56wbba -->

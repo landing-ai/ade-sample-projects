@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 5,
+  "preview_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "fields": [
+    {
+      "path": "payment_calculation.base_scheduled_payment",
+      "label": "Base scheduled payment",
+      "value": 406.58,
+      "page": 1,
+      "box": {
+        "xmin": 0.83734,
+        "ymin": 0.78086,
+        "xmax": 0.8738,
+        "ymax": 0.78837
+      },
+      "range": {
+        "end": 6376,
+        "start": 6370
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "payment_calculation-base_scheduled_payment.png"
+    },
+    {
+      "path": "amount_due_itemization.capitalized_cost_reduction_cash",
+      "label": "Capitalized cost reduction (cash)",
+      "value": 101.29,
+      "page": 1,
+      "box": {
+        "xmin": 0.4343,
+        "ymin": 0.45971,
+        "xmax": 0.46901,
+        "ymax": 0.4669
+      },
+      "range": {
+        "end": 3860,
+        "start": 3854
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "amount_due_itemization-capitalized_cost_reduction_cash.png"
+    },
+    {
+      "path": "payment_calculation.adjusted_capitalized_cost",
+      "label": "Adjusted capitalized cost",
+      "value": 28437.71,
+      "page": 1,
+      "box": {
+        "xmin": 0.80006,
+        "ymin": 0.69755,
+        "xmax": 0.88737,
+        "ymax": 0.70683
+      },
+      "range": {
+        "end": 5726,
+        "start": 5713
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "payment_calculation-adjusted_capitalized_cost.png"
+    },
+    {
+      "path": "payment_calculation.residual_value",
+      "label": "Residual value",
+      "value": 18070.0,
+      "page": 1,
+      "box": {
+        "xmin": 0.04747,
+        "ymin": 0.71001,
+        "xmax": 0.8893,
+        "ymax": 0.73157
+      },
+      "range": {
+        "end": 5972,
+        "start": 5854
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "payment_calculation-residual_value.png"
+    },
+    {
+      "path": "payment_calculation.total_scheduled_payment",
+      "label": "Total monthly payment",
+      "value": 435.04,
+      "page": 1,
+      "box": {
+        "xmin": 0.83741,
+        "ymin": 0.82821,
+        "xmax": 0.87366,
+        "ymax": 0.83583
+      },
+      "range": {
+        "end": 6504,
+        "start": 6498
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "payment_calculation-total_scheduled_payment.png"
+    }
+  ]
+}

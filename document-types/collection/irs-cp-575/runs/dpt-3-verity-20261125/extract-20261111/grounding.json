@@ -1,0 +1,108 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 3,
+  "preview_pages": [
+    1,
+    2,
+    3
+  ],
+  "fields": [
+    {
+      "path": "issuer.agency",
+      "label": "Issuing agency",
+      "value": "Internal Revenue Service",
+      "page": 1,
+      "box": {
+        "xmin": 0.13367,
+        "ymin": 0.08124,
+        "xmax": 0.36451,
+        "ymax": 0.08994
+      },
+      "range": {
+        "end": 70,
+        "start": 46
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "issuer-agency.png"
+    },
+    {
+      "path": "entity.legal_name",
+      "label": "Legal name",
+      "value": "ABC Behavioral LCSW PC",
+      "page": 1,
+      "box": {
+        "xmin": 0.17869,
+        "ymin": 0.22038,
+        "xmax": 0.37997,
+        "ymax": 0.22967
+      },
+      "range": {
+        "end": 416,
+        "start": 394
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "entity-legal_name.png"
+    },
+    {
+      "path": "issuer.office_address",
+      "label": "IRS office address",
+      "value": "CINCINNATI OH 45999-0023",
+      "page": 1,
+      "box": {
+        "xmin": 0.13246,
+        "ymin": 0.0937,
+        "xmax": 0.37853,
+        "ymax": 0.10304
+      },
+      "range": {
+        "end": 95,
+        "start": 71
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "issuer-office_address.png"
+    },
+    {
+      "path": "required_filings[0].due_date",
+      "label": "First filing due date",
+      "value": "12/12/2525",
+      "page": 1,
+      "box": {
+        "xmin": 0.60029,
+        "ymin": 0.66193,
+        "xmax": 0.69476,
+        "ymax": 0.67289
+      },
+      "range": {
+        "end": 1677,
+        "start": 1667
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "required_filings-0-due_date.png"
+    },
+    {
+      "path": "required_filings[0].form",
+      "label": "Required filing",
+      "value": "Form 1120",
+      "page": 1,
+      "box": {
+        "xmin": 0.30577,
+        "ymin": 0.66253,
+        "xmax": 0.38747,
+        "ymax": 0.67194
+      },
+      "range": {
+        "end": 1665,
+        "start": 1656
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "required_filings-0-form.png"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 3,
+  "page_count": 3,
+  "preview_pages": [
+    1,
+    2,
+    3
+  ],
+  "fields": [
+    {
+      "path": "criminal_searches[0].jurisdiction",
+      "label": "Jurisdiction searched",
+      "value": "CA / PLACER",
+      "page": 3,
+      "box": {
+        "xmin": 0.31993,
+        "ymin": 0.15209,
+        "xmax": 0.42533,
+        "ymax": 0.16297
+      },
+      "range": {
+        "end": 3898,
+        "start": 3887
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "criminal_searches-0-jurisdiction.png"
+    },
+    {
+      "path": "criminal_searches[0].cases[0].case_number",
+      "label": "Case number",
+      "value": "GH56327",
+      "page": 3,
+      "box": {
+        "xmin": 0.34285,
+        "ymin": 0.32583,
+        "xmax": 0.41519,
+        "ymax": 0.33681
+      },
+      "range": {
+        "end": 4049,
+        "start": 4042
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "criminal_searches-0-cases-0-case_number.png"
+    },
+    {
+      "path": "criminal_searches[0].cases[0].charges[0].description",
+      "label": "Charge",
+      "value": "ASSAULT WITH A DEADLY WEAPON",
+      "page": 3,
+      "box": {
+        "xmin": 0.41866,
+        "ymin": 0.45921,
+        "xmax": 0.71123,
+        "ymax": 0.47034
+      },
+      "range": {
+        "end": 4386,
+        "start": 4358
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "criminal_searches-0-cases-0-charges-0-description.png"
+    },
+    {
+      "path": "criminal_searches[0].cases[0].charges[0].disposition",
+      "label": "Disposition",
+      "value": "GUILTY",
+      "page": 3,
+      "box": {
+        "xmin": 0.83133,
+        "ymin": 0.45916,
+        "xmax": 0.89239,
+        "ymax": 0.47016
+      },
+      "range": {
+        "end": 4416,
+        "start": 4410
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "criminal_searches-0-cases-0-charges-0-disposition.png"
+    },
+    {
+      "path": "criminal_searches[0].cases[0].charges[0].sentence.restitution",
+      "label": "Restitution ordered",
+      "value": "$100,000.00",
+      "page": 3,
+      "box": {
+        "xmin": 0.78144,
+        "ymin": 0.62498,
+        "xmax": 0.87543,
+        "ymax": 0.6378
+      },
+      "range": {
+        "end": 4801,
+        "start": 4790
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "criminal_searches-0-cases-0-charges-0-sentence-restitution.png"
+    }
+  ]
+}

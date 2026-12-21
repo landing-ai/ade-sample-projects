@@ -7,9 +7,7 @@
 <!-- PAGE BREAK -->
 
 **FAMILY FIRST, INC.**
-
 **Financial Statements**
-
 **December 31, 2024**
 
 **(With Independent Auditor's Report Thereon)**
@@ -18,32 +16,32 @@
 
 FAMILY FIRST, INC.
 
-## Table of Contents
+**Table of Contents**
 
 <table>
-<tr><td>Independent Auditor's Report...1</td></tr>
+<tr><td>Independent Auditor's Report...</td></tr>
 <tr><td>Financial Statements:</td></tr>
-<tr><td>Statement of Financial Position ...4</td></tr>
-<tr><td>Statement of Activities...5</td></tr>
-<tr><td>Statement of Functional Expenses ...6</td></tr>
-<tr><td>Statement of Cash Flows ...7</td></tr>
-<tr><td>Notes to Financial Statements...8</td></tr>
+<tr><td>Statement of Financial Position...</td></tr>
+<tr><td>Statement of Activities...</td></tr>
+<tr><td>Statement of Functional Expenses...</td></tr>
+<tr><td>Statement of Cash Flows ...</td></tr>
+<tr><td>Notes to Financial Statements...</td></tr>
 </table>
 
 Other Financial Information:
 
-Schedule of Expenditures of Federal Awards and State Financial Assistance ...17
+Schedule of Expenditures of Federal Awards and State Financial Assistance...17
 
 Notes to Schedule of Expenditures of Federal Awards and State Financial Assistance ...18
 
 Independent Auditor's Report on Internal Control over Financial Reporting and
 on Compliance and Other Matters Based on an Audit of Financial Statements
-Performed in Accordance with *Government Auditing Standards* ...19
+Performed in Accordance with *Government Auditing Standards*...19
 
 Independent Auditor's Report on Compliance for Each Major Federal Program
 and on Internal Control Over Compliance Required by the Uniform Guidance ...21
 
-Schedule of Findings and Questioned Costs ...24
+Schedule of Findings and Questioned Costs...24
 
 <!-- PAGE BREAK -->
 
@@ -112,7 +110,7 @@ We are required to communicate with those charged with governance regarding, amo
 
 Our audit was performed for the purpose of forming an opinion on the financial statements of Family First, Inc. taken as a whole. The accompanying Schedule of Expenditures of Federal Awards and State Financial Assistance, is presented for purposes of additional analysis as required by Title 2 U.S. *Code of Federal Regulations* (CFR) Part 200, *Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards* and Section 215.97 of the Florida Statutes of the Florida Single Audit Act and is not a required part of the financial statements. Such information is the responsibility of management and was derived from and relates directly to the underlying accounting and other records used to prepare the financial statements. The information has been subjected to the auditing procedures applied in the audit of the financial statements and certain additional procedures, including comparing and reconciling such information directly to the underlying accounting and other records used to prepare the financial statements or to the financial statements themselves, and other additional procedures in accordance with auditing standards generally accepted in the United States of America. In our opinion, the information is fairly stated in all material respects in relation to the financial statements as a whole.
 
-**Other Reporting Required by *Government Auditing Standards***
+## **Other Reporting Required by *Government Auditing Standards***
 
 In accordance with *Government Auditing Standards*, we have also issued a report dated May 5, 2025 on our consideration of the Family First, Inc.'s internal control over financial reporting and on our tests of its compliance with certain provisions of laws, regulations, contracts and grants and other matters. The purpose of that report is to describe the scope of our testing of internal control over financial reporting and compliance and the results of that testing, and not to provide an opinion on the internal control over financial reporting or on compliance. That report is an integral part of an audit performed in accordance with *Government Auditing Standards* in considering Family First, Inc.'s internal control over financial reporting and compliance.
 
@@ -132,7 +130,7 @@ FAMILY FIRST, INC.
 December 31, 2024
 
 <table>
-<tr><td></td><td><u><b>Assets</b></u></td><td></td></tr>
+<tr><td></td><td><u>Assets</u></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td>Current assets:</td><td></td><td></td></tr>
 <tr><td>Cash and cash equivalents</td><td></td><td>$ 14,021,341</td></tr>
@@ -144,6 +142,8 @@ December 31, 2024
 <tr><td>Right of use assets (note 4)</td><td></td><td>270,676</td></tr>
 <tr><td>Total assets</td><td></td><td>$ 15,689,274</td></tr>
 </table>
+
+<u>**Liabilities and Net Assets**</u>
 
 <table>
 <tr><td colspan="2">Current liabilities:</td></tr>
@@ -245,9 +245,7 @@ See accompanying notes to financial statements.
 <!-- PAGE BREAK -->
 
 FAMILY FIRST, INC.
-
 **Statement of Cash Flows**
-
 Year ended December 31, 2024
 
 <table>
@@ -277,9 +275,7 @@ See accompanying notes to financial statements.
 <!-- PAGE BREAK -->
 
 FAMILY FIRST, INC.
-
 **Notes to Financial Statements**
-
 December 31, 2024
 
 **(1) Summary of Significant Accounting Policies**
@@ -311,9 +307,7 @@ For purposes of the statement of cash flows, the Organization considers highly l
 <!-- PAGE BREAK -->
 
 FAMILY FIRST, INC.
-
 **Notes to Financial Statements**
-
 December 31, 2024
 
 **(1) Summary of Significant Accounting Policies (Continued)**
@@ -337,9 +331,7 @@ Investments in equity securities with readily determinable fair values and all i
 <!-- PAGE BREAK -->
 
 FAMILY FIRST, INC.
-
 **Notes to Financial Statements**
-
 December 31, 2024
 
 **(1) Summary of Significant Accounting Policies (Continued)**
@@ -401,22 +393,20 @@ Management of the Organization has made certain estimates and assumptions relati
 <!-- PAGE BREAK -->
 
 FAMILY FIRST, INC.
-
 **Notes to Financial Statements**
-
 December 31, 2024
 
 **(1) Summary of Significant Accounting Policies (Continued)**
 
-**(I) Fair Value Measurements**
+**(l) Fair Value Measurements**
 
 ASC 820, Fair Value Measurements, establishes a framework for measuring fair value. That framework provides a fair value hierarchy that prioritizes the inputs to valuation techniques used to measure fair value. The hierarchy gives the highest priority to unadjusted quoted prices in active markets for identical assets or liabilities (Level 1 measurement) and the lowest priority to unobservable inputs (Level 3 measurement). The three levels of the fair value hierarchy under ASC 820 are described as follows:
 
-Level 1 – Quoted prices in active markets for identical assets.
+Level 1 - Quoted prices in active markets for identical assets.
 
-Level 2 – Quoted prices for similar assets in active markets or inputs that are observable.
+Level 2 - Quoted prices for similar assets in active markets or inputs that are observable.
 
-Level 3 – Inputs that are unobservable and significant to the fair value measurement (i.e., cash flow modeling).
+Level 3 - Inputs that are unobservable and significant to the fair value measurement (i.e., cash flow modeling).
 
 An asset or liability's fair value measurement level within the value hierarchy is based on the lowest level of any input that is significant to the fair value measurement. Valuation techniques used need to maximize the use of observable inputs and minimize the use of unobservable inputs.
 
@@ -433,9 +423,7 @@ Donated materials are recorded at fair value unless they pass through the Organi
 <!-- PAGE BREAK -->
 
 FAMILY FIRST, INC.
-
 **Notes to Financial Statements**
-
 December 31, 2024
 
 **(1) Summary of Significant Accounting Policies (Continued)**
@@ -454,7 +442,7 @@ The Organization maintains its cash balances at certain financial institutions i
 
 The Organization follows the policy of lifting restrictions on contributions of cash and other assets received for the acquisition of long-lived assets when the long-lived assets are acquired.
 
-In accordance with "Property, Plant and Equipment – Impairment or Disposal of Long-Lived Assets," FASB Accounting Standards Codification Topic 360 (Topic 360), long-lived assets, such as property and equipment, are reviewed for impairment whenever events or changes in circumstances indicate that the carrying amount of an asset may not be recoverable. If circumstances require a long-lived asset be tested for possible impairment, the Organization first compares undiscounted cash flows expected to be generated by an asset to the carrying value of the asset. If the carrying value of the long-lived asset is not recoverable on an undiscounted cash flow basis, an impairment is recognized to the extent that the carrying value exceeds its fair value. Fair value is determined through various valuation techniques including discounted cash flow models, quoted market value and third-party independent appraisals, as considered necessary. No impairment charges have been recorded in the accompanying financial statements related to long-lived assets.
+In accordance with "Property, Plant and Equipment - Impairment or Disposal of Long-Lived Assets," FASB Accounting Standards Codification Topic 360 (Topic 360), long-lived assets, such as property and equipment, are reviewed for impairment whenever events or changes in circumstances indicate that the carrying amount of an asset may not be recoverable. If circumstances require a long-lived asset be tested for possible impairment, the Organization first compares undiscounted cash flows expected to be generated by an asset to the carrying value of the asset. If the carrying value of the long-lived asset is not recoverable on an undiscounted cash flow basis, an impairment is recognized to the extent that the carrying value exceeds its fair value. Fair value is determined through various valuation techniques including discounted cash flow models, quoted market value and third-party independent appraisals, as considered necessary. No impairment charges have been recorded in the accompanying financial statements related to long-lived assets.
 
 13
 
@@ -472,7 +460,7 @@ December 31, 2024
 
 In preparing these financial statements, the Organization has evaluated subsequent events and transactions for potential recognition and disclosure through May 5, 2025, which is the date the financial statements were available to be issued.
 
-**(2) <u>Liquidity and Availability</u>**
+**(2) Liquidity and Availability**
 
 As of December 31, 2024, the Organization has $15,138,252 of financial assets available within one year of the balance sheet date to meet cash needs for general expenditure. Financial assets subject to donor or other restrictions that make them unavailable for general expenditure within one year of the balance sheet date were $0 as of December 31, 2024. The Organization has a policy to structure its financial assets to be available as its general expenditures, liabilities, and other obligations come due.
 
@@ -509,7 +497,7 @@ FAMILY FIRST, INC.
 
 December 31, 2024
 
-**(4) Leases**
+**(4) <u>Leases</u>**
 
 The Organization has adopted FASB ASC 842, Leases. The standard establishes a right of use (ROU) model that requires a lessee to record an ROU asset and a lease liability on the balance sheet for all leases with terms longer than 12 months. Leases are classified as either finance or operating, with classification affecting the pattern of expense recognition in the income statement. Leases with a term of less than 12 months will not record a right of use asset and lease liability and the payments will be recognized into profit or loss on a straight-line basis over the lease term.
 
@@ -517,7 +505,7 @@ The Organization elected to adopt the package of practical expedients available 
 
 The following table shows ROU assets and lease liabilities, and the associated financial statement line items as of December 31, 2024:
 
-## Lease-Related Assets and Liabilities
+**Lease-Related Assets and Liabilities**
 
 <table>
 <tr><td>Right-of-use assets:</td><td></td></tr>
@@ -554,7 +542,7 @@ Year ended December 31, 2024
 
 <table>
 <tr><td></td><td>Federal CFDA No.</td><td>Contract Number</td><td>Federal Expenditures</td></tr>
-<tr><td>Federal Financial Assistance</td><td></td><td></td><td></td></tr>
+<tr><td><b>Federal Financial Assistance</b></td><td></td><td></td><td></td></tr>
 <tr><td>Health and Human Services, passed through Texas:</td><td></td><td></td><td></td></tr>
 <tr><td>Department of Family Protective Service</td><td>93.669</td><td>HHS00113140001</td><td>$ 353,668</td></tr>
 <tr><td>Passed thru State of Florida - Department of</td><td></td><td></td><td></td></tr>
@@ -609,7 +597,7 @@ and State Financial Assistance**
 
 Year ended December 31, 2024
 
-**(1) __Basis of Presentation__**
+**(1) Basis of Presentation**
 
 The accompanying Schedule of Expenditures of Federal Awards and State Financial Assistance includes the Federal and state grant activity of Family First, Inc. and is presented on the accrual basis of accounting. Family First, Inc. receives Federal and state awards indirectly through pass-through entities. The information in this schedule is presented in accordance with the requirements of the Section 215.97 of the Florida Statutes of the Florida Single Audit Act and Chapter 691.5, Rules of the Florida Department of Financial Services Administrative, Florida Administrative Code, and Schedule of Expenditures of State Financial Assistance.
 
@@ -644,7 +632,7 @@ Family First, Inc.
 
 We have audited, in accordance with auditing standards generally accepted in the United States of America and the standards applicable to financial audits contained in *Government Auditing Standards* issued by the Comptroller General of the United States, the financial statements of Family First, Inc., which comprise the statement of financial position as of December 31, 2024, and the related statements of activities, functional expenses and cash flows for the year then ended, and the related notes to the financial statements, and have issued our report thereon dated May 5, 2025.
 
-**Internal Control over Financial Reporting**
+## **Internal Control over Financial Reporting**
 
 In planning and performing our audit of the financial statements, we considered Family First, Inc.'s internal control over financial reporting (internal control) to determine the audit procedures that are appropriate in the circumstances for the purpose of expressing our opinion on the financial statements, but not for the purpose of expressing an opinion on the effectiveness of Family First, Inc.'s internal control. Accordingly, we do not express an opinion on the effectiveness of Family First, Inc.'s internal control.
 
@@ -656,7 +644,7 @@ Our consideration of internal control was for the limited purpose described in t
 
 <!-- PAGE BREAK -->
 
-## **Compliance and Other Matters**
+**Compliance and Other Matters**
 
 As part of obtaining reasonable assurance about whether Family First, Inc.'s financial statements are free of material misstatement, we performed tests of its compliance with certain provisions of laws, regulations, contracts, and grant agreements, noncompliance with which could have a direct and material effect on the determination of financial statement amounts. However, providing an opinion on compliance with those provisions was not an objective of our audit, and accordingly, we do not express such an opinion. The results of our tests disclosed no instances of noncompliance or other matters that are required to be reported under *Government Auditing Standards*.
 
@@ -691,7 +679,7 @@ Daniel M. Hinson, CPA
 
 **Report on Compliance for Each Major Federal Program and State Project and on Internal Control Over Compliance Required by the Uniform Guidance and Florida Single Audit Act**
 
-# <u>**Independent Auditor's Report**</u>
+# **<u>Independent Auditor's Report</u>**
 
 To the Board of Directors
 Family First, Inc.:
@@ -793,4 +781,4 @@ D. Summary Schedule of Prior Audit Finding
 
 24
 
-<!-- doc_id=parse-01m7rt25t6wm4a45cdj0j37pf6 -->
+<!-- doc_id=parse-01mad4cper8mmc4rq7crnfb5rx -->

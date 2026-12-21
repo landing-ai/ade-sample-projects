@@ -3,7 +3,7 @@
 Onity Mortgage | PO BOX 24738
 West Palm Beach FL 33416
 
-- **Questions**: Visit us at<br>www.MortgageQuestions.com
+- **Questions**: Visit us at www.MortgageQuestions.com
 - **Call toll Free**: 1-800-449-8767
 - **Fax**: 1-856-917-8300
 
@@ -11,7 +11,7 @@ JOHN SMITH
 123 YOUR ST.
 CITY, ST  12345-6789
 
-- **Statement Date**: March 23, 2026<br>- **Account Number**: 1234567890
+- **Statement Date**: March 23, 2026<br>**Account Number**: 1234567890
 
 - **Property Address**: 123 YOUR ST.<br>CITY, ST 12345-6789
 
@@ -21,13 +21,13 @@ Dear: JOHN SMITH
 
 As your servicer, we have safeguards in place to make sure there's enough money to make the tax and insurance payments. These safeguards protect you from unexpected payment changes. **Based on our review, the escrow account has a shortage. See below for details of what changed as well as when the new monthly payment will take effect.**
 
-## 1. Your New Monthly Mortgage Payment
+**1. Your New Monthly Mortgage Payment**
 
 The new monthly mortgage payment includes 1) changes to the escrow payment amount to help prevent a shortage next year, and 2) a payment towards the existing shortage amount. See Section 2 for what's changed in the escrow account and Section 3 for shortage details. **WE'LL AUTOMATICALLY SPREAD THE SHORTAGE OVER 12 MONTHS.**
 
-New monthly mortgage payment
-$1,448.71
-Effective Date: November 2025
+**New monthly mortgage payment**
+**$1,448.71**
+**Effective Date: November 2025**
 
 **PLEASE NOTE:** If you use a bill pay service to make the payments, YOU must adjust the amount with your provider. If you're enrolled in Autopay, WE'LL automatically adjust the payment.
 
@@ -46,7 +46,7 @@ Effective Date: November 2025
 The new escrow payment includes changes to the tax and insurance amounts. The chart below shows what has changed in the escrow account. The anticipated annual escrow amounts include changes in taxes and Insurance.
 
 <table>
-<tr><td colspan="3">HERE’S HOW TO CALCULATE YOUR NEW MONTHLY ESCROW PAYMENT</td></tr>
+<tr><td colspan="3">HERE'S HOW TO CALCULATE YOUR NEW MONTHLY ESCROW PAYMENT</td></tr>
 <tr><td>Total [Taxes and Insurance]</td><td>Divide by 12 Months</td><td>New Monthly Escrow Payment</td></tr>
 <tr><td colspan="2">$6,993.90 /12 = $582.83</td><td></td></tr>
 </table>
@@ -62,11 +62,13 @@ The new escrow payment includes changes to the tax and insurance amounts. The ch
 
 ### 3. Your Escrow Details
 
-<table>
-<tr><td rowspan="2">A shortage occurs when the anticipated escrow balance is less than the required minimum escrow balance. The **required minimum escrow balance** is the lowest positive balance allowed in the escrow account at any given time.</td><td>Required Minimum Escrow Balance</td><td>$2,914.08</td></tr>
-<tr><td>Anticipated Escrow Balance</td><td>$2,099.81</td></tr>
-<tr><td>We require the escrow account to always maintain 2 month(s) of monthly escrow payment. This</td><td>Shortage Amount</td><td>$814.27</td></tr>
-</table>
+A shortage occurs when the anticipated escrow balance is less than the required minimum escrow balance. The **required minimum escrow balance** is the lowest positive balance allowed in the escrow account at any given time.
+
+We require the escrow account to always maintain 2 month(s) of monthly escrow payment. This
+
+- **Required Minimum Escrow Balance**: $2,914.08
+- **Anticipated Escrow Balance**: $2,099.81
+- **Shortage Amount**: $814.27
 
 We require the escrow account to always maintain 2 month(s) of monthly escrow payment. This helps us minimize the impact to the monthly mortgage payment when property tax and insurance rates increase See Section 4 for details.
 
@@ -88,7 +90,7 @@ Over this period, an additional $13.08 was deposited into the escrow account for
 
 <table>
 <tr><td>Date</td><td>Description</td><td>ANTICIPATED AMOUNTS PAID INTO THE ESCROW ACCOUNT ($)</td><td>ANTICIPATED AMOUNTS PAID OUT OF THE ESCROW ACCOUNT ($)</td><td>ANTICIPATED ESCROW BALANCE ($)</td><td>REQUIRED ESCROW ACCOUNT BALANCE ($)</td></tr>
-<tr><td></td><td>Opening Balance</td><td></td><td></td><td>$2,099.81</td><td>$2,914.08</td></tr>
+<tr><td></td><td>Opening Balance</td><td></td><td></td><td><sup></sup>$2,099.81</td><td>$2,914.08</td></tr>
 <tr><td>Nov 2025</td><td></td><td>582.83</td><td>0.00</td><td>2,682.64</td><td>3,496.91</td></tr>
 <tr><td>Dec 2025</td><td></td><td>582.83</td><td>0.00</td><td>3,265.47</td><td>4,079.74</td></tr>
 <tr><td>Jan 2026</td><td>CITY/TWN TAX</td><td>582.83</td><td>2,646.95</td><td>1,201.35</td><td>2,015.62</td></tr>
@@ -104,7 +106,7 @@ Over this period, an additional $13.08 was deposited into the escrow account for
 <tr><td>Total</td><td></td><td>$6,993.96</td><td>$6,993.90</td><td></td><td></td></tr>
 </table>
 
-### 5. Escrow Account History
+## 5. Escrow Account History
 
 <table>
 <tr><td></td><td></td><td colspan="2">AMOUNT PAID TO ESCROW</td><td colspan="2">AMOUNT WE PAID FROM ESCROW</td><td colspan="2">ESCROW BALANCE</td></tr>
@@ -133,4 +135,4 @@ This communication is from a debt collector attempting to collect a debt; any in
 
 Page 2
 
-<!-- doc_id=parse-01m7rw1c3r8cy1wwyvy3kkh8d3 -->
+<!-- doc_id=parse-01mad56vc0pd0hfb2rgffkp3d0 -->

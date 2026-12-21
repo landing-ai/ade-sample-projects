@@ -49,38 +49,30 @@
       }
     }
   },
-  "feature_page": 1,
+  "feature_page": 5,
   "fields": [
     {
-      "path": "account_holder",
-      "label": "Account holder",
-      "occurrence": 0
+      "path": "holdings[5].description",
+      "label": "Description"
     },
     {
-      "path": "account_number",
-      "label": "Account number",
-      "occurrence": 0
+      "path": "holdings[5].symbol",
+      "label": "Symbol"
     },
     {
-      "path": "account_type",
-      "label": "Account type",
-      "occurrence": 0
+      "path": "holdings[5].quantity",
+      "label": "Quantity"
     },
     {
-      "path": "ending_value",
-      "label": "Account value",
-      "occurrence": {
-        "pro": 1,
-        "verity": 0
-      }
+      "path": "holdings[5].price",
+      "label": "Price on 09/30/25"
     },
     {
-      "path": "broker_dealer",
-      "label": "Provider",
-      "occurrence": 0
+      "path": "holdings[5].market_value",
+      "label": "Current market value"
     }
   ],
-  "notes": "The request named no page or fields. Following the lending framing the document owner chose for the 401(k), bank and HELOC statements, page 1 features what a lender reads when verifying retirement assets: the account holder (the stand-in name), the account number, the statement date, the account value and the provider (Commonwealth Financial Network, the broker-dealer). The account holder's box covers the whole header line, which also carries the account type. period_end_date is featured although inspect_fields.py marks it OFF: it is extracted as the ISO date 2025-09-30 and grounds to the printed 'STATEMENT FOR THE PERIOD SEPTEMBER 1, 2025 TO SEPTEMBER 30, 2025', which contains it; the crop was checked by eye. The provider grounds to the firm's name in the return-address block. The nine holdings sum to the 164,145.49 total. Seven of the nine holding descriptions absorb the 'Estimated Yield ... Dividend Option Cash' lines printed beneath the security name and two do not, and the cash sweep's estimated annual income comes back as 0 where nothing is printed. preview_pages shows the summary, the account overview, the beneficiary summary and the holdings.",
+  "notes": "The request named no page or fields. Page 5 features one holdings row, the iShares iBonds 2027 Term ETF (IBHG), pulled out column by column: description, symbol, quantity, price and market value. It replaced a page 1 selection (account holder, number, type, value, provider) in December 2026, when dpt-3-verity-20261125 grounded the account fields to the page 3 header and dpt-3-pro-20261111 grounded the account value only to page 2, so no single page boxed them on both models. IBHG is the first row whose description is a single printed line, so its box holds only the name. The nine holdings sum to the 164,145.49 total. Seven of the nine holding descriptions absorb the 'Estimated Yield ... Dividend Option Cash' lines printed beneath the security name and two do not, and the cash sweep's estimated annual income comes back as 0 where nothing is printed. preview_pages shows the summary, the account overview, the beneficiary summary and the holdings.",
   "preview_pages": [
     1,
     2,
@@ -103,8 +95,8 @@
       "path": "runs/dpt-3-pro-20261111/extract-20261111",
       "pages": 10,
       "service_tier": "standard",
-      "parse_credits": 15.8,
-      "extract_credits": 11.3
+      "parse_credits": 15.9,
+      "extract_credits": 11.4
     },
     {
       "parse_model": "dpt-3-verity-20261111",
@@ -114,6 +106,15 @@
       "service_tier": "standard",
       "parse_credits": 5.8,
       "extract_credits": 11.3
+    },
+    {
+      "parse_model": "dpt-3-verity-20261125",
+      "extract_model": "extract-20261111",
+      "path": "runs/dpt-3-verity-20261125/extract-20261111",
+      "pages": 10,
+      "service_tier": "standard",
+      "parse_credits": 5.7,
+      "extract_credits": 11.1
     }
   ]
 }

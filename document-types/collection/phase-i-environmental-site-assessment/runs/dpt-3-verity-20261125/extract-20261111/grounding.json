@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 6,
+  "page_count": 39,
+  "preview_pages": [
+    1,
+    6,
+    14,
+    21
+  ],
+  "fields": [
+    {
+      "path": "report.client",
+      "label": "Client",
+      "value": "City of San Jose",
+      "page": 6,
+      "box": {
+        "xmin": 0.56404,
+        "ymin": 0.19268,
+        "xmax": 0.66471,
+        "ymax": 0.20482
+      },
+      "range": {
+        "end": 10083,
+        "start": 10067
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "report-client.png"
+    },
+    {
+      "path": "property.earliest_record_year",
+      "label": "Earliest record year",
+      "value": 1939,
+      "page": 6,
+      "box": {
+        "xmin": 0.11835,
+        "ymin": 0.77871,
+        "xmax": 0.15415,
+        "ymax": 0.78829
+      },
+      "range": {
+        "end": 12591,
+        "start": 12587
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "property-earliest_record_year.png"
+    },
+    {
+      "path": "component_dates.government_records_review",
+      "label": "Government records review",
+      "value": "May 12, 2025",
+      "page": 6,
+      "box": {
+        "xmin": 0.57649,
+        "ymin": 0.66398,
+        "xmax": 0.66564,
+        "ymax": 0.6755
+      },
+      "range": {
+        "end": 12314,
+        "start": 12302
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "component_dates-government_records_review.png"
+    },
+    {
+      "path": "component_dates.visual_inspection",
+      "label": "Site reconnaissance date",
+      "value": "May 12, 2025",
+      "page": 6,
+      "box": {
+        "xmin": 0.57658,
+        "ymin": 0.69179,
+        "xmax": 0.66538,
+        "ymax": 0.70343
+      },
+      "range": {
+        "end": 12370,
+        "start": 12358
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "component_dates-visual_inspection.png"
+    },
+    {
+      "path": "component_dates.ep_declaration",
+      "label": "EP declaration date",
+      "value": "November 8, 2025",
+      "page": 6,
+      "box": {
+        "xmin": 0.57647,
+        "ymin": 0.71915,
+        "xmax": 0.6978,
+        "ymax": 0.73022
+      },
+      "range": {
+        "end": 12454,
+        "start": 12438
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "component_dates-ep_declaration.png"
+    }
+  ]
+}

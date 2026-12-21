@@ -1,0 +1,88 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 2,
+  "preview_pages": [
+    1,
+    2
+  ],
+  "fields": [
+    {
+      "path": "test_results[3].test_name",
+      "label": "Test",
+      "value": "LYMPHOCYTE",
+      "page": 1,
+      "box": {
+        "xmin": 0.08371,
+        "ymin": 0.38527,
+        "xmax": 0.19521,
+        "ymax": 0.39502
+      },
+      "range": {
+        "end": 809,
+        "start": 799
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "test_results-3-test_name.png"
+    },
+    {
+      "path": "test_results[3].result",
+      "label": "Result",
+      "value": "L 18",
+      "page": 1,
+      "box": {
+        "xmin": 0.3735,
+        "ymin": 0.38523,
+        "xmax": 0.42996,
+        "ymax": 0.39504
+      },
+      "range": {
+        "end": 822,
+        "start": 818
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "test_results-3-result.png"
+    },
+    {
+      "path": "test_results[3].reference_values[0].referecne_high",
+      "label": "Reference high",
+      "value": 40.0,
+      "page": 1,
+      "box": {
+        "xmin": 0.73991,
+        "ymin": 0.38536,
+        "xmax": 0.78981,
+        "ymax": 0.39523
+      },
+      "range": {
+        "end": 848,
+        "start": 841
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "test_results-3-reference_values-0-referecne_high.png"
+    },
+    {
+      "path": "test_results[3].reference_values[0].reference_low",
+      "label": "Reference range low",
+      "value": 20.0,
+      "page": 1,
+      "box": {
+        "xmin": 0.73991,
+        "ymin": 0.38536,
+        "xmax": 0.78981,
+        "ymax": 0.39523
+      },
+      "range": {
+        "end": 848,
+        "start": 841
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "test_results-3-reference_values-0-reference_low.png"
+    }
+  ]
+}

@@ -1,0 +1,940 @@
+{
+  "extraction": {
+    "filing_detail": {
+      "debtor_parties": [
+        {
+          "address": "4005 ANYSTREET E WAY SEATTLE WA 12345-3647",
+          "name": "WALLY WORLD"
+        },
+        {
+          "address": "4005 ANYSTREET E way SEATTLE WA 12345-3647",
+          "name": "COMPANY CORPORATION CINEMA"
+        },
+        {
+          "address": "4005 ANYSTREET E WAY SEATTLE WA 12345-3647",
+          "name": "WALLY WORLD MEGA VISION CINEMA"
+        },
+        {
+          "address": "4005 ANY ANYSTREET E WAY SEATTLE WA 12345-3647",
+          "name": "THE COMPANY FILM FORUM"
+        }
+      ],
+      "events": [
+        {
+          "date_filed": "1998-06-17",
+          "document_number": "98-168-XXXX",
+          "filing_type_code": "0801",
+          "type_of_filing": "UCC FINANCE STATEMENT FILED"
+        }
+      ],
+      "filing_state": "WA",
+      "filing_state_name": "Washington",
+      "original_date_filed": "1998-06-17",
+      "original_document_number": "98-168-XXXX",
+      "secured_parties": [
+        {
+          "address": "474 ANYSTREET ST SEATTLE WA 12345",
+          "name": "ANY COMPANY"
+        }
+      ]
+    },
+    "report_provider": "Microbilt Corporation",
+    "result_count": 5,
+    "search_results": [
+      {
+        "collateral": null,
+        "date_filed": "1998-12-30",
+        "debtor_address": "ANYSTREET ST 3345 SEATTLE, WA 12345-4408",
+        "debtor_count": 1,
+        "debtor_name": null,
+        "document_number": "98-364-XXXX",
+        "filing_count": 1,
+        "filing_description": "UCC FINANCE STATEMENT FILED",
+        "filing_state": "WA",
+        "original_document_number": "98-364-XXXX",
+        "secured_count": 2,
+        "secured_party_address": "3434 NE 171ST ST SEATTLE, WA 12345-6022",
+        "secured_party_name": "ANY COMPANY"
+      },
+      {
+        "collateral": null,
+        "date_filed": "1998-06-17",
+        "debtor_address": "4005 ANYSTREET SEATTLE, WA 12345-3642",
+        "debtor_count": 4,
+        "debtor_name": "COMPANY CORPORATION",
+        "document_number": "98-168-XXXX",
+        "filing_count": 1,
+        "filing_description": "UCC FINANCE STATEMENT FILED",
+        "filing_state": "WA",
+        "original_document_number": "98-168-XXXX",
+        "secured_count": 1,
+        "secured_party_address": "SEATTLE, WA 12345",
+        "secured_party_name": "ANY COMPANY"
+      },
+      {
+        "collateral": null,
+        "date_filed": "1999-06-11",
+        "debtor_address": "AVE SEATTLE, ANYSTREET WA 12345-1701 647",
+        "debtor_count": 3,
+        "debtor_name": null,
+        "document_number": "99-162-XXXX",
+        "filing_count": 1,
+        "filing_description": "UCC FINANCE STATEMENT FILED",
+        "filing_state": "WA",
+        "original_document_number": "99-162-XXXX",
+        "secured_count": 1,
+        "secured_party_address": "SEATTLE, WA 12345",
+        "secured_party_name": "ANY COMPANY"
+      },
+      {
+        "collateral": null,
+        "date_filed": "1996-04-22",
+        "debtor_address": "3345 NE ANYSTREET ST SEATTLE, WA 12345-4408",
+        "debtor_count": 4,
+        "debtor_name": null,
+        "document_number": "96-113-XXXX",
+        "filing_count": 1,
+        "filing_description": "UCC FINANCE STATEMENT FILED",
+        "filing_state": "WA",
+        "original_document_number": "96-113-XXXX",
+        "secured_count": 1,
+        "secured_party_address": "3745 NE 47TH PL SEATTLE, WA 12345-5945",
+        "secured_party_name": "ANY COMPANY"
+      },
+      {
+        "collateral": null,
+        "date_filed": "1998-06-17",
+        "debtor_address": "4005 ANYSTREET WAY SEATTLE, WA 12345-3642",
+        "debtor_count": 4,
+        "debtor_name": "WALLY WORLD MEGA VISION CINEMA",
+        "document_number": "98-168-XXXX",
+        "filing_count": 1,
+        "filing_description": "UCC FINANCE STATEMENT FILED",
+        "filing_state": "WA",
+        "original_document_number": "98-168-XXXX",
+        "secured_count": 1,
+        "secured_party_address": "SEATTLE, WA 12345",
+        "secured_party_name": "ANY COMPANY"
+      }
+    ]
+  },
+  "extraction_metadata": {
+    "filing_detail": {
+      "debtor_parties": [
+        {
+          "address": {
+            "ranges": [
+              {
+                "end": 2922,
+                "start": 2884
+              },
+              {
+                "end": 2927,
+                "start": 2923
+              }
+            ],
+            "value": "4005 ANYSTREET E WAY SEATTLE WA 12345-3647"
+          },
+          "name": {
+            "ranges": [
+              {
+                "end": 2940,
+                "start": 2929
+              }
+            ],
+            "value": "WALLY WORLD"
+          }
+        },
+        {
+          "address": {
+            "ranges": [
+              {
+                "end": 2975,
+                "start": 2942
+              },
+              {
+                "end": 3008,
+                "start": 3004
+              },
+              {
+                "end": 3014,
+                "start": 3010
+              }
+            ],
+            "value": "4005 ANYSTREET E way SEATTLE WA 12345-3647"
+          },
+          "name": {
+            "ranges": [
+              {
+                "end": 3002,
+                "start": 2976
+              }
+            ],
+            "value": "COMPANY CORPORATION CINEMA"
+          }
+        },
+        {
+          "address": {
+            "ranges": [
+              {
+                "end": 3086,
+                "start": 3048
+              },
+              {
+                "end": 3091,
+                "start": 3087
+              }
+            ],
+            "value": "4005 ANYSTREET E WAY SEATTLE WA 12345-3647"
+          },
+          "name": {
+            "ranges": [
+              {
+                "end": 3046,
+                "start": 3016
+              }
+            ],
+            "value": "WALLY WORLD MEGA VISION CINEMA"
+          }
+        },
+        {
+          "address": {
+            "ranges": [
+              {
+                "end": 3135,
+                "start": 3093
+              },
+              {
+                "end": 3165,
+                "start": 3161
+              }
+            ],
+            "value": "4005 ANY ANYSTREET E WAY SEATTLE WA 12345-3647"
+          },
+          "name": {
+            "ranges": [
+              {
+                "end": 3159,
+                "start": 3137
+              }
+            ],
+            "value": "THE COMPANY FILM FORUM"
+          }
+        }
+      ],
+      "events": [
+        {
+          "date_filed": {
+            "ranges": [
+              {
+                "end": 3358,
+                "start": 3336
+              }
+            ],
+            "value": "1998-06-17"
+          },
+          "document_number": {
+            "ranges": [
+              {
+                "end": 3389,
+                "start": 3378
+              }
+            ],
+            "value": "98-168-XXXX"
+          },
+          "filing_type_code": {
+            "ranges": [
+              {
+                "end": 3334,
+                "start": 3330
+              }
+            ],
+            "value": "0801"
+          },
+          "type_of_filing": {
+            "ranges": [
+              {
+                "end": 3304,
+                "start": 3283
+              },
+              {
+                "end": 3310,
+                "start": 3305
+              }
+            ],
+            "value": "UCC FINANCE STATEMENT FILED"
+          }
+        }
+      ],
+      "filing_state": {
+        "ranges": [
+          {
+            "end": 2786,
+            "start": 2784
+          }
+        ],
+        "value": "WA"
+      },
+      "filing_state_name": {
+        "ranges": [
+          {
+            "end": 2849,
+            "start": 2839
+          }
+        ],
+        "value": "Washington"
+      },
+      "original_date_filed": {
+        "ranges": [
+          {
+            "end": 2819,
+            "start": 2788
+          }
+        ],
+        "value": "1998-06-17"
+      },
+      "original_document_number": {
+        "ranges": [
+          {
+            "end": 2769,
+            "start": 2758
+          }
+        ],
+        "value": "98-168-XXXX"
+      },
+      "secured_parties": [
+        {
+          "address": {
+            "ranges": [
+              {
+                "end": 3241,
+                "start": 3214
+              },
+              {
+                "end": 3249,
+                "start": 3242
+              },
+              {
+                "end": 3255,
+                "start": 3250
+              }
+            ],
+            "value": "474 ANYSTREET ST SEATTLE WA 12345"
+          },
+          "name": {
+            "ranges": [
+              {
+                "end": 3212,
+                "start": 3201
+              }
+            ],
+            "value": "ANY COMPANY"
+          }
+        }
+      ]
+    },
+    "report_provider": {
+      "ranges": [
+        {
+          "end": 1975,
+          "start": 1954
+        }
+      ],
+      "value": "Microbilt Corporation"
+    },
+    "result_count": {
+      "ranges": [
+        {
+          "end": 114,
+          "start": 113
+        }
+      ],
+      "value": 5
+    },
+    "search_results": [
+      {
+        "collateral": {
+          "ranges": null,
+          "value": null
+        },
+        "date_filed": {
+          "ranges": [
+            {
+              "end": 310,
+              "start": 297
+            }
+          ],
+          "value": "1998-12-30"
+        },
+        "debtor_address": {
+          "ranges": [
+            {
+              "end": 276,
+              "start": 236
+            }
+          ],
+          "value": "ANYSTREET ST 3345 SEATTLE, WA 12345-4408"
+        },
+        "debtor_count": {
+          "ranges": [
+            {
+              "end": 513,
+              "start": 512
+            }
+          ],
+          "value": 1
+        },
+        "debtor_name": {
+          "ranges": null,
+          "value": null
+        },
+        "document_number": {
+          "ranges": [
+            {
+              "end": 436,
+              "start": 425
+            }
+          ],
+          "value": "98-364-XXXX"
+        },
+        "filing_count": {
+          "ranges": [
+            {
+              "end": 513,
+              "start": 512
+            }
+          ],
+          "value": 1
+        },
+        "filing_description": {
+          "ranges": [
+            {
+              "end": 227,
+              "start": 200
+            }
+          ],
+          "value": "UCC FINANCE STATEMENT FILED"
+        },
+        "filing_state": {
+          "ranges": [
+            {
+              "end": 299,
+              "start": 297
+            }
+          ],
+          "value": "WA"
+        },
+        "original_document_number": {
+          "ranges": [
+            {
+              "end": 436,
+              "start": 425
+            }
+          ],
+          "value": "98-364-XXXX"
+        },
+        "secured_count": {
+          "ranges": [
+            {
+              "end": 524,
+              "start": 523
+            }
+          ],
+          "value": 2
+        },
+        "secured_party_address": {
+          "ranges": [
+            {
+              "end": 395,
+              "start": 331
+            }
+          ],
+          "value": "3434 NE 171ST ST SEATTLE, WA 12345-6022"
+        },
+        "secured_party_name": {
+          "ranges": [
+            {
+              "end": 342,
+              "start": 331
+            }
+          ],
+          "value": "ANY COMPANY"
+        }
+      },
+      {
+        "collateral": {
+          "ranges": null,
+          "value": null
+        },
+        "date_filed": {
+          "ranges": [
+            {
+              "end": 840,
+              "start": 830
+            }
+          ],
+          "value": "1998-06-17"
+        },
+        "debtor_address": {
+          "ranges": [
+            {
+              "end": 646,
+              "start": 632
+            },
+            {
+              "end": 740,
+              "start": 718
+            }
+          ],
+          "value": "4005 ANYSTREET SEATTLE, WA 12345-3642"
+        },
+        "debtor_count": {
+          "ranges": [
+            {
+              "end": 1018,
+              "start": 1017
+            }
+          ],
+          "value": 4
+        },
+        "debtor_name": {
+          "ranges": [
+            {
+              "end": 623,
+              "start": 604
+            }
+          ],
+          "value": "COMPANY CORPORATION"
+        },
+        "document_number": {
+          "ranges": [
+            {
+              "end": 812,
+              "start": 801
+            }
+          ],
+          "value": "98-168-XXXX"
+        },
+        "filing_count": {
+          "ranges": [
+            {
+              "end": 989,
+              "start": 988
+            }
+          ],
+          "value": 1
+        },
+        "filing_description": {
+          "ranges": [
+            {
+              "end": 709,
+              "start": 682
+            }
+          ],
+          "value": "UCC FINANCE STATEMENT FILED"
+        },
+        "filing_state": {
+          "ranges": [
+            {
+              "end": 751,
+              "start": 749
+            }
+          ],
+          "value": "WA"
+        },
+        "original_document_number": {
+          "ranges": [
+            {
+              "end": 905,
+              "start": 894
+            }
+          ],
+          "value": "98-168-XXXX"
+        },
+        "secured_count": {
+          "ranges": [
+            {
+              "end": 989,
+              "start": 988
+            }
+          ],
+          "value": 1
+        },
+        "secured_party_address": {
+          "ranges": [
+            {
+              "end": 866,
+              "start": 849
+            }
+          ],
+          "value": "SEATTLE, WA 12345"
+        },
+        "secured_party_name": {
+          "ranges": [
+            {
+              "end": 771,
+              "start": 760
+            }
+          ],
+          "value": "ANY COMPANY"
+        }
+      },
+      {
+        "collateral": {
+          "ranges": null,
+          "value": null
+        },
+        "date_filed": {
+          "ranges": [
+            {
+              "end": 1256,
+              "start": 1243
+            }
+          ],
+          "value": "1999-06-11"
+        },
+        "debtor_address": {
+          "ranges": [
+            {
+              "end": 1168,
+              "start": 1128
+            }
+          ],
+          "value": "AVE SEATTLE, ANYSTREET WA 12345-1701 647"
+        },
+        "debtor_count": {
+          "ranges": [
+            {
+              "end": 1532,
+              "start": 1531
+            }
+          ],
+          "value": 3
+        },
+        "debtor_name": {
+          "ranges": null,
+          "value": null
+        },
+        "document_number": {
+          "ranges": [
+            {
+              "end": 1325,
+              "start": 1314
+            }
+          ],
+          "value": "99-162-XXXX"
+        },
+        "filing_count": {
+          "ranges": [
+            {
+              "end": 1483,
+              "start": 1482
+            }
+          ],
+          "value": 1
+        },
+        "filing_description": {
+          "ranges": [
+            {
+              "end": 1119,
+              "start": 1092
+            }
+          ],
+          "value": "UCC FINANCE STATEMENT FILED"
+        },
+        "filing_state": {
+          "ranges": [
+            {
+              "end": 1245,
+              "start": 1243
+            }
+          ],
+          "value": "WA"
+        },
+        "original_document_number": {
+          "ranges": [
+            {
+              "end": 1325,
+              "start": 1314
+            }
+          ],
+          "value": "99-162-XXXX"
+        },
+        "secured_count": {
+          "ranges": [
+            {
+              "end": 1483,
+              "start": 1482
+            }
+          ],
+          "value": 1
+        },
+        "secured_party_address": {
+          "ranges": [
+            {
+              "end": 1372,
+              "start": 1355
+            }
+          ],
+          "value": "SEATTLE, WA 12345"
+        },
+        "secured_party_name": {
+          "ranges": [
+            {
+              "end": 1276,
+              "start": 1265
+            }
+          ],
+          "value": "ANY COMPANY"
+        }
+      },
+      {
+        "collateral": {
+          "ranges": null,
+          "value": null
+        },
+        "date_filed": {
+          "ranges": [
+            {
+              "end": 1719,
+              "start": 1706
+            }
+          ],
+          "value": "1996-04-22"
+        },
+        "debtor_address": {
+          "ranges": [
+            {
+              "end": 1685,
+              "start": 1642
+            }
+          ],
+          "value": "3345 NE ANYSTREET ST SEATTLE, WA 12345-4408"
+        },
+        "debtor_count": {
+          "ranges": [
+            {
+              "end": 2087,
+              "start": 2086
+            }
+          ],
+          "value": 4
+        },
+        "debtor_name": {
+          "ranges": null,
+          "value": null
+        },
+        "document_number": {
+          "ranges": [
+            {
+              "end": 1844,
+              "start": 1833
+            }
+          ],
+          "value": "96-113-XXXX"
+        },
+        "filing_count": {
+          "ranges": [
+            {
+              "end": 2050,
+              "start": 2049
+            }
+          ],
+          "value": 1
+        },
+        "filing_description": {
+          "ranges": [
+            {
+              "end": 1621,
+              "start": 1594
+            }
+          ],
+          "value": "UCC FINANCE STATEMENT FILED"
+        },
+        "filing_state": {
+          "ranges": [
+            {
+              "end": 1708,
+              "start": 1706
+            }
+          ],
+          "value": "WA"
+        },
+        "original_document_number": {
+          "ranges": [
+            {
+              "end": 1844,
+              "start": 1833
+            }
+          ],
+          "value": "96-113-XXXX"
+        },
+        "secured_count": {
+          "ranges": [
+            {
+              "end": 2050,
+              "start": 2049
+            }
+          ],
+          "value": 1
+        },
+        "secured_party_address": {
+          "ranges": [
+            {
+              "end": 1803,
+              "start": 1740
+            }
+          ],
+          "value": "3745 NE 47TH PL SEATTLE, WA 12345-5945"
+        },
+        "secured_party_name": {
+          "ranges": [
+            {
+              "end": 1751,
+              "start": 1740
+            }
+          ],
+          "value": "ANY COMPANY"
+        }
+      },
+      {
+        "collateral": {
+          "ranges": null,
+          "value": null
+        },
+        "date_filed": {
+          "ranges": [
+            {
+              "end": 2339,
+              "start": 2326
+            }
+          ],
+          "value": "1998-06-17"
+        },
+        "debtor_address": {
+          "ranges": [
+            {
+              "end": 2252,
+              "start": 2211
+            }
+          ],
+          "value": "4005 ANYSTREET WAY SEATTLE, WA 12345-3642"
+        },
+        "debtor_count": {
+          "ranges": [
+            {
+              "end": 2600,
+              "start": 2599
+            }
+          ],
+          "value": 4
+        },
+        "debtor_name": {
+          "ranges": [
+            {
+              "end": 2182,
+              "start": 2152
+            }
+          ],
+          "value": "WALLY WORLD MEGA VISION CINEMA"
+        },
+        "document_number": {
+          "ranges": [
+            {
+              "end": 2511,
+              "start": 2500
+            }
+          ],
+          "value": "98-168-XXXX"
+        },
+        "filing_count": {
+          "ranges": [
+            {
+              "end": 2563,
+              "start": 2562
+            }
+          ],
+          "value": 1
+        },
+        "filing_description": {
+          "ranges": [
+            {
+              "end": 2210,
+              "start": 2183
+            }
+          ],
+          "value": "UCC FINANCE STATEMENT FILED"
+        },
+        "filing_state": {
+          "ranges": [
+            {
+              "end": 2328,
+              "start": 2326
+            }
+          ],
+          "value": "WA"
+        },
+        "original_document_number": {
+          "ranges": [
+            {
+              "end": 2414,
+              "start": 2403
+            }
+          ],
+          "value": "98-168-XXXX"
+        },
+        "secured_count": {
+          "ranges": [
+            {
+              "end": 2563,
+              "start": 2562
+            }
+          ],
+          "value": 1
+        },
+        "secured_party_address": {
+          "ranges": [
+            {
+              "end": 2365,
+              "start": 2348
+            }
+          ],
+          "value": "SEATTLE, WA 12345"
+        },
+        "secured_party_name": {
+          "ranges": [
+            {
+              "end": 2281,
+              "start": 2270
+            }
+          ],
+          "value": "ANY COMPANY"
+        }
+      }
+    ]
+  },
+  "markdown": "[logo: UCC Search Report]\n\nSample Report\n\n[logo: microbilt]\n\nAdditional Descriptions Below.\n\nUCC Search Results (5)\n\n<table><tr><td colspan=\"2\">DEBTOR</td><td>FILING</td><td>CREDITOR</td></tr><tr><td>UCC FINANCE STATEMENT FILED</td><td>ANYSTREET ST 3345 SEATTLE, WA 12345-4408</td><td rowspan=\"2\">WA 12/30/1998</td><td rowspan=\"2\">ANY COMPANY 3434 NE 171ST ST SEATTLE, WA 12345- 6022 COLLATERAL:</td></tr><tr><td>DOC NUMBER: 98-364-XXXX ORIGINAL: 98-364-XXXX</td><td></td></tr><tr><td colspan=\"2\">FILING COUNT [ 1] COUNT [ 2] DEBTOR COUNT [ 1] SECURED</td><td></td><td></td></tr></table>\n\n<table><tr><td>COMPANY CORPORATION</td><td>4005 ANYSTREET</td><td></td><td></td></tr><tr><td>UCC FINANCE STATEMENT FILED</td><td>SEATTLE, WA 12345-3642</td><td>WA</td><td>ANY COMPANY</td></tr><tr><td>DOC NUMBER: 98-168-XXXX</td><td></td><td>06/17/1998</td><td>SEATTLE, WA 12345</td></tr><tr><td>ORIGINAL: 98-168-XXXX</td><td></td><td></td><td>COLLATERAL:</td></tr><tr><td colspan=\"2\">FILING COUNT [ 1] COUNT [ 1] DEBTOR COUNT [ 4] SECURED</td><td></td><td></td></tr></table>\n\n<table><tr><td colspan=\"2\">UCC FINANCE STATEMENT FILED</td><td>AVE SEATTLE, ANYSTREET WA 12345-1701 647</td><td></td><td></td></tr><tr><td></td><td></td><td></td><td rowspan=\"2\">WA 06/11/1999</td><td>ANY COMPANY</td></tr><tr><td>DOC NUMBER:</td><td>99-162-XXXX</td><td></td><td rowspan=\"2\">SEATTLE, WA 12345 COLLATERAL:</td></tr><tr><td>ORIGINAL:</td><td>99-162-XXXX</td><td></td><td></td></tr><tr><td>FILING COUNT [ 1] COUNT [ 1]</td><td colspan=\"2\">DEBTOR COUNT [ 3] SECURED</td><td></td><td></td></tr></table>\n\n<table><tr><td>UCC FINANCE STATEMENT FILED</td><td rowspan=\"2\">3345 NE ANYSTREET ST SEATTLE, WA 12345-4408</td><td rowspan=\"2\">WA 04/22/1996</td><td rowspan=\"2\">ANY COMPANY 3745 NE 47TH PL SEATTLE, WA 12345- 5945 COLLATERAL:</td></tr><tr><td>DOC NUMBER: 96-113-XXXX ORIGINAL: 96-113-XXXX</td></tr></table>\n\nLearn more today. Visit microbilt.com or call 1-800-884-4747\n\n©2024 Microbilt Corporation, All Rights Reserved\n\n<!-- PAGE BREAK -->\n\n<table><tr><td>FILING COUNT [ 1] COUNT [ 1]</td><td>DEBTOR COUNT [ 4]</td><td>SECURED</td><td></td><td></td></tr><tr><td colspan=\"3\">WALLY WORLD MEGA VISION CINEMA UCC FINANCE STATEMENT FILED 4005 ANYSTREET WAY SEATTLE, WA 12345-3642</td><td></td><td>ANY COMPANY</td></tr><tr><td></td><td></td><td></td><td>WA 06/17/1998</td><td>SEATTLE, WA 12345</td></tr><tr><td>DOC NUMBER:</td><td>98-168-XXXX</td><td></td><td></td><td rowspan=\"2\">COLLATERAL:</td></tr><tr><td>ORIGINAL:</td><td>98-168-XXXX</td><td></td><td></td></tr><tr><td>FILING COUNT [ 1] COUNT [ 1]</td><td>DEBTOR COUNT [ 4]</td><td>SECURED</td><td></td><td></td></tr></table>\n\nSAMPLE REPORT REQUESTED FROM ABOVE\nSEARCH\n\nAdditional Data Sources - UCC Report\n\nOriginal Document Nr.:98-168-XXXX\nFiling State: WA\n\nOriginal Date Filed: 06/17/1998\nFiling State Name: Washington\n\nDebtor Parties:\n\nName:\n\nAddress:\n4005 ANYSTREET E WAY SEATTLE WA 12345-\n3647\n\nWALLY WORLD\n\nANYSTREET E way SEATTLE WA 12345-\nCOMPANY CORPORATION CINEMA\n\n3647\n\n4005\n\nWALLY WORLD MEGA VISION CINEMA\n\n4005 ANYSTREET E WAY SEATTLE WA 12345-\n3647\n\n4005 ANY ANYSTREET E WAY SEATTLE WA 12345-\n\nTHE COMPANY FILM FORUM\n\n3647\n\nSecured Parties:\n\nName:\n\nAddress:\nANY COMPANY\n\n474 ANYSTREET ST SEATTLE WA\nSEATTLE\n12345\n\nEvents:\n\nType Of Filing:\n\nUCC FINANCE STATEMENT\nFILED\n\nFiling Type Code: 0801\n\nDate Filed: 06/17/1998\n\nDocument Number:\n\n98-168-XXXX\n\nLearn more today. Visit microbilt.com or call 1-800-884-4747\n\n©2024 Microbilt Corporation, All Rights Reserved\n\n<!-- doc_id=parse-01mad8r3xdhk7rhrndk69etzmz -->",
+  "metadata": {
+    "job_id": "extract-01mad8r9dwbrj83mdgzhg59tgz",
+    "version": null,
+    "model_version": "extract-20261111",
+    "duration_ms": 118384,
+    "doc_id": "parse-01mad8r3xdhk7rhrndk69etzmz",
+    "credit_usage": 0.0,
+    "billing": {
+      "service_tier": "standard",
+      "total_credits": 3.7,
+      "input_markdown_chars": null,
+      "output_extraction_chars": null
+    },
+    "input_markdown_chars": 3551,
+    "output_extraction_chars": 2928,
+    "range_units": "unicode_codepoints",
+    "openapi_spec": "https://api.ade.landing.ai/openapi.json",
+    "filename": "inline_markdown.md",
+    "org_id": "u3z0u1hn4acl"
+  },
+  "output_ref": null,
+  "schema_violation_error": null,
+  "warnings": []
+}

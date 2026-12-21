@@ -1,0 +1,107 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 2,
+  "preview_pages": [
+    1,
+    2
+  ],
+  "fields": [
+    {
+      "path": "subject_name",
+      "label": "Sanctioned subject",
+      "value": "Viktor Anatolijevitch BOUT",
+      "page": 1,
+      "box": {
+        "xmin": 0.08957,
+        "ymin": 0.18677,
+        "xmax": 0.63113,
+        "ymax": 0.21862
+      },
+      "range": {
+        "end": 99,
+        "start": 73
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "subject_name.png"
+    },
+    {
+      "path": "listing.list_name",
+      "label": "Sanctions list",
+      "value": "SDN (OFAC)",
+      "page": 1,
+      "box": {
+        "xmin": 0.3776,
+        "ymin": 0.34398,
+        "xmax": 0.47227,
+        "ymax": 0.35586
+      },
+      "range": {
+        "end": 191,
+        "start": 181
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "listing-list_name.png"
+    },
+    {
+      "path": "listing.programs[0]",
+      "label": "Sanctions program",
+      "value": "DRCONGO",
+      "page": 1,
+      "box": {
+        "xmin": 0.37891,
+        "ymin": 0.36269,
+        "xmax": 0.46085,
+        "ymax": 0.37334
+      },
+      "range": {
+        "end": 237,
+        "start": 230
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "listing-programs-0.png"
+    },
+    {
+      "path": "listing.entity_type",
+      "label": "Entity type",
+      "value": "Individual",
+      "page": 1,
+      "box": {
+        "xmin": 0.37842,
+        "ymin": 0.32503,
+        "xmax": 0.45418,
+        "ymax": 0.33607
+      },
+      "range": {
+        "end": 145,
+        "start": 135
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "listing-entity_type.png"
+    },
+    {
+      "path": "listing.remark",
+      "label": "Listing remark",
+      "value": "Dealer and transporter of weapons and minerals; Owner, Great Lakes Business Company and Compagnie Aerienne des Grands",
+      "page": 1,
+      "box": {
+        "xmin": 0.37881,
+        "ymin": 0.39976,
+        "xmax": 0.88149,
+        "ymax": 0.43127
+      },
+      "range": {
+        "end": 443,
+        "start": 326
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "listing-remark.png"
+    }
+  ]
+}

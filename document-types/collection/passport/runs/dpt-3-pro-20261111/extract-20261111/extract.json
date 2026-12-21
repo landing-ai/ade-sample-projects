@@ -25,8 +25,8 @@
       "date_of_expiry": {
         "ranges": [
           {
-            "end": 381,
-            "start": 338
+            "end": 366,
+            "start": 323
           }
         ],
         "value": "2030-03-24"
@@ -34,8 +34,8 @@
       "date_of_issue": {
         "ranges": [
           {
-            "end": 337,
-            "start": 297
+            "end": 322,
+            "start": 282
           }
         ],
         "value": "2025-03-24"
@@ -43,8 +43,8 @@
       "document_number": {
         "ranges": [
           {
-            "end": 116,
-            "start": 107
+            "end": 100,
+            "start": 91
           }
         ],
         "value": "ZZ0000826"
@@ -52,8 +52,8 @@
       "issuing_country": {
         "ranges": [
           {
-            "end": 79,
-            "start": 76
+            "end": 68,
+            "start": 65
           }
         ],
         "value": "JPN"
@@ -70,7 +70,7 @@
           "start": 5
         },
         {
-          "end": 46,
+          "end": 40,
           "start": 28
         }
       ],
@@ -80,8 +80,8 @@
       "date_of_birth": {
         "ranges": [
           {
-            "end": 240,
-            "start": 201
+            "end": 225,
+            "start": 186
           }
         ],
         "value": "2000-02-20"
@@ -93,8 +93,8 @@
       "given_names": {
         "ranges": [
           {
-            "end": 170,
-            "start": 164
+            "end": 155,
+            "start": 149
           }
         ],
         "value": "SAKURA"
@@ -106,8 +106,8 @@
       "nationality": {
         "ranges": [
           {
-            "end": 200,
-            "start": 195
+            "end": 185,
+            "start": 180
           }
         ],
         "value": "JAPAN"
@@ -119,8 +119,8 @@
       "sex": {
         "ranges": [
           {
-            "end": 258,
-            "start": 257
+            "end": 243,
+            "start": 242
           }
         ],
         "value": "F"
@@ -128,8 +128,8 @@
       "surname": {
         "ranges": [
           {
-            "end": 141,
-            "start": 136
+            "end": 126,
+            "start": 121
           }
         ],
         "value": "GAIMU"
@@ -140,13 +140,13 @@
       }
     }
   },
-  "markdown": "**旅券 PASSPORT**\n\n日本国 JAPAN\n\n- **Type / 型**: PP\n- **Issuing country / 発行国**: JPN\n- **Passport No. / 旅券番号**: ZZ0000826\n- **Surname / 姓**: GAIMU\n- **Given name / 名**: SAKURA\n- **Nationality / 国籍**: JAPAN\n- **Date of birth / 生年月日**: 20 FEB 2000\n- **Sex / 性別**: F\n- **Registered Domicile / 本籍**: TOKYO\n- **Date of issue / 発行年月日**: 24 MAR 2025\n- **Date of expiry / 有効期間満了日**: 24 MAR 2030\n- **Authority / 発行官庁**: MINISTRY OF FOREIGN AFFAIRS\n- **Signature of bearer / 所持人自署**: 外務 さくら\n\n[image: passport photo of woman]\n\n[seal: SPECIMEN]\n\nPPJPNGAIMU<<SAKURA<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\n\nZZ00008268JPN0002200F3003242<<<<<<<<<<<<<<<<<<<<<<06\n\n<!-- doc_id=parse-01m7rya49ztrpqt83zknmccwas -->",
+  "markdown": "旅券 / PASSPORT\n\n日本国 / JAPAN\n\n型 / Type: PP\n\n発行国 / Issuing country: JPN\n\nPassport No. / 旅券番号: ZZ0000826\n\n- **Surname / 姓**: GAIMU\n- **Given name / 名**: SAKURA\n- **Nationality / 国籍**: JAPAN\n- **Date of birth / 生年月日**: 20 FEB 2000\n- **Sex / 性別**: F\n- **Registered Domicile / 本籍**: TOKYO\n- **Date of issue / 発行年月日**: 24 MAR 2025\n- **Date of expiry / 有効期間満了日**: 24 MAR 2030\n- **Authority / 発行官庁**: MINISTRY OF FOREIGN AFFAIRS\n- **Signature of bearer / 所持人自署**: 外務 さくら\n\n[image: passport holder photo]\n\n[seal: SPECIMEN]\n\nPPJPNGAIMU<<SAKURA<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\n\nZZ00008268JPN0002200F3003242<<<<<<<<<<<<<<<<<<<<<<<<<<06\n\n<!-- doc_id=parse-01mad644zqm48xgcdpjzz3n7br -->",
   "metadata": {
-    "job_id": "extract-01m7rya9srw946exvv5ytat802",
+    "job_id": "extract-01mad64dznx372ev8tdn4b74ga",
     "version": null,
     "model_version": "extract-20261111",
-    "duration_ms": 92497,
-    "doc_id": "parse-01m7rya49ztrpqt83zknmccwas",
+    "duration_ms": 18663,
+    "doc_id": "parse-01mad644zqm48xgcdpjzz3n7br",
     "credit_usage": 0.0,
     "billing": {
       "service_tier": "standard",
@@ -154,7 +154,7 @@
       "input_markdown_chars": null,
       "output_extraction_chars": null
     },
-    "input_markdown_chars": 686,
+    "input_markdown_chars": 678,
     "output_extraction_chars": 367,
     "range_units": "unicode_codepoints",
     "openapi_spec": "https://api.ade.landing.ai/openapi.json",

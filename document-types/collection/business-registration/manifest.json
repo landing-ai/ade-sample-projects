@@ -22,14 +22,14 @@
       "occurrence": 0
     },
     {
-      "path": "business_type",
-      "label": "Entity type",
-      "occurrence": 0
+      "path": "registered_agent.name",
+      "label": "Registered agent"
     },
     {
       "path": "filing_state_details.state_name",
       "label": "Filing state (stamp)",
-      "occurrence": 0
+      "occurrence": 0,
+      "large_box": "Read from the filing stamp; the box is the stamp"
     },
     {
       "path": "principal_office_address.mailing_address",
@@ -55,7 +55,7 @@
       "pages": 1,
       "service_tier": "standard",
       "parse_credits": 1.0,
-      "extract_credits": 1.8
+      "extract_credits": 1.7
     }
   ]
 }

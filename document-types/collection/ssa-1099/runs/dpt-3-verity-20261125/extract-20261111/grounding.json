@@ -1,0 +1,87 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 1,
+  "preview_pages": [
+    1
+  ],
+  "fields": [
+    {
+      "path": "tax_year",
+      "label": "Benefit year",
+      "value": "2026",
+      "page": 1,
+      "box": {
+        "xmin": 0.08804,
+        "ymin": 0.14362,
+        "xmax": 0.17652,
+        "ymax": 0.1835
+      },
+      "range": {
+        "end": 55,
+        "start": 51
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "tax_year.png"
+    },
+    {
+      "path": "box_3_benefits_paid",
+      "label": "Benefits paid (box 3)",
+      "value": 25182,
+      "page": 1,
+      "box": {
+        "xmin": 0.09208,
+        "ymin": 0.24831,
+        "xmax": 0.25394,
+        "ymax": 0.29041
+      },
+      "range": {
+        "end": 360,
+        "start": 324
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "box_3_benefits_paid.png"
+    },
+    {
+      "path": "box_5_net_benefits",
+      "label": "Net benefits (box 5)",
+      "value": 25182,
+      "page": 1,
+      "box": {
+        "xmin": 0.4908,
+        "ymin": 0.24848,
+        "xmax": 0.75619,
+        "ymax": 0.28905
+      },
+      "range": {
+        "end": 483,
+        "start": 427
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "box_5_net_benefits.png"
+    },
+    {
+      "path": "box_6_federal_tax_withheld",
+      "label": "Federal tax withheld (box 6)",
+      "value": 2518,
+      "page": 1,
+      "box": {
+        "xmin": 0.43162,
+        "ymin": 0.51624,
+        "xmax": 0.75753,
+        "ymax": 0.57945
+      },
+      "range": {
+        "end": 817,
+        "start": 763
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "box_6_federal_tax_withheld.png"
+    }
+  ]
+}

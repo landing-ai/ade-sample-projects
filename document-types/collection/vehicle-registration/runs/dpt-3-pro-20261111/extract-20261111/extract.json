@@ -1,9 +1,9 @@
 {
   "extraction": {
     "fees": {
-      "county_fee": null,
+      "county_fee": 3.0,
       "grand_total": 71.15,
-      "initial_registration_fee": 3.0,
+      "initial_registration_fee": null,
       "mail_fee": null,
       "registration_tax": 68.15,
       "sales_tax": null,
@@ -31,33 +31,33 @@
       "color": "BLU",
       "make": "CHEV",
       "net_weight": 4500,
-      "vin": "1POLKTESTPR",
+      "vin": "1POLKTESTPRINT123",
       "year": 2005
     }
   },
   "extraction_metadata": {
     "fees": {
       "county_fee": {
-        "ranges": null,
-        "value": null
+        "ranges": [
+          {
+            "end": 470,
+            "start": 467
+          }
+        ],
+        "value": 3.0
       },
       "grand_total": {
         "ranges": [
           {
-            "end": 1075,
-            "start": 1070
+            "end": 748,
+            "start": 743
           }
         ],
         "value": 71.15
       },
       "initial_registration_fee": {
-        "ranges": [
-          {
-            "end": 494,
-            "start": 491
-          }
-        ],
-        "value": 3.0
+        "ranges": null,
+        "value": null
       },
       "mail_fee": {
         "ranges": null,
@@ -66,8 +66,8 @@
       "registration_tax": {
         "ranges": [
           {
-            "end": 487,
-            "start": 482
+            "end": 288,
+            "start": 283
           }
         ],
         "value": 68.15
@@ -88,8 +88,8 @@
     "issuing_state": {
       "ranges": [
         {
-          "end": 78,
-          "start": 71
+          "end": 110,
+          "start": 103
         }
       ],
       "value": "Florida"
@@ -98,12 +98,12 @@
       "address": {
         "ranges": [
           {
-            "end": 1169,
-            "start": 1147
+            "end": 805,
+            "start": 783
           },
           {
-            "end": 1197,
-            "start": 1170
+            "end": 833,
+            "start": 806
           }
         ],
         "value": "2900 NEIL KIRKMAN BLDG, TALLAHASSEE, FL 32399-0001"
@@ -111,8 +111,8 @@
       "name": {
         "ranges": [
           {
-            "end": 1146,
-            "start": 1114
+            "end": 782,
+            "start": 750
           }
         ],
         "value": "SAMPLE SAMPLE, SAMMY D SAMPLE JR"
@@ -122,8 +122,8 @@
       "class_code": {
         "ranges": [
           {
-            "end": 554,
-            "start": 553
+            "end": 308,
+            "start": 307
           }
         ],
         "value": "1"
@@ -131,8 +131,8 @@
       "date_issued": {
         "ranges": [
           {
-            "end": 870,
-            "start": 861
+            "end": 663,
+            "start": 635
           }
         ],
         "value": "11/05/2013"
@@ -147,14 +147,19 @@
         "value": "00019601"
       },
       "expiration_date": {
-        "ranges": null,
+        "ranges": [
+          {
+            "end": 211,
+            "start": 175
+          }
+        ],
         "value": "01/01/2015"
       },
       "plate_issued_date": {
         "ranges": [
           {
-            "end": 909,
-            "start": 900
+            "end": 693,
+            "start": 664
           }
         ],
         "value": "01/22/2013"
@@ -162,8 +167,8 @@
       "plate_number": {
         "ranges": [
           {
-            "end": 137,
-            "start": 131
+            "end": 152,
+            "start": 146
           }
         ],
         "value": "429MAI"
@@ -171,8 +176,8 @@
       "plate_type": {
         "ranges": [
           {
-            "end": 325,
-            "start": 322
+            "end": 429,
+            "start": 426
           }
         ],
         "value": "RGR"
@@ -180,8 +185,8 @@
       "tax_months": {
         "ranges": [
           {
-            "end": 560,
-            "start": 558
+            "end": 407,
+            "start": 405
           }
         ],
         "value": 12
@@ -189,8 +194,8 @@
       "title_number": {
         "ranges": [
           {
-            "end": 428,
-            "start": 419
+            "end": 360,
+            "start": 351
           }
         ],
         "value": "100020689"
@@ -200,8 +205,8 @@
       "body_type": {
         "ranges": [
           {
-            "end": 368,
-            "start": 366
+            "end": 249,
+            "start": 247
           }
         ],
         "value": "4D"
@@ -209,8 +214,8 @@
       "color": {
         "ranges": [
           {
-            "end": 415,
-            "start": 412
+            "end": 266,
+            "start": 263
           }
         ],
         "value": "BLU"
@@ -218,8 +223,8 @@
       "make": {
         "ranges": [
           {
-            "end": 303,
-            "start": 299
+            "end": 234,
+            "start": 230
           }
         ],
         "value": "CHEV"
@@ -227,8 +232,8 @@
       "net_weight": {
         "ranges": [
           {
-            "end": 380,
-            "start": 376
+            "end": 448,
+            "start": 444
           }
         ],
         "value": 4500
@@ -236,30 +241,30 @@
       "vin": {
         "ranges": [
           {
-            "end": 318,
-            "start": 307
+            "end": 337,
+            "start": 320
           }
         ],
-        "value": "1POLKTESTPR"
+        "value": "1POLKTESTPRINT123"
       },
       "year": {
         "ranges": [
           {
-            "end": 298,
-            "start": 294
+            "end": 229,
+            "start": 225
           }
         ],
         "value": 2005
       }
     }
   },
-  "markdown": "TEST DOCUMENT\n\nCO/AGY    13   / 94        T#    526326759\nB#    73944\n\nFLORIDA VEHICLE REGISTRATION\n\n<table>\n<tr><td>PLATE</td><td>429MAI</td><td colspan=\"5\">DECAL **00019601** Expires **Midnight Thu 1/1/2015**</td><td colspan=\"2\"></td><td></td></tr>\n<tr><td>YR/MK<br>VIN<br>Plate Type</td><td>2005/CHEV<br>1POLKTESTPR<br>RGR</td><td>BODY<br>NT123<br>NET WT</td><td>4D<br><br>4500</td><td>COLOR<br>TITLE</td><td>BLU<br>100020689</td><td>Reg. Tax<br>Init. Reg.<br>County Fee</td><td>68.15<br>3.00</td><td>Class Code<br>Tax Months<br>Back Tax Mos</td><td>1<br>12</td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td><td></td><td>Mail Fee</td><td></td><td>Credit Class</td><td></td></tr>\n<tr><td>DL/FEID</td><td>S101074959542</td><td></td><td></td><td></td><td></td><td>Sales Tax</td><td></td><td>Credit Months</td><td></td></tr>\n<tr><td>Date Issued</td><td>11/5/2013</td><td>Plate Issued</td><td>1/22/2013</td><td></td><td></td><td>Voluntary Fees</td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td><td></td><td>Grand Total</td><td>71.15</td><td></td><td></td></tr>\n</table>\n\nSAMPLE SAMPLE, SAMMY D SAMPLE JR\n2900 NEIL KIRKMAN BLDG\nTALLAHASSEE, FL  32399-0001\n\n**IMPORTANT INFORMATION**\n\n1. The Florida license plate must remain with the registrant upon sale of vehicle.\n2. The registration must be delivered to a Tax Collector or Tag Agent for transfer to a replacement vehicle.\n3. Your registration must be updated to your new address within 20 days of moving.\n4. Registration renewals are the responsibility of the registrant and shall occur during the 30-day period prior to the expiration date shown on this registration. Renewal notices are provided as a courtesy and are not required for renewal purposes.\n5. I understand that my driver license and registrations will be suspended immediately if the insurer denies the insurance information submitted for this registration.\n\n[logo]\n\nRGR - FLORIDA REGULAR\n\n<!-- doc_id=parse-01m7rz9j6br0ymtqbfkdj4xwvj -->",
+  "markdown": "TEST DOCUMENT\n\nCO/AGY    13   / 94        T#    526326759\n                                B#    73944\n\nFLORIDA VEHICLE REGISTRATION\n\n- **PLATE**: 429MAI\n- **DECAL**: 00019601\n- **Expires**: Midnight Thu 1/1/2015\n- **YR/MK**: 2005/CHEV\n- **BODY**: 4D\n- **COLOR**: BLU\n- **Reg. Tax**: 68.15\n- **Class Code**: 1\n- **VIN**: 1POLKTESTPRINT123\n- **TITLE**: 100020689\n- **Init. Reg.**: [blank]\n- **Tax Months**: 12\n- **Plate Type**: RGR\n- **NET WT**: 4500\n- **County Fee**: 3.00\n- **Back Tax Mos**: [blank]\n- **Mail Fee**: [blank]\n- **Credit Class**: [blank]\n- **DL/FEID**: S101074959542\n- **Sales Tax**: [blank]\n- **Credit Months**: [blank]\n- **Date Issued**: 11/5/2013\n- **Plate Issued**: 1/22/2013\n- **Voluntary Fees**: [blank]\n- **Grand Total**: 71.15\n\nSAMPLE SAMPLE, SAMMY D SAMPLE JR\n2900 NEIL KIRKMAN BLDG\nTALLAHASSEE, FL  32399-0001\n\n**IMPORTANT INFORMATION**\n\n1. The Florida license plate must remain with the registrant upon sale of vehicle.\n2. The registration must be delivered to a Tax Collector or Tag Agent for transfer to a replacement vehicle.\n3. Your registration must be updated to your new address within 20 days of moving.\n4. Registration renewals are the responsibility of the registrant and shall occur during the 30-day period prior to the expiration date shown on this registration. Renewal notices are provided as a courtesy and are not required for renewal purposes.\n5. I understand that my driver license and registrations will be suspended immediately if the insurer denies the insurance information submitted for this registration.\n\n[logo]\n\nRGR - FLORIDA REGULAR\n\n<!-- doc_id=parse-01mad6pen8nsefk54x34fsnrd3 -->",
   "metadata": {
-    "job_id": "extract-01m7rz9ve4c3hz14gdnscfbwcx",
+    "job_id": "extract-01mad6pqgnj2g5ym9xp2zrxkdk",
     "version": null,
     "model_version": "extract-20261111",
-    "duration_ms": 85446,
-    "doc_id": "parse-01m7rz9j6br0ymtqbfkdj4xwvj",
+    "duration_ms": 25568,
+    "doc_id": "parse-01mad6pen8nsefk54x34fsnrd3",
     "credit_usage": 0.0,
     "billing": {
       "service_tier": "standard",
@@ -267,19 +272,19 @@
       "input_markdown_chars": null,
       "output_extraction_chars": null
     },
-    "input_markdown_chars": 1999,
-    "output_extraction_chars": 673,
+    "input_markdown_chars": 1635,
+    "output_extraction_chars": 679,
     "range_units": "unicode_codepoints",
     "openapi_spec": "https://api.ade.landing.ai/openapi.json",
     "filename": "inline_markdown.md",
     "org_id": "u3z0u1hn4acl"
   },
   "output_ref": null,
-  "schema_violation_error": "The value at 'fees.county_fee' was not found in the document, so null was returned. Since the schema requires a non-null value, verify that the document indeed doesn't contain this data, and if so, update the schema to allow null by adding 'null' to the field's type (e.g., type: ['string', 'null']) or by setting nullable: true.",
+  "schema_violation_error": "The value at 'fees.initial_registration_fee' was not found in the document, so null was returned. Since the schema requires a non-null value, verify that the document indeed doesn't contain this data, and if so, update the schema to allow null by adding 'null' to the field's type (e.g., type: ['string', 'null']) or by setting nullable: true.",
   "warnings": [
     {
       "code": "nonconformant_output",
-      "msg": "The value at 'fees.county_fee' was not found in the document, so null was returned. Since the schema requires a non-null value, verify that the document indeed doesn't contain this data, and if so, update the schema to allow null by adding 'null' to the field's type (e.g., type: ['string', 'null']) or by setting nullable: true."
+      "msg": "The value at 'fees.initial_registration_fee' was not found in the document, so null was returned. Since the schema requires a non-null value, verify that the document indeed doesn't contain this data, and if so, update the schema to allow null by adding 'null' to the field's type (e.g., type: ['string', 'null']) or by setting nullable: true."
     }
   ]
 }

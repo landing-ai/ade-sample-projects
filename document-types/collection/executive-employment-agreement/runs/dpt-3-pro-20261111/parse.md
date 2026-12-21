@@ -1,7 +1,7 @@
-# FINAL 6-17-2025
-# AGREEMENT OF EMPLOYMENT BETWEEN
-# JODY MONROE and the
-# BETHLEHEM CENTRAL SCHOOL DISTRICT
+**FINAL 6-17-2025**
+**AGREEMENT OF EMPLOYMENT BETWEEN**
+**JODY MONROE and the**
+**BETHLEHEM CENTRAL SCHOOL DISTRICT**
 
 THIS IS A CONTRACT OF EMPLOYMENT, made and entered into this 1st day of July, 2025, by and between the BETHLEHEM CENTRAL SCHOOL DISTRICT, a municipal corporation having its principal office at 700 Delaware Avenue in the Hamlet of Delmar, Town of Bethlehem, County of Albany and State of New York, acting by and through its Board of Education, hereinafter sometimes referred to as the "DISTRICT" or the "BOARD," and JODY MONROE, residing at Ballston Lake, New York 12019, hereinafter sometimes referred to as the "SUPERINTENDENT," both PARTIES sometimes hereinafter being collectively referred to as the "PARTIES."
 
@@ -85,9 +85,9 @@ e. **Employer Non-Elective Contribution to 403(b) Plan**
 
 1. Employer Non-Elective Contribution: The Employer agrees to make an Employer Non-Elective Contribution to the 403(b) account for the SUPERINTENDENT, if eligible, calculated as follows:
 
-a) $250 a day after 12 years of service
+   a) $250 a day after 12 years of service
 
-b) Maximum benefit not to exceed $57,000.
+   b) Maximum benefit not to exceed $57,000.
 
 Effective July 1, 2027, the maximum benefit shall be increased to $67,500 upon qualified retirement.
 
@@ -119,17 +119,17 @@ PROVIDED FURTHER, that the SUPERINTENDENT must notify the President of the BOARD
 
 5. **LEAVES OF ABSENCE**: The SUPERINTENDENT shall be entitled to the following leaves of absence at full pay unless otherwise provided herein:
 
-   a. __Personal Sick/Family Leave__: Eighteen (18) days per year, which days may be accumulated from year to year if not used, credited on July 1st of each year. The SUPERINTENDENT may use this accrued time for personal illness or illness in the immediate family. "Immediate family" for purposes hereof, shall include the SUPERINTENDENT'S husband, father, mother, father-in-law, mother-in-law, son, (spouse's son) daughter, (spouse's daughter), son-in-law, daughter-in-law, brother, sister, brother-in-law, sister-in- law, grandfather, grandmother, grandfather-in-law, grandmother-in-law, grandchild or any other person with whom the administrator has developed an immediate family-like obligation due to established past personal relationships.
+   a. <u>Personal Sick/Family Leave</u>: Eighteen (18) days per year, which days may be accumulated from year to year if not used, credited on July 1st of each year. The SUPERINTENDENT may use this accrued time for personal illness or illness in the immediate family. "Immediate family" for purposes hereof, shall include the SUPERINTENDENT'S husband, father, mother, father-in-law, mother-in-law, son, (spouse's son) daughter, (spouse's daughter), son-in-law, daughter-in-law, brother, sister, brother-in-law, sister-in- law, grandfather, grandmother, grandfather-in-law, grandmother-in-law, grandchild or any other person with whom the administrator has developed an immediate family-like obligation due to established past personal relationships.
 
-   b. Death in the Immediate Family: The SUPERINTENDENT shall be entitled to five (5) days of bereavement leave per year to be used in the event of the death of an immediate family member as that term is defined in subparagraph "[a]" and such leave shall not be cumulative from year to year.
+   b. <u>Death in the Immediate Family</u>: The SUPERINTENDENT shall be entitled to five (5) days of bereavement leave per year to be used in the event of the death of an immediate family member as that term is defined in subparagraph "[a]" and such leave shall not be cumulative from year to year.
 
-   c. __Personal Leave__: In addition to personal sick/family leave, the SUPERINTENDENT shall be entitled to three (3) days of personal leave per contract year to be used as she shall see fit and without the need of submitting any reasons for same, PROVIDED HOWEVER, except in the case of emergency, notice of her intent to utilize such leave shall be given to an DEPUTY SUPERINTENDENT at least five (5) days prior to taking personal leave, and PROVIDED FURTHER that such unused leave will not be cumulative from year to year but will, if not used, be added to the SUPERINTENDENT'S cumulative sick leave.
+   c. <u>Personal Leave</u>: In addition to personal sick/family leave, the SUPERINTENDENT shall be entitled to three (3) days of personal leave per contract year to be used as she shall see fit and without the need of submitting any reasons for same, PROVIDED HOWEVER, except in the case of emergency, notice of her intent to utilize such leave shall be given to an DEPUTY SUPERINTENDENT at least five (5) days prior to taking personal leave, and PROVIDED FURTHER that such unused leave will not be cumulative from year to year but will, if not used, be added to the SUPERINTENDENT'S cumulative sick leave.
 
-   d. __Jury Duty and Court Appearances__: Attendance at Court or other legal proceeding result of being required to serve as a member of a jury panel or as the result of a subpoena or written request of a lawyer will be deemed an authorized court leave by the DISTRICT and not charged to any personal or sick leave.
+   d. <u>Jury Duty and Court Appearances</u>: Attendance at Court or other legal proceeding result of being required to serve as a member of a jury panel or as the result of a subpoena or written request of a lawyer will be deemed an authorized court leave by the DISTRICT and not charged to any personal or sick leave.
 
-   e. __Professional Responsibilities__: The SUPERINTENDENT, with prior approval of the BOARD, which approval will not be unreasonably withheld, may be authorized to attend conferences, meetings of professional groups and organizations, or for purposes of fulfilling obligations as an officer or director of a professional group or organization, PROVIDED HOWEVER, that attendance at such shall not be at the DISTRICT'S cost and expense unless otherwise provided herein or unless otherwise authorized by the BOARD upon application of the SUPERINTENDENT.
+   e. <u>Professional Responsibilities</u>: The SUPERINTENDENT, with prior approval of the BOARD, which approval will not be unreasonably withheld, may be authorized to attend conferences, meetings of professional groups and organizations, or for purposes of fulfilling obligations as an officer or director of a professional group or organization, PROVIDED HOWEVER, that attendance at such shall not be at the DISTRICT'S cost and expense unless otherwise provided herein or unless otherwise authorized by the BOARD upon application of the SUPERINTENDENT.
 
-   f. Vacation
+   f. <u>Vacation</u>
 
       1. SUPERINTENDENT shall receive twenty-six (26) days of vacation annually, exclusive of the DISTRICT's published holiday schedule,
 
@@ -141,7 +141,7 @@ credited on July 1<sup>st</sup> of each year; except that for any year that the 
 
 2. Subject to the same rules governing a 403(b) plan as set forth in Section 4(d) of this Agreement, the District agrees to make the following annual Employer Non-Elective Contribution to the 403(b) account for the SUPERINTENDENT, if eligible, calculated as follows:
 
-A payment equal to 1/260th of the Superintendent's compensation as set forth in Section 2 of this Agreement, for up to a maximum of five (5) accumulated and unused vacation days as determined at the end of the calendar year as set forth above. Such payment shall automatically occur in January of each year unless the Superintendent provides written notification to the contrary to the Deputy Superintendent least thirty (30) days prior to the end of the school year.
+   A payment equal to 1/260th of the Superintendent's compensation as set forth in Section 2 of this Agreement, for up to a maximum of five (5) accumulated and unused vacation days as determined at the end of the calendar year as set forth above. Such payment shall automatically occur in January of each year unless the Superintendent provides written notification to the contrary to the Deputy Superintendent least thirty (30) days prior to the end of the school year.
 
 In addition to the sick leave payment upon retirement, the District agrees to make the following Employer Non- Elective Contribution to the 403(b) account for the Superintendent up to a maximum of twenty (20) accumulated and unused vacation days upon retirement, as set forth in Section 4(e)[1].
 
@@ -225,13 +225,13 @@ viii. The hearing officer shall, upon the conclusion of the hearing, prepare and
 
 however, retain their right to appeal the decision of the hearing officer to any forum with jurisdiction.
 
-15. **GOVERNING LAW:** This contract shall be construed and governed in all respects in accordance with the laws of the State of New York. Any action by either party concerning this Agreement shall be commenced in New York State Supreme Court for the County of Albany.
+15. **GOVERNING LAW**: This contract shall be construed and governed in all respects in accordance with the laws of the State of New York. Any action by either party concerning this Agreement shall be commenced in New York State Supreme Court for the County of Albany.
 
-16. **MODIFICATION, AMENDMENT OR WAIVER:** A modification, amendment, or waiver of any of the provisions of this contract shall be effective only if made in writing and duly subscribed by the PARTIES hereto and approved by the Board by resolution in a public Board of Education Meeting.
+16. **MODIFICATION, AMENDMENT OR WAIVER**: A modification, amendment, or waiver of any of the provisions of this contract shall be effective only if made in writing and duly subscribed by the PARTIES hereto and approved by the Board by resolution in a public Board of Education Meeting.
 
-17. **SAVINGS CLAUSE:** In the event any provisions of this contract shall be held contrary to or invalid under any federal, state or local law or statute, such illegality or invalidity shall not affect in any way any other provision hereof and all other provisions of this contract shall remain binding and in full force and effect.
+17. **SAVINGS CLAUSE**: In the event any provisions of this contract shall be held contrary to or invalid under any federal, state or local law or statute, such illegality or invalidity shall not affect in any way any other provision hereof and all other provisions of this contract shall remain binding and in full force and effect.
 
-18. **MISCELLANEOUS:**
+18. **MISCELLANEOUS**:
 
 a. The failure of either party at any time to require the performance by the other of any of the terms, provisions or agreement hereof shall in no way affect the right thereafter to enforce same and shall not constitute the waiver of either party hereto of any breach of any of the terms, provisions or agreement or be construed as a waiver of any succeeding breach.
 
@@ -239,15 +239,14 @@ b. The original of this Agreement shall be filed with the Clerk of the Board of 
 
 c. This Agreement constitutes the entire contract between the parties and contains all the agreements between them with respect to the subject matter hereof. This shall supersede all prior agreements and/or resolutions in regard to the employment of the Superintendent.
 
-**IN WITNESS WHEREOF,** the PARTIES hereto have executed this Agreement of Employment
-in duplicate the day and year first above written.
+**IN WITNESS WHEREOF,** the PARTIES hereto have executed this Agreement of Employment in duplicate the day and year first above written.
 
-Dated: [signature], 2025 Dated: [signature], 2025
+Dated: 7/1, 2025 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dated: 6/23, 2025
 
-for **BETHLEHEM CENTRAL**
-**SCHOOL DISTRICT**
+for BETHLEHEM CENTRAL
+SCHOOL DISTRICT
 
-Dated: [signature], 2025
+Dated: 6/23, 2025
 
 **SUPERINTENDENT OF SCHOOLS**
 
@@ -262,9 +261,9 @@ Jody Monroe
 
 <!-- PAGE BREAK -->
 
-STATE OF NEW YORK     )
+STATE OF NEW YORK      )
 )ss.:
-COUNTY OF ALBANY    )
+COUNTY OF ALBANY      )
 
 On this 23 day of June, 2025, before me, the subscriber, personally appeared Jody Monroe, to me personally known and known to me to be the same person described in and who executed the within instrument, and she duly acknowledged to me that she executed the same.
 
@@ -273,8 +272,8 @@ On this 23 day of June, 2025, before me, the subscriber, personally appeared Jod
 Notary Public, State of New York
 
 STATE OF NEW YORK     )
-                     )ss
-COUNTY OF  ALBANY    )
+                     )s
+COUNTY OF  ALBANY     )
 
 CATHERINE R VAN WIE
 NOTARY PUBLIC-STATE OF NEW YORK
@@ -282,14 +281,17 @@ No. 01VA6208335
 Qualified in Albany County
 My Commission Expires June 29, 2025
 
-On this 1 day of July, 2025, before me, the subscriber, personally appeared Holly Dellenbaugh, President of the Board of Education of the Bethlehem Central School District, to me personally known and known to me to be the same person described in and who executed the within instrument, and she duly acknowledged to me that she executed the same in her capacity as Board President.
+On this [blank] day of July, 2025, before me, the subscriber, personally appeared Holly Dellenbaugh, President of the Board of Education of the Bethlehem Central School District, to me personally known and known to me to be the same person described in and who executed the within instrument, and she duly acknowledged to me that she executed the same in her capacity as Board President.
 
-[stamp]
+[stamp: MEREDITH A. MORIARTY
+Notary Public, State of New York
+Registration No. 02MO6351035
+Qualifies in Albany County
+Commission Expires November 28, 20]
 
 [signature]
-
 Notary Public, State of New York
 
 13
 
-<!-- doc_id=parse-01m7rw1mxyz2n5arh5eam32pvg -->
+<!-- doc_id=parse-01mad56z38en5r9cj9q98y0p8c -->

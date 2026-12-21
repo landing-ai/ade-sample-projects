@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 31,
+  "page_count": 31,
+  "preview_pages": [
+    1,
+    11,
+    20,
+    31
+  ],
+  "fields": [
+    {
+      "path": "coverage_periods[1].period",
+      "label": "Coverage period",
+      "value": "Jan 1, 2016- Jan 1, 2017",
+      "page": 31,
+      "box": {
+        "xmin": 0.07469,
+        "ymin": 0.3162,
+        "xmax": 0.15001,
+        "ymax": 0.32573
+      },
+      "range": {
+        "end": 273608,
+        "start": 273584
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "coverage_periods-1-period.png"
+    },
+    {
+      "path": "coverage_periods[1].claim_count",
+      "label": "Count of claims",
+      "value": 276,
+      "page": 31,
+      "box": {
+        "xmin": 0.33689,
+        "ymin": 0.31634,
+        "xmax": 0.34817,
+        "ymax": 0.32454
+      },
+      "range": {
+        "end": 273645,
+        "start": 273642
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "coverage_periods-1-claim_count.png"
+    },
+    {
+      "path": "coverage_periods[1].total_paid",
+      "label": "Total paid",
+      "value": 605268.0,
+      "page": 31,
+      "box": {
+        "xmin": 0.63826,
+        "ymin": 0.31637,
+        "xmax": 0.66613,
+        "ymax": 0.32552
+      },
+      "range": {
+        "end": 273698,
+        "start": 273690
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "coverage_periods-1-total_paid.png"
+    },
+    {
+      "path": "coverage_periods[1].total_outstanding_reserve",
+      "label": "Outstanding reserve",
+      "value": 27648.0,
+      "page": 31,
+      "box": {
+        "xmin": 0.6977,
+        "ymin": 0.31638,
+        "xmax": 0.72204,
+        "ymax": 0.32523
+      },
+      "range": {
+        "end": 273714,
+        "start": 273707
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "coverage_periods-1-total_outstanding_reserve.png"
+    },
+    {
+      "path": "coverage_periods[1].total_incurred",
+      "label": "Total incurred",
+      "value": 619349.0,
+      "page": 31,
+      "box": {
+        "xmin": 0.91969,
+        "ymin": 0.31656,
+        "xmax": 0.94782,
+        "ymax": 0.3257
+      },
+      "range": {
+        "end": 273777,
+        "start": 273769
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "coverage_periods-1-total_incurred.png"
+    }
+  ]
+}

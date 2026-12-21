@@ -1,8 +1,7 @@
-<figure type="ILLUSTRATION">TEXAS ASSOCIATION of COUNTIES RISK MANAGEMENT POOL
+[logo: Texas Association of Counties Risk Management Pool]
 
-<description>Logo of the Texas Association of Counties Risk Management Pool. On the left is a circular red emblem containing a white outline of the state of Texas, with a small star near the center and curved text around the border reading 'Texas Association of Counties'. To the right, the text 'TEXAS ASSOCIATION of COUNTIES' appears in dark blue uppercase serif letters, with 'of' in lowercase italic, and below it 'RISK MANAGEMENT POOL' in smaller dark blue uppercase letters on a second line.</description></figure>
+# Claim/Loss Report
 
-**Claim/Loss Report**
 - **Member Selected**: Cameron County
 - **Coverage Period Year Range**: Between 2015 and 2019
 
@@ -133,12 +132,9 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">TEXAS ASSOCIATION of COUNTIES RISK MANAGEMENT POOL
+[logo: TEXAS ASSOCIATION of COUNTIES RISK MANAGEMENT POOL]
 
-
-<description>Logo for the Texas Association of Counties Risk Management Pool. On the left is a circular red emblem with a white outline of the state of Texas at its center, surrounded by a red ring containing small white text along the border. To the right, the words "TEXAS ASSOCIATION of COUNTIES" appear on the top line in blue serif capitals with "of" in italic lowercase, and "RISK MANAGEMENT POOL" appears on the second line in smaller blue capitals.</description></figure>
-
-## Claim/Loss Report
+# Claim/Loss Report
 
 - **Member Selected**: Cameron County
 - **Coverage Period Year Range**: Between 2015 and 2019
@@ -202,13 +198,9 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">Texas Association of Counties Risk Management Pool
-
-
-<description>Logo consisting of a circular red emblem on the left containing a white outline map of the State of Texas with a star and the text 'Texas Association of Counties' curved around the top and bottom edges of the circle. To the right, the text 'Texas Association of Counties' is set in dark blue serif capitals with 'of' in italic lowercase, stacked above 'Risk Management Pool' in smaller dark blue capitals on a second line.</description></figure>
+[logo: TEXAS ASSOCIATION of COUNTIES RISK MANAGEMENT POOL]
 
 # Claim/Loss Report
-
 - **Member Selected**: Cameron County
 - **Coverage Period Year Range**: Between 2015 and 2019
 
@@ -337,19 +329,16 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">Texas Association of Counties Risk Management Pool
+[logo: Texas Association of Counties Risk Management Pool]
 
-
-<description>A logo with a circular red and white emblem on the left containing a blue silhouette of the state of Texas with a white star, surrounded by a red ring with small text along its edge reading "Texas Association of Counties". To the right, the text "TEXAS ASSOCIATION of COUNTIES" appears on the first line in dark blue serif-style capitals with the word "of" in italic, and "RISK MANAGEMENT POOL" appears on the second line in smaller dark blue capitals, both left-aligned beside the emblem.</description></figure>
-
-## Claim/Loss Report
+# Claim/Loss Report
 
 - **Member Selected**: Cameron County
 - **Coverage Period Year Range**: Between 2015 and 2019
 
 <table>
 <tr><td>Claim Number</td><td>Claimant Full Name</td><td>Loss Date</td><td>Status</td><td>Cause of Loss</td><td>Total Paid</td><td>Total Outstanding Reserve</td><td>Subtotal</td><td>Deductible</td><td>Loss Recoveries</td><td>Total</td></tr>
-<tr><td></td><td colspan="10">""</td></tr>
+<tr><td></td><td colspan="10"></td></tr>
 <tr><td>5686956</td><td></td><td>09/15/2015</td><td>Closed</td><td>Fall, Slip, or Trip Injury Not Otherwise Classifie</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td></tr>
 <tr><td>5686957</td><td></td><td>09/15/2015</td><td>Reclosed</td><td>Strain or Injury By Lifting</td><td>$13,898</td><td>$0</td><td>$13,898</td><td>$0</td><td>$0</td><td>$13,898</td></tr>
 <tr><td>5688720</td><td></td><td>09/20/2015</td><td>Closed</td><td>Striking Against or Stepping On Stepping On Sharp</td><td>$304</td><td>$0</td><td>$304</td><td>$0</td><td>$0</td><td>$304</td></tr>
@@ -447,8 +436,8 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 <tr><td>6030823</td><td></td><td>12/22/2015</td><td>Closed</td><td>Fall, Slip, or Trip Injury Not Otherwise Classifie</td><td>$302</td><td>$0</td><td>$302</td><td>$0</td><td>$0</td><td>$302</td></tr>
 <tr><td>6032672</td><td></td><td>12/29/2015</td><td>Closed</td><td>Struck or Injured By Not Otherwise Classified</td><td>$13</td><td>$0</td><td>$13</td><td>$0</td><td>$0</td><td>$13</td></tr>
 <tr><td>6033200</td><td></td><td>12/11/2015</td><td>Closed</td><td>Miscellaneous Causes Not Otherwise Classified</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td></tr>
-<tr><td><b>Totals: Jan 1, 2015 - Jan 1, 2016</b></td><td><b>Count of Claims:</b></td><td>292</td><td></td><td></td><td>$425,437</td><td>$0</td><td>$425,437</td><td>$0</td><td>($9,627)</td><td>$415,810</td></tr>
-<tr><td colspan="11">Workers' Compensation Coverage Number: WC-00548-201601 Coverage Period: Jan-01-2016 - Jan-01-2017</td></tr>
+<tr><td>Totals: Jan 1, 2015 - Jan 1, 2016</td><td>Count of Claims:</td><td>292</td><td></td><td></td><td>$425,437</td><td>$0</td><td>$425,437</td><td>$0</td><td>($9,627)</td><td>$415,810</td></tr>
+<tr><td colspan="11">**Workers' Compensation** <br> **Coverage Number:** WC-00548-201601 <br> **Coverage Period:** Jan-01-2016 - Jan-01-2017</td></tr>
 <tr><td>6033424</td><td></td><td>01/02/2016</td><td>Closed</td><td>Struck or Injured By Fellow Worker; Patient or Oth</td><td>$329</td><td>$0</td><td>$329</td><td>$0</td><td>$0</td><td>$329</td></tr>
 <tr><td>6033802</td><td></td><td>01/04/2016</td><td>Closed</td><td>Struck or Injured By Fellow Worker; Patient or Oth</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td></tr>
 <tr><td>6034144</td><td></td><td>01/05/2016</td><td>Reclosed</td><td>Cut, Puncture, Scrape-Injured By Object Being Lift</td><td>$701</td><td>$0</td><td>$701</td><td>$0</td><td>$0</td><td>$701</td></tr>
@@ -472,10 +461,7 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">Texas Association of Counties Risk Management Pool
-
-
-<description>A logo consisting of a circular red seal on the left containing a white outline of the state of Texas with a star, surrounded by small text and a red ring. To the right, the text reads "TEXAS ASSOCIATION of COUNTIES" on the first line and "RISK MANAGEMENT POOL" on the second line, in dark blue serif-style capital letters with wide letter spacing, where "of" is set in italic script.</description></figure>
+[logo: Texas Association of Counties Risk Management Pool]
 
 # Claim/Loss Report
 
@@ -541,9 +527,10 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 <!-- PAGE BREAK -->
 
-[logo: Texas Association of Counties Risk Management Pool]
+TEXAS ASSOCIATION of COUNTIES
+RISK MANAGEMENT POOL
 
-# Claim/Loss Report
+**Claim/Loss Report**
 
 - **Member Selected**: Cameron County
 
@@ -608,13 +595,9 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">Texas Association of Counties Risk Management Pool
-
-
-<description>Logo banner with a circular red and blue emblem on the left containing a white outline of the state of Texas with a star and the words 'Texas Association of Counties' curved around the circle. To the right, the text 'TEXAS ASSOCIATION of COUNTIES' appears in dark blue spaced capital letters with 'of' in italic, and below it 'RISK MANAGEMENT POOL' in blue capital letters, with a thin blue horizontal line separating the two lines of text.</description></figure>
+[logo: Texas Association of Counties Risk Management Pool]
 
 # Claim/Loss Report
-
 - **Member Selected**: Cameron County
 - **Coverage Period Year Range**: Between 2015 and 2019
 
@@ -677,12 +660,9 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">TEXAS ASSOCIATION of COUNTIES RISK MANAGEMENT POOL
+[logo: Texas Association of Counties Risk Management Pool]
 
-
-<description>Logo for the Texas Association of Counties Risk Management Pool. On the left is a circular red seal with white text around its rim reading TEXAS ASSOCIATION OF COUNTIES, containing a white outline of the state of Texas with a blue star inside. To the right, the text is set in blue serif and sans-serif capitals: "TEXAS ASSOCIATION" on the first line with "of" in italic, "COUNTIES" following, and "RISK MANAGEMENT POOL" on the second line in a smaller blue sans-serif font, with a thin blue horizontal rule separating the lines.</description></figure>
-
-# Claim/Loss Report
+## Claim/Loss Report
 
 - **Member Selected**: Cameron County
 - **Coverage Period Year Range**: Between 2015 and 2019
@@ -746,9 +726,7 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">TEXAS ASSOCIATION of COUNTIES RISK MANAGEMENT POOL
-
-<description>Logo of the Texas Association of Counties Risk Management Pool. On the left is a circular emblem with a red outer ring containing small white text along the top and bottom edges, with a white silhouette of the state of Texas centered inside and a blue star-like accent. To the right, the organization name is written in two lines in dark blue serif-style capital letters: 'TEXAS ASSOCIATION' on the first line with 'of' in italic lowercase between 'ASSOCIATION' and 'COUNTIES', and 'COUNTIES' ending the first line; 'RISK MANAGEMENT POOL' on the second line in smaller blue capitals with wide letter spacing.</description></figure>
+[logo: Texas Association of Counties Risk Management Pool]
 
 # Claim/Loss Report
 
@@ -816,8 +794,7 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 [logo: Texas Association of Counties Risk Management Pool]
 
-# Claim/Loss Report
-
+**Claim/Loss Report**
 - **Member Selected**: Cameron County
 
 - **Coverage Period Year Range**: Between 2015 and 2019
@@ -881,10 +858,7 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">Texas Association of Counties Risk Management Pool
-
-
-<description>Logo banner with a circular red and blue emblem on the left containing a white outline map of Texas with a star, surrounded by small text reading "Texas Association of Counties" in red along the top edge of the circle. To the right, the organization name is written in two lines in blue serif capital letters with wide letter spacing: "TEXAS ASSOCIATION of COUNTIES" on the top line, and "RISK MANAGEMENT POOL" on the bottom line, with "of" in italic lowercase.</description></figure>
+[logo: Texas Association of Counties Risk Management Pool]
 
 # Claim/Loss Report
 
@@ -893,7 +867,7 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 <table>
 <tr><td>Claim Number</td><td>Claimant Full Name</td><td>Loss Date</td><td>Status</td><td>Cause of Loss</td><td>Total Paid</td><td>Total Outstanding Reserve</td><td>Subtotal</td><td>Deductible</td><td>Loss Recoveries</td><td>Total</td></tr>
-<tr><td></td><td colspan="10">""</td></tr>
+<tr><td></td><td colspan="10"></td></tr>
 <tr><td>6676660</td><td></td><td>04/04/2016</td><td>Closed</td><td>Fall, Slip, or Trip Injury Not Otherwise Classifie</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td></tr>
 <tr><td>Totals: Jan 1, 2016 - Jan 1, 2017</td><td>Count of Claims:</td><td>276</td><td></td><td></td><td>$605,268</td><td>$27,648</td><td>$632,916</td><td>$0</td><td>($13,567)</td><td>$619,349</td></tr>
 <tr><td>Workers' Compensation</td><td colspan="10">Coverage Number: WC-0310-20170101-1 Coverage Period: Jan-01-2017 - Jan-01-2018</td></tr>
@@ -949,9 +923,7 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">TEXAS ASSOCIATION of COUNTIES RISK MANAGEMENT POOL
-
-<description>Logo of the Texas Association of Counties Risk Management Pool. On the left is a circular seal with a red outer ring containing small white text along the top and bottom edges, and a white silhouette of the state of Texas with a blue star at its center on a dark blue background. To the right, the organization name is set in two lines of dark blue uppercase serif-spaced text: 'TEXAS ASSOCIATION' on the first line with 'of' in italic lowercase, followed by 'COUNTIES' on the same line, and 'RISK MANAGEMENT POOL' on the second line in smaller letters.</description></figure>
+[logo: Texas Association of Counties Risk Management Pool]
 
 # Claim/Loss Report
 
@@ -960,7 +932,7 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 <table>
 <tr><td>Claim Number</td><td>Claimant Full Name</td><td>Loss Date</td><td>Status</td><td>Cause of Loss</td><td>Total Paid</td><td>Total Outstanding Reserve</td><td>Subtotal</td><td>Deductible</td><td>Loss Recoveries</td><td>Total</td></tr>
-<tr><td></td><td colspan="10"></td></tr>
+<tr><td></td><td colspan="10">---</td></tr>
 <tr><td>6438471</td><td></td><td>02/02/2017</td><td>Closed</td><td>Miscellaneous Causes Absorption, Ingestion or Inha</td><td>$423</td><td>$0</td><td>$423</td><td>$0</td><td>$0</td><td>$423</td></tr>
 <tr><td>6438798</td><td></td><td>02/01/2017</td><td>Closed</td><td>Struck or Injured By Fellow Worker; Patient or Oth</td><td>$155</td><td>$0</td><td>$155</td><td>$0</td><td>$0</td><td>$155</td></tr>
 <tr><td>6439668</td><td></td><td>02/16/2017</td><td>Closed</td><td>Striking Against or Stepping On Stepping On Sharp</td><td>$1,306</td><td>$0</td><td>$1,306</td><td>$0</td><td>$0</td><td>$1,306</td></tr>
@@ -1017,13 +989,9 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">TEXAS ASSOCIATION of COUNTIES RISK MANAGEMENT POOL
+[logo: Texas Association of Counties Risk Management Pool]
 
-
-<description>Logo for the Texas Association of Counties Risk Management Pool. On the left is a circular red seal with a white outline and the state of Texas silhouette in white at its center, with small curved text around the rim reading "Texas Association of Counties". To the right is the wording "TEXAS ASSOCIATION of COUNTIES" on the first line and "RISK MANAGEMENT POOL" on the second line, in dark blue serif-style capital letters with the word "of" in italic lowercase.</description></figure>
-
-**Claim/Loss Report**
-
+# Claim/Loss Report
 - **Member Selected**: Cameron County
 - **Coverage Period Year Range**: Between 2015 and 2019
 
@@ -1088,14 +1056,14 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 [logo: Texas Association of Counties Risk Management Pool]
 
-**Claim/Loss Report**
+# Claim/Loss Report
 
 - **Member Selected**: Cameron County
 - **Coverage Period Year Range**: Between 2015 and 2019
 
 <table>
 <tr><td>Claim Number</td><td>Claimant Full Name</td><td>Loss Date</td><td>Status</td><td>Cause of Loss</td><td>Total Paid</td><td>Total Outstanding Reserve</td><td>Subtotal</td><td>Deductible</td><td>Loss Recoveries</td><td>Total</td></tr>
-<tr><td></td><td colspan="10"></td></tr>
+<tr><td></td><td colspan="10">""</td></tr>
 <tr><td>6491423</td><td></td><td>06/01/2017</td><td>Closed</td><td>Cut, Puncture, Scrape-Injured By Not Otherwise Cla</td><td>$426</td><td>$0</td><td>$426</td><td>$0</td><td>$0</td><td>$426</td></tr>
 <tr><td>6491840</td><td></td><td>06/08/2017</td><td>Closed</td><td>Miscellaneous Causes Absorption, Ingestion or Inha</td><td>$298</td><td>$0</td><td>$298</td><td>$0</td><td>$0</td><td>$298</td></tr>
 <tr><td>6491978</td><td></td><td>06/07/2017</td><td>Closed</td><td>Motor Vehicle Not Otherwise Classified</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td></tr>
@@ -1154,7 +1122,8 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 [logo: Texas Association of Counties Risk Management Pool]
 
-**Claim/Loss Report**
+# Claim/Loss Report
+
 - **Member Selected**: Cameron County
 - **Coverage Period Year Range**: Between 2015 and 2019
 
@@ -1217,7 +1186,7 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 <!-- PAGE BREAK -->
 
-[logo: Texas Association of Counties Risk Management Pool]
+[logo: TEXAS ASSOCIATION of COUNTIES RISK MANAGEMENT POOL]
 
 # Claim/Loss Report
 
@@ -1226,7 +1195,7 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 <table>
 <tr><td>Claim Number</td><td>Claimant Full Name</td><td>Loss Date</td><td>Status</td><td>Cause of Loss</td><td>Total Paid</td><td>Total Outstanding Reserve</td><td>Subtotal</td><td>Deductible</td><td>Loss Recoveries</td><td>Total</td></tr>
-<tr><td></td><td colspan="10"></td></tr>
+<tr><td></td><td colspan="10">""</td></tr>
 <tr><td>6537829</td><td></td><td>10/06/2017</td><td>Closed</td><td>Fall, Slip, or Trip Injury Not Otherwise Classifie</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td></tr>
 <tr><td>6565296</td><td></td><td>10/16/2017</td><td>Closed</td><td>Fall, Slip, or Trip Injury On Same Level</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td></tr>
 <tr><td>6565321</td><td></td><td>10/17/2017</td><td>Closed</td><td>Motor Vehicle Not Otherwise Classified</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td></tr>
@@ -1283,14 +1252,11 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">Texas Association of Counties Risk Management Pool
-
-
-<description>A logo banner with a circular red emblem on the left containing a white outline map of Texas with a star and the text "TEXAS ASSOCIATION OF COUNTIES" arched around the top and bottom edges of the circle. To the right, in blue serif-style letters, the text reads "TEXAS ASSOCIATION of COUNTIES" on the first line, with "of" in italic lowercase, and "RISK MANAGEMENT POOL" on the second line in blue uppercase letters, all set on a white background.</description></figure>
+[logo: Texas Association of Counties Risk Management Pool]
 
 # Claim/Loss Report
 
-**Member Selected**: Cameron County
+- **Member Selected**: Cameron County
 
 - **Coverage Period Year Range**: Between 2015 and 2019
 
@@ -1352,9 +1318,7 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">TEXAS ASSOCIATION of COUNTIES RISK MANAGEMENT POOL
-
-<description>A logo for the Texas Association of Counties Risk Management Pool. On the left is a circular red and white emblem with a white map outline of the state of Texas in the center, surrounded by a red ring containing small white text along its edge. To the right, the text reads 'TEXAS ASSOCIATION of COUNTIES' on the first line in dark teal serif capitals, with 'of' in italic lowercase, and 'RISK MANAGEMENT POOL' on the second line in smaller dark teal capitals, left-aligned against the emblem.</description></figure>
+[logo: Texas Association of Counties Risk Management Pool]
 
 # Claim/Loss Report
 
@@ -1364,7 +1328,7 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 <table>
 <tr><td>Claim Number</td><td>Claimant Full Name</td><td>Loss Date</td><td>Status</td><td>Cause of Loss</td><td>Total Paid</td><td>Total Outstanding Reserve</td><td>Subtotal</td><td>Deductible</td><td>Loss Recoveries</td><td>Total</td></tr>
-<tr><td></td><td colspan="10">""</td></tr>
+<tr><td></td><td colspan="10"></td></tr>
 <tr><td>6658480</td><td></td><td>02/21/2018</td><td>Closed</td><td>Caught In, Under, or Between Machine or Machinery</td><td>$302</td><td>$0</td><td>$302</td><td>$0</td><td>$0</td><td>$302</td></tr>
 <tr><td>6658628</td><td></td><td>02/16/2018</td><td>Closed</td><td>Miscellaneous Causes Absorption, Ingestion or Inha</td><td>$354</td><td>$0</td><td>$354</td><td>$0</td><td>$0</td><td>$354</td></tr>
 <tr><td>6658773</td><td></td><td>02/20/2018</td><td>Closed</td><td>Fall, Slip, or Trip Injury On Same Level</td><td>$2,219</td><td>$0</td><td>$2,219</td><td>$0</td><td>$0</td><td>$2,219</td></tr>
@@ -1421,13 +1385,7 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">Texas Association of Counties Risk Management Pool logo. The left side has a circular red emblem with a white outline of the state of Texas containing a white star, surrounded by a ring of red with small white text along the top and bottom reading TEXAS ASSOCIATION and COUNTIES. To the right, the text reads 'TEXAS ASSOCIATION of COUNTIES' on the first line in dark blue spaced uppercase serif letters, with 'of' in italic script, and 'RISK MANAGEMENT POOL' on the second line in smaller dark blue spaced uppercase letters, left-aligned and horizontally oriented on a white background.
-
-Texas Association of Counties
-Risk Management Pool
-
-
-<description>Logo of the Texas Association of Counties Risk Management Pool featuring a circular red emblem with a white Texas state outline and star on the left, and dark blue spaced uppercase serif wordmark text to the right with the word 'of' in italic.</description></figure>
+[logo: Texas Association of Counties Risk Management Pool]
 
 # Claim/Loss Report
 
@@ -1557,20 +1515,20 @@ Page 23 of 31
 Claims/Loss Report
 Report Run Date: Aug 2, 2022  3:09:57 PM
 
+- **Coverage Period Year Range**: Between 2015 and 2019
+
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">TEXAS ASSOCIATION of COUNTIES RISK MANAGEMENT POOL
+[logo: Texas Association of Counties Risk Management Pool]
 
-<description>Logo of the Texas Association of Counties Risk Management Pool. On the left is a circular seal with a red outer ring containing small white text along the edge and a white silhouette of the state of Texas with a white star inside, on a red background. To the right, the text reads in two lines: 'TEXAS ASSOCIATION of COUNTIES' in dark blue serif capitals with 'of' in italic, and 'RISK MANAGEMENT POOL' in dark blue spaced capitals below it, left-aligned.</description></figure>
-
-## Claim/Loss Report
+# Claim/Loss Report
 
 - **Member Selected**: Cameron County
 - **Coverage Period Year Range**: Between 2015 and 2019
 
 <table>
 <tr><td>Claim Number</td><td>Claimant Full Name</td><td>Loss Date</td><td>Status</td><td>Cause of Loss</td><td>Total Paid</td><td>Total Outstanding Reserve</td><td>Subtotal</td><td>Deductible</td><td>Loss Recoveries</td><td>Total</td></tr>
-<tr><td></td><td colspan="10">""</td></tr>
+<tr><td></td><td colspan="10"></td></tr>
 <tr><td>6776627</td><td></td><td>09/09/2018</td><td>Closed</td><td>Struck or Injured By Fellow Worker; Patient or Oth</td><td>$561</td><td>$0</td><td>$561</td><td>$0</td><td>$0</td><td>$561</td></tr>
 <tr><td>6776642</td><td></td><td>09/08/2018</td><td>Closed</td><td>Struck or Injured By Fellow Worker; Patient or Oth</td><td>$237</td><td>$0</td><td>$237</td><td>$0</td><td>$0</td><td>$237</td></tr>
 <tr><td>6776659</td><td></td><td>09/08/2018</td><td>Closed</td><td>Struck or Injured by Animal or Insect</td><td>$240</td><td>$0</td><td>$240</td><td>$0</td><td>$0</td><td>$240</td></tr>
@@ -1627,13 +1585,11 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">TEXAS ASSOCIATION of COUNTIES RISK MANAGEMENT POOL
+[logo: Texas Association of Counties Risk Management Pool]
 
-<description>Logo of the Texas Association of Counties Risk Management Pool. On the left is a circular seal with a red outer ring containing small white text along the top and bottom edges, and a white silhouette of the state of Texas with a blue star inside the shape on a dark blue background. To the right, the words 'TEXAS ASSOCIATION of COUNTIES' appear on the first line in dark blue spaced capital letters, with 'of' in a larger italic script style, and 'RISK MANAGEMENT POOL' on the second line in smaller dark blue spaced capital letters.</description></figure>
+# Claim/Loss Report
 
-## Claim/Loss Report
-
-**Member Selected:** **Cameron County**
+**Member Selected: <span style="color:blue">Cameron County</span>**
 
 - **Coverage Period Year Range**: Between 2015 and 2019
 
@@ -1695,12 +1651,9 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">TEXAS ASSOCIATION of COUNTIES RISK MANAGEMENT POOL
+[logo: Texas Association of Counties Risk Management Pool]
 
-
-<description>Logo for the Texas Association of Counties Risk Management Pool. On the left is a circular red seal with a white outline of the state of Texas in the center, surrounded by red ring text reading TEXAS ASSOCIATION of COUNTIES, with a white star at the bottom. To the right, the text is set in dark navy blue: 'TEXAS ASSOCIATION of COUNTIES' on the first line in widely letter-spaced serif capitals, with 'of' in italic lowercase, and 'RISK MANAGEMENT POOL' on the second line in smaller letter-spaced capitals.</description></figure>
-
-**Claim/Loss Report**
+# Claim/Loss Report
 
 - **Member Selected**: Cameron County
 - **Coverage Period Year Range**: Between 2015 and 2019
@@ -1764,12 +1717,9 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">TEXAS ASSOCIATION of COUNTIES RISK MANAGEMENT POOL
+[logo: Texas Association of Counties Risk Management Pool]
 
-
-<description>Logo of the Texas Association of Counties Risk Management Pool. On the left is a circular red seal with a white outline of the state of Texas containing a white star, with curved text around the border reading 'Texas Association of Counties'. To the right, the words 'TEXAS ASSOCIATION of COUNTIES' appear on the first line in dark blue serif capitals, with 'of' in italic lowercase, and 'RISK MANAGEMENT POOL' on the second line in smaller dark blue capitals with wide letter spacing.</description></figure>
-
-## Claim/Loss Report
+# Claim/Loss Report
 
 - **Member Selected**: Cameron County
 
@@ -1834,9 +1784,7 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">TEXAS ASSOCIATION of COUNTIES RISK MANAGEMENT POOL
-
-<description>Logo for the Texas Association of Counties Risk Management Pool. On the left is a circular red emblem with a white outline of the state of Texas containing a white star, with curved text around the top and bottom edges reading 'Texas Association of Counties' and a small 'Risk Management Pool' style emblem wording at the bottom. To the right is a horizontal text wordmark: 'TEXAS ASSOCIATION of COUNTIES' on the first line in dark teal uppercase serif-like letters with 'of' in italic, and 'RISK MANAGEMENT POOL' on the second line in smaller dark teal uppercase letters, both left-aligned and spaced widely, with a thin red vertical rule separating the emblem from the text.</description></figure>
+[logo: Texas Association of Counties Risk Management Pool]
 
 # Claim/Loss Report
 
@@ -1902,10 +1850,7 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">Texas Association of Counties Risk Management Pool
-
-
-<description>Logo image on the left showing a red circular seal with a white outline of the state of Texas containing a star, surrounded by small text around the rim reading "Texas Association of Counties". To the right, text in dark blue serif-style capitals reads "TEXAS ASSOCIATION of COUNTIES" on the first line, with "of" in italic lowercase, and "RISK MANAGEMENT POOL" on the second line in smaller capitals, left-aligned on a white background.</description></figure>
+[logo: Texas Association of Counties Risk Management Pool]
 
 # Claim/Loss Report
 
@@ -2023,7 +1968,8 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 [logo: Texas Association of Counties Risk Management Pool]
 
-**Claim/Loss Report**
+# Claim/Loss Report
+
 - **Member Selected**: Cameron County
 - **Coverage Period Year Range**: Between 2015 and 2019
 
@@ -2090,7 +2036,7 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 
 # Claim/Loss Report
 
-**Member Selected**: Cameron County
+**Member Selected:** Cameron County
 
 - **Coverage Period Year Range**: Between 2015 and 2019
 
@@ -2101,7 +2047,7 @@ Report Run Date: Aug 2, 2022  3:09:57 PM
 <tr><td>7036348</td><td></td><td>08/31/2019</td><td>Closed</td><td colspan="3">Fall, Slip, or Trip Injury From Different Level (E</td><td>$260</td><td>$0</td><td>$260</td><td>$0</td><td>$0</td><td>$260</td></tr>
 <tr><td>7054767</td><td></td><td>12/14/2019</td><td>Closed</td><td colspan="3">Miscellaneous Causes Absorption, Ingestion or Inha</td><td>$328</td><td>$0</td><td>$328</td><td>$0</td><td>$0</td><td>$328</td></tr>
 <tr><td>Totals: Jan 1, 2019 - Jan 1, 2020</td><td>Count of Claims:</td><td>230</td><td></td><td colspan="3"></td><td>$365,062</td><td>$0</td><td>$365,062</td><td>$0</td><td>($10,000)</td><td>$355,062</td></tr>
-<tr><td colspan="13">**Workers' Compensation**</td></tr>
+<tr><td colspan="13">Workers' Compensation</td></tr>
 <tr><td>Totals: Jan 1, 2015- Jan 1, 2016</td><td>Count of Claims:</td><td>292</td><td></td><td></td><td></td><td></td><td>$425,437</td><td>$0</td><td>$425,437</td><td>$0</td><td>($9,627)</td><td>$415,810</td></tr>
 <tr><td>Totals: Jan 1, 2016- Jan 1, 2017</td><td>Count of Claims:</td><td>276</td><td></td><td></td><td></td><td></td><td>$605,268</td><td>$27,648</td><td>$632,916</td><td>$0</td><td>($13,567)</td><td>$619,349</td></tr>
 <tr><td>Totals: Jan 1, 2017- Jan 1, 2018</td><td>Count of Claims:</td><td>271</td><td></td><td></td><td></td><td></td><td>$328,394</td><td>$0</td><td>$328,394</td><td>$0</td><td>($769)</td><td>$327,625</td></tr>
@@ -2120,4 +2066,4 @@ Page 31 of 31
 Claims/Loss Report
 Report Run Date: Aug 2, 2022  3:09:57 PM
 
-<!-- doc_id=parse-01m7rxxwj78bje0wz5f4qjy6r7 -->
+<!-- doc_id=parse-01mad5z23g37hg84axfrbv0h87 -->

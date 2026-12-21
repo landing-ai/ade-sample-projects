@@ -12,13 +12,13 @@ Closing Information
 - **Property**: 456 Somewhere Ave<br>Anytown, ST 12345
 - **Sale Price**: $180,000
 
-# Transaction Information
+Transaction  Information
 
 - **Borrower**: Michael Jones and Mary Stone<br>123 Anywhere Street<br>Anytown, ST 12345
 - **Seller**: Steve Cole and Amy Doe<br>321 Somewhere Drive<br>Anytown, ST 12345
 - **Lender**: Ficus Bank
 
-Loan Information
+## Loan Information
 
 - **Loan Term**: 30 years
 - **Purpose**: Purchase
@@ -32,46 +32,52 @@ Loan Information
 - **Loan ID #**: 123456789
 - **MIC #**: 000654321
 
-<table>
-<tr><td>Loan Terms</td><td></td><td>Can this amount increase after closing?</td></tr>
-<tr><td>Loan Amount</td><td>$162,000</td><td>NO</td></tr>
-<tr><td>Interest Rate</td><td>3.875%</td><td>NO</td></tr>
-<tr><td>Monthly Principal &amp; Interest<br><i>See Projected Payments below for your Estimated Total Monthly Payment</i></td><td>$761.78</td><td>NO</td></tr>
-<tr><td></td><td></td><td>Does the loan have these features?</td></tr>
-<tr><td>Prepayment Penalty</td><td></td><td>YES <br>• As high as $3,240 if you pay off the loan during the first 2 years</td></tr>
-<tr><td>Balloon Payment</td><td></td><td>NO</td></tr>
-</table>
+**Loan Terms**
+
+- **Loan Amount**: $162,000
+- **Interest Rate**: 3.875%
+- **Monthly Principal & Interest**: $761.78<br>*See Projected Payments below for your Estimated Total Monthly Payment*
+- **Prepayment Penalty**: [blank]
+- **Balloon Payment**: [blank]
+
+**Can this amount increase after closing?**
+
+- **Loan Amount**: NO
+- **Interest Rate**: NO
+- **Monthly Principal & Interest**: NO
+
+**Does the loan have these features?**
+
+- **Prepayment Penalty**: YES<br>• **As high as $3,240** if you pay off the loan during the first 2 years
+- **Balloon Payment**: NO
 
 <table>
 <tr><td>Projected Payments</td><td></td><td></td></tr>
 <tr><td>Payment Calculation</td><td>Years 1-7</td><td>Years 8-30</td></tr>
 <tr><td>Principal &amp; Interest</td><td>$761.78</td><td>$761.78</td></tr>
-<tr><td>Mortgage Insurance</td><td>+ 82.35</td><td>+ —</td></tr>
+<tr><td>Mortgage Insurance</td><td>+ 82.35</td><td>+ -</td></tr>
 <tr><td>Estimated Escrow<br>Amount can increase over time</td><td>+ 206.13</td><td>+ 206.13</td></tr>
 <tr><td>Estimated Total Monthly Payment</td><td>$1,050.26</td><td>$967.91</td></tr>
 </table>
 
-- **Estimated Taxes, Insurance & Assessments**: *Amount can increase over time* *See page 4 for details*
-
-- **\$356.13**: a month
-
-- **This estimate includes**:
+- **Estimated Taxes, Insurance & Assessments**
+*Amount can increase over time*
+*See page 4 for details*
+- $356.13 a month
+- **This estimate includes**
   - [x] Property Taxes
   - [x] Homeowner's Insurance
   - [x] Other: Homeowner's Association Dues
-
-- **In escrow?**:
-  - **YES**
-  - **YES**
-  - **NO**
-
+- **In escrow?**
+  - YES
+  - YES
+  - NO
 *See Escrow Account on page 4 for details. You must pay for other property costs separately.*
 
-<table>
-<tr><td>Costs at Closing</td><td></td></tr>
-<tr><td>Closing Costs</td><td>$9,712.10 Includes $4,694.05 in Loan Costs + $5,018.05 in Other Costs – $0 in Lender Credits. <i>See page 2 for details.</i></td></tr>
-<tr><td>Cash to Close</td><td>$14,147.26 Includes Closing Costs. <i>See Calculating Cash to Close on page 3 for details.</i></td></tr>
-</table>
+**Costs at Closing**
+
+- **Closing Costs**: $9,712.10 Includes $4,694.05 in Loan Costs + $5,018.05 in Other Costs - $0<br>in Lender Credits. *See page 2 for details.*
+- **Cash to Close**: $14,147.26 Includes Closing Costs. *See Calculating Cash to Close on page 3 for details.*
 
 CLOSING DISCLOSURE
 
@@ -79,10 +85,10 @@ PAGE 1 OF 5 • LOAN ID # 123456789
 
 <!-- PAGE BREAK -->
 
-## Closing Cost Details
+# Closing Cost Details
 
 <table>
-<tr><td rowspan="2">Loan Costs</td><td></td><td colspan="2">Borrower-Paid</td><td colspan="2">Seller-Paid</td><td rowspan="2">Paid by<br>Others</td></tr>
+<tr><td rowspan="2">Loan Costs</td><td></td><td colspan="2">**Borrower-Paid**</td><td colspan="2">Seller-Paid</td><td rowspan="2">Paid by<br>Others</td></tr>
 <tr><td></td><td>At Closing</td><td>Before Closing</td><td>At Closing</td><td>Before Closing</td></tr>
 <tr><td colspan="2">**A. Origination Charges**</td><td colspan="2">**$1,802.00**</td><td colspan="2"></td><td></td></tr>
 <tr><td>01 0.25 % of Loan Amount (Points)</td><td></td><td>$405.00</td><td></td><td></td><td></td><td></td></tr>
@@ -93,7 +99,7 @@ PAGE 1 OF 5 • LOAN ID # 123456789
 <tr><td>06</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>07</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>08</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td colspan="2">**B. Services Borrower Did Not Shop For**</td><td colspan="2">$236.55</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">B. Services Borrower Did Not Shop For</td><td colspan="2">$236.55</td><td></td><td></td><td></td></tr>
 <tr><td colspan="2">01 Appraisal Fee to John Smith Appraisers Inc.</td><td></td><td></td><td></td><td></td><td>$405.00</td></tr>
 <tr><td colspan="2">02 Credit Report Fee to Information Inc.</td><td></td><td>$29.80</td><td></td><td></td><td></td></tr>
 <tr><td colspan="2">03 Flood Determination Fee to Info Co.</td><td>$20.00</td><td></td><td></td><td></td><td></td></tr>
@@ -104,20 +110,20 @@ PAGE 1 OF 5 • LOAN ID # 123456789
 <tr><td>08</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>09</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>10</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td colspan="2">**C. Services Borrower Did Shop For**</td><td colspan="2">**$2,655.50**</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">C. Services Borrower Did Shop For</td><td colspan="2">$2,655.50</td><td></td><td></td><td></td></tr>
 <tr><td colspan="2">01 Pest Inspection Fee to Pests Co.</td><td>$120.50</td><td></td><td></td><td></td><td></td></tr>
 <tr><td colspan="2">02 Survey Fee to Surveys Co.</td><td>$85.00</td><td></td><td></td><td></td><td></td></tr>
-<tr><td colspan="2">03 Title – Insurance Binder to Epsilon Title Co.</td><td>$650.00</td><td></td><td></td><td></td><td></td></tr>
-<tr><td colspan="2">04 Title – Lender's Title Insurance to Epsilon Title Co.</td><td>$500.00</td><td></td><td></td><td></td><td></td></tr>
-<tr><td colspan="2">05 Title – Settlement Agent Fee to Epsilon Title Co.</td><td>$500.00</td><td></td><td></td><td></td><td></td></tr>
-<tr><td colspan="2">06 Title – Title Search to Epsilon Title Co.</td><td>$800.00</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">03 Title - Insurance Binder to Epsilon Title Co.</td><td>$650.00</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">04 Title - Lender's Title Insurance to Epsilon Title Co.</td><td>$500.00</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">05 Title - Settlement Agent Fee to Epsilon Title Co.</td><td>$500.00</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">06 Title - Title Search to Epsilon Title Co.</td><td>$800.00</td><td></td><td></td><td></td><td></td></tr>
 <tr><td>07</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>08</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td colspan="2">**D. TOTAL LOAN COSTS (Borrower-Paid)**</td><td colspan="2">**$4,694.05**</td><td colspan="3"></td></tr>
+<tr><td colspan="2">**D. TOTAL LOAN COSTS (Borrower-Paid)**</td><td colspan="2">$4,694.05</td><td colspan="3"></td></tr>
 <tr><td>Loan Costs Subtotals (A + B + C)</td><td></td><td>$4,664.25</td><td>$29.80</td><td></td><td></td><td></td></tr>
 </table>
 
-Other Costs
+**Other Costs**
 
 <table>
 <tr><td>E. Taxes and Other Government Fees</td><td colspan="2">**$85.00**</td><td colspan="2"></td><td></td></tr>
@@ -137,7 +143,7 @@ Other Costs
 <tr><td>05</td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>06</td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>07</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>08 Aggregate Adjustment</td><td>− 0.01</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>08 Aggregate Adjustment</td><td>- 0.01</td><td></td><td></td><td></td><td></td></tr>
 <tr><td>H. Other</td><td colspan="2">**$2,400.00**</td><td colspan="2"></td><td></td></tr>
 <tr><td>01 HOA Capital Contribution to HOA Acre Inc.</td><td>$500.00</td><td></td><td></td><td></td><td></td></tr>
 <tr><td>02 HOA Processing Fee to HOA Acre Inc.</td><td>$150.00</td><td></td><td></td><td></td><td></td></tr>
@@ -145,17 +151,17 @@ Other Costs
 <tr><td>04 Home Warranty Fee to XYZ Warranty Inc.</td><td></td><td></td><td>$450.00</td><td></td><td></td></tr>
 <tr><td>05 Real Estate Commission to Alpha Real Estate Broker</td><td></td><td></td><td>$5,700.00</td><td></td><td></td></tr>
 <tr><td>06 Real Estate Commission to Omega Real Estate Broker</td><td></td><td></td><td>$5,700.00</td><td></td><td></td></tr>
-<tr><td>07 Title – Owner's Title Insurance (optional) to Epsilon Title Co.</td><td>$1,000.00</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>07 Title - Owner's Title Insurance (optional) to Epsilon Title Co.</td><td>$1,000.00</td><td></td><td></td><td></td><td></td></tr>
 <tr><td>08</td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>I. TOTAL OTHER COSTS (Borrower-Paid)</td><td colspan="2">$5,018.05</td><td colspan="3"></td></tr>
 <tr><td>Other Costs Subtotals (E + F + G + H)</td><td>$5,018.05</td><td></td><td></td><td></td><td></td></tr>
-<tr><td colspan="3"></td><td colspan="3"></td></tr>
+<tr><td colspan="3">---</td><td colspan="3"></td></tr>
 <tr><td>J. TOTAL CLOSING COSTS (Borrower-Paid)</td><td colspan="2">**$9,712.10**</td><td colspan="3"></td></tr>
 <tr><td>Closing Costs Subtotals (D + I)</td><td>$9,682.30</td><td>$29.80</td><td>$12,800.00</td><td>$750.00</td><td>$405.00</td></tr>
 <tr><td>Lender Credits</td><td></td><td></td><td></td><td></td><td></td></tr>
 </table>
 
-# CLOSING DISCLOSURE
+CLOSING DISCLOSURE
 
 PAGE 2 OF 5 • LOAN ID # 123456789
 
@@ -165,13 +171,13 @@ PAGE 2 OF 5 • LOAN ID # 123456789
 <tr><td>Calculating Cash to Close</td><td colspan="3">**Use this table to see what has changed from your Loan Estimate.**</td></tr>
 <tr><td></td><td>Loan Estimate</td><td>Final</td><td>Did this change?</td></tr>
 <tr><td>Total Closing Costs (J)</td><td>$8,054.00</td><td>$9,712.10</td><td>YES • See Total Loan Costs (D) and Total Other Costs (I)</td></tr>
-<tr><td>Closing Costs Paid Before Closing</td><td>$0</td><td>− $29.80</td><td>YES • You paid these Closing Costs before closing</td></tr>
+<tr><td>Closing Costs Paid Before Closing</td><td>$0</td><td>- $29.80</td><td>YES • You paid these Closing Costs before closing</td></tr>
 <tr><td>Closing Costs Financed<br>(Paid from your Loan Amount)</td><td>$0</td><td>$0</td><td>NO</td></tr>
 <tr><td>Down Payment/Funds from Borrower</td><td>$18,000.00</td><td>$18,000.00</td><td>NO</td></tr>
-<tr><td>Deposit</td><td>− $10,000.00</td><td>− $10,000.00</td><td>NO</td></tr>
+<tr><td>Deposit</td><td>- $10,000.00</td><td>- $10,000.00</td><td>NO</td></tr>
 <tr><td>Funds for Borrower</td><td>$0</td><td>$0</td><td>NO</td></tr>
-<tr><td>Seller Credits</td><td>$0</td><td>− $2,500.00</td><td>YES • See Seller Credits in Section L</td></tr>
-<tr><td>Adjustments and Other Credits</td><td>$0</td><td>− $1,035.04</td><td>YES • See details in Sections K and L</td></tr>
+<tr><td>Seller Credits</td><td>$0</td><td>- $2,500.00</td><td>YES • See Seller Credits in Section L</td></tr>
+<tr><td>Adjustments and Other Credits</td><td>$0</td><td>- $1,035.04</td><td>YES • See details in Sections K and L</td></tr>
 <tr><td>Cash to Close</td><td>$16,054.00</td><td>$14,147.26</td><td></td></tr>
 </table>
 
@@ -192,8 +198,8 @@ BORROWER'S TRANSACTION
 <tr><td colspan="3">**Adjustments for Items Paid by Seller in Advance**</td></tr>
 <tr><td>08</td><td>City/Town Taxes to</td><td></td></tr>
 <tr><td>09</td><td>County Taxes to</td><td></td></tr>
-<tr><td>10</td><td>Assessments to</td><td></td></tr>
-<tr><td>11</td><td>HOA Dues 4/15/13 to 4/30/13</td><td>$80.00</td></tr>
+<tr><td>10</td><td>Assessments   to</td><td></td></tr>
+<tr><td>11</td><td>HOA Dues   4/15/13   to   4/30/13</td><td>$80.00</td></tr>
 <tr><td>12</td><td></td><td></td></tr>
 <tr><td>13</td><td></td><td></td></tr>
 <tr><td>14</td><td></td><td></td></tr>
@@ -216,21 +222,19 @@ BORROWER'S TRANSACTION
 <tr><td>10</td><td></td><td></td></tr>
 <tr><td>11</td><td></td><td></td></tr>
 <tr><td colspan="3">**Adjustments for Items Unpaid by Seller**</td></tr>
-<tr><td>12</td><td>City/Town Taxes  1/1/13  to  4/14/13</td><td>$365.04</td></tr>
-<tr><td>13</td><td>County Taxes                    to</td><td></td></tr>
-<tr><td>14</td><td>Assessments                    to</td><td></td></tr>
-<tr><td>15</td><td></td><td></td></tr>
-<tr><td>16</td><td></td><td></td></tr>
-<tr><td>17</td><td></td><td></td></tr>
+<tr><td></td><td>City/Town Taxes 1/1/13 to 4/14/13</td><td>$365.04</td></tr>
+<tr><td></td><td>County Taxes to</td><td></td></tr>
+<tr><td></td><td>Assessments to</td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
 </table>
 
 **CALCULATION**
 
 - **Total Due from Borrower at Closing (K)**: $189,762.30
-- **Total Paid Already by or on Behalf of Borrower at Closing (L)**: – $175,615.04
-- **Cash to Close**: $14,147.26
-  - [x] From
-  - [ ] To Borrower
+- **Total Paid Already by or on Behalf of Borrower at Closing (L)**: - $175,615.04
+- **Cash to Close**: [x] From [ ] To Borrower $14,147.26
 
 <table>
 <tr><td colspan="3">**SELLER'S TRANSACTION**</td></tr>
@@ -255,7 +259,7 @@ BORROWER'S TRANSACTION
 </table>
 
 <table>
-<tr><td colspan="2">**N. Due from Seller at Closing**</td><td>$115,665.04</td></tr>
+<tr><td colspan="2">N. Due from Seller at Closing</td><td>$115,665.04</td></tr>
 <tr><td>01</td><td>Excess Deposit</td><td></td></tr>
 <tr><td>02</td><td>Closing Costs Paid at Closing (J)</td><td>$12,800.00</td></tr>
 <tr><td>03</td><td>Existing Loan(s) Assumed or Taken Subject to</td><td></td></tr>
@@ -270,9 +274,9 @@ BORROWER'S TRANSACTION
 <tr><td>12</td><td></td><td></td></tr>
 <tr><td>13</td><td></td><td></td></tr>
 <tr><td colspan="3">**Adjustments for Items Unpaid by Seller**</td></tr>
-<tr><td>14</td><td>City/Town Taxes  1/1/13    to  4/14/13</td><td>$365.04</td></tr>
-<tr><td>15</td><td>County Taxes                    to</td><td></td></tr>
-<tr><td>16</td><td>Assessments                    to</td><td></td></tr>
+<tr><td>14</td><td>City/Town Taxes 1/1/13 to 4/14/13</td><td>$365.04</td></tr>
+<tr><td>15</td><td>County Taxes to</td><td></td></tr>
+<tr><td>16</td><td>Assessments to</td><td></td></tr>
 <tr><td>17</td><td></td><td></td></tr>
 <tr><td>18</td><td></td><td></td></tr>
 <tr><td>19</td><td></td><td></td></tr>
@@ -281,7 +285,7 @@ BORROWER'S TRANSACTION
 <table>
 <tr><td colspan="2">CALCULATION</td></tr>
 <tr><td>Total Due to Seller at Closing (M)</td><td>$180,080.00</td></tr>
-<tr><td>Total Due from Seller at Closing (N)</td><td>– $115,665.04</td></tr>
+<tr><td>Total Due from Seller at Closing (N)</td><td>- $115,665.04</td></tr>
 <tr><td>Cash [ ] From [x] To Seller</td><td>$64,414.96</td></tr>
 </table>
 
@@ -295,24 +299,23 @@ PAGE 3 OF 5 • LOAN ID # 123456789
 
 ## Loan Disclosures
 
-- **Assumption**
+**Assumption**
 If you sell or transfer this property to another person, your lender
-  - [ ] will allow, under certain conditions, this person to assume this loan on the original terms.
-  - [x] will not allow assumption of this loan on the original terms.
+- [ ] will allow, under certain conditions, this person to assume this loan on the original terms.
+- [x] will not allow assumption of this loan on the original terms.
 
 **Demand Feature**
-
 Your loan
 
-- [ ] has a demand feature, which permits your lender to require early repayment of the loan. You should review your note for details.
-- [x] does not have a demand feature.
+- **Demand Feature**: Your loan
+  - [ ] has a demand feature, which permits your lender to require early repayment of the loan. You should review your note for details.
+  - [x] does not have a demand feature.
 
 **Late Payment**
 If your payment is more than *15* days late, your lender will charge a late fee of *5%* of the monthly principal and interest payment.
 
 **Negative Amortization** (Increase in Loan Amount)
 Under your loan terms, you
-
 - [ ] are scheduled to make monthly payments that do not pay all of the interest due that month. As a result, your loan amount will increase (negatively amortize), and your loan amount will likely become larger than your original loan amount. Increases in your loan amount lower the equity you have in this property.
 - [ ] may have monthly payments that do not pay all of the interest due that month. If you do, your loan amount will increase (negatively amortize), and, as a result, your loan amount may become larger than your original loan amount. Increases in your loan amount lower the equity you have in this property.
 - [x] do not have a negative amortization feature.
@@ -334,20 +337,18 @@ You are granting a security interest in
 You may lose this property if you do not make your payments or satisfy other obligations for this loan.
 
 **Escrow Account**
-
 ***For now,*** your loan
-
 - [x] will have an escrow account (also called an "impound" or "trust" account) to pay the property costs listed below. Without an escrow account, you would pay them directly, possibly in one or two large payments a year. Your lender may be liable for penalties and interest for failing to make a payment.
 
 <table>
 <tr><td colspan="3">Escrow</td></tr>
-<tr><td>Escrowed Property Costs over Year 1</td><td>$2,473.56</td><td>Estimated total amount over year 1 for your escrowed property costs: <br>Homeowner's Insurance <br>Property Taxes</td></tr>
-<tr><td>Non-Escrowed Property Costs over Year 1</td><td>$1,800.00</td><td>Estimated total amount over year 1 for your non-escrowed property costs: <br>Homeowner's Association Dues <br><br>You may have other property costs.</td></tr>
+<tr><td>Escrowed Property Costs over Year 1</td><td>$2,473.56</td><td>Estimated total amount over year 1 for your escrowed property costs: <br><i>Homeowner's Insurance</i><br><i>Property Taxes</i></td></tr>
+<tr><td>Non-Escrowed Property Costs over Year 1</td><td>$1,800.00</td><td>Estimated total amount over year 1 for your non-escrowed property costs: <br><i>Homeowner's Association Dues</i><br><br>You may have other property costs.</td></tr>
 <tr><td>Initial Escrow Payment</td><td>$412.25</td><td>A cushion for the escrow account you pay at closing. See Section G on page 2.</td></tr>
 <tr><td>Monthly Escrow Payment</td><td>$206.13</td><td>The amount included in your total monthly payment.</td></tr>
 </table>
 
-- [ ] will not have an escrow account because - [ ] you declined it - [ ] your lender does not offer one. You must directly pay your property costs, such as taxes and homeowner's insurance. Contact your lender to ask if your loan can have an escrow account.
+[ ] will not have an escrow account because [ ] you declined it [ ] your lender does not offer one. You must directly pay your property costs, such as taxes and homeowner's insurance. Contact your lender to ask if your loan can have an escrow account.
 
 <table>
 <tr><td colspan="3">No Escrow</td></tr>
@@ -355,8 +356,7 @@ You may lose this property if you do not make your payments or satisfy other obl
 <tr><td>Escrow Waiver Fee</td><td></td><td></td></tr>
 </table>
 
-**In the future,**
-Your property costs may change and, as a result, your escrow payment may change. You may be able to cancel your escrow account, but if you do, you must pay your property costs directly. If you fail to pay your property taxes, your state or local government may (1) impose fines and penalties or (2) place a tax lien on this property. If you fail to pay any of your property costs, your lender may (1) add the amounts to your loan balance, (2) add an escrow account to your loan, or (3) require you to pay for property insurance that the lender buys on your behalf, which likely would cost more and provide fewer benefits than what you could buy on your own.
+**In the future,** Your property costs may change and, as a result, your escrow payment may change. You may be able to cancel your escrow account, but if you do, you must pay your property costs directly. If you fail to pay your property taxes, your state or local government may (1) impose fines and penalties or (2) place a tax lien on this property. If you fail to pay any of your property costs, your lender may (1) add the amounts to your loan balance, (2) add an escrow account to your loan, or (3) require you to pay for property insurance that the lender buys on your behalf, which likely would cost more and provide fewer benefits than what you could buy on your own.
 
 CLOSING DISCLOSURE
 
@@ -364,14 +364,13 @@ PAGE 4 OF 5 • LOAN ID # 123456789
 
 <!-- PAGE BREAK -->
 
-<table>
-<tr><td colspan="2">Loan Calculations</td></tr>
-<tr><td>Total of Payments. Total you will have paid after you make all payments of principal, interest, mortgage insurance, and loan costs, as scheduled.</td><td>$285,803.36</td></tr>
-<tr><td>Finance Charge. The dollar amount the loan will cost you.</td><td>$118,830.27</td></tr>
-<tr><td>Amount Financed. The loan amount available after paying your upfront finance charge.</td><td>$162,000.00</td></tr>
-<tr><td>Annual Percentage Rate (APR). Your costs over the loan term expressed as a rate. This is not your interest rate.</td><td>4.174%</td></tr>
-<tr><td>Total Interest Percentage (TIP). The total amount of interest that you will pay over the loan term as a percentage of your loan amount.</td><td>69.46%</td></tr>
-</table>
+**Loan Calculations**
+
+- **Total of Payments.** Total you will have paid after you make all payments of principal, interest, mortgage insurance, and loan costs, as scheduled.: $285,803.36
+- **Finance Charge.** The dollar amount the loan will cost you.: $118,830.27
+- **Amount Financed.** The loan amount available after paying your upfront finance charge.: $162,000.00
+- **Annual Percentage Rate (APR).** Your costs over the loan term expressed as a rate. This is not your interest rate.: 4.174%
+- **Total Interest Percentage (TIP).** The total amount of interest that you will pay over the loan term as a percentage of your loan amount.: 69.46%
 
 **Questions?** If you have questions about the loan terms or costs on this form, use the contact information below. To get more information or make a complaint, contact the Consumer Financial Protection Bureau at **www.consumerfinance.gov/mortgage-closing**
 
@@ -389,13 +388,14 @@ See your note and security instrument for information about
 
 **Liability after Foreclosure**
 If your lender forecloses on this property and the foreclosure does not cover the amount of unpaid balance on this loan,
-  - [x] state law may protect you from liability for the unpaid balance. If you refinance or take on any additional debt on this property, you may lose this protection and have to pay any debt remaining even after foreclosure. You may want to consult a lawyer for more information.
-  - [ ] state law does not protect you from liability for the unpaid balance.
+- [x] state law may protect you from liability for the unpaid balance. If you refinance or take on any additional debt on this property, you may lose this protection and have to pay any debt remaining even after foreclosure. You may want to consult a lawyer for more information.
+- [ ] state law does not protect you from liability for the unpaid balance.
 
 **Refinance**
 Refinancing this loan will depend on your future financial situation, the property value, and market conditions. You may not be able to refinance this loan.
 
 **Tax Deductions**
+
 If you borrow more than this property is worth, the interest on the loan amount above this property's fair market value is not deductible from your federal income taxes. You should consult a tax advisor for more information.
 
 Contact Information
@@ -403,7 +403,7 @@ Contact Information
 <table>
 <tr><td></td><td>Lender</td><td>Mortgage Broker</td><td>Real Estate Broker (B)</td><td>Real Estate Broker (S)</td><td>Settlement Agent</td></tr>
 <tr><td>Name</td><td>Ficus Bank</td><td></td><td>Omega Real Estate Broker Inc.</td><td>Alpha Real Estate Broker Co.</td><td>Epsilon Title Co.</td></tr>
-<tr><td>Address</td><td>4321 Random Blvd. Somecity, ST 12340</td><td></td><td>789 Local Lane Sometown, ST 12345</td><td>987 Suburb Ct. Someplace, ST 12340</td><td>123 Commerce Pl. Somecity, ST 12344</td></tr>
+<tr><td>Address</td><td>4321 Random Blvd. Somecity, ST 12340</td><td></td><td>789 Local Lane<br>Sometown, ST 12345</td><td>987 Suburb Ct.<br>Someplace, ST 12340</td><td>123 Commerce Pl.<br>Somecity, ST 12344</td></tr>
 <tr><td>NMLS ID</td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>ST License ID</td><td></td><td></td><td>Z765416</td><td>Z61456</td><td>Z61616</td></tr>
 <tr><td>Contact</td><td>Joe Smith</td><td></td><td>Samuel Green</td><td>Joseph Cain</td><td>Sarah Arnold</td></tr>
@@ -417,10 +417,10 @@ Contact Information
 
 By signing, you are only confirming that you have received this form. You do not have to accept this loan because you have signed or received this form.
 
-Applicant Signature    Date    Co-Applicant Signature    Date
+Applicant Signature      Date      Co-Applicant Signature      Date
 
 CLOSING DISCLOSURE
 
 PAGE 5 OF 5 • LOAN ID # 123456789
 
-<!-- doc_id=parse-01m7rtvykabergyg51h1aawmpy -->
+<!-- doc_id=parse-01mad4qqnc0tzdwc2xj50hd912 -->

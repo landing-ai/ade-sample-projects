@@ -15,9 +15,9 @@ ANYTOWN AUCKLAND 1000
 as at 23 April 2023
 
 Your current student loan balance is
-**$26,452.96**
+$26,452.96
 
-# Your loan summary
+Your loan summary
 
 This is a summary of your student loan including amounts StudyLink has sent us, any interest, fees and penalties charged and payments you have made. You can check up-to-date details of your student loan in myIR at any time.
 
@@ -29,14 +29,14 @@ This is a summary of your student loan including amounts StudyLink has sent us, 
 <tr><td>Establishment fee</td><td>$180.00</td></tr>
 <tr><td>StudyLink amounts</td><td>$9,123.61</td></tr>
 <tr><td>Administration fees</td><td>$360.00</td></tr>
-<tr><td><b>Decreases to your loan</b></td><td>$29,131.69</td></tr>
+<tr><td>Decreases to your loan</td><td>$29,131.69</td></tr>
 <tr><td>Opening loan amount*</td><td>-$43.49</td></tr>
 <tr><td>Interest</td><td>-$589.12</td></tr>
 <tr><td>Salary and wage deductions</td><td>-$2,046.12</td></tr>
 <tr><td></td><td>-$2,678.73</td></tr>
 </table>
 
-**Your current loan balance** as at 23 April 2023 $26,452.96
+**Your current loan balance** as at 23 April 2023 **$26,452.96**
 
 *This is the total increases and decreases to your loan, for earlier periods.
 
@@ -57,7 +57,7 @@ Go to **ird.govt.nz/pay** to find out about paying by:
 * credit or debit card
 * internet banking.
 
-# Your recent loan details
+## Your recent loan details
 
 On 22 July 2022 when your last statement was issued, your loan balance was $26,412.96.
 
@@ -77,9 +77,9 @@ Page 2 of 3
 
 <!-- PAGE BREAK -->
 
-# Other useful information
+## Other useful information
 
-## Your loan balance
+### Your loan balance
 
 Your loan balance is based on the details we held when we issued this statement. Your balance can change if, for example:
 
@@ -94,13 +94,13 @@ If you've been living in New Zealand for 183 or more consecutive days, you're el
 
 If you're not living in New Zealand or have been out of New Zealand for 184 days or more, you won't be eligible for an interest free loan, unless you're being treated as overseas based - interest free.
 
-## How loan interest is calculated
+**How loan interest is calculated**
 
 If your loan is not interest free, the current annual interest rate is 2.9%. Interest is calculated daily using this rate. Interest may be adjusted when transactions made in a previous statement period haven't been shown on your account.
 
 If you believe the interest we've charged is incorrect then you can dispute this, but you must do this within four months of the date of this statement.
 
-**Paying off your loan in full**
+## Paying off your loan in full
 
 If you are paying interest on your loan and want to repay your loan in full, you have 30 days from the date of this statement to pay the current loan balance before further interest will be added.
 
@@ -121,7 +121,7 @@ There are a number of options available in myIR to help you manage your repaymen
 
 **Overseas-based enquiries**
 
-If you are paying interest because you are not in New Zealand and you have any questions, call one of the following:
+If you are paying interest if you are not in New Zealand and you have any questions, call one of the following:
 
 * Toll free New Zealand 0800 600 012
 * Toll free Australia 1800 559 653
@@ -153,4 +153,4 @@ IN CONFIDENCE
 
 Page 3 of 3
 
-<!-- doc_id=parse-01m7rz3y36jyyh2s764y8tyvbb -->
+<!-- doc_id=parse-01mad6m5t9pbgwwzywcv6jvjct -->

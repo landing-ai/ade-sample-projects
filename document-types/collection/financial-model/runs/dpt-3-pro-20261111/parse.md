@@ -1,7 +1,6 @@
 # Aloha Development Model
-**Returns Summary**
 
-[logo: JLL]
+**Returns Summary** [logo: JLL]
 
 <table>
 <tr><td>Scenario</td><td>Scenario 1</td><td>Scenario 2</td></tr>
@@ -9,7 +8,7 @@
 </table>
 
 <table>
-<tr><td colspan="3">Returns Summary</td></tr>
+<tr><td colspan="3">**Returns Summary**</td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td>Total Square Footage</td><td>1,210,000</td><td>1,210,000</td></tr>
 <tr><td>Total Development Costs w/ Land</td><td>$466,985,583</td><td>$466,985,583</td></tr>
@@ -37,8 +36,7 @@ Page 1 of 16
 
 <!-- PAGE BREAK -->
 
-# Development Model
-
+# **Development Model**
 **Assumptions**
 
 [logo: JLL]
@@ -49,11 +47,11 @@ Page 1 of 16
 <tr><td></td><td>New Stadium (&amp; Underground Parking)</td><td>Office</td><td>Retail</td><td>Residential</td><td>Hotel</td><td>Other: Greenspace / Plaza Future Dvlpmt / HART Station</td><td>Total (SF excludes Stadium)</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td colspan="7">**Development Program (Phase I)**</td></tr>
-<tr><td>eage</td><td>15.0</td><td>8.0</td><td>15.0</td><td>12.0</td><td>6.0</td><td>44.0</td><td>100.0</td></tr>
+<tr><td>Acreage</td><td>15.0</td><td>8.0</td><td>15.0</td><td>12.0</td><td>6.0</td><td>44.0</td><td>100.0</td></tr>
 <tr><td>d SF</td><td></td><td>348,480</td><td>653,400</td><td>522,720</td><td>261,360</td><td></td><td></td></tr>
 <tr><td>. Ft.</td><td>500,000</td><td>150,000</td><td>350,000</td><td>550,000</td><td>160,000</td><td></td><td>1,210,000</td></tr>
 <tr><td>Total</td><td></td><td>12.4%</td><td>28.9%</td><td>45.5%</td><td>13.2%</td><td></td><td></td></tr>
-<tr><td>AR</td><td></td><td>0.4</td><td>0.5</td><td>1.1</td><td>0.6</td><td></td><td>0.3</td></tr>
+<tr><td>FAR</td><td></td><td>0.4</td><td>0.5</td><td>1.1</td><td>0.6</td><td></td><td>0.3</td></tr>
 </table>
 
 <table>
@@ -186,9 +184,7 @@ Page 3 of 16
 </table>
 
 - **Aloha Discount Rate**: 8.0%
-
-**Self Develop - Hold**
-
+- **Self Develop - Hold**: [blank]
 - **Total Equity Required**: $170,823,337
 - **Net Cash Flow**: $365,369,370
 - **IRR**: 13.0%
@@ -202,7 +198,9 @@ Page 3 of 16
 - **NPV**: $38,525,395
 - **Equity Multiple**: 1.5x
 
-(\$113,676,755) (\$57,146,583) $0 $232,409,314 $32,248,590
+<table>
+<tr><td>($113,676,755)</td><td>($57,146,583)</td><td>$0</td><td>$232,409,314</td><td>$32,248,590</td></tr>
+</table>
 
 Confidential
 
@@ -216,12 +214,11 @@ Page 4 of 16
 <!-- PAGE BREAK -->
 
 # Office Development Model
-
 ## Assumptions
 
 [logo: JLL]
 
-**Development Assumptions**
+## Development Assumptions
 
 <table>
 <tr><td>Development Program</td><td></td><td>Office</td><td></td></tr>
@@ -284,43 +281,45 @@ Page 4 of 16
 <tr><td>Equity</td><td>28%</td><td>28%</td></tr>
 </table>
 
-- **Construction Loan Assumptions**: [blank]
-  - **Interest Rate**: 3.75%
+**Construction Loan Assumptions**
 
-- **Construction Cost Spreading**: [blank]
-  - **Year 0**: 16%
-  - **Year 1**: 53%
-  - **Year 2**: 31%
+  - Interest Rate: 3.75%
+
+**Construction Cost Spreading**
+
+  - Year 0: 16%
+  - Year 1: 53%
+  - Year 2: 31%
 
 **Permanent Loan Assumptions (Cash Out Refinancing)**
-
-- **Interest Rate**: 4.75%
-- **LTV**: 75%
-- **Amortization**: 25
+- Interest Rate: 4.75%
+- LTV: 75%
+- Amortization: 25
 
 **Rent and Lease Up Assumptions**
 __**Office**__
-GSF: **150,000**
-**Rent Assumptions**
-Net Rent: $31.00
-Vacancy: 5.00%
+- **GSF**: 150,000
+  - **Rent Assumptions**
+    - **Net Rent**: $31.00
+    - **Vacancy**: 5.00%
 
 **Escalation**
-  Growth Rate: 2.25%
+Growth Rate: 2.25%
 
-- **F&B**: [blank]
-- **GSF**: 0
-- **Rent Assumptions**: [blank]
-- **Net Rent**: $38.00
-- **Vacancy**: 10.0%
+**F&B**
+GSF
+  **Rent Assumptions**
+    Net Rent: $38.00
+    Vacancy: 10.0%
+
+0
 
 **Escalation**
-  Growth Rate: 2.50%
+  Growth Rate  2.50%
 
-- **Return on Cost**: 7.23%
+Return on Cost  7.23%
 
 **Valuation and Reversion and Disposition**
-
 - **LTV Cap Rate**: 6.50%
 - **Residual Cap Rate**: 6.50%
 - **Lease Up Risk Discount at Sale**: 0.00%
@@ -333,7 +332,7 @@ Page 5 of 16
 <!-- PAGE BREAK -->
 
 <table>
-<tr><td colspan="15">**Office Development Model**<br>**Own-Operate Scenario - 100/0 ownership, 72.5/27.5 leverage** JLL</td></tr>
+<tr><td colspan="15">**Office Development Model**<br>**Own-Operate Scenario - 100/0 ownership, 72.5/27.5 leverage** JLL [image: JLL logo]</td></tr>
 <tr><td></td><td></td><td>2018</td><td>2019</td><td>2020</td><td>2021</td><td>2022</td><td>2023</td><td>2024</td><td>2025</td><td>2026</td><td>2027</td><td>2028</td><td>2029</td><td>2030</td></tr>
 <tr><td>Development Year</td><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td></tr>
 <tr><td>Hold Year</td><td>Total</td><td></td><td></td><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr>
@@ -426,7 +425,7 @@ Page 6 of 16
 <tr><td>Draws</td><td>($46,616,782)</td><td>$0</td><td>($31,024,089)</td><td>($15,592,693)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Interest</td><td>($2,955,160)</td><td>$0</td><td>($1,163,403)</td><td>($1,791,757)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Ending Balance</td><td></td><td>$0</td><td>($32,187,492)</td><td>($49,571,942)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td><b>Permanent Loan</b></td><td></td><td colspan="12"></td><td></td><td colspan="2"></td><td></td><td></td><td></td></tr>
+<tr><td>Permanent Loan</td><td></td><td colspan="12"></td><td></td><td colspan="2"></td><td></td><td></td><td></td></tr>
 <tr><td>Retail</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Beginning Balance</td><td></td><td></td><td></td><td></td><td></td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Principal Payment</td><td>$0</td><td></td><td></td><td></td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td></td><td></td><td></td><td></td><td></td></tr>
@@ -472,12 +471,12 @@ Page 7 of 16
 
 <!-- PAGE BREAK -->
 
-# Retail Development Model
-## Assumptions
+**Retail Development Model**
+**Assumptions**
 
 [logo: JLL]
 
-**Development Assumptions**
+## Development Assumptions
 
 <table>
 <tr><td></td><td></td><td>Retail</td><td></td></tr>
@@ -537,31 +536,42 @@ Page 7 of 16
 <tr><td>Equity</td><td>45%</td><td>45%</td></tr>
 </table>
 
-<table>
-<tr><td colspan="2">**Construction Loan Assumptions**</td></tr>
-<tr><td>Interest Rate</td><td>4.00%</td></tr>
-<tr><td colspan="2">**Construction Cost Spreading**</td></tr>
-<tr><td>Year 1</td><td>25%</td></tr>
-<tr><td>Year 2</td><td>60%</td></tr>
-<tr><td>Year 3</td><td>15%</td></tr>
-<tr><td colspan="2">**Permanent Loan Assumptions (Cash Out Refinancing)**</td></tr>
-<tr><td>Interest Rate</td><td>5.00%</td></tr>
-<tr><td>LTV</td><td>60%</td></tr>
-<tr><td>Amortization</td><td>25</td></tr>
-<tr><td colspan="2">**Rent and Lease Up Assumptions**</td></tr>
-<tr><td>Rent Assumptions</td><td></td></tr>
-<tr><td>Net Rent</td><td>$32.00</td></tr>
-<tr><td>Vacancy</td><td>4.00%</td></tr>
-<tr><td>Total Annual NOI</td><td>$30.72</td></tr>
-<tr><td>ROC</td><td>6.53%</td></tr>
-<tr><td>Escalation</td><td></td></tr>
-<tr><td>Growth Rate</td><td>3.00%</td></tr>
-<tr><td colspan="2">**Valuation / Reversion / Disposition**</td></tr>
-<tr><td>LTV Cap Rate</td><td>6.00%</td></tr>
-<tr><td>Residual Cap Rate</td><td>6.00%</td></tr>
-<tr><td>Lease Up Risk Discount at Sale</td><td>0.00%</td></tr>
-<tr><td>Cost of Sale</td><td>1.00%</td></tr>
-</table>
+**Construction Loan Assumptions**
+
+- **Interest Rate**: 4.00%
+
+**Construction Cost Spreading**
+
+- **Year 1**: 25%
+- **Year 2**: 60%
+- **Year 3**: 15%
+
+**Permanent Loan Assumptions (Cash Out Refinancing)**
+
+- **Interest Rate**: 5.00%
+- **LTV**: 60%
+- **Amortization**: 25
+
+**Rent and Lease Up Assumptions**
+
+**Rent Assumptions**
+
+- **Net Rent**: $32.00
+- **Vacancy**: 4.00%
+
+- **Total Annual NOI**: $30.72
+- **ROC**: 6.53%
+
+**Escalation**
+
+- **Growth Rate**: 3.00%
+
+**Valuation / Reversion / Disposition**
+
+- **LTV Cap Rate**: 6.00%
+- **Residual Cap Rate**: 6.00%
+- **Lease Up Risk Discount at Sale**: 0.00%
+- **Cost of Sale**: 1.00%
 
 Confidential
 
@@ -593,7 +603,7 @@ Retail Development Model
 <tr><td>Aloha Land Contribution (Cost)</td><td>($29,000,000)</td><td>($29,000,000)</td><td>$0</td><td>$0</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Aloha Land Value Markup</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Developer Cash Equity</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td colspan="10">**Debt**</td><td></td><td colspan="2"></td><td></td><td></td></tr>
+<tr><td colspan="11">**Debt**</td><td colspan="2"></td><td></td><td></td></tr>
 <tr><td>Construction Loan</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Beginning Balance</td><td></td><td>$0</td><td>$0</td><td>($73,003,622)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Draws</td><td>($90,537,962)</td><td>$0</td><td>($70,195,791)</td><td>($20,342,172)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
@@ -610,7 +620,7 @@ Retail Development Model
 <tr><td>Principal Payment</td><td>$28,335,580</td><td></td><td></td><td></td><td>$2,252,808</td><td>$2,365,449</td><td>$2,483,721</td><td>$2,607,907</td><td>$2,738,302</td><td>$2,875,218</td><td>$3,018,978</td><td>$3,169,927</td><td>$3,328,424</td><td>$3,494,845</td></tr>
 <tr><td>Interest Payment</td><td>$47,952,503</td><td></td><td></td><td></td><td>$5,376,000</td><td>$5,263,360</td><td>$5,145,087</td><td>$5,020,901</td><td>$4,890,506</td><td>$4,753,591</td><td>$4,609,830</td><td>$4,458,881</td><td>$4,300,384</td><td>$4,133,963</td></tr>
 <tr><td>Outstanding Balance</td><td></td><td></td><td></td><td></td><td>($105,267,192)</td><td>($102,901,743)</td><td>($100,418,022)</td><td>($97,810,115)</td><td>($95,071,813)</td><td>($92,196,595)</td><td>($89,177,617)</td><td>($86,007,689)</td><td>($82,679,265)</td><td>($79,184,420)</td></tr>
-<tr><td colspan="7">**Operating and Sale Cashflows**</td><td></td><td></td><td></td><td></td><td colspan="2"></td><td colspan="2"></td></tr>
+<tr><td colspan="7">**Operating and Sale Cashflows**</td><td></td><td></td><td colspan="2"></td><td colspan="2"></td><td colspan="2"></td></tr>
 <tr><td>NOI - Retail</td><td>$123,259,630</td><td></td><td></td><td></td><td>$10,752,000</td><td>$11,074,560</td><td>$11,406,797</td><td>$11,749,001</td><td>$12,101,471</td><td>$12,464,515</td><td>$12,838,450</td><td>$13,223,604</td><td>$13,620,312</td><td>$14,028,921</td></tr>
 <tr><td>Ground Lease</td><td>$0</td><td></td><td></td><td></td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td></tr>
 <tr><td>Residual Value - Retail</td><td>$233,815,355</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>$233,815,355</td></tr>
@@ -671,7 +681,7 @@ Page 9 of 16
 <tr><td>Draws</td><td>($90,537,962)</td><td>$0</td><td>($70,195,791)</td><td>($20,342,172)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Interest</td><td>($6,541,663)</td><td>$0</td><td>($2,807,832)</td><td>($3,733,832)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Ending Balance</td><td></td><td>$0</td><td>($73,003,622)</td><td>($97,079,626)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td><b>Permanent Loan</b></td><td colspan="2"></td><td colspan="2"></td><td colspan="2"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Permanent Loan</td><td colspan="2"></td><td colspan="2"></td><td colspan="2"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Retail</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Beginning Balance</td><td></td><td></td><td></td><td></td><td></td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td></tr>
 <tr><td>Principal Payment</td><td>$0</td><td></td><td></td><td></td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td></tr>
@@ -723,10 +733,10 @@ Page 10 of 16
 ## Development Assumptions
 
 <table>
-<tr><td>Development Program</td><td></td><td>Residential</td><td></td></tr>
+<tr><td>**Development Program**</td><td></td><td>Residential</td><td></td></tr>
 <tr><td>Land Area (acres)</td><td></td><td></td><td>12.00</td></tr>
 <tr><td>GSF</td><td></td><td></td><td>550,000</td></tr>
-<tr><td>Land Info</td><td>$ / Per Acre</td><td>$ / s.f.</td><td>Total</td></tr>
+<tr><td>**Land Info**</td><td>$ / Per Acre</td><td>$ / s.f.</td><td>Total</td></tr>
 <tr><td>Aloha Land Acquisition Cost</td><td>$0</td><td>$0.00</td><td>$0</td></tr>
 <tr><td>Aloha Infrastructure Cost</td><td>$1,000,000</td><td>$21.82</td><td>$12,000,000</td></tr>
 <tr><td>Aloha Total Improved Land Cost</td><td>$1,000,000</td><td>$21.82</td><td>$12,000,000</td></tr>
@@ -784,36 +794,48 @@ Confidential
 <tr><td>Equity</td><td>35%</td><td>35%</td></tr>
 </table>
 
-<table>
-<tr><td colspan="2">**Construction Loan Assumptions**</td></tr>
-<tr><td>Interest Rate</td><td>4.38%</td></tr>
-<tr><td colspan="2">**Construction Cost Spreading**</td></tr>
-<tr><td>Year 1</td><td>10%</td></tr>
-<tr><td>Year 2</td><td>60%</td></tr>
-<tr><td>Year 3</td><td>30%</td></tr>
-<tr><td colspan="2">**Permanent Loan Assumptions (Cash Out Refinancing)**</td></tr>
-<tr><td>Interest Rate</td><td>6.00%</td></tr>
-<tr><td>LTV</td><td>65%</td></tr>
-<tr><td>Amortization</td><td>30</td></tr>
-<tr><td colspan="2">**Rent and Lease Up Assumptions**</td></tr>
-<tr><td>Rent Assumptions</td><td></td></tr>
-<tr><td>Net Rent</td><td>$19.32</td></tr>
-<tr><td>Vacancy</td><td>0.00%</td></tr>
-<tr><td>Escalation</td><td>6.28%</td></tr>
-<tr><td>Growth Rate</td><td>3.00%</td></tr>
-<tr><td colspan="2">Valuation and Reversion and Disposition</td></tr>
-<tr><td>LTV Cap Rate</td><td>5.50%</td></tr>
-<tr><td>Residual Cap Rate</td><td>5.50%</td></tr>
-<tr><td>Lease Up Risk Discount at Sale</td><td>0.00%</td></tr>
-<tr><td>Cost of Sale</td><td>1.00%</td></tr>
-</table>
+**Construction Loan Assumptions**
+
+- **Interest Rate**: 4.38%
+
+**Construction Cost Spreading**
+
+- **Year 1**: 10%
+- **Year 2**: 60%
+- **Year 3**: 30%
+
+**Permanent Loan Assumptions (Cash Out Refinancing)**
+
+- **Interest Rate**: 6.00%
+- **LTV**: 65%
+- **Amortization**: 30
+
+**Rent and Lease Up Assumptions**
+
+**Rent Assumptions**
+
+- **Net Rent**: $19.32
+- **Vacancy**: 0.00%
+- 6.28%
+
+**Escalation**
+
+- **Growth Rate**: 3.00%
+
+**Valuation and Reversion and Disposition**
+
+- **LTV Cap Rate**: 5.50%
+- **Residual Cap Rate**: 5.50%
+- **Lease Up Risk Discount at Sale**: 0.00%
+- **Cost of Sale**: 1.00%
 
 Page 11 of 16
 
 <!-- PAGE BREAK -->
 
 <table>
-<tr><td colspan="15">**Residential Development Model** [image: JLL logo]<br>**Own-Operate Scenario - 100/0 ownership, 65/35 leverage**</td></tr>
+<tr><td colspan="15">**Residential Development Model** JLL
+**Own-Operate Scenario - 100/0 ownership, 65/35 leverage**</td></tr>
 <tr><td></td><td></td><td>2018</td><td>2019</td><td>2020</td><td>2021</td><td>2022</td><td>2023</td><td>2024</td><td>2025</td><td>2026</td><td>2027</td><td>2028</td><td>2029</td><td>2030</td></tr>
 <tr><td>Development Year</td><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td></tr>
 <tr><td>Hold Year</td><td>Total</td><td></td><td></td><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr>
@@ -837,9 +859,9 @@ Page 11 of 16
 <tr><td>Construction Loan</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Beginning Balance</td><td></td><td>$0</td><td>$0</td><td>($55,149,703)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Draws</td><td>($95,735,163)</td><td>$0</td><td>($55,149,703)</td><td>($40,585,460)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>Interest</td><td>($6,608,757)</td><td>$0</td><td>($2,415,557)</td><td>$4,193,200</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Interest</td><td>($6,608,757)</td><td>$0</td><td>($2,415,557)</td><td>$4,193,200)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Ending Balance</td><td></td><td>$0</td><td>($55,149,703)</td><td>($95,735,163)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>**Permanent Loan**</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Permanent Loan</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Residential</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Beginning Balance</td><td></td><td></td><td></td><td></td><td>($125,580,000)</td><td>($124,785,775)</td><td>($123,102,018)</td><td>($121,317,235)</td><td>($119,425,365)</td><td>($117,419,983)</td><td>($115,294,278)</td><td>($113,041,031)</td><td>($110,652,589)</td><td>($108,120,841)</td></tr>
 <tr><td>Principal Payment</td><td>$20,142,813</td><td></td><td></td><td></td><td>$794,225</td><td>$1,683,757</td><td>$1,784,783</td><td>$1,891,870</td><td>$2,005,382</td><td>$2,125,705</td><td>$2,253,247</td><td>$2,388,442</td><td>$2,531,748</td><td>$2,683,653</td></tr>
@@ -864,7 +886,7 @@ Page 11 of 16
 <tr><td>Total Cashflow for Distribution</td><td>$203,800,310</td><td>$0</td><td>$0</td><td>$0</td><td>$30,596,212</td><td>$1,821,530</td><td>$2,149,873</td><td>$2,488,067</td><td>$2,836,406</td><td>$3,195,196</td><td>$3,564,749</td><td>$3,945,389</td><td>$4,337,449</td><td>$148,865,439</td></tr>
 <tr><td>Net Cash Flow from Operations</td><td>$29,831,304</td><td>$0</td><td>$0</td><td>$0</td><td>$751,375</td><td>$1,821,530</td><td>$2,149,873</td><td>$2,488,067</td><td>$2,836,406</td><td>$3,195,196</td><td>$3,564,749</td><td>$3,945,389</td><td>$4,337,449</td><td>$4,741,270</td></tr>
 <tr><td>Net Cash Flow from Capital Events</td><td>$173,969,007</td><td>$0</td><td>$0</td><td>$0</td><td>$29,844,837</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$144,124,170</td></tr>
-<tr><td colspan="15">**Cashflows to Aloha and Developer**</td></tr>
+<tr><td colspan="15">Cashflows to Aloha and Developer</td></tr>
 <tr><td>Total Net Cash Flow</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Aloha</td><td>$152,250,607</td><td>($25,528,487)</td><td>($26,021,217)</td><td>$0</td><td>$30,596,212</td><td>$1,821,530</td><td>$2,149,873</td><td>$2,488,067</td><td>$2,836,406</td><td>$3,195,196</td><td>$3,564,749</td><td>$3,945,389</td><td>$4,337,449</td><td>$148,865,439</td></tr>
 <tr><td>Developer</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td></tr>
@@ -892,7 +914,7 @@ Page 12 of 16
 <tr><td>Construction Costs - Residential</td><td>$135,284,867</td><td>$13,528,487</td><td>$81,170,920</td><td>$40,585,460</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Land Value Contribution (Land Cost + Mark up)</td><td>$12,000,000</td><td>$12,000,000</td><td>$0</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Total Costs</td><td>$147,284,867</td><td>$25,528,487</td><td>$81,170,920</td><td>$40,585,460</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td colspan="15">Equity</td></tr>
+<tr><td colspan="15">**Equity**</td></tr>
 <tr><td>Aloha JV Stake</td><td>100%</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Total Equity Requirement</td><td>$51,549,703</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Aloha Total Equity Requirement (incl Land Cost + Mark up)</td><td>$51,549,703</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
@@ -910,7 +932,7 @@ Page 12 of 16
 <tr><td>Draws</td><td>($95,735,163)</td><td>$0</td><td>($55,149,703)</td><td>($40,585,460)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Interest</td><td>($6,608,757)</td><td>$0</td><td>($2,415,557)</td><td>($4,193,200)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Ending Balance</td><td></td><td>$0</td><td>($55,149,703)</td><td>($95,735,163)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>Permanent Loan</td><td colspan="6"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>**Permanent Loan**</td><td colspan="6"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Residential</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Beginning Balance</td><td></td><td></td><td></td><td></td><td></td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td></tr>
 <tr><td>Principal Payment</td><td>$0</td><td></td><td></td><td></td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td></tr>
@@ -955,6 +977,7 @@ Page 13 of 16
 <!-- PAGE BREAK -->
 
 # Hotel Development Model
+
 ## Assumptions
 
 [logo: JLL]
@@ -979,7 +1002,7 @@ Page 13 of 16
 <tr><td>Parking</td><td>4.65%</td><td>$16,000</td><td>$20.00</td><td>$3,200,000</td></tr>
 <tr><td>Hard Cost Contingency</td><td>1.16%</td><td>$4,000</td><td>$5.00</td><td>$800,000</td></tr>
 <tr><td>Subtotal: Hard Costs</td><td>54.66%</td><td>$188,000</td><td>$235.00</td><td>$37,600,000</td></tr>
-<tr><td colspan="5">Soft Costs</td></tr>
+<tr><td colspan="5">**Soft Costs**</td></tr>
 <tr><td>Consultants (A&amp;E)</td><td>4.65%</td><td>$16,000</td><td>$20.00</td><td>$3,200,000</td></tr>
 <tr><td>Other Consultants</td><td>2.33%</td><td>$8,000</td><td>$10.00</td><td>$1,600,000</td></tr>
 <tr><td>FF&amp;E, OS&amp;E and IT</td><td>9.30%</td><td>$32,000</td><td>$40.00</td><td>$6,400,000</td></tr>
@@ -992,7 +1015,7 @@ Page 13 of 16
 <tr><td colspan="5">**Development Fees**</td></tr>
 <tr><td>Pre-Development Fees</td><td>1.86%</td><td>$6,400</td><td>$8.00</td><td>$1,280,000</td></tr>
 <tr><td>Development Fees</td><td>0.47%</td><td>$1,600</td><td>$2.00</td><td>$320,000</td></tr>
-<tr><td>Subtotal: Development Costs</td><td>2.33%</td><td>$8,000</td><td>$10.00</td><td><b>$1,600,000</b></td></tr>
+<tr><td>Subtotal: Development Costs</td><td>2.33%</td><td>$8,000</td><td>$10.00</td><td><sup></sup><b>$1,600,000</b></td></tr>
 <tr><td>Total Development Costs Excluding Land</td><td>81.97%</td><td><b>$281,936</b></td><td>$352.42</td><td><b>$56,387,229</b></td></tr>
 <tr><td>Land Acquisition Cost</td><td>9.30%</td><td>$32,000</td><td>$40.00</td><td>$6,400,000</td></tr>
 <tr><td>Infrastructure Cost</td><td>8.72%</td><td>$30,000</td><td>$37.50</td><td>$6,000,000</td></tr>
@@ -1017,9 +1040,9 @@ Page 13 of 16
 
 **Construction Cost Spreading**
 
-- **Year 1**: 25%
-- **Year 2**: 60%
-- **Year 3**: 15%
+- Year 1: 25%
+- Year 2: 60%
+- Year 3: 15%
 
 **Permanent Loan Assumptions**
 
@@ -1027,8 +1050,7 @@ Page 13 of 16
 - **LTV**: 65%
 - **Amortization**: 30
 
-**Valuation**
-
+- **Valuation**: [blank]
 - **Short Term Sale Cap Rate**: 6.00%
 - **Long Term Terminal Cap Rate**: 7.00%
 - **Cost of Sale**: 1.00%
@@ -1059,7 +1081,7 @@ Page 14 of 16
 </table>
 
 <table>
-<tr><td colspan="16">Costs</td></tr>
+<tr><td colspan="16">**Costs**</td></tr>
 <tr><td>Construction Costs - Hotel</td><td></td><td>$68,787,229</td><td>$17,196,807</td><td>$41,272,338</td><td>$10,318,084</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Aloha JV Stake</td><td></td><td>100%</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Total Equity Requirement</td><td></td><td>$27,514,892</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
@@ -1069,7 +1091,7 @@ Page 14 of 16
 <tr><td>Draws</td><td></td><td>($41,272,338)</td><td>$0</td><td>($30,954,253)</td><td>($10,318,084)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Interest</td><td></td><td>($2,220,548)</td><td>$0</td><td>($1,315,556)</td><td>($904,993)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Ending Balance</td><td></td><td></td><td>$0</td><td>($32,269,809)</td><td>($43,492,886)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>Permanent Loan</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>**Permanent Loan**</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Hotel</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Beginning Balance</td><td></td><td></td><td></td><td></td><td></td><td>($43,302,870)</td><td>($42,651,100)</td><td>($41,966,741)</td><td>($41,248,164)</td><td>($40,493,658)</td><td>($39,701,427)</td><td>($38,869,585)</td><td>($37,996,150)</td><td>($37,079,044)</td><td>($36,116,082)</td></tr>
 <tr><td>Principal Payment</td><td></td><td></td><td></td><td></td><td></td><td>$651,770</td><td>$684,359</td><td>$718,577</td><td>$754,506</td><td>$792,231</td><td>$831,842</td><td>$873,435</td><td>$917,106</td><td>$962,962</td><td>$1,011,110</td></tr>
@@ -1092,11 +1114,8 @@ Page 14 of 16
 <tr><td>Levered Cash Flows</td><td>$26,980,010</td><td>($17,196,807)</td><td>($10,318,084)</td><td>$0</td><td>$2,891,943</td><td>$1,180,274</td><td>$1,396,646</td><td>$1,560,349</td><td>$1,667,111</td><td>$1,773,874</td><td>$1,880,636</td><td>$1,987,399</td><td>$2,094,161</td><td>$38,062,510</td></tr>
 </table>
 
-- **Aloha Distributions**: $54,494,902
-- **Aloha IRR**: 7.2%
-
+- **Aloha Distributions**: $54,494,902<br>**Aloha IRR**: 7.2%
 - **Total Aloha Equity Investment**: $27,514,892
-
 - **Total Aloha Cash Flow (10 Year Hold)**: $26,980,010
 - **Aloha Debt**: $43,302,870
 - **Total Aloha Distributions**: $70,282,880
@@ -1108,7 +1127,7 @@ Page 15 of 16
 <!-- PAGE BREAK -->
 
 <table>
-<tr><td colspan="15">**Hotel Development Model**<br>**Own-Operate - Sale Scenario** JLL</td></tr>
+<tr><td colspan="15">**Hotel Development Model** <br>**Own-Operate - Sale Scenario** [image: JLL logo]</td></tr>
 <tr><td></td><td></td><td>2018</td><td>2019</td><td>2020</td><td>2021</td><td>2022</td><td>2023</td><td>2024</td><td>2025</td><td>2026</td><td>2027</td><td>2028</td><td>2029</td><td>2030</td></tr>
 <tr><td>Development Year</td><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td></tr>
 <tr><td>Hold Year</td><td>Total</td><td></td><td></td><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr>
@@ -1170,4 +1189,4 @@ Confidential
 
 Page 16 of 16
 
-<!-- doc_id=parse-01m7rw4y9m1hqhwdh1ccd7ct15 -->
+<!-- doc_id=parse-01mad58s7kb52d8pcg33dpajb5 -->

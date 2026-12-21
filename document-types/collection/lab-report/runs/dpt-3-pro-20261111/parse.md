@@ -2,14 +2,17 @@ Regd. No.: XXXX54826XX
 
 [logo: Labsmart Software Sample Letterhead]
 
-- **Phone**: +91 12345 67890
-- **Email**: yourlabname@gmail.com
-- **Website**: https://www.yourlabname.in/
+# Labsmart Software
+# Sample Letterhead
+
+* +91 12345 67890
+* yourlabname@gmail.com
+* https://www.yourlabname.in/
 
 **Mr. Saubhik Bhaumik**
 - **Age / Sex**: 27 YRS / M
 - **Referred by**: Self
-- **Reg. no.**: **1001**
+- **Reg. no.**: 1001
 
 [barcode]
 1001
@@ -50,7 +53,7 @@ A complete blood count (CBC) is used to evaluate overall health and detect a wid
 **Possible causes of abnormal parameters:**
 
 <table>
-<tr><td></td><td>High</td><td>Low</td></tr>
+<tr><td></td><td>High</td><td><b>Low</b></td></tr>
 <tr><td>RBC, Hb, or HCT</td><td>Dehydration, polycythemia, shock, chronic hypoxia</td><td>Anemia, thalassemia, and other hemoglobinopathies</td></tr>
 <tr><td>MCV</td><td>Macrocytic anemia, liver disease</td><td>Microcytic anemia</td></tr>
 <tr><td>WBC</td><td>Acute stress, infection, malignancies</td><td>Sepsis, marrow hypoplasia</td></tr>
@@ -66,29 +69,27 @@ DMLT, Lab Incharge
 [signature]
 
 **Dr. A. K. Asthana**
-
 MBBS, MD Pathologist
 
 Page 1 of 2
 
 **NOT VALID FOR MEDICO LEGAL PURPOSE**
-
 Work timings: Monday to Sunday, 8 am to 8 pm
 
 Please correlate clinically. Although the test results are checked thoroughly, in case of any unexpected test results which could be due to machine error or typing error or any other reason please contact the lab immediately for a free evaluation.
 
 <!-- PAGE BREAK -->
 
-Regd. No.: XXXX54826XX
+- **Regd. No.**: XXXX54826XX
 
 [logo: Labsmart Software Sample Letterhead]
 
-**Labsmart Software**
-**Sample Letterhead**
+Labsmart Software
+Sample Letterhead
 
-- **Phone**: +91 12345 67890
-- **Email**: yourlabname@gmail.com
-- **Website**: https://www.yourlabname.in/
+* 📞 +91 12345 67890
+* ✉ yourlabname@gmail.com
+* 🌐 https://www.yourlabname.in/
 
 **Mr. Saubhik Bhaumik**
 - **Age / Sex**: 27 YRS / M
@@ -111,6 +112,7 @@ Scan to download
 [signature]
 
 **Mr. Sachin Sharma**
+
 DMLT, Lab Incharge
 
 Page 2 of 2
@@ -122,9 +124,8 @@ Page 2 of 2
 MBBS, MD Pathologist
 
 **NOT VALID FOR MEDICO LEGAL PURPOSE**
-
 Work timings: Monday to Sunday, 8 am to 8 pm
 
 Please correlate clinically. Although the test results are checked thoroughly, in case of any unexpected test results which could be due to machine error or typing error or any other reason please contact the lab immediately for a free evaluation.
 
-<!-- doc_id=parse-01m7rxh03sppbg9t7a9qey0xhq -->
+<!-- doc_id=parse-01mad5scrvfjqftmat1q808rqf -->

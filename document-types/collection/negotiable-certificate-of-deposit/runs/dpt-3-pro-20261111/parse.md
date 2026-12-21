@@ -1,13 +1,20 @@
 [image: decorative ornamental border]
 
-[logo]
+[logo: shield with mountains and eagle crest]
 
-[image: dense horizontal line of dark stripes]
+[image: horizontal chain-like decorative line]
 
-VALUE AT MATURITY £101,800-00. [logo: D.C.O.] Due 21st January 1965 [stamp: BARCLAYS BANK D.C.O. REGISTERED COMMERCIAL BANK WITH WHICH IS AMALGAMATED] No. 301 THE NATIONAL BANK OF SOUTH AFRICA LIMITED
+- **VALUE AT MATURITY**: £101,800-00.
+- **Due**: 21st January 1965
+- **No.**: 301
+- [logo: BARCLAYS BANK D.C.O.]
+- [stamp: £101,800-00. D.C.O.]
+- Barclays Bank D.C.O.
+- (Registered Commercial Bank with which is amalgamated)
+- The National Bank of South Africa Limited
 
 Head Office in South Africa
-JOHANNESBURG, [e-signature] 25th Jn
+JOHANNESBURG,  [signature]
 
 # NEGOTIABLE CERTIFICATE OF DEPOSIT
 
@@ -17,20 +24,27 @@ This certifies that there has been deposited with Barclays Bank D.C.O. the sum o
 
 The amount of the deposit and the interest thereon will be repaid upon presentation of this Certificate at the Johannesburg Branch of Barclays Bank D.C.O. on or after 21st January 1965 on which date interest will cease.
 
-[signature] General Manager
-
-[signature] Chief Accountant
-
-N.B.—THE ISSUE AND NEGOTIATION OF THIS CERTIFICATE ARE SUBJECT TO THE CONDITIONS PRINTED ON THE BACK HEREOF.
-* DELETE WHICHEVER IS INAPPLICABLE.
-
-[image]
-
-<figure type="PHOTOGRAPH">SOUTH AFRICA R4 SUID-AFRIKA SOUTH AFRICA R1 SOUTH AFRICA R20 SUID-AFRIKA
-
-
-<description>Black-and-white image of a vertical strip of three South African stamps on a white background. The top stamp shows a coat of arms above a large "R4" denomination with "SOUTH AFRICA" and "SUID-AFRIKA" text around it. The middle stamp shows a coat of arms above "R1" with "SOUTH AFRICA" text. The bottom stamp shows a coat of arms above "R20" with "SUID-AFRIKA" text. The stamps are partially cropped at the top and bottom edges, with faint decorative borders and blurred printed text visible.</description></figure>
+[signature]
+General Manager
 
 [signature]
+Chief Accountant
 
-<!-- doc_id=parse-01m7ry4z0m652twt3br7dn95zq -->
+N.B.-THE ISSUE AND NEGOTIATION OF THIS CERTIFICATE ARE SUBJECT TO THE CONDITIONS PRINTED ON THE BACK HEREOF.
+* DELETE WHICHEVER IS INAPPLICABLE.
+
+[illegible]
+
+SOUTH AFRICA
+SUIDAFRIKA
+R4
+SOUTH AFRICA
+R1
+SOUTH AFRICA
+SUIDAFRIKA
+R20
+SUIDAFRIKA
+
+- July 1944.
+
+<!-- doc_id=parse-01mad62drwcbkf340nhq9x5wrx -->

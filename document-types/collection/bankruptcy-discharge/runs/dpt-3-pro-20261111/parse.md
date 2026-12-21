@@ -7,21 +7,22 @@ Desc Ch 7
 
 **Form 166BNC** (Revised 06/24/2009)
 
-**United States Bankruptcy Court – District of South Carolina**
+**United States Bankruptcy Court - District of South Carolina**
 J. Bratton Davis United States
 Bankruptcy Courthouse
 1100 Laurel Street
-Columbia, SC 29201−2423
+Columbia, SC 29201-2423
 
-- **Case Number**: 09-30789-dd
+Case Number:  09-30789-dd
 
-- **Chapter**: 7
+Chapter: 7
 
 - **In re**: *(Debtor(s) name(s) used by the debtor(s) in the last 8 years, including married, maiden, trade, and address)*<br>Jane Q Sample<br>aka Jane Sample, fka John Q Sample<br>100 Main St<br>Anytown, SC 29000
 
 Last four digits of Social Security or other Individual Taxpayer No(s)(if any): xxx-xx-4321
 
-[stamp: Entered By The Court 11/30/09]
+[stamp: Entered By The Court]
+11/30/09
 
 **ORDER**
 **DISCHARGE OF DEBTOR**
@@ -43,6 +44,7 @@ November 30, 2009
 Document 9
 
 [e-signature]
+
 United States Bankruptcy Judge
 
 SEE THE BACK OF THIS ORDER FOR IMPORTANT INFORMATION
@@ -67,7 +69,7 @@ The discharge prohibits any attempt to collect from the debtor a debt that has b
 
 However, a creditor may have the right to enforce a valid lien, such as a mortgage or security interest, against the discharged debtor's property after the bankruptcy, if that lien was not avoided or eliminated in the bankruptcy case. Also, a debtor may voluntarily pay any debt that has been discharged.
 
-## **<u>Debts That are Discharged</u>**
+**<u>Debts That are Discharged</u>**
 
 The chapter 7 discharge order eliminates a debtor's legal obligation to pay a debt that is discharged. Most, but not all, types of debts are discharged if the debt existed on the date the bankruptcy case was filed. (If this case was begun under a different chapter of the Bankruptcy Code and converted to chapter 7, the discharge applies to debts owed when the bankruptcy case was converted.)
 
@@ -97,4 +99,4 @@ j. Debts owed to certain pension, profit sharing, stock bonus, other retirement 
 
 **This information is only a general summary of the bankruptcy discharge. There are exceptions to these general rules. Because the law is complicated, you may want to consult an attorney to determine the exact effect of the discharge in this case.**
 
-<!-- doc_id=parse-01m7rtckfptchvx6z5kr0fyjk5 -->
+<!-- doc_id=parse-01mad4hsxq5dpyzc3xmjs01b0v -->

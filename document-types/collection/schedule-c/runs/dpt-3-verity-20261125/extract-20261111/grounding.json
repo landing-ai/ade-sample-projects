@@ -1,0 +1,107 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 2,
+  "preview_pages": [
+    1,
+    2
+  ],
+  "fields": [
+    {
+      "path": "business.business_name",
+      "label": "Business name (line C)",
+      "value": "ENERGY BUILD",
+      "page": 1,
+      "box": {
+        "xmin": 0.06232,
+        "ymin": 0.18391,
+        "xmax": 0.16081,
+        "ymax": 0.19274
+      },
+      "range": {
+        "end": 770,
+        "start": 758
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "business-business_name.png"
+    },
+    {
+      "path": "income.line_1_gross_receipts",
+      "label": "Gross receipts (line 1)",
+      "value": 35235,
+      "page": 1,
+      "box": {
+        "xmin": 0.89801,
+        "ymin": 0.33759,
+        "xmax": 0.93808,
+        "ymax": 0.34708
+      },
+      "range": {
+        "end": 2262,
+        "start": 2256
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "income-line_1_gross_receipts.png"
+    },
+    {
+      "path": "income.line_7_gross_income",
+      "label": "Gross income (line 7)",
+      "value": 35235,
+      "page": 1,
+      "box": {
+        "xmin": 0.89796,
+        "ymin": 0.42818,
+        "xmax": 0.93792,
+        "ymax": 0.4382
+      },
+      "range": {
+        "end": 3048,
+        "start": 3042
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "income-line_7_gross_income.png"
+    },
+    {
+      "path": "expenses.line_28_total_expenses",
+      "label": "Total expenses (line 28)",
+      "value": 10907,
+      "page": 1,
+      "box": {
+        "xmin": 0.89829,
+        "ymin": 0.7006,
+        "xmax": 0.9381,
+        "ymax": 0.71073
+      },
+      "range": {
+        "end": 5564,
+        "start": 5558
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "expenses-line_28_total_expenses.png"
+    },
+    {
+      "path": "expenses.line_29_tentative_profit",
+      "label": "Tentative profit (line 29)",
+      "value": 24328,
+      "page": 1,
+      "box": {
+        "xmin": 0.89802,
+        "ymin": 0.71574,
+        "xmax": 0.93801,
+        "ymax": 0.72568
+      },
+      "range": {
+        "end": 5721,
+        "start": 5715
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "expenses-line_29_tentative_profit.png"
+    }
+  ]
+}

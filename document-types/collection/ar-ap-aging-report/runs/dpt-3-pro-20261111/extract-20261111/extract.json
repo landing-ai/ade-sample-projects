@@ -103,14 +103,14 @@
       "report_type": "accounts_receivable"
     },
     "totals": {
-      "classified_account_count": 5,
-      "current": 7000,
-      "days_1_30": 3000,
-      "days_31_60": 900,
+      "classified_account_count": 5.0,
+      "current": 7000.0,
+      "days_1_30": 3000.0,
+      "days_31_60": 900.0,
       "days_61_90": null,
-      "over_oldest_bucket": 300,
-      "program_funds_used": 7400,
-      "total_balance": 11200
+      "over_oldest_bucket": 300.0,
+      "program_funds_used": 7400.0,
+      "total_balance": 11200.0
     }
   },
   "extraction_metadata": {
@@ -694,7 +694,7 @@
             "start": 1395
           }
         ],
-        "value": 5
+        "value": 5.0
       },
       "current": {
         "ranges": [
@@ -703,7 +703,7 @@
             "start": 1436
           }
         ],
-        "value": 7000
+        "value": 7000.0
       },
       "days_1_30": {
         "ranges": [
@@ -712,16 +712,16 @@
             "start": 1451
           }
         ],
-        "value": 3000
+        "value": 3000.0
       },
       "days_31_60": {
         "ranges": [
           {
             "end": 1471,
-            "start": 1468
+            "start": 1466
           }
         ],
-        "value": 900
+        "value": 900.0
       },
       "days_61_90": {
         "ranges": null,
@@ -731,10 +731,10 @@
         "ranges": [
           {
             "end": 1485,
-            "start": 1482
+            "start": 1480
           }
         ],
-        "value": 300
+        "value": 300.0
       },
       "program_funds_used": {
         "ranges": [
@@ -743,7 +743,7 @@
             "start": 1405
           }
         ],
-        "value": 7400
+        "value": 7400.0
       },
       "total_balance": {
         "ranges": [
@@ -752,17 +752,17 @@
             "start": 1420
           }
         ],
-        "value": 11200
+        "value": 11200.0
       }
     }
   },
-  "markdown": "**ATTACHMENT 2: Sample Accounts Receivable Aging Report**\n\n<table>\n<tr><td colspan=\"8\">**Accounts Receivable Aging Report**<br>**NYS CDFI**<br>**June 30, 2016**</td></tr>\n<tr><td>Customer Name</td><td>MWBE</td><td>ESD Funds Used*</td><td>Total Accts. Rec.</td><td>Current</td><td>1-30 Days Past Due</td><td>31-60 Days Past Due</td><td>Over 60 Days Past Due</td></tr>\n<tr><td>Quick Computer Supply</td><td>W</td><td>$1,600</td><td>$1,600</td><td>$ 300</td><td>$ 500</td><td>$ 500</td><td>$ 300</td></tr>\n<tr><td>Kitchens by Voels</td><td>M</td><td>$2,800*</td><td>2,800</td><td>2,800</td><td>---</td><td>---</td><td>---</td></tr>\n<tr><td>Jansa's Sport Stores</td><td></td><td></td><td>1,000</td><td>1,000</td><td>----</td><td>----</td><td>----</td></tr>\n<tr><td>Bradley Farms, Inc.</td><td></td><td></td><td>1,600</td><td>----</td><td>1,600</td><td>----</td><td>----</td></tr>\n<tr><td>TrueBrew Unlimited</td><td>W</td><td>$2,000*</td><td>2,000</td><td>1,100</td><td>500</td><td>400</td><td>----</td></tr>\n<tr><td>Enneking Enterprises</td><td>M</td><td>$400</td><td>400</td><td>----</td><td>400</td><td>----</td><td>----</td></tr>\n<tr><td>Hove and Sanborn LLC</td><td>M</td><td>$600</td><td>600</td><td>600</td><td>----</td><td>----</td><td>----</td></tr>\n<tr><td>J. Siegel, CPA</td><td>-</td><td></td><td>1,200</td><td>1,200</td><td>----</td><td>----</td><td>----</td></tr>\n<tr><td>Total</td><td>5</td><td>$7,400</td><td>$11,200</td><td>$7,000</td><td>$3,000</td><td>$ 900</td><td>$ 300</td></tr>\n</table>\n\n**TIP:** If you are using one of the many available accounting software packages for billing and accounts receivable processing, check it first to see if it prepares the aging schedule automatically. Most accounting software packages will prepare an accounts receivable aging schedule at the touch of a button and all you need to do is add the MWBE status and ESD funds used.\n\n<!-- doc_id=parse-01m7rsytn54r2rp1w2m8yw29f8 -->",
+  "markdown": "**ATTACHMENT 2: Sample Accounts Receivable Aging Report**\n\n<table>\n<tr><td colspan=\"8\">**Accounts Receivable Aging Report**<br>**NYS CDFI**<br>**June 30, 2016**</td></tr>\n<tr><td>Customer Name</td><td>MWBE</td><td>ESD Funds Used*</td><td>Total Accts. Rec.</td><td>Current</td><td>1-30 Days Past Due</td><td>31-60 Days Past Due</td><td>Over 60 Days Past Due</td></tr>\n<tr><td>Quick Computer Supply</td><td>W</td><td>$1,600</td><td>$1,600</td><td>$ 300</td><td>$ 500</td><td>$ 500</td><td>$ 300</td></tr>\n<tr><td>Kitchens by Voels</td><td>M</td><td>$2,800*</td><td>2,800</td><td>2,800</td><td>---</td><td>---</td><td>---</td></tr>\n<tr><td>Jansa's Sport Stores</td><td></td><td></td><td>1,000</td><td>1,000</td><td>----</td><td>----</td><td>----</td></tr>\n<tr><td>Bradley Farms, Inc.</td><td></td><td></td><td>1,600</td><td>----</td><td>1,600</td><td>----</td><td>----</td></tr>\n<tr><td>TrueBrew Unlimited</td><td>W</td><td>$2,000*</td><td>2,000</td><td>1,100</td><td>500</td><td>400</td><td>----</td></tr>\n<tr><td>Enneking Enterprises</td><td>M</td><td>$400</td><td>400</td><td>----</td><td>400</td><td>----</td><td>----</td></tr>\n<tr><td>Hove and Sanborn LLC</td><td>M</td><td>$600</td><td>600</td><td>600</td><td>----</td><td>----</td><td>----</td></tr>\n<tr><td>J. Siegel, CPA</td><td>-</td><td></td><td>1,200</td><td>1,200</td><td>----</td><td>----</td><td>----</td></tr>\n<tr><td>Total</td><td>5</td><td>$7,400</td><td>$11,200</td><td>$7,000</td><td>$3,000</td><td>$ 900</td><td>$ 300</td></tr>\n</table>\n\n**TIP:** If you are using one of the many available accounting software packages for billing and accounts receivable processing, check it first to see if it prepares the aging schedule automatically. Most accounting software packages will prepare an accounts receivable aging schedule at the touch of a button and all you need to do is add the MWBE status and ESD funds used.\n\n<!-- doc_id=parse-01mad4aa5w2fdazzyx0t86xhdk -->",
   "metadata": {
-    "job_id": "extract-01m7rsz9r530sdcr43tz9h08bv",
+    "job_id": "extract-01mad4arc4rwx8g3yd2zsb5ycz",
     "version": null,
     "model_version": "extract-20261111",
-    "duration_ms": 47416,
-    "doc_id": "parse-01m7rsytn54r2rp1w2m8yw29f8",
+    "duration_ms": 31404,
+    "doc_id": "parse-01mad4aa5w2fdazzyx0t86xhdk",
     "credit_usage": 0.0,
     "billing": {
       "service_tier": "standard",
@@ -771,7 +771,7 @@
       "output_extraction_chars": null
     },
     "input_markdown_chars": 1931,
-    "output_extraction_chars": 2027,
+    "output_extraction_chars": 2041,
     "range_units": "unicode_codepoints",
     "openapi_spec": "https://api.ade.landing.ai/openapi.json",
     "filename": "inline_markdown.md",

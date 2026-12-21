@@ -82,8 +82,8 @@
       "path": "runs/dpt-3-pro-20261111/extract-20261111",
       "pages": 14,
       "service_tier": "standard",
-      "parse_credits": 12.2,
-      "extract_credits": 11.2
+      "parse_credits": 11.7,
+      "extract_credits": 10.3
     },
     {
       "parse_model": "dpt-3-verity-20261111",
@@ -93,6 +93,15 @@
       "service_tier": "standard",
       "parse_credits": 4.3,
       "extract_credits": 10.9
+    },
+    {
+      "parse_model": "dpt-3-verity-20261125",
+      "extract_model": "extract-20261111",
+      "path": "runs/dpt-3-verity-20261125/extract-20261111",
+      "pages": 14,
+      "service_tier": "standard",
+      "parse_credits": 3.9,
+      "extract_credits": 10.0
     }
   ]
 }

@@ -1,0 +1,107 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 2,
+  "page_count": 2,
+  "preview_pages": [
+    1,
+    2
+  ],
+  "fields": [
+    {
+      "path": "schedule_of_values[0].balance_to_finish",
+      "label": "Balance to finish",
+      "value": 3796.0,
+      "page": 2,
+      "box": {
+        "xmin": 0.67718,
+        "ymin": 0.26586,
+        "xmax": 0.71019,
+        "ymax": 0.2762
+      },
+      "range": {
+        "end": 4171,
+        "start": 4163
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "schedule_of_values-0-balance_to_finish.png"
+    },
+    {
+      "path": "schedule_of_values[26].scheduled_value",
+      "label": "HVAC and Controls scheduled value",
+      "value": 962000.0,
+      "page": 2,
+      "box": {
+        "xmin": 0.25752,
+        "ymin": 0.66699,
+        "xmax": 0.29976,
+        "ymax": 0.67866
+      },
+      "range": {
+        "end": 9380,
+        "start": 9370
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "schedule_of_values-26-scheduled_value.png"
+    },
+    {
+      "path": "schedule_of_values[26].change_orders",
+      "label": "HVAC and Controls change orders",
+      "value": 154703.0,
+      "page": 2,
+      "box": {
+        "xmin": 0.31868,
+        "ymin": 0.66814,
+        "xmax": 0.36079,
+        "ymax": 0.67856
+      },
+      "range": {
+        "end": 9399,
+        "start": 9389
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "schedule_of_values-26-change_orders.png"
+    },
+    {
+      "path": "schedule_of_values[26].revised_scheduled_value",
+      "label": "HVAC and Controls revised value",
+      "value": 1116703.0,
+      "page": 2,
+      "box": {
+        "xmin": 0.37845,
+        "ymin": 0.6682,
+        "xmax": 0.42744,
+        "ymax": 0.67862
+      },
+      "range": {
+        "end": 9420,
+        "start": 9408
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "schedule_of_values-26-revised_scheduled_value.png"
+    },
+    {
+      "path": "totals.total_completed_and_stored_to_date",
+      "label": "Total completed and stored to date",
+      "value": 6849725.77,
+      "page": 2,
+      "box": {
+        "xmin": 0.56048,
+        "ymin": 0.76137,
+        "xmax": 0.60939,
+        "ymax": 0.77173
+      },
+      "range": {
+        "end": 10668,
+        "start": 10656
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "totals-total_completed_and_stored_to_date.png"
+    }
+  ]
+}

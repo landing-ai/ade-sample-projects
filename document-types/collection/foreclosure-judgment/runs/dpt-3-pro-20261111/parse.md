@@ -1,9 +1,11 @@
 24CV32513
 
 IN THE CIRCUIT COURT OF THE STATE OF OREGON
+
 IN AND FOR THE COUNTY OF MULTNOMAH
 
 PENNYMAC LOAN SERVICES, LLC, | Case No. 24CV32513
+
 Plaintiff, | GENERAL JUDGMENT OF FORECLOSURE AND SALE
 
 vs.
@@ -18,7 +20,9 @@ It is hereby
 
 ORDERED AND ADJUDGED:
 
-1. The real property to which this judgment relates (hereafter the "Property") is situated in Multnomah County, Oregon is commonly known as 100 Sample Avenue, Portland, OR 97000 and is legally described as follows:
+1. The real property to which this judgment relates (hereafter the "Property") is situated in
+
+Multnomah County, Oregon is commonly known as 100 Sample Avenue, Portland, OR 97000 and is legally described as follows:
 
 1 - GENERAL JUDGMENT OF FORECLOSURE AND SALE
 LLG No. 84-556087
@@ -124,7 +128,7 @@ ksutherland@logs.com
 
 <table>
 <tr><td colspan="3">Principal</td><td>$352,970.28</td><td></td></tr>
-<tr><td colspan="3">Prejudgment interest at 3.875% through August 31, 2024<br>(accruing thereafter until entry of judgment at $37.47 per diem)</td><td></td><td>$59,253.99</td></tr>
+<tr><td colspan="3">Prejudgment interest at 3.875% through August 31, 2024 (accruing thereafter until entry of judgment at $37.47 per diem)</td><td></td><td>$59,253.99</td></tr>
 <tr><td colspan="3">Late Charges</td><td>$98.60</td><td></td></tr>
 <tr><td colspan="3">Other Costs and fees (recoverable)</td><td>31,214.73</td><td></td></tr>
 <tr><td></td><td>Appraisal/BPO</td><td>$825.00</td><td></td><td></td></tr>
@@ -252,20 +256,15 @@ may credit bid up to the Amounts Due plus such additional amounts as provided by
 [signature]
 
 Circuit Court Judge Judith H. Matarazzo
-
 Proxy signed by HCW
 
-Circuit Court Judge Judith H. Matarazzo
-Proxy signed by HCW
+**Proxy signed by HCW**
 
 **Certificate of Readiness under UTCR 5 100**
 
 This proposed order or judgment is ready for judicial signature because:
 
-1. [ ] Each party affected by this order or judgment has stipulated to the order or judgment, as shown by each party's signature on the document being submitted.
-2. [ ] Each party affected by this order or judgment has approved the order or judgment, as shown by each party's signature on the document being submitted or by written confirmation of approval sent to me.
-
-3. I have served a copy of this order or judgment on each party entitled to service and:
+1. [ ] Each party affected by this order or judgment has stipulated to the order or judgment, as shown by each party's signature on the document being submitted. 2. [ ] Each party affected by this order or judgment has approved the order or judgment, as shown by each party's signature on the document being submitted or by written confirmation of approval sent to me. 3. I have served a copy of this order or judgment on each party entitled to service and:
 
 5 - GENERAL JUDGMENT OF FORECLOSURE AND SALE
 LLG No. 84-556087
@@ -309,23 +308,22 @@ ksutherland@logs.com
 
 a. No objection has been served on me.
 
-b. [ ] I received objections that I could not resolve with a party despite reasonable efforts to do so. I have filed a copy of the objections I received and indicated which objections remain unresolved.
+b. - [x] I received objections that I could not resolve with a party despite reasonable efforts to do so. I have filed a copy of the objections I received and indicated which objections remain unresolved.
 
-c. [ ] After conferring about objections, [role and name of objecting party] agreed to independently file any remaining objection.
+c. - [ ] After conferring about objections, [role and name of objecting party] agreed to independently file any remaining objection.
 
-4. [x] Service is not required pursuant to subsection (3) of this rule, or by statute, rule, or otherwise. UTCR 8/1/16 5.5 (including out-of-cycle amendment of 5.100)
+4. - [x] Service is not required pursuant to subsection (3) of this rule, or by statute, rule, or otherwise. UTCR 8/1/16 5.5 (including out-of-cycle amendment of 5.100)
 
-5. [ ] This is a proposed judgment that includes an award of punitive damages and notice has been served on the Director of the Crime Victims' Assistance Section as required by subsection (5) of this rule.
+5. - [ ] This is a proposed judgment that includes an award of punitive damages and notice has been served on the Director of the Crime Victims' Assistance Section as required by subsection (5) of this rule.
 
-6. [ ] Other: ___ .
+6. - [ ] Other: ___
 
 Submitted by:
 Attorneys for Plaintiff,
 LOGS LEGAL GROUP LLP
-By:
-[signature]
 10-22-2024
-[/] James A. Craft #090146 [jcraft@logs.com]
+By: [signature]
+[X] James A. Craft #090146 [jcraft@logs.com]
 [ ] Kelly D. Sutherland #873575 [ksutherland@logs.com]
 [ ] Cara J. Richter #094855 [crichter@logs.com]
 1499 SE Tech Center Place, Suite 255, Vancouver, WA 98683
@@ -369,4 +367,4 @@ ksutherland@logs.com
 27
 28
 
-<!-- doc_id=parse-01m7rw9rw3mncbn3fnx0mtaphc -->
+<!-- doc_id=parse-01mad5a3afmxcpdg5938ag30b4 -->

@@ -1,0 +1,106 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 1,
+  "preview_pages": [
+    1
+  ],
+  "fields": [
+    {
+      "path": "totals.gross_pay",
+      "label": "Gross pay",
+      "value": 5361.6,
+      "page": 1,
+      "box": {
+        "xmin": 0.41713,
+        "ymin": 0.46809,
+        "xmax": 0.49513,
+        "ymax": 0.47854
+      },
+      "range": {
+        "end": 1144,
+        "start": 1135
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "totals-gross_pay.png"
+    },
+    {
+      "path": "taxes[0].amount",
+      "label": "Medicare tax",
+      "value": 77.74,
+      "page": 1,
+      "box": {
+        "xmin": 0.67591,
+        "ymin": 0.30371,
+        "xmax": 0.72739,
+        "ymax": 0.31342
+      },
+      "range": {
+        "end": 717,
+        "start": 712
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "taxes-0-amount.png"
+    },
+    {
+      "path": "totals.total_taxes",
+      "label": "Total taxes",
+      "value": 1387.3,
+      "page": 1,
+      "box": {
+        "xmin": 0.65025,
+        "ymin": 0.46863,
+        "xmax": 0.7282,
+        "ymax": 0.47886
+      },
+      "range": {
+        "end": 1176,
+        "start": 1167
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "totals-total_taxes.png"
+    },
+    {
+      "path": "deductions[0].amount",
+      "label": "401(k) deduction",
+      "value": 268.08,
+      "page": 1,
+      "box": {
+        "xmin": 0.28868,
+        "ymin": 0.5261,
+        "xmax": 0.34882,
+        "ymax": 0.5364
+      },
+      "range": {
+        "end": 1428,
+        "start": 1422
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "deductions-0-amount.png"
+    },
+    {
+      "path": "totals.net_pay",
+      "label": "Net pay",
+      "value": 3706.22,
+      "page": 1,
+      "box": {
+        "xmin": 0.50303,
+        "ymin": 0.84626,
+        "xmax": 0.58092,
+        "ymax": 0.85648
+      },
+      "range": {
+        "end": 1866,
+        "start": 1857
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "totals-net_pay.png"
+    }
+  ]
+}

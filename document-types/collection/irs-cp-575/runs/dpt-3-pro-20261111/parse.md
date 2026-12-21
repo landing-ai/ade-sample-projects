@@ -1,22 +1,30 @@
-[stamp: EXAMPLE ONLY]
+**EXAMPLE ONLY**
 
 [logo: IRS]
 DEPARTMENT OF THE TREASURY
 INTERNAL REVENUE SERVICE
 CINCINNATI OH 45999-0023
 
-- **EIN must match W9.**: [blank]
+EIN must match W9.
 
-- **Date of this notice**: 01-35-2525
-- **Employer Identification Number**: 88-8888888
-- **Form**: SS-4
-- **Number of this notice**: CP 575 A
-- **For assistance you may call us at**: 1-800-829-4933
-- **IF YOU WRITE, ATTACH THE STUB AT THE END OF THIS NOTICE.**: [blank]
+Date of this notice: 01-35-2525
 
-Name must match contracted entity and the W9.
+Employer Identification Number:
+88-8888888
 
-↓
+Form: SS-4
+
+Number of this notice: CP 575 A
+
+For assistance you may call us at:
+1-800-829-4933
+
+IF YOU WRITE, ATTACH THE
+STUB AT THE END OF THIS NOTICE.
+
+Name **must** match contracted entity and the W9.
+
+↘
 
 ABC Behavioral LCSW PC
 123 OLD Road TPKE
@@ -40,8 +48,7 @@ If you have questions about the forms or the due dates shown, you can call us at
 
 We assigned you a tax classification (corporation, partnership, etc.) based on information obtained from you or your representative. It is not a legal determination of your tax classification, and is not binding on the IRS. If you want a legal determination of your tax classification, you may request a private letter ruling from the IRS under the guidelines in Revenue Procedure 2020-1, 2020-1 I.R.B. 1 (or superseding Revenue Procedure for the year at issue). Note: Certain tax classification elections can be requested by filing Form 8832, *Entity Classification Election*. See Form 8832 and its instructions for additional information.
 
-IMPORTANT INFORMATION FOR S CORPORATION ELECTION:
-If you intend to elect to file your return as a small business corporation, an election to file a Form 1120-S, U.S. Income Tax Return for an S Corporation, must be made within certain timeframes and the corporation must meet certain tests. All of this information is included in the instructions for Form 2553, Election by a Small Business Corporation.
+**IMPORTANT INFORMATION FOR S CORPORATION ELECTION:** If you intend to elect to file your return as a small business corporation, an election to file a Form 1120-S, U.S. Income Tax Return for an S Corporation, must be made within certain timeframes and the corporation must meet certain tests. All of this information is included in the instructions for Form 2553, Election by a Small Business Corporation.
 
 <!-- PAGE BREAK -->
 
@@ -85,15 +92,17 @@ Thank you for your cooperation.
 
 Keep this part for your records.      CP 575 A (Rev. 7-2007)
 
-Return this part with any correspondence so we may identify your account. Please correct any errors in your name or address.
-
-CP 575 A
+Return this part with any correspondence
+so we may identify your account. Please CP 575 A
+correct any errors in your name or address.
 
 9999999999
 
-Your Telephone Number          Best Time to Call
-(     )     -
-___________________________     ___________________________
+- **Your Telephone Number**: ( ) -
+
+___ ___
+
+- **Best Time to Call**: [blank]
 
 - **DATE OF THIS NOTICE**: 01-25-2525
 - **EMPLOYER IDENTIFICATION NUMBER**: 88-8888888
@@ -107,4 +116,4 @@ ABC Behavioral LCSW PC
 123 OLD Road TPKE
 ANY VALLEY, NY 10111
 
-<!-- doc_id=parse-01m7rx9yj3n9mbk3g05xt02bg6 -->
+<!-- doc_id=parse-01mad5qj7wxsnwbkafq8han2w5 -->

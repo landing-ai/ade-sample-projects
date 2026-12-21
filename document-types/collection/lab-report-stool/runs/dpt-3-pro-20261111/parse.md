@@ -17,9 +17,38 @@
 - **Date Received**: 07/01/2026
 - **Date Reported**: 07/07/2026
 
-<figure type="CHART"><table><tr><th>Group</th><th>Test</th><th>Result</th><th>Unit</th><th>Reference Interval</th><th>Marker Position (L-WRI-H)</th></tr><tr><td>Digestion / Absorption</td><td>Elastase</td><td>&gt;500</td><td>µg/g</td><td>&gt; 200</td><td>Far right, high</td></tr><tr><td>Digestion / Absorption</td><td>Fat Stain</td><td>None</td><td></td><td>None – Moderate</td><td>Left, low</td></tr><tr><td>Digestion / Absorption</td><td>Carbohydrates†</td><td>Negative</td><td></td><td>Negative</td><td>Center-left, green zone</td></tr><tr><td>Inflammation</td><td>Lactoferrin</td><td>0.7</td><td>µg/mL</td><td>&lt; 7.3</td><td>Far left edge, low</td></tr><tr><td>Inflammation</td><td>Lysozyme*</td><td>292</td><td>ng/mL</td><td>≤ 500</td><td>Center, green zone</td></tr><tr><td>Inflammation</td><td>Calprotectin</td><td>&lt;10</td><td>µg/g</td><td>&lt; 80</td><td>Left, green zone</td></tr><tr><td>Immunology</td><td>Secretory IgA*</td><td>52.0</td><td>mg/dL</td><td>30 – 275</td><td>Center-left, green zone</td></tr><tr><td>Short Chain Fatty Acids</td><td>% Acetate‡</td><td>71</td><td>%</td><td>50 – 72</td><td>Right, green zone</td></tr><tr><td>Short Chain Fatty Acids</td><td>% Propionate‡</td><td>6.3</td><td>%</td><td>11 – 25</td><td>Far left, low (blue zone)</td></tr><tr><td>Short Chain Fatty Acids</td><td>% Butyrate‡</td><td>21</td><td>%</td><td>11 – 32</td><td>Center, green zone</td></tr><tr><td>Short Chain Fatty Acids</td><td>% Valerate‡</td><td>2.3</td><td>%</td><td>0.8 – 5.0</td><td>Center-left, green zone</td></tr><tr><td>Short Chain Fatty Acids</td><td>Butyrate‡</td><td>2.1</td><td>mg/mL</td><td>0.8 – 4.0</td><td>Center, green zone</td></tr><tr><td>Short Chain Fatty Acids</td><td>Total SCFA's‡</td><td>9.9</td><td>mg/mL</td><td>5.0 – 16.0</td><td>Center, green zone</td></tr><tr><td>Intestinal Health Markers</td><td>pH</td><td>7.0</td><td></td><td>5.8 – 7.0</td><td>Right, green zone</td></tr><tr><td>Intestinal Health Markers</td><td>Occult Blood</td><td>Negative</td><td></td><td>Negative</td><td>Center, green zone</td></tr><tr><td>Intestinal Health Markers</td><td>β-glucuronidase*</td><td>2240</td><td>U/h*g</td><td>2800 – 8000</td><td>Far left, yellow zone (low)</td></tr><tr><td>Macroscopic Appearance</td><td>Color</td><td>Brown</td><td></td><td>Brown</td><td>Center-right, green zone</td></tr><tr><td>Macroscopic Appearance</td><td>Consistency</td><td>Soft</td><td></td><td>Soft</td><td>Center, green zone</td></tr></table>
+<figure type="DIAGRAM">
 
-<description>Laboratory results report with grouped test rows, each showing result, unit, and reference interval, plus a horizontal range bar with blue Low (L), green WRI (within reference interval), yellow borderline, and red High (H) zones and a green or blue triangle marking each patient value's position on the bar.</description></figure>
+<table>
+<tr><td>Digestion / Absorption</td><td>Result</td><td>Unit</td><td>L WRI H</td><td>Reference Interval</td></tr>
+<tr><td>Elastase</td><td>>500</td><td>μg/g</td><td></td><td>> 200</td></tr>
+<tr><td>Fat Stain</td><td>None</td><td></td><td></td><td>None - Moderate</td></tr>
+<tr><td>Carbohydrates†</td><td>Negative</td><td></td><td></td><td>Negative</td></tr>
+<tr><td>Inflammation</td><td>Result</td><td>Unit</td><td>L WRI H</td><td>Reference Interval</td></tr>
+<tr><td>Lactoferrin</td><td>0.7</td><td>μg/mL</td><td></td><td>< 7.3</td></tr>
+<tr><td>Lysozyme*</td><td>292</td><td>ng/mL</td><td></td><td>≤ 500</td></tr>
+<tr><td>Calprotectin</td><td><10</td><td>μg/g</td><td></td><td>< 80</td></tr>
+<tr><td>Immunology</td><td>Result</td><td>Unit</td><td>L WRI H</td><td>Reference Interval</td></tr>
+<tr><td>Secretory IgA*</td><td>52.0</td><td>mg/dL</td><td></td><td>30 - 275</td></tr>
+<tr><td>Short Chain Fatty Acids</td><td>Result</td><td>Unit</td><td>L WRI H</td><td>Reference Interval</td></tr>
+<tr><td>% Acetate‡</td><td>71</td><td>%</td><td></td><td>50 - 72</td></tr>
+<tr><td>% Propionate‡</td><td>6.3</td><td>%</td><td></td><td>11 - 25</td></tr>
+<tr><td>% Butyrate‡</td><td>21</td><td>%</td><td></td><td>11 - 32</td></tr>
+<tr><td>% Valerate‡</td><td>2.3</td><td>%</td><td></td><td>0.8 - 5.0</td></tr>
+<tr><td>Butyrate‡</td><td>2.1</td><td>mg/mL</td><td></td><td>0.8 - 4.0</td></tr>
+<tr><td>Total SCFA's‡</td><td>9.9</td><td>mg/mL</td><td></td><td>5.0 - 16.0</td></tr>
+<tr><td>Intestinal Health Markers</td><td>Result</td><td>Unit</td><td>L WRI H</td><td>Reference Interval</td></tr>
+<tr><td>pH</td><td>7.0</td><td></td><td></td><td>5.8 - 7.0</td></tr>
+<tr><td>Occult Blood</td><td>Negative</td><td></td><td></td><td>Negative</td></tr>
+<tr><td>β-glucuronidase*</td><td>2240</td><td>U/h*g</td><td></td><td>2800 - 8000</td></tr>
+<tr><td>Macroscopic Appearance</td><td>Result</td><td>Unit</td><td></td><td>Reference Interval</td></tr>
+<tr><td>Color</td><td>Brown</td><td></td><td></td><td>Brown</td></tr>
+<tr><td>Consistency</td><td>Soft</td><td></td><td></td><td>Soft</td></tr>
+</table>
+
+<description>Table-style laboratory results report. Each test row has a range gauge in the unlabelled column: a bar with blue low, yellow borderline, green within-range (WRI) and red high segments, marked by a triangle at the patient's result. Triangles sit in the green zone for most results; the Propionate triangle is blue in the low zone, and the β-glucuronidase triangle is yellow-outlined in the low yellow zone. Gauge bars for Macroscopic Appearance and some rows lack the blue low segment.</description>
+
+</figure>
 
 **Notes:**
 *RI= Reference Interval, L (blue)= Low (below RI), WRI (green)= within RI, Yellow= moderately outside RI, L or H, H (red)= High (above RI)
@@ -30,7 +59,7 @@
 
 ‡This test was developed and its performance characteristics determined by Doctor's Data Laboratories in a manner consistent with CLIA requirements. The U.S. Food and Drug Administration (FDA) has not approved or cleared this test; however, FDA clearance is not currently required for clinical use.
 
-Methodology: Turbidimetric immunoassay, Microscopy, Colormetric, Elisa, Gas Chromatography, Guaiac, Enzymatic, Macroscopic Observation
+Methodology: Turbidimetric immunoassay, Microscopy, Colormetric, Elisa, Gas Chromotography, Guaiac, Enzymatic, Macroscopic Observation
 
 **Page:** 1 of 3
 
@@ -43,16 +72,13 @@ Analyzed by DOCTOR'S DATA, INC. • 3755 Illinois Avenue, St. Charles, IL 60174-
 [logo: MOSAIC DIAGNOSTICS Formerly Great Plains Laboratory]
 
 - **Order**: 999999-9999
-
 [barcode]
-
 - **Client #**: 999999
-
 - **Doctor**: Sample Doctor, MD<br>Doctors Data Inc<br>123 Main St.<br>St. Charles, IL 60174 USA
 
-- **Patient**: Sample Patient<br>- **Id**: 999999<br>- **Age**: 72 - **DOB**: 01/01/1954<br>- **Sex**: Female
+- **Patient**: Sample Patient<br>- **Id**: 999999<br>- **Age**: 72   **DOB**: 01/01/1954<br>- **Sex**: Female
 
-- **Sample Collection**: Date/Time
+- **Sample Collection**: **Date/Time**
 - **Date Collected**: 06/28/2026
 - **Date Received**: 07/01/2026
 - **Date Reported**: 07/07/2026
@@ -79,7 +105,7 @@ Analyzed by DOCTOR'S DATA, INC. • 3755 Illinois Avenue, St. Charles, IL 60174-
 
 <!-- PAGE BREAK -->
 
-## Commentary
+# Commentary
 
 [logo: MOSAIC DIAGNOSTICS Formerly Great Plains Laboratory]
 
@@ -88,9 +114,9 @@ Analyzed by DOCTOR'S DATA, INC. • 3755 Illinois Avenue, St. Charles, IL 60174-
 - **Client #**: 999999
 - **Doctor**: Sample Doctor, MD<br>Doctors Data Inc<br>123 Main St.<br>St. Charles, IL 60174 USA
 
-- **Patient**: Sample Patient<br>- **Id**: 999999<br>- **Age**: 72   **DOB**: 01/01/1954<br>- **Sex**: Female
+- **Patient**: Sample Patient<br>- **Id**: 999999<br>- **Age**: 72 **DOB**: 01/01/1954<br>- **Sex**: Female
 
-- **Sample Collection**: Date/Time
+**Sample Collection** **Date/Time**
 - **Date Collected**: 06/28/2026
 - **Date Received**: 07/01/2026
 - **Date Reported**: 07/07/2026
@@ -106,18 +132,17 @@ The primary SCFAs butyrate, propionate and acetate are produced by predominant c
 "Seeding" with supplemental probiotics may contribute to improved production and status of SCFAs, but it is imperative to "feed" the beneficial microbes. Sources of soluble fiber that are available to the microbes include chick peas, beans, lentils, oat and rice bran, fructo- and galacto- oligosaccharides, and inulin.
 
 **β-glucuronidase**
-
 β-glucuronidase (β-G) is an enzyme that breaks the tight bond between glucuronic acid and toxins in the intestines. The liver and intestine bind toxins, steroid hormones and some dietary components to glucuronic acid. That is a protective process that limits absorption and enterohepatic resorption of toxins, and enhances excretion. A high level of activity of β-G in the gut is not desirable. A low level of β-G activity is not known to be of any direct clinical consequence.
 
 β -glucuronidase is produced by the intestinal epithelium and many species of intestinal bacteria. Observational studies have indicated a correlation between high β-G activity and certain cancers, but a definitive causal relationship has not been established. Higher levels of β-G have been associated with higher circulating estrogens and lower fecal excretion of estrogens in premenopausal women. A potential dietary carcinogen derived from grilled/smoked meat and fish induces high β-G activity and prolongs internal exposure to the toxin in an experimental animal model.
 
 Diet and intestinal bacterial imbalance modulate β-G activity. High fat, high protein and low fiber diets are associated with higher β-G activity compared to vegetarian or high soluble fiber diets. Higher β-G may be associated with an imbalanced intestinal microbiota profile. Some major bacterial producers of fecal β-G include *Bifidobacterium*, *Lactobacillus*, *Escherichia coli*, *Clostridium*, *Bacteroides fragilis* and other *Bacteroides* spp., *Mediterraneibacter gnavus*, and species that belong to the genera Staphylococcus *and* Eubacterium.
 
-Low β-G activity is an indicator of abnormal metabolic activity among the intestinal microbiota that may be influenced by dietary extremes, diminished abundance and diversity of the intestinal microbiota, or heavy probiotic and/or prebiotic supplementation. A low fat, low meat and high fiber diet, such as consumed by strict vegetarians, may be benignly associated with lower β-G activity compared to a typical “Western diet.” High-end consumption of soluble fiber (e.g. inulin) and supplementation with *Lactobacillus acidophilus* may be inconsequentially associated with lower fecal β-G.
+Low β-G activity is an indicator of abnormal metabolic activity among the intestinal microbiota that may be influenced by dietary extremes, diminished abundance and diversity of the intestinal microbiota, or heavy probiotic and/or prebiotic supplementation. A low fat, low meat and high fiber diet, such as consumed by strict vegetarians, may be benignly associated with lower β-G activity compared to a typical "Western diet." High-end consumption of soluble fiber (e.g. inulin) and supplementation with *Lactobacillus acidophilus* may be inconsequentially associated with lower fecal β-G.
 
 ---
 **Page:** 3 of 3
 
 Analyzed by DOCTOR'S DATA, INC. • 3755 Illinois Avenue, St. Charles, IL 60174-2420 USA • LAB DIR: Saim Qazi, MD • CLIA ID: 14D0646470
 
-<!-- doc_id=parse-01m7rxhdn50qpbexdjkdpkkvxm -->
+<!-- doc_id=parse-01mad5stp17dkcc9p20mdcgyjn -->

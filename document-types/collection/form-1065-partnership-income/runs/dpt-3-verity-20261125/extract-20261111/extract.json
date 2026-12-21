@@ -1,0 +1,798 @@
+{
+  "extraction": {
+    "accounting_method": {
+      "accrual": false,
+      "cash": true,
+      "other": false,
+      "other_detail": null
+    },
+    "aggregated_activities_465": false,
+    "applicable_boxes": {
+      "address_change": false,
+      "amended_return": false,
+      "final_return": false,
+      "initial_return": true,
+      "name_change": true
+    },
+    "deductions": {
+      "bad_debts": 4000.0,
+      "depletion": 9000.0,
+      "depreciation": 4000.0,
+      "depreciation_reported_elsewhere": 4000.0,
+      "employee_benefit_programs": 11000.0,
+      "energy_efficient_buildings_deduction": 12000.0,
+      "guaranteed_payments_to_partners": 2000.0,
+      "interest": 7000.0,
+      "net_depreciation": 8000.0,
+      "ordinary_business_income": -76000.0,
+      "other_deductions": 13000.0,
+      "rent": 5000.0,
+      "repairs_and_maintenance": 3000.0,
+      "retirement_plans": 10000.0,
+      "salaries_and_wages": 1000.0,
+      "taxes_and_licenses": 6000.0,
+      "total_deductions": 91000.0
+    },
+    "grouped_activities_469": false,
+    "income": {
+      "balance": 2000.0,
+      "cost_of_goods_sold": 1000.0,
+      "gross_profit": 1000.0,
+      "gross_receipts_or_sales": 1000.0,
+      "net_farm_profit": 3000.0,
+      "net_gain_form_4797": 4000.0,
+      "ordinary_income_from_other_partnerships": 2000.0,
+      "other_income": 5000.0,
+      "returns_and_allowances": 1000.0,
+      "total_income": 15000.0
+    },
+    "number_of_schedules_k1": 1,
+    "paid_preparer": {
+      "date": "2023-01-01",
+      "firm_address": "123 Sample Street Ave., Suite #12, Sample City, NY 12345-6789",
+      "firm_ein": "12-3456789",
+      "firm_name": "Sample Mortgage LLC",
+      "name": "John Sample",
+      "phone": "(800) 123-4567",
+      "ptin": "P00001234",
+      "self_employed": true,
+      "signed": true
+    },
+    "partnership": {
+      "business_code_number": "12345",
+      "city": "Sample City",
+      "date_business_started": "2000-12-01",
+      "ein": "12-3456789",
+      "name": "Sample Software Service",
+      "principal_business_activity": "Sofware",
+      "principal_product_or_service": "Sample",
+      "state": "NY",
+      "street_address": "123 Fake Memorial Ave., Unit #1",
+      "total_assets": 50000.0,
+      "zip": "12345-6789"
+    },
+    "schedules_c_and_m3_attached": false,
+    "signature": {
+      "date": "2023-01-01",
+      "irs_may_discuss_with_preparer": true,
+      "partner_signed": true
+    },
+    "tax_and_payment": {
+      "amount_owed": 0.0,
+      "bba_aar_imputed_underpayment": 3000.0,
+      "elective_payment_election_amount": 1000.0,
+      "lookback_interest_completed_contracts": 1000.0,
+      "lookback_interest_income_forecast": 2000.0,
+      "other_taxes": 4000.0,
+      "overpayment": 0.0,
+      "payment": 0.0,
+      "total_balance_due": 10000.0
+    },
+    "tax_year": 2023,
+    "tax_year_beginning": "2023-01-01",
+    "tax_year_ending": "2023-12-31"
+  },
+  "extraction_metadata": {
+    "accounting_method": {
+      "accrual": {
+        "ranges": [
+          {
+            "end": 1057,
+            "start": 1050
+          },
+          {
+            "end": 1066,
+            "start": 1059
+          }
+        ],
+        "value": false
+      },
+      "cash": {
+        "ranges": [
+          {
+            "end": 1048,
+            "start": 1036
+          }
+        ],
+        "value": true
+      },
+      "other": {
+        "ranges": [
+          {
+            "end": 1077,
+            "start": 1072
+          },
+          {
+            "end": 1071,
+            "start": 1068
+          },
+          {
+            "end": 1095,
+            "start": 1079
+          }
+        ],
+        "value": false
+      },
+      "other_detail": {
+        "ranges": null,
+        "value": null
+      }
+    },
+    "aggregated_activities_465": {
+      "ranges": null,
+      "value": false
+    },
+    "applicable_boxes": {
+      "address_change": {
+        "ranges": [
+          {
+            "end": 982,
+            "start": 960
+          }
+        ],
+        "value": false
+      },
+      "amended_return": {
+        "ranges": [
+          {
+            "end": 1006,
+            "start": 984
+          }
+        ],
+        "value": false
+      },
+      "final_return": {
+        "ranges": [
+          {
+            "end": 937,
+            "start": 917
+          }
+        ],
+        "value": false
+      },
+      "initial_return": {
+        "ranges": [
+          {
+            "end": 915,
+            "start": 893
+          }
+        ],
+        "value": true
+      },
+      "name_change": {
+        "ranges": [
+          {
+            "end": 958,
+            "start": 939
+          }
+        ],
+        "value": true
+      }
+    },
+    "deductions": {
+      "bad_debts": {
+        "ranges": [
+          {
+            "end": 3444,
+            "start": 3436
+          }
+        ],
+        "value": 4000.0
+      },
+      "depletion": {
+        "ranges": [
+          {
+            "end": 4287,
+            "start": 4279
+          }
+        ],
+        "value": 9000.0
+      },
+      "depreciation": {
+        "ranges": [
+          {
+            "end": 3977,
+            "start": 3965
+          }
+        ],
+        "value": 4000.0
+      },
+      "depreciation_reported_elsewhere": {
+        "ranges": [
+          {
+            "end": 4111,
+            "start": 4099
+          }
+        ],
+        "value": 4000.0
+      },
+      "employee_benefit_programs": {
+        "ranges": [
+          {
+            "end": 4570,
+            "start": 4561
+          }
+        ],
+        "value": 11000.0
+      },
+      "energy_efficient_buildings_deduction": {
+        "ranges": [
+          {
+            "end": 4726,
+            "start": 4717
+          }
+        ],
+        "value": 12000.0
+      },
+      "guaranteed_payments_to_partners": {
+        "ranges": [
+          {
+            "end": 3168,
+            "start": 3160
+          }
+        ],
+        "value": 2000.0
+      },
+      "interest": {
+        "ranges": [
+          {
+            "end": 3862,
+            "start": 3854
+          }
+        ],
+        "value": 7000.0
+      },
+      "net_depreciation": {
+        "ranges": [
+          {
+            "end": 4140,
+            "start": 4132
+          }
+        ],
+        "value": 8000.0
+      },
+      "ordinary_business_income": {
+        "ranges": [
+          {
+            "end": 5196,
+            "start": 5186
+          }
+        ],
+        "value": -76000.0
+      },
+      "other_deductions": {
+        "ranges": [
+          {
+            "end": 4871,
+            "start": 4862
+          }
+        ],
+        "value": 13000.0
+      },
+      "rent": {
+        "ranges": [
+          {
+            "end": 3579,
+            "start": 3571
+          }
+        ],
+        "value": 5000.0
+      },
+      "repairs_and_maintenance": {
+        "ranges": [
+          {
+            "end": 3308,
+            "start": 3300
+          }
+        ],
+        "value": 3000.0
+      },
+      "retirement_plans": {
+        "ranges": [
+          {
+            "end": 4429,
+            "start": 4420
+          }
+        ],
+        "value": 10000.0
+      },
+      "salaries_and_wages": {
+        "ranges": [
+          {
+            "end": 3026,
+            "start": 3018
+          }
+        ],
+        "value": 1000.0
+      },
+      "taxes_and_licenses": {
+        "ranges": [
+          {
+            "end": 3718,
+            "start": 3710
+          }
+        ],
+        "value": 6000.0
+      },
+      "total_deductions": {
+        "ranges": [
+          {
+            "end": 5033,
+            "start": 5024
+          }
+        ],
+        "value": 91000.0
+      }
+    },
+    "grouped_activities_469": {
+      "ranges": null,
+      "value": false
+    },
+    "income": {
+      "balance": {
+        "ranges": [
+          {
+            "end": 1763,
+            "start": 1755
+          }
+        ],
+        "value": 2000.0
+      },
+      "cost_of_goods_sold": {
+        "ranges": [
+          {
+            "end": 1905,
+            "start": 1897
+          }
+        ],
+        "value": 1000.0
+      },
+      "gross_profit": {
+        "ranges": [
+          {
+            "end": 2052,
+            "start": 2044
+          }
+        ],
+        "value": 1000.0
+      },
+      "gross_receipts_or_sales": {
+        "ranges": [
+          {
+            "end": 1735,
+            "start": 1654
+          }
+        ],
+        "value": 1000.0
+      },
+      "net_farm_profit": {
+        "ranges": [
+          {
+            "end": 2362,
+            "start": 2354
+          }
+        ],
+        "value": 3000.0
+      },
+      "net_gain_form_4797": {
+        "ranges": [
+          {
+            "end": 2516,
+            "start": 2508
+          }
+        ],
+        "value": 4000.0
+      },
+      "ordinary_income_from_other_partnerships": {
+        "ranges": [
+          {
+            "end": 2213,
+            "start": 2205
+          }
+        ],
+        "value": 2000.0
+      },
+      "other_income": {
+        "ranges": [
+          {
+            "end": 2659,
+            "start": 2651
+          }
+        ],
+        "value": 5000.0
+      },
+      "returns_and_allowances": {
+        "ranges": [
+          {
+            "end": 1735,
+            "start": 1654
+          }
+        ],
+        "value": 1000.0
+      },
+      "total_income": {
+        "ranges": [
+          {
+            "end": 2805,
+            "start": 2796
+          }
+        ],
+        "value": 15000.0
+      }
+    },
+    "number_of_schedules_k1": {
+      "ranges": [
+        {
+          "end": 1106,
+          "start": 1105
+        }
+      ],
+      "value": 1
+    },
+    "paid_preparer": {
+      "date": {
+        "ranges": [
+          {
+            "end": 7431,
+            "start": 7416
+          }
+        ],
+        "value": "2023-01-01"
+      },
+      "firm_address": {
+        "ranges": [
+          {
+            "end": 7698,
+            "start": 7637
+          }
+        ],
+        "value": "123 Sample Street Ave., Suite #12, Sample City, NY 12345-6789"
+      },
+      "firm_ein": {
+        "ranges": [
+          {
+            "end": 7592,
+            "start": 7582
+          }
+        ],
+        "value": "12-3456789"
+      },
+      "firm_name": {
+        "ranges": [
+          {
+            "end": 7550,
+            "start": 7531
+          }
+        ],
+        "value": "Sample Mortgage LLC"
+      },
+      "name": {
+        "ranges": [
+          {
+            "end": 7366,
+            "start": 7355
+          }
+        ],
+        "value": "John Sample"
+      },
+      "phone": {
+        "ranges": [
+          {
+            "end": 7743,
+            "start": 7729
+          }
+        ],
+        "value": "(800) 123-4567"
+      },
+      "ptin": {
+        "ranges": [
+          {
+            "end": 7489,
+            "start": 7480
+          }
+        ],
+        "value": "P00001234"
+      },
+      "self_employed": {
+        "ranges": [
+          {
+            "end": 7466,
+            "start": 7440
+          }
+        ],
+        "value": true
+      },
+      "signed": {
+        "ranges": null,
+        "value": true
+      }
+    },
+    "partnership": {
+      "business_code_number": {
+        "ranges": [
+          {
+            "end": 386,
+            "start": 381
+          }
+        ],
+        "value": "12345"
+      },
+      "city": {
+        "ranges": [
+          {
+            "end": 702,
+            "start": 691
+          }
+        ],
+        "value": "Sample City"
+      },
+      "date_business_started": {
+        "ranges": [
+          {
+            "end": 817,
+            "start": 807
+          }
+        ],
+        "value": "2000-12-01"
+      },
+      "ein": {
+        "ranges": [
+          {
+            "end": 781,
+            "start": 771
+          }
+        ],
+        "value": "12-3456789"
+      },
+      "name": {
+        "ranges": [
+          {
+            "end": 480,
+            "start": 457
+          }
+        ],
+        "value": "Sample Software Service"
+      },
+      "principal_business_activity": {
+        "ranges": [
+          {
+            "end": 317,
+            "start": 310
+          }
+        ],
+        "value": "Sofware"
+      },
+      "principal_product_or_service": {
+        "ranges": [
+          {
+            "end": 356,
+            "start": 350
+          }
+        ],
+        "value": "Sample"
+      },
+      "state": {
+        "ranges": [
+          {
+            "end": 706,
+            "start": 704
+          }
+        ],
+        "value": "NY"
+      },
+      "street_address": {
+        "ranges": [
+          {
+            "end": 600,
+            "start": 569
+          }
+        ],
+        "value": "123 Fake Memorial Ave., Unit #1"
+      },
+      "total_assets": {
+        "ranges": [
+          {
+            "end": 864,
+            "start": 853
+          }
+        ],
+        "value": 50000.0
+      },
+      "zip": {
+        "ranges": [
+          {
+            "end": 718,
+            "start": 708
+          }
+        ],
+        "value": "12345-6789"
+      }
+    },
+    "schedules_c_and_m3_attached": {
+      "ranges": null,
+      "value": false
+    },
+    "signature": {
+      "date": {
+        "ranges": [
+          {
+            "end": 7047,
+            "start": 7037
+          }
+        ],
+        "value": "2023-01-01"
+      },
+      "irs_may_discuss_with_preparer": {
+        "ranges": [
+          {
+            "end": 7163,
+            "start": 7068
+          }
+        ],
+        "value": true
+      },
+      "partner_signed": {
+        "ranges": null,
+        "value": true
+      }
+    },
+    "tax_and_payment": {
+      "amount_owed": {
+        "ranges": [
+          {
+            "end": 6418,
+            "start": 6415
+          }
+        ],
+        "value": 0.0
+      },
+      "bba_aar_imputed_underpayment": {
+        "ranges": [
+          {
+            "end": 5689,
+            "start": 5681
+          }
+        ],
+        "value": 3000.0
+      },
+      "elective_payment_election_amount": {
+        "ranges": [
+          {
+            "end": 6124,
+            "start": 6116
+          }
+        ],
+        "value": 1000.0
+      },
+      "lookback_interest_completed_contracts": {
+        "ranges": [
+          {
+            "end": 5387,
+            "start": 5379
+          }
+        ],
+        "value": 1000.0
+      },
+      "lookback_interest_income_forecast": {
+        "ranges": [
+          {
+            "end": 5543,
+            "start": 5535
+          }
+        ],
+        "value": 2000.0
+      },
+      "other_taxes": {
+        "ranges": [
+          {
+            "end": 5832,
+            "start": 5824
+          }
+        ],
+        "value": 4000.0
+      },
+      "overpayment": {
+        "ranges": [
+          {
+            "end": 6577,
+            "start": 6574
+          }
+        ],
+        "value": 0.0
+      },
+      "payment": {
+        "ranges": [
+          {
+            "end": 6260,
+            "start": 6257
+          }
+        ],
+        "value": 0.0
+      },
+      "total_balance_due": {
+        "ranges": [
+          {
+            "end": 5978,
+            "start": 5969
+          }
+        ],
+        "value": 10000.0
+      }
+    },
+    "tax_year": {
+      "ranges": [
+        {
+          "end": 120,
+          "start": 116
+        },
+        {
+          "end": 180,
+          "start": 173
+        }
+      ],
+      "value": 2023
+    },
+    "tax_year_beginning": {
+      "ranges": [
+        {
+          "end": 170,
+          "start": 98
+        }
+      ],
+      "value": "2023-01-01"
+    },
+    "tax_year_ending": {
+      "ranges": [
+        {
+          "end": 170,
+          "start": 98
+        }
+      ],
+      "value": "2023-12-31"
+    }
+  },
+  "markdown": "Form 1065\nDepartment of the Treasury\nInternal Revenue Service\n\nU.S. Return of Partnership Income\n\nFor calendar year 2023, or tax year beginning 01/01 , 2023, ending 12/31\n,\n20 23 .\n\nGo to www.irs.gov/Form1065 for instructions and the latest information.\n\nOMB No. 1545-0123\n\n2023\n\nA Principal business activity\nSofware\n\nB Principal product or service\nSample\n\nC Business code number\n12345\n\n<table><tr><td rowspan=\"3\">Type or Print</td><td>Name of partnership Sample Software Service</td></tr><tr><td>Number, street, and room or suite no. If a P.O. box, see instructions. 123 Fake Memorial Ave., Unit #1</td></tr><tr><td>City or town, state or province, country, and ZIP or foreign postal code Sample City, NY, 12345-6789</td></tr></table>\n\nD Employer identification number\n12-3456789\n\nE Date business started\n12/01/2000\n\nF Total assets\n(see instructions)\n$ 50,000.00\n\nG Check applicable boxes:\n\n(1) [x] Initial return\n\n(2) [ ] Final return\n\n(3) [x] Name change\n\n(4) [ ] Address change\n\n(5) [ ] Amended return\n\nH Check accounting method:\n\n(1) [x] Cash\n\n(2) [ ]\n\nAccrual\n\n(3)\n- [ ]\n\nOther (specify):\n[blank]\n\n1 Number of Schedules K-1. Attach one for each person who was a partner at any time during the tax year: 1\n[blank]\n\nCheck if Schedules C and M-3 are attached ......\n\n. partnership:\n\n(1) Check if . - Aggregated activities for section 465 at-risk purposes\n\n[blank]\n\nGrouped activities for section 469 passive activity purposes\n\n<table><tr><td colspan=\"6\">Caution: Include only trade or business income and expenses on lines 1a through 23 below. See instructions for more information.</td></tr><tr><td rowspan=\"8\">Income</td><td>1a</td><td colspan=\"2\">Gross receipts or sales 1,000.00 b Less returns and allowances 1,000.00 C Balance</td><td>1c</td><td>2,000.00</td></tr><tr><td>2</td><td colspan=\"2\">Cost of goods sold (attach Form 1125-A) . . . . . . . . . . . . . . . . . .</td><td>2</td><td>1,000.00</td></tr><tr><td>3</td><td colspan=\"2\">Gross profit. Subtract line 2 from line 1c . . . . . . . . . . . . . . . . . . .</td><td>3</td><td>1,000.00</td></tr><tr><td>4</td><td colspan=\"2\">Ordinary income (loss) from other partnerships, estates, and trusts (attach statement) . . . .</td><td>4</td><td>2,000.00</td></tr><tr><td>5</td><td colspan=\"2\">Net farm profit (loss) (attach Schedule F (Form 1040)) . . . . . . . . . . . . . .</td><td>5</td><td>3,000.00</td></tr><tr><td>6</td><td colspan=\"2\">Net gain (loss) from Form 4797, Part II, line 17 (attach Form 4797) . . . . . . . . . .</td><td>6</td><td>4,000.00</td></tr><tr><td>7</td><td colspan=\"2\">Other income (loss) (attach statement) . . . . . . . . . . . . . . . . . . .</td><td>7</td><td>5,000.00</td></tr><tr><td>8</td><td colspan=\"2\">Total income (loss). Combine lines 3 through 7 . . . . . . . . . . . . . . . .</td><td>8</td><td>15,000.00</td></tr><tr><td rowspan=\"15\">Deductions (see instructions for limitations)</td><td>9</td><td colspan=\"2\">Salaries and wages (other than to partners) (less employment credits) . . . . . . . . .</td><td>9</td><td>1,000.00</td></tr><tr><td>10</td><td colspan=\"2\">Guaranteed payments to partners . . . . . . . . . . . . . . . . . . . . .</td><td>10</td><td>2,000.00</td></tr><tr><td>11</td><td colspan=\"2\">Repairs and maintenance . . . . . . . . . . . . . . . . . . . . . . . .</td><td>11</td><td>3,000.00</td></tr><tr><td>12</td><td colspan=\"2\">Bad debts . . . . . . . . . . . . . . . . . . . . . . . . . . . . .</td><td>12</td><td>4,000.00</td></tr><tr><td>13</td><td colspan=\"2\">Rent . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .</td><td>13</td><td>5,000.00</td></tr><tr><td>14</td><td colspan=\"2\">Taxes and licenses . . . . . . . . . . . . . . . . . . . . . . . . . .</td><td>14</td><td>6,000.00</td></tr><tr><td>15</td><td colspan=\"2\">Interest (see instructions) . . . . . . . . . . . . . . . . . . . . . . . .</td><td>15</td><td>7,000.00</td></tr><tr><td>16a</td><td>Depreciation (if required, attach Form 4562) . . . . . . . . . .</td><td>16a 4,000.00</td><td></td><td></td></tr><tr><td>b</td><td>Less depreciation reported on Form 1125-A and elsewhere on return .</td><td>16b 4,000.00</td><td>16c</td><td>8,000.00</td></tr><tr><td>17</td><td colspan=\"2\">Depletion (Do not deduct oil and gas depletion.) . . . . . . . . . . . . . . .</td><td>17</td><td>9,000.00</td></tr><tr><td>18</td><td colspan=\"2\">Retirement plans, etc. . . . . . . . . . . . . . . . . . . . . . . . . .</td><td>18</td><td>10,000.00</td></tr><tr><td>19</td><td colspan=\"2\">Employee benefit programs . . . . . . . . . . . . . . . . . . . . . . .</td><td>19</td><td>11,000.00</td></tr><tr><td>20</td><td colspan=\"2\">Energy efficient commercial buildings deduction (attach Form 7205) . . . . . . . . . .</td><td>20</td><td>12,000.00</td></tr><tr><td>21</td><td colspan=\"2\">Other deductions (attach statement) . . . . . . . . . . . . . . . . . . . .</td><td>21</td><td>13,000.00</td></tr><tr><td>22</td><td colspan=\"2\">Total deductions. Add the amounts shown in the far right column for lines 9 through 21 . . .</td><td>22</td><td>91,000.00</td></tr><tr><td></td><td>23</td><td colspan=\"2\">Ordinary business income (loss). Subtract line 22 from line 8 . . . . . . . . . . .</td><td>23</td><td>-76,000.00</td></tr><tr><td rowspan=\"9\">and Payment</td><td>24</td><td colspan=\"2\">Interest due under the look-back method-completed long-term contracts (attach Form 8697) .</td><td>24</td><td>1,000.00</td></tr><tr><td>25</td><td colspan=\"2\">Interest due under the look-back method-income forecast method (attach Form 8866) . . .</td><td>25</td><td>2,000.00</td></tr><tr><td>26</td><td colspan=\"2\">BBA AAR imputed underpayment (see instructions) . . . . . . . . . . . . . . .</td><td>26</td><td>3,000.00</td></tr><tr><td>27</td><td colspan=\"2\">Other taxes (see instructions) . . . . . . . . . . . . . . . . . . . . . .</td><td>27</td><td>4,000.00</td></tr><tr><td>28</td><td colspan=\"2\">Total balance due. Add lines 24 through 27 . . . . . . . . . . . . . . . . .</td><td>28</td><td>10,000.00</td></tr><tr><td>29</td><td colspan=\"2\">Elective payment election amount from Form 3800 . . . . . . . . . . . . . . .</td><td>29</td><td>1,000.00</td></tr><tr><td>30</td><td colspan=\"2\">Payment (see instructions) . . . . . . . . . . . . . . . . . . . . . . .</td><td>30</td><td>0.00</td></tr><tr><td>31</td><td colspan=\"2\">Amount owed. If the sum of line 29 and line 30 is smaller than line 28, enter amount owed . .</td><td>31</td><td>0.00</td></tr><tr><td>32</td><td colspan=\"2\">Overpayment. If the sum of line 29 and line 30 is larger than line 28, enter overpayment . . .</td><td>32</td><td>0.00</td></tr></table>\n\n<table><tr><td rowspan=\"3\">Sign Here</td><td colspan=\"3\">Under penalties of perjury, I declare that I have examined this return, including accompanying schedules and statements, and to the best of my knowledge and belief, it is true, correct, and complete. Declaration of preparer (other than partner or limited liability company member) is based on all information of which preparer has any knowledge.</td></tr><tr><td>Sample Doe</td><td>01/01/2023</td><td rowspan=\"2\">May the IRS discuss this return with the preparer shown below? See instructions. [x] Yes [ ] No</td></tr><tr><td>Signature of partner or limited liability company member</td><td>Date</td></tr></table>\n\n<table><tr><td rowspan=\"3\">Paid Preparer Use Only</td><td>Print/Type preparer's name John Sample</td><td>Preparer's signature John Samole</td><td>Date 01/01/2023</td><td>Check [x] self-employed if</td><td>PTIN P00001234</td></tr><tr><td colspan=\"3\">Firm's name Sample Mortgage LLC</td><td colspan=\"2\">Firm's EIN 12-3456789</td></tr><tr><td colspan=\"3\">Firm's address 123 Sample Street Ave., Suite #12, Sample City, NY 12345-6789</td><td colspan=\"2\">Phone no. (800) 123-4567</td></tr></table>\n\nFor Paperwork Reduction Act Notice, see separate instructions.\n\nCat. No. 11390Z\n\nForm 1 065 (2023)\n\n<!-- doc_id=parse-01mad7tdpnqf79jxh470ndd6q6 -->",
+  "metadata": {
+    "job_id": "extract-01mad7tw4f24f0s8rv4y9zj01w",
+    "version": null,
+    "model_version": "extract-20261111",
+    "duration_ms": 53653,
+    "doc_id": "parse-01mad7tdpnqf79jxh470ndd6q6",
+    "credit_usage": 0.0,
+    "billing": {
+      "service_tier": "standard",
+      "total_credits": 3.8,
+      "input_markdown_chars": null,
+      "output_extraction_chars": null
+    },
+    "input_markdown_chars": 7911,
+    "output_extraction_chars": 2217,
+    "range_units": "unicode_codepoints",
+    "openapi_spec": "https://api.ade.landing.ai/openapi.json",
+    "filename": "inline_markdown.md",
+    "org_id": "u3z0u1hn4acl"
+  },
+  "output_ref": null,
+  "schema_violation_error": null,
+  "warnings": []
+}

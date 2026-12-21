@@ -2,11 +2,13 @@
 
 ---
 
-- **RENEWAL NUMBER**: [blank]
+RENEWAL NUMBER
 
 ---
 
-- **CROSS REFERENCE NUMBER**: **70 APR 380997**
+CROSS REFERENCE NUMBER
+
+**70 APR 380997**
 
 **NATIONAL INDEMNITY COMPANY**
 **OMAHA, NEBRASKA**
@@ -17,9 +19,9 @@
 - **ITEM ONE NAMED INSURED & ADDRESS**: NITTANY PARTY BUS SERVICES LLC<br>159 MALONE AVE<br>ALIQUIPPA, PA 15001
 
 **Producer**
-**Exchange Underwriters**
-**2111 North Franklin Drive, Suite 100**
-**Washington, PA 15301**
+Exchange Underwriters
+2111 North Franklin Drive, Suite 100
+Washington, PA 15301
 
 - **FORM OF NAMED INSURED'S BUSINESS**: LLC
 
@@ -28,8 +30,7 @@
 **POLICY PERIOD: Policy covers FROM** 10/01/2019 12:01 AM TO 10/01/2020 12:01 A.M. Standard Time at the Named Insured's Address stated above.
 
 **ITEM TWO - SCHEDULE OF COVERAGES AND COVERED AUTOS**
-
-This policy provides only those coverages where a charge is shown in the premium column below. Each of these coverages will apply only to those "autos" shown as covered "autos". "Autos" are shown as covered "autos" for a particular coverage by the entry of one or more of the symbols from the COVERED AUTO Section of the Business Auto Coverage Form next to the name of the coverage.
+This policy provides only those coverages where a charge is shown in the premium column below. Each of these coverages will apply only to those "autos" shown as covered "autos". "Autos" are shown as covered "autos" for a particular coverage by the entry of one or more of the symbols from the COVERED AUTO Section of the Business Auto Coverage Form next to the name of the coverage .
 
 <table>
 <tr><td>COVERAGES</td><td>COVERED AUTOS (Entry of one or more of the symbols from the COVERED AUTOS Section of the Business Auto Coverage Form shows which autos are covered autos)</td><td colspan="2">LIMIT OF INSURANCE<br>THE MOST WE WILL PAY FOR ANY ONE<br>ACCIDENT OR LOSS</td><td>PREMIUM</td></tr>
@@ -43,7 +44,7 @@ This policy provides only those coverages where a charge is shown in the premium
 <tr><td colspan="4">PHYSICAL DAMAGE INSURANCE</td><td>[illegible]</td></tr>
 <tr><td>COMPREHENSIVE COVERAGE</td><td>7</td><td colspan="2">$ See M 3912b (08/2001)</td><td>$ INCL</td></tr>
 <tr><td>SPECIFIED CAUSES OF LOSS</td><td></td><td colspan="2">$</td><td>$</td></tr>
-<tr><td>COLLISION COVERAGE</td><td>7</td><td colspan="2">$ See M 3912b (08/2001)</td><td>$ 1,381</td></tr>
+<tr><td>COLLISION COVERAGE *</td><td>7</td><td colspan="2">$ See M 3912b (08/2001)</td><td>$ 1,381</td></tr>
 <tr><td>TOWING AND LABOR</td><td></td><td colspan="2">$ Deductible FOR EACH COVERED AUTO</td><td>$</td></tr>
 <tr><td rowspan="2" colspan="3">FORMS AND ENDORSEMENTS CONTAINED IN THIS POLICY AT ITS INCEPTION<br>**See M4572 (12/1994)**</td><td>PREMIUM FOR ENDORSEMENTS</td><td>$</td></tr>
 <tr><td>ESTIMATED TOTAL PREMIUM</td><td>$ 7,173</td></tr>
@@ -54,7 +55,10 @@ This policy provides only those coverages where a charge is shown in the premium
 
 * THIS POLICY DOES NOT COVER COLLISION DAMAGE TO VEHICLES RENTED TO THE INSURED
 
-Countersigned At [blank] W. N. Tuscano Agency, Inc. Greensburg, PA By [blank]
+W. N. Tuscano Agency, Inc.
+Greensburg, PA
+
+Countersigned At [blank] By [blank]
 
 AUTHORIZED SIGNATURE
 
@@ -72,4 +76,4 @@ M-5605 (02/2011)
 
 President
 
-<!-- doc_id=parse-01m7rt921d81pwjjayr121nfr7 -->
+<!-- doc_id=parse-01mad4gkwcj7qjwrvmvshye1pz -->
