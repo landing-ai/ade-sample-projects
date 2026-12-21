@@ -600,7 +600,7 @@ It checks:
 - no credential- or rules-shaped path is in the change set
 - the personal-data sweep, literals **and** runs of digits
 
-A redacted folder needs `--rules` to be swept at all. Pass `--include` for anything else
+A redacted folder is swept for its originals only when you pass `--rules`, the same file you gave `redact.py`. `check` no longer fails without it, because the file is not kept and a later re-check cannot supply it, so passing it when you first ship a redacted folder is on you. Pass `--include` for anything else
 this document changed, such as a redaction script. Fix every failure.
 
 Then, by eye, since no script can:
