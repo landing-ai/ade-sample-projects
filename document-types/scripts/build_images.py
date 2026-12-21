@@ -433,6 +433,14 @@ def main() -> None:
         elif len(located) == 1:
             print(f"\n  All featured fields are on page {feature_page}, as declared.")
 
+    # Start from an empty images/: a re-run may feature other fields than the last one,
+    # and a crop left over from it would ship as if this run had produced it.
+    stale = sorted(images_dir.glob("*.png")) if images_dir.is_dir() else []
+    for png in stale:
+        png.unlink()
+    if stale:
+        print(f"\nRemoved {len(stale)} image(s) from the previous build of this run.")
+
     print("\nWriting images ...")
     pad = 0.0 if run.parse_model in UNPADDED else WORD_BOX_PAD
     unseen: list[str] = []

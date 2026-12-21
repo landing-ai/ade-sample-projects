@@ -4,10 +4,15 @@
     python document-types/scripts/batch_runs.py --parse pro --all
     python document-types/scripts/batch_runs.py --parse verity slug1 slug2 ...
     python document-types/scripts/batch_runs.py --parse verity --from-file slugs.txt
+    python document-types/scripts/batch_runs.py --parse pro --all --redo-before 2026-12-21
+
 
 Each folder gets the pinned snapshots from runs.py unless --parse / --extract name
 others. A folder that already holds the requested run is skipped, so an interrupted
-batch can be re-run. Logs go to --log-dir, one file per slug; the summary at the end
+batch can be re-run. --redo-before DATE re-runs a folder whose run was parsed before
+DATE: use it when a snapshot is updated without being renamed, so the new output has to
+replace the old under the same folder. It stays resumable, since a folder re-run today
+is no longer older than DATE. Logs go to --log-dir, one file per slug; the summary at the end
 lists credits, and each featured field that failed to ground or match.
 
 This spends credits: every folder is a parse and an extraction at standard tier.
@@ -16,6 +21,7 @@ This spends credits: every folder is a parse and an extraction at standard tier.
 from __future__ import annotations
 
 import argparse
+import datetime
 import json
 import subprocess
 import sys
@@ -23,18 +29,21 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from runs import COLLECTION, EXTRACT_MODEL, Run, parse_snapshot  # noqa: E402
+from runs import COLLECTION, EXTRACT_MODEL, Run, parse_ran_at, parse_snapshot  # noqa: E402
 
 SCRIPTS = Path(__file__).resolve().parent
 PY = sys.executable
 
 
-def one(slug: str, parse: str, extract: str, log_dir: Path) -> dict:
+def one(slug: str, parse: str, extract: str, log_dir: Path,
+        redo_before: datetime.datetime | None = None) -> dict:
     folder = COLLECTION / slug
     run = Run(folder, parse, extract)
     log = log_dir / f"{slug}.log"
     result = {"slug": slug, "status": "ok", "log": str(log)}
-    if run.grounding_json.is_file():
+    ran_at = parse_ran_at(run)
+    stale = redo_before is not None and ran_at is not None and ran_at < redo_before
+    if run.grounding_json.is_file() and not stale:
         result["status"] = "skipped (run exists)"
     else:
         with log.open("w") as fh:
@@ -78,6 +87,9 @@ def main() -> None:
     parser.add_argument("--workers", type=int, default=6)
     parser.add_argument("--log-dir", required=True)
     parser.add_argument("--summary", help="write the results as JSON here")
+    parser.add_argument("--redo-before", metavar="YYYY-MM-DD",
+                        help="re-run folders whose run was parsed before this date (UTC), "
+                             "replacing it in place")
     args = parser.parse_args()
 
     slugs = list(args.slugs)
@@ -88,12 +100,14 @@ def main() -> None:
     if not slugs:
         parser.error("name slugs, --from-file or --all")
     parse = parse_snapshot(args.parse)
+    redo_before = (datetime.datetime.strptime(args.redo_before, "%Y-%m-%d")
+                   .replace(tzinfo=datetime.timezone.utc) if args.redo_before else None)
     log_dir = Path(args.log_dir)
     log_dir.mkdir(parents=True, exist_ok=True)
 
     results = []
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
-        futures = {pool.submit(one, s, parse, args.extract, log_dir): s for s in slugs}
+        futures = {pool.submit(one, s, parse, args.extract, log_dir, redo_before): s for s in slugs}
         for fut in as_completed(futures):
             r = fut.result()
             results.append(r)
