@@ -199,7 +199,10 @@ def check_runs(folder: Path, manifest: dict) -> list[str]:
         if run.parse_json.is_file() and run.extract_json.is_file():
             parse_job = json.loads(run.parse_json.read_text()).get("metadata", {}).get("job_id")
             doc_id = json.loads(run.extract_json.read_text()).get("metadata", {}).get("doc_id")
-            if parse_job and doc_id and parse_job != doc_id:
+            if not parse_job or not doc_id:
+                fail.append(f"{where}: cannot tie extract.json to parse.json "
+                            f"(parse job_id {parse_job!r}, extract doc_id {doc_id!r})")
+            elif parse_job != doc_id:
                 fail.append(f"{where}: extract.json was made from parse job {doc_id}, "
                             f"but parse.json is job {parse_job}; re-run the extraction")
         if (run.parse_model, run.extract_model) not in recorded:

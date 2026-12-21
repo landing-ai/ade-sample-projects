@@ -29,7 +29,8 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from runs import COLLECTION, EXTRACT_MODEL, Run, parse_ran_at, parse_snapshot  # noqa: E402
+from runs import (COLLECTION, EXTRACT_MODEL, Run, is_complete, parse_ran_at,  # noqa: E402
+                  parse_snapshot)
 
 SCRIPTS = Path(__file__).resolve().parent
 PY = sys.executable
@@ -43,7 +44,7 @@ def one(slug: str, parse: str, extract: str, log_dir: Path,
     result = {"slug": slug, "status": "ok", "log": str(log)}
     ran_at = parse_ran_at(run)
     stale = redo_before is not None and ran_at is not None and ran_at < redo_before
-    if run.grounding_json.is_file() and not stale:
+    if is_complete(run) and not stale:
         result["status"] = "skipped (run exists)"
     else:
         with log.open("w") as fh:

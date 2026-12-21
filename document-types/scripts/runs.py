@@ -76,6 +76,19 @@ def parse_ran_at(run: "Run") -> datetime.datetime | None:
     return job_time(job_id) if job_id else None
 
 
+def is_complete(run: "Run") -> bool:
+    """Parse, extraction and images all from one pass: the extraction was made from the
+    parse it sits under, and grounding.json was written after it. A re-run that stopped
+    partway (new parse, old extraction, or no grounding yet) is not complete."""
+    if not (run.parse_json.is_file() and run.extract_json.is_file()
+            and run.grounding_json.is_file()):
+        return False
+    job_id = (json.loads(run.parse_json.read_text(encoding="utf-8")).get("metadata") or {}).get("job_id")
+    doc_id = (json.loads(run.extract_json.read_text(encoding="utf-8")).get("metadata") or {}).get("doc_id")
+    return (bool(job_id) and job_id == doc_id
+            and run.grounding_json.stat().st_mtime >= run.extract_json.stat().st_mtime)
+
+
 def family(parse_model: str) -> str:
     """dpt-3-verity-20261111 -> verity"""
     parts = parse_model.split("-")
