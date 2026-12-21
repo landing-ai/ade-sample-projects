@@ -27,16 +27,21 @@
       "occurrence": 0
     },
     {
-      "path": "report.specimen_type",
-      "label": "Specimen type",
-      "occurrence": 0
-    },
-    {
       "path": "report.laboratory",
       "label": "Laboratory"
+    },
+    {
+      "path": "food_results[68].result",
+      "label": "Gluten IgG result",
+      "large_box": "Pro parses the 87-food results grid as a single figure, so every grid value boxes the whole grid"
+    },
+    {
+      "path": "food_results[73].result",
+      "label": "Peanut IgG result",
+      "large_box": "Pro parses the 87-food results grid as a single figure, so every grid value boxes the whole grid"
     }
   ],
-  "notes": "Features page 1, the hard page, by the document owner's decision: the header plus one value from the 87-food results grid. DPT-3 parses the whole grid as a single figure and writes its own table into the figure description, so every grid value, and the Total IgE panel, grounds to the entire grid rather than its cell. Gluten 3+ is featured to show extraction from that layout; its box is the whole grid, and its range lands one cell over in the generated table (the color word), so build_images.py warns that the value is not in the boxed text. No second grid value is featured because it would render the identical crop. The generated table also carries two wrong results, Tomato (printed VL, parsed 0) and Pear (printed 0, parsed VL), so extraction is 85 of 87 correct. specimen_type is not featured because it shares a line with test_name. The patient is the specimen 'SAMPLE PATIENT', not a real person. The folder was first named food-allergy-report; the report itself says IgG responses are distinct from IgE food allergy reactions, so the slug names what it is.",
+  "notes": "Features page 1, the hard page: the header plus the Gluten (3+) and Peanut (0) results from the 87-food IgG grid. DPT-3 Pro parses the whole grid as a single figure and writes its own table into the figure description, so every grid value, and the Total IgE panel, grounds to the entire grid rather than its cell; both featured results therefore box the whole grid. On dpt-3-pro-20261111 (December 2026 run) all 87 results match the printed report, including Tomato (VL) and Pear (0), which the 20260710 run had misread. Not run on Verity: this lab report is not treated as a Verity document (Verity runs were removed in December 2026). specimen_type is not featured because it shares a line with test_name. The patient is the specimen 'SAMPLE PATIENT', not a real person. The folder was first named food-allergy-report; the report itself says IgG responses are distinct from IgE food allergy reactions, so the slug names what it is.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",
@@ -55,24 +60,6 @@
       "service_tier": "standard",
       "parse_credits": 5.7,
       "extract_credits": 8.3
-    },
-    {
-      "parse_model": "dpt-3-verity-20261111",
-      "extract_model": "extract-20261111",
-      "path": "runs/dpt-3-verity-20261111/extract-20261111",
-      "pages": 4,
-      "service_tier": "standard",
-      "parse_credits": 1.8,
-      "extract_credits": 7.7
-    },
-    {
-      "parse_model": "dpt-3-verity-20261125",
-      "extract_model": "extract-20261111",
-      "path": "runs/dpt-3-verity-20261125/extract-20261111",
-      "pages": 4,
-      "service_tier": "standard",
-      "parse_credits": 1.7,
-      "extract_credits": 7.5
     }
   ]
 }
