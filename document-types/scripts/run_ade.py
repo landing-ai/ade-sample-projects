@@ -168,6 +168,16 @@ def main() -> None:
         parse_model = resolved(parse_result, parse_model, "parse")
 
         parse_dir = folder / "runs" / parse_model
+        # Re-parsing under a snapshot that is already here replaces that parse, and every
+        # extraction filed under it was made from the old markdown. The one about to be
+        # written is replaced too; any other has to be re-run or removed (ship.py fails
+        # an extraction whose doc_id is not the parse job it sits under).
+        if (parse_dir / "parse.json").is_file():
+            print(f"  replacing the existing runs/{parse_model}/ parse")
+            for old in sorted(parse_dir.glob("*/extract.json")):
+                if old.parent.name != extract_snapshot(args.extract):
+                    print(f"  WARNING: runs/{parse_model}/{old.parent.name}/ was extracted from "
+                          "the replaced parse; re-run it with --extract-only or delete it")
         parse_dir.mkdir(parents=True, exist_ok=True)
         write_json(parse_result, parse_dir / "parse.json")
         # Keep the trailing `doc_id` comment: v2 Extract reads it to link the extraction

@@ -193,6 +193,18 @@ def check_runs(folder: Path, manifest: dict) -> list[str]:
                 if ran != expected:
                     fail.append(f"{where}: {run.rel(path)} was produced by {ran}, "
                                 f"but is filed under {expected}")
+        # An extraction belongs to the parse it sits under. When a snapshot is re-run in
+        # place, an extraction left from the earlier parse would pair new markdown
+        # with ranges into the old one.
+        if run.parse_json.is_file() and run.extract_json.is_file():
+            parse_job = json.loads(run.parse_json.read_text()).get("metadata", {}).get("job_id")
+            doc_id = json.loads(run.extract_json.read_text()).get("metadata", {}).get("doc_id")
+            if not parse_job or not doc_id:
+                fail.append(f"{where}: cannot tie extract.json to parse.json "
+                            f"(parse job_id {parse_job!r}, extract doc_id {doc_id!r})")
+            elif parse_job != doc_id:
+                fail.append(f"{where}: extract.json was made from parse job {doc_id}, "
+                            f"but parse.json is job {parse_job}; re-run the extraction")
         if (run.parse_model, run.extract_model) not in recorded:
             fail.append(f"{where}: not listed under \"runs\" in manifest.json")
         # The featured fields are chosen for the current snapshots. Older runs stay as

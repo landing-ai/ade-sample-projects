@@ -19,6 +19,7 @@ with nothing in the file names to say so.
 
 from __future__ import annotations
 
+import datetime
 import json
 import sys
 from dataclasses import dataclass
@@ -30,9 +31,11 @@ COLLECTION = REPO_ROOT / "document-types" / "collection"
 # The snapshots new runs use. Change these deliberately, never to an alias.
 PARSE_MODELS = {
     "pro": "dpt-3-pro-20261111",
-    "verity": "dpt-3-verity-20261111",
+    "verity": "dpt-3-verity-20261125",
 }
 EXTRACT_MODEL = "extract-20261111"
+
+ULID = "0123456789abcdefghjkmnpqrstvwxyz"
 
 
 def parse_snapshot(name: str) -> str:
@@ -53,6 +56,39 @@ def extract_snapshot(name: str) -> str:
     if not name.startswith("extract-"):
         sys.exit(f"Unknown extract model {name!r}.")
     return name
+
+
+def job_time(job_id: str) -> datetime.datetime:
+    """Creation time encoded in a job ID's ULID (the 10 characters after the prefix).
+    A snapshot can be updated without being renamed, so this, not the folder name, is
+    what tells two runs filed under the same snapshot apart."""
+    ms = 0
+    for ch in job_id.split("-", 1)[1][:10]:
+        ms = ms * 32 + ULID.index(ch)
+    return datetime.datetime.fromtimestamp(ms / 1000, datetime.timezone.utc)
+
+
+def parse_ran_at(run: "Run") -> datetime.datetime | None:
+    """When the run's parse job was created, or None when there is no parse yet."""
+    if not run.parse_json.is_file():
+        return None
+    job_id = (json.loads(run.parse_json.read_text(encoding="utf-8")).get("metadata") or {}).get("job_id")
+    return job_time(job_id) if job_id else None
+
+
+def is_complete(run: "Run") -> bool:
+    """Parse, extraction and images all from one pass: the extraction was made from the
+    parse it sits under, and grounding.json was written after it. A re-run that stopped
+    partway (new parse, old extraction, or no grounding yet) is not complete."""
+    if not (run.parse_json.is_file() and run.parse_md.is_file()
+            and run.extract_json.is_file()
+            and run.grounding_json.is_file()
+            and any(run.images_dir.glob("page-*.png"))):
+        return False
+    job_id = (json.loads(run.parse_json.read_text(encoding="utf-8")).get("metadata") or {}).get("job_id")
+    doc_id = (json.loads(run.extract_json.read_text(encoding="utf-8")).get("metadata") or {}).get("doc_id")
+    return (bool(job_id) and job_id == doc_id
+            and run.grounding_json.stat().st_mtime >= run.extract_json.stat().st_mtime)
 
 
 def family(parse_model: str) -> str:
