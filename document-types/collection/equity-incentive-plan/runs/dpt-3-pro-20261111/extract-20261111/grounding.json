@@ -1,109 +1,109 @@
 {
   "parse_model": "dpt-3-pro-20261111",
   "extract_model": "extract-20261111",
-  "feature_page": 5,
+  "feature_page": 1,
   "page_count": 18,
   "preview_pages": [
     1,
-    5,
     6,
+    9,
     12
   ],
   "fields": [
     {
-      "path": "share_reserve.total_shares_reserved",
-      "label": "Shares reserved",
-      "value": 38000000,
-      "page": 5,
-      "box": {
-        "xmin": 0.1471,
-        "ymin": 0.76295,
-        "xmax": 0.88007,
-        "ymax": 0.90628
-      },
-      "range": {
-        "end": 20725,
-        "start": 19780
-      },
-      "occurrence": 0,
-      "matched": true,
-      "image": "share_reserve-total_shares_reserved.png"
-    },
-    {
-      "path": "share_reserve.incentive_stock_option_limit",
-      "label": "Incentive stock option limit",
-      "value": 38000000,
-      "page": 5,
-      "box": {
-        "xmin": 0.1471,
-        "ymin": 0.76295,
-        "xmax": 0.88007,
-        "ymax": 0.90628
-      },
-      "range": {
-        "end": 20725,
-        "start": 19780
-      },
-      "occurrence": 0,
-      "matched": true,
-      "image": "share_reserve-incentive_stock_option_limit.png"
-    },
-    {
-      "path": "share_reserve.full_value_award_ratios[2].shares_counted",
-      "label": "Full-value award counting ratio",
-      "value": 1.69,
-      "page": 5,
-      "box": {
-        "xmin": 0.73243,
-        "ymin": 0.86461,
-        "xmax": 0.76418,
-        "ymax": 0.87719
-      },
-      "range": {
-        "end": 20526,
-        "start": 20522
-      },
-      "occurrence": 0,
-      "matched": true,
-      "image": "share_reserve-full_value_award_ratios-2-shares_counted.png"
-    },
-    {
-      "path": "share_reserve.full_value_award_ratios[2].period_start",
-      "label": "Ratio effective from",
+      "path": "restatement_date",
+      "label": "Restated as of",
       "value": "May 6, 2026",
-      "page": 5,
+      "page": 1,
       "box": {
-        "xmin": 0.57537,
-        "ymin": 0.86461,
-        "xmax": 0.66965,
-        "ymax": 0.87719
+        "xmin": 0.45459,
+        "ymin": 0.14406,
+        "xmax": 0.54518,
+        "ymax": 0.15664
       },
       "range": {
-        "end": 20510,
-        "start": 20499
+        "end": 104,
+        "start": 93
       },
       "occurrence": 0,
       "matched": true,
-      "image": "share_reserve-full_value_award_ratios-2-period_start.png"
+      "image": "restatement_date.png"
     },
     {
-      "path": "director_annual_award_limit",
-      "label": "Director annual award cap",
-      "value": 750000,
-      "page": 5,
+      "path": "award_types[1]",
+      "label": "Award type",
+      "value": "Stock Appreciation Right",
+      "page": 1,
       "box": {
-        "xmin": 0.11769,
-        "ymin": 0.34001,
-        "xmax": 0.87674,
-        "ymax": 0.52685
+        "xmin": 0.32462,
+        "ymin": 0.33667,
+        "xmax": 0.50781,
+        "ymax": 0.34925
       },
       "range": {
-        "end": 18591,
-        "start": 17308
+        "end": 883,
+        "start": 859
       },
       "occurrence": 0,
       "matched": true,
-      "image": "director_annual_award_limit.png"
+      "image": "award_types-1.png"
+    },
+    {
+      "path": "award_types[3]",
+      "label": "Award type",
+      "value": "Restricted Share Unit",
+      "page": 1,
+      "box": {
+        "xmin": 0.64295,
+        "ymin": 0.33667,
+        "xmax": 0.80263,
+        "ymax": 0.34925
+      },
+      "range": {
+        "end": 924,
+        "start": 903
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "award_types-3.png"
+    },
+    {
+      "path": "award_types[5]",
+      "label": "Award type",
+      "value": "Cash Incentive Award",
+      "page": 1,
+      "box": {
+        "xmin": 0.25278,
+        "ymin": 0.35122,
+        "xmax": 0.41619,
+        "ymax": 0.3638
+      },
+      "range": {
+        "end": 963,
+        "start": 943
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "award_types-5.png"
+    },
+    {
+      "path": "change_in_control_ownership_threshold_percent",
+      "label": "Change-in-control threshold (%)",
+      "value": 30,
+      "page": 1,
+      "box": {
+        "xmin": 0.69623,
+        "ymin": 0.61579,
+        "xmax": 0.72893,
+        "ymax": 0.62837
+      },
+      "range": {
+        "end": 2085,
+        "start": 2083
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "change_in_control_ownership_threshold_percent.png"
     }
   ]
 }
