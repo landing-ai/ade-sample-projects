@@ -111,11 +111,15 @@ def locate(parse: dict, field_range: dict) -> tuple[int, dict] | None:
 
         page = grounding["page"]
 
-        atomic = block.get("atomic_grounding") or []
-        tight = union_box(
-            a["box"] for a in atomic
-            if a.get("range") and overlaps(a["range"], field_range)
-        )
+        # A word the parser could not place comes back with the whole block's box as its
+        # own (DPT-3 Pro does this for under 1% of words; Verity almost never). One such
+        # word turns a value's box into the block's, so skip them when the field has any
+        # word that was placed. When none was, the block box below is all there is, and
+        # ship.py's box-size check stops it reaching a page.
+        atomic = [a for a in block.get("atomic_grounding") or []
+                  if a.get("range") and overlaps(a["range"], field_range)]
+        placed = [a for a in atomic if a.get("box") != grounding.get("box")]
+        tight = union_box(a["box"] for a in (placed or atomic))
         if tight:
             return page, tight
 

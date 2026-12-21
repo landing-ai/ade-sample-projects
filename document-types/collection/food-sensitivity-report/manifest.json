@@ -32,9 +32,8 @@
       "occurrence": 0
     },
     {
-      "path": "food_results[68].result",
-      "label": "Gluten result (from the results grid)",
-      "occurrence": 0
+      "path": "report.laboratory",
+      "label": "Laboratory"
     }
   ],
   "notes": "Features page 1, the hard page, by the document owner's decision: the header plus one value from the 87-food results grid. DPT-3 parses the whole grid as a single figure and writes its own table into the figure description, so every grid value, and the Total IgE panel, grounds to the entire grid rather than its cell. Gluten 3+ is featured to show extraction from that layout; its box is the whole grid, and its range lands one cell over in the generated table (the color word), so build_images.py warns that the value is not in the boxed text. No second grid value is featured because it would render the identical crop. The generated table also carries two wrong results, Tomato (printed VL, parsed 0) and Pear (printed 0, parsed VL), so extraction is 85 of 87 correct. specimen_type is not featured because it shares a line with test_name. The patient is the specimen 'SAMPLE PATIENT', not a real person. The folder was first named food-allergy-report; the report itself says IgG responses are distinct from IgE food allergy reactions, so the slug names what it is.",

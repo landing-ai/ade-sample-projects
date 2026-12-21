@@ -10,23 +10,23 @@
   ],
   "fields": [
     {
-      "path": "ein",
-      "label": "Employer Identification Number",
-      "value": "88-8888888",
+      "path": "issuer.agency",
+      "label": "Issuing agency",
+      "value": "Internal Revenue Service",
       "page": 1,
       "box": {
-        "xmin": 0.4058,
-        "ymin": 0.08179,
-        "xmax": 0.93784,
-        "ymax": 0.3292
+        "xmin": 0.13237,
+        "ymin": 0.08139,
+        "xmax": 0.36504,
+        "ymax": 0.09397
       },
       "range": {
-        "end": 203,
-        "start": 193
+        "end": 81,
+        "start": 57
       },
       "occurrence": 0,
       "matched": true,
-      "image": "ein.png"
+      "image": "issuer-agency.png"
     },
     {
       "path": "entity.legal_name",
@@ -48,42 +48,42 @@
       "image": "entity-legal_name.png"
     },
     {
-      "path": "notice.notice_number",
-      "label": "Notice number",
-      "value": "CP 575 A",
+      "path": "issuer.office_address",
+      "label": "IRS office address",
+      "value": "CINCINNATI OH 45999-0023",
       "page": 1,
       "box": {
-        "xmin": 0.4058,
-        "ymin": 0.08179,
-        "xmax": 0.93784,
-        "ymax": 0.3292
+        "xmin": 0.13237,
+        "ymin": 0.09397,
+        "xmax": 0.37937,
+        "ymax": 0.10654
       },
       "range": {
-        "end": 248,
-        "start": 240
+        "end": 106,
+        "start": 82
       },
       "occurrence": 0,
       "matched": true,
-      "image": "notice-notice_number.png"
+      "image": "issuer-office_address.png"
     },
     {
-      "path": "notice.form",
-      "label": "Application form",
-      "value": "SS-4",
+      "path": "required_filings[0].due_date",
+      "label": "First filing due date",
+      "value": "12/12/2525",
       "page": 1,
       "box": {
-        "xmin": 0.4058,
-        "ymin": 0.08179,
-        "xmax": 0.93784,
-        "ymax": 0.3292
+        "xmin": 0.59921,
+        "ymin": 0.66321,
+        "xmax": 0.6956,
+        "ymax": 0.67578
       },
       "range": {
-        "end": 215,
-        "start": 211
+        "end": 1700,
+        "start": 1690
       },
       "occurrence": 0,
       "matched": true,
-      "image": "notice-form.png"
+      "image": "required_filings-0-due_date.png"
     },
     {
       "path": "required_filings[0].form",

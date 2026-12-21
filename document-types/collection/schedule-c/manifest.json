@@ -37,9 +37,8 @@
       "occurrence": 0
     },
     {
-      "path": "line_31_net_profit_or_loss",
-      "label": "Net profit (line 31)",
-      "occurrence": 0
+      "path": "expenses.line_29_tentative_profit",
+      "label": "Tentative profit (line 29)"
     }
   ],
   "notes": "The request had no feature_page or fields keys; its notes suggested business name, line 1 gross receipts, line 7 gross income, line 28 total expenses and line 31 net profit, preferring Part I and the summary lines over the two-column Part II grid. All five ground ok on page 1 and shipped as suggested. The story runs down the page from the business to its bottom line: ENERGY BUILD takes in 35,235, spends 10,907 and nets 24,328. 35,235 is printed on lines 1, 3, 5 and 7, and lines 1 and 7 each ground to their own amount cell. No person is featured. Page 2 (Parts III to V) is blank on the form and is kept so the folder holds the complete schedule. Known extraction faults, left visible: blank amount lines extract as 0 rather than null; line 32 (at risk) extracts as all_at_risk and line J (filed required 1099s) as false, although both boxes on each line are unchecked and the parse reads them as [ ]. One extraction-only rerun with descriptions asking for null on unchecked boxes and empty cells changed nothing. None of these is featured.",

@@ -36,9 +36,8 @@
   ],
   "fields": [
     {
-      "path": "participants.total_beginning_of_year",
-      "label": "Participants at start of year (line 5)",
-      "occurrence": 0
+      "path": "participants.active_beginning_of_year",
+      "label": "Active participants (beginning of year)"
     },
     {
       "path": "participants.active_end_of_year",
@@ -46,14 +45,12 @@
       "occurrence": 0
     },
     {
-      "path": "participants.total_end_of_year",
-      "label": "Total participants (6f)",
-      "occurrence": 0
+      "path": "participants.with_account_balances_beginning_of_year",
+      "label": "Participants with account balances (beginning of year)"
     },
     {
-      "path": "participants.with_account_balances_end_of_year",
-      "label": "Participants with account balances (6g(2))",
-      "occurrence": 0
+      "path": "pension_feature_codes[0]",
+      "label": "Pension feature code"
     },
     {
       "path": "schedules_attached[1]",

@@ -29,8 +29,8 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from runs import (COLLECTION, EXTRACT_MODEL, Run, is_complete, parse_ran_at,  # noqa: E402
-                  parse_snapshot)
+from runs import (COLLECTION, EXTRACT_MODEL, Run, box_area, is_complete,  # noqa: E402
+                  oversized, parse_ran_at, parse_snapshot)
 
 SCRIPTS = Path(__file__).resolve().parent
 PY = sys.executable
@@ -62,10 +62,10 @@ def one(slug: str, parse: str, extract: str, log_dir: Path,
     if run.grounding_json.is_file():
         g = json.loads(run.grounding_json.read_text())
         manifest = json.loads((folder / "manifest.json").read_text())
-        wanted = [f["path"] for f in manifest.get("fields", [])]
+        specs = {f["path"]: f for f in manifest.get("fields", [])}
         got = {f["path"]: f for f in g.get("fields", [])}
         problems = []
-        for path in wanted:
+        for path, spec in specs.items():
             f = got.get(path)
             if f is None:
                 problems.append(f"{path}: not located")
@@ -73,6 +73,8 @@ def one(slug: str, parse: str, extract: str, log_dir: Path,
                 problems.append(f"{path}: OFF")
             elif f.get("page") != manifest.get("feature_page"):
                 problems.append(f"{path}: page {f.get('page')}")
+            elif oversized(spec, f["box"]):
+                problems.append(f"{path}: box {box_area(f['box']):.0%} of page")
         result["problems"] = problems
     return result
 

@@ -47,7 +47,7 @@ import pymupdf
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pdfmeta  # noqa: E402
 import build_readme  # noqa: E402
-from runs import is_current, occurrence_for, runs_in  # noqa: E402
+from runs import box_area, is_current, occurrence_for, oversized, runs_in  # noqa: E402
 
 REQUIRED = ["manifest.json", "schema.json", "README.md"]
 # Output names from before runs/ existed. A folder still holding them was not migrated.
@@ -224,6 +224,10 @@ def check_runs(folder: Path, manifest: dict) -> list[str]:
                 elif x.get("page") != page:
                     fail.append(f"{where}: featured field {spec['path']} is on page "
                                 f"{x.get('page')}, feature_page is {page}")
+                elif oversized(spec, x["box"]):
+                    fail.append(f"{where}: featured field {spec['path']} boxes "
+                                f"{box_area(x['box']):.0%} of the page, probably a whole "
+                                "block; pick another field, or say why in \"large_box\"")
     return fail
 
 
