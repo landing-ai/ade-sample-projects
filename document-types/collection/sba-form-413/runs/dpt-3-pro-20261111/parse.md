@@ -11,15 +11,15 @@ The purpose of this form is to collect information about the Business Applicant 
 
 To complete this form
 
-1) Check all that apply.
-2) Complete the form in its entirety (attached a separate sheet, if necessary)
-3) Review the applicable certifications and sign (spousal signature, if required)
+   1) Check all that apply.
+   2) Complete the form in its entirety (attached a separate sheet, if necessary)
+   3) Review the applicable certifications and sign (spousal signature, if required)
 
 - [x] 7(a) loan / 504 loan / Surety Bonds
 
 Complete this form for: (1) each proprietor; (2) general partner; (3) managing member of a limited liability company (LLC); (4) each owner of 20% or more of the equity of the Applicant; and (5) any person providing a guaranty on the loan (including the assets and liabilities of the owner's spouse and any minor children).
 
-Return completed form to:
+**Return completed form to:**
 **For 7(a) loans:** the Lender processing the application for SBA guaranty
 **For 504 loans:** the Certified Development Company (CDC) processing the application for SBA guaranty
 **For Surety Bonds**: the Surety Company or Agent processing the application for surety bond guarantee
@@ -28,7 +28,7 @@ Return completed form to:
 
 Complete this form for: (1) each applicant; (2) each general partner; (3) each managing member of a limited liability company (LLC); (4) each owner of 20% or more of the equity of the Applicant business; and (5) any person providing an unlimited guaranty on the loan.
 
-**Return completed form to: Disaster Processing and Disbursement Center at 14925 Kingsport Road, Fort Worth, TX 76155-2243 or FAX to 1-202-481-1505 or [disasterloans@sba.gov](mailto:disasterloans@sba.gov)**
+**Return completed form to: Disaster Processing and Disbursement Center at 14925 Kingsport Road, Fort Worth, TX 76155-2243 or FAX to 1-202-481-1505 or disasterloans@sba.gov**
 
 - [ ] Women Owned Small Business (WOSB) Federal Contracting Program
 
@@ -50,48 +50,57 @@ Page 1
 
 <!-- PAGE BREAK -->
 
-<table>
-<tr><td>Name Jane Q Sample</td><td>**Business Phone** <i>(xxx-xxx-xxxx)</i> (605) 555-0131</td></tr>
-<tr><td>Home Address 100 Main St.</td><td>**Home Phone** <i>(xxx-xxx-xxxx)</i> (605) 555-0169</td></tr>
-<tr><td colspan="2">**City, State, &amp; Zip Code** Anytown, SD 57000</td></tr>
-<tr><td>Business Name of Applicant/Borrower Sample Bookstore</td><td></td></tr>
-<tr><td colspan="2">**Business Address** *(if different than home address)* 200 MAIN ST, Anytown, SD 57000</td></tr>
-<tr><td colspan="2">**Business Type:** [ ] **Corporation** [ ] **S-Corp.** [ ] **LLC** [ ] **Partnership** [x] **Sole Proprietor** *(does not apply to ODA applicant)*</td></tr>
-<tr><td colspan="2">**This information is current as of [month/day/year]** 01/01/2023<br>*(within 90 days of submission for 7(a)/504/SBG/ODA/WOSB or within 30 days of submission for 8(a) BD)*</td></tr>
-<tr><td colspan="2">**WOSB applicant only, Married** [ ] Yes [ ] No</td></tr>
-</table>
+- **Name**: Jane Q Sample
+- **Business Phone** (xxx-xxx-xxxx): (605) 555-0131
+- **Home Address**: 100 Main St.
+- **Home Phone** (xxx-xxx-xxxx): (605) 555-0169
+- **City, State, & Zip Code**: Anytown, SD 57000
+- **Business Name of Applicant/Borrower**: Sample Bookstore
+- **Business Address** (if different than home address): 200 MAIN ST, Anytown, SD 57000
+- **Business Type**:
+  - [ ] Corporation
+  - [ ] S-Corp.
+  - [ ] LLC
+  - [ ] Partnership
+  - [x] Sole Proprietor (does not apply to ODA applicant)
+- **This information is current as of [month/day/year]**: 01/01/2023<br>(within 90 days of submission for 7(a)/504/SBG/ODA/WOSB or within 30 days of submission for 8(a) BD)
+- **WOSB applicant only, Married**:
+  - [ ] Yes
+  - [ ] No
 
-<table>
-<tr><td>ASSETS</td><td>(Omit Cents)</td><td>LIABILITIES</td><td>(Omit Cents)</td></tr>
-<tr><td>Cash on Hand &amp; in banks...</td><td>$ 5,000</td><td>Accounts Payable...</td><td>$ 0</td></tr>
-<tr><td>Savings Accounts...</td><td>$ 15,000</td><td>Notes Payable to Banks and Others...</td><td>$ 0</td></tr>
-<tr><td>IRA or Other Retirement Account...</td><td>$ 0</td><td>(Describe in Section 2)</td><td></td></tr>
-<tr><td>(Describe in Section 5)</td><td></td><td>Installment Account (Auto)...</td><td>$ 0</td></tr>
-<tr><td>Accounts &amp; Notes Receivable...</td><td>$ 0</td><td>Mo. Payments $ 0</td><td></td></tr>
-<tr><td>(Describe in Section 5)</td><td></td><td>Installment Account (Other)...................</td><td>$ 0</td></tr>
-<tr><td>Life Insurance – Cash Surrender Value Only...</td><td>$ 0</td><td>Mo. Payments    $ 0</td><td></td></tr>
-<tr><td>(Describe in Section 8)</td><td></td><td>Loan(s) Against Life Insurance.................</td><td>$ 0</td></tr>
-<tr><td>Stocks and Bonds...</td><td>$ 0</td><td>Mortgages on Real Estate.................</td><td>$ 0</td></tr>
-<tr><td>(Describe in Section 3)</td><td></td><td>(Describe in Section 4)</td><td></td></tr>
-<tr><td>Real Estate...</td><td>$ 0</td><td>Unpaid Taxes.........................................</td><td>$ 0</td></tr>
-<tr><td>(Describe in Section 4)</td><td></td><td>(Describe in Section 6)</td><td></td></tr>
-<tr><td>Automobiles...</td><td>$ 3,000</td><td>Other Liabilities...</td><td>$ 0</td></tr>
-<tr><td>(Describe in Section 5, and include</td><td></td><td>(Describe in Section 7)</td><td></td></tr>
-<tr><td>Year/Make/Model)</td><td></td><td>Total Liabilities...</td><td>$ 0</td></tr>
-<tr><td>Other Personal Property...</td><td>$ 0</td><td>Net Worth...</td><td>$ 23,000</td></tr>
-<tr><td>(Describe in Section 5)<br>Other Assets...</td><td>$ 0</td><td>Total</td><td>$ 23,000</td></tr>
-<tr><td>(Describe in Section 5)<br>Total</td><td>$ 23,000</td><td colspan="2">Must equal total in assets column.</td></tr>
-</table>
+- **ASSETS** (Omit Cents)
+- **Cash on Hand & in banks**: $ 5,000
+- **Savings Accounts**: $ 15,000
+- **IRA or Other Retirement Account**: $ 0<br>(Describe in Section 5)
+- **Accounts & Notes Receivable**: $ 0<br>(Describe in Section 5)
+- **Life Insurance - Cash Surrender Value Only**: $ 0<br>(Describe in Section 8)
+- **Stocks and Bonds**: $ 0<br>(Describe in Section 3)
+- **Real Estate**: $ 0<br>(Describe in Section 4)
+- **Automobiles**: $ 3,000<br>(Describe in Section 5, and include Year/Make/Model)
+- **Other Personal Property**: $ 0<br>(Describe in Section 5)
+- **Other Assets**: $ 0<br>(Describe in Section 5)
+- **Total**: $ 23,000
+- **LIABILITIES** (Omit Cents)
+- **Accounts Payable**: $ 0
+- **Notes Payable to Banks and Others**: $ 0<br>(Describe in Section 2)
+- **Installment Account (Auto)**: $ 0<br>Mo. Payments $ 0
+- **Installment Account (Other)**: $ 0<br>Mo. Payments $ 0
+- **Loan(s) Against Life Insurance**: $ 0
+- **Mortgages on Real Estate**: $ 0<br>(Describe in Section 4)
+- **Unpaid Taxes**: $ 0<br>(Describe in Section 6)
+- **Other Liabilities**: $ 0<br>(Describe in Section 7)
+- **Total Liabilities**: $ 0
+- **Net Worth**: $ 23,000
+- **Total**: $ 23,000<br>Must equal total in assets column.
 
-<table>
-<tr><td colspan="2">Section 1. Source of Income.</td><td colspan="2">**Contingent Liabilities**</td></tr>
-<tr><td>Salary...</td><td>$ 15,000.00</td><td>As Endorser or Co-Maker...........................</td><td>$ 0.00</td></tr>
-<tr><td>Net Investment Income...</td><td>$ 0.00</td><td>Legal Claims &amp; Judgments...........................</td><td>$ 0.00</td></tr>
-<tr><td>Real Estate Income...</td><td>$ 0.00</td><td>Provision for Federal Income Tax.................</td><td>$ 0.00</td></tr>
-<tr><td>Other Income (Describe below)...</td><td>$ 0.00</td><td>Other Special Debt...........................</td><td>$ 0.00</td></tr>
-</table>
+**Section 1. Source of Income.** | **Contingent Liabilities**
 
-**Description of Other Income in Section 1 (**Alimony or child support payments should not be disclosed in “Other Income” unless it is desired to have such payments counted toward total income)
+- **Salary**: $ 15,000.00 | - **As Endorser or Co-Maker**: $ 0.00
+- **Net Investment Income**: $ 0.00 | - **Legal Claims & Judgments**: $ 0.00
+- **Real Estate Income**: $ 0.00 | - **Provision for Federal Income Tax**: $ 0.00
+- **Other Income (Describe below)**: $ 0.00 | - **Other Special Debt**: $ 0.00
+
+**Description of Other Income in Section 1 (**Alimony or child support payments should not be disclosed in "Other Income" unless it is desired to have such payments counted toward total income)
 
 - **Description of Other Income in Section 1**: [blank]
 
@@ -143,30 +152,28 @@ Page 3
 
 <!-- PAGE BREAK -->
 
-<table>
-<tr><td>Section 6. Unpaid Taxes. (Describe in detail as to type, to whom payable, when due, amount, and to what property, if any, a tax lien attaches.)</td></tr>
-</table>
+**Section 6. Unpaid Taxes.** (Describe in detail as to type, to whom payable, when due, amount, and to what property, if any, a tax lien attaches.)
 
-<table>
-<tr><td><b>Section 7. Other Liabilities.</b> (Describe in detail.)</td></tr>
-</table>
+[blank]
 
-<table>
-<tr><td>**Section 8. Life Insurance Held.** (Give face amount and cash surrender value of policies – name of insurance company and Beneficiaries.)</td></tr>
-</table>
+**Section 7. Other Liabilities.** (Describe in detail.)
+
+[blank]
+
+**Section 8. Life Insurance Held.** (Give face amount and cash surrender value of policies - name of insurance company and Beneficiaries.)
 
 I authorize the SBA/Lender/Surety Company to make inquiries as necessary to verify the accuracy of the statements made and to determine my creditworthiness.
 
 <u>**CERTIFICATION**</u>: (to be completed by each person submitting the information requested on this form and the spouse of any 20% or more owner when spousal assets are included)
 
-By signing this form, I certify under penalty of criminal prosecution that all information on this form and any additional supporting information submitted with this form is true and complete to the best of my knowledge. I understand that SBA or its participating Lenders or Certified Development Companies or Surety Companies will rely on this information when making decisions regarding an application for a loan, surety bond, or participation in the WOSB or 8(a) BD program. I further certify that I have read the attached statements required by law and executive order.- [e-signature] SIGN
+By signing this form, I certify under penalty of criminal prosecution that all information on this form and any additional supporting information submitted with this form is true and complete to the best of my knowledge. I understand that SBA or its participating Lenders or Certified Development Companies or Surety Companies will rely on this information when making decisions regarding an application for a loan, surety bond, or participation in the WOSB or 8(a) BD program. I further certify that I have read the attached statements required by law and executive order.-
 
-Signature ________________________
+Signature ________________________________
 Jane Q Sample
-Print Name ________________________
+Print Name ________________________________
 [icon: SIGN]
-Signature ________________________
-Print Name ________________________
+Signature ________________________________
+Print Name ________________________________
 
 - **Date**: 01/01/2023
 - **Social Security No.**: 987-65-4324
@@ -179,7 +186,7 @@ Page 4
 
 <!-- PAGE BREAK -->
 
-<u>**NOTICE TO 7(a) LOAN, 504 LOAN AND SURETY BOND APPLICANTS**</u>**: CRIMINAL PENALTIES AND ADMINISTRATIVE REMEDIES FOR FALSE STATEMENTS:**
+**<u>NOTICE TO 7(a) LOAN, 504 LOAN AND SURETY BOND APPLICANTS</u>**: **CRIMINAL PENALITIES AND ADMINISTRATIVE REMEDIES FOR FALSE STATEMENTS:**
 
 Knowingly making a false statement on this form is a violation of Federal law and could result in criminal prosecution, significant civil penalties, and a denial of your loan or surety bond application. A false statement is punishable under 18 U.S.C. §§ 1001 and 3571 by imprisonment of not more than five years and/or a fine of up to $250,000; under 15 U.S.C. § 645 by imprisonment of not more than two years and/or a fine of not more than $5,000; and, if submitted to a Federally-insured institution, a false statement is punishable under 18 U.S.C. § 1014 by imprisonment of not more than thirty years and/or a fine of not more than $1,000,000. Additionally, false statements can lead to treble damages and civil penalties under the False Claims Act, 31 U.S.C. § 3729, and other administrative remedies including suspension and debarment.
 
@@ -187,7 +194,7 @@ Knowingly making a false statement on this form is a violation of Federal law an
 
 Whoever wrongfully misapplies the proceeds of an SBA disaster loan shall be civilly liable to the Administrator in an amount equal to one-and-one half times the original principal amount of the loan under 15 U.S.C. § 636(b). In addition, any false statement or misrepresentation to SBA may result in criminal, civil or administrative sanctions including, but not limited to: 1) fines and imprisonment, or both, under 15 U.S.C. § 645, 18 U.S.C. § 1001, 18 U.S.C. § 1014, 18 U.S.C. § 1040, 18 U.S.C. § 3571, and any other applicable laws; 2) treble damages and civil penalties under the False Claims Act, 31 U.S.C. § 3729; 3) double damages and civil penalties under the Program Fraud Civil Remedies Act, 31 U.S.C. § 3802; and 4) suspension and/or debarment from all Federal procurement and non-procurement transactions. Statutory fines may increase if amended by the Federal Civil Penalties Inflation Adjustment Act Improvements Act of 2015.
 
-**NOTICE TO APPLICANTS OR PARTICIPANTS IN THE WOSB FEDERAL CONTRACTING PROGRAM:** CRIMINAL PENALITIES AND ADMINISTRATIVE REMEDIES FOR FALSE STATEMENTS:
+**NOTICE TO APPLICANTS OR PARTICIPANTS IN THE WOSB FEDERAL CONTRACTING PROGRAM:** **CRIMINAL PENALITIES AND ADMINISTRATIVE REMEDIES FOR FALSE STATEMENTS:**
 
 Any person who misrepresents a business concern's status as a WOSB or EDWOSB, or makes any other false statement in order to influence the WOSB Program eligibility determination or other review process in any way (e.g., protest), shall be: (1) subject to fines and imprisonment of up to 5 years, or both, as stated in Title 18 U.S.C. § 1001; (2) subject to fines of up to $500,000 or imprisonment of up to 10 years, or both, as stated in Title 15 U.S.C. § 645; (3) subject to civil and administrative remedies, including suspension and debarment; and (4) ineligible for participation in programs conducted under the authority of the Small Business Act.
 
@@ -219,4 +226,4 @@ SBA Form 413 (05-21) **Previous Editions Obsolete**
 
 Page 6
 
-<!-- doc_id=parse-01m7ryx7ht2j6k0aj5bqh2k46v -->
+<!-- doc_id=parse-01mad6ewkrswme2xhscmw9m0x3 -->

@@ -1,0 +1,106 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 1,
+  "preview_pages": [
+    1
+  ],
+  "fields": [
+    {
+      "path": "letter_date",
+      "label": "Letter date",
+      "value": "April 25, 2022",
+      "page": 1,
+      "box": {
+        "xmin": 0.09015,
+        "ymin": 0.22791,
+        "xmax": 0.19595,
+        "ymax": 0.24098
+      },
+      "range": {
+        "end": 236,
+        "start": 222
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "letter_date.png"
+    },
+    {
+      "path": "employer.name",
+      "label": "Employer (letterhead)",
+      "value": "Deloitte Consulting India Private Limited",
+      "page": 1,
+      "box": {
+        "xmin": 0.59072,
+        "ymin": 0.06953,
+        "xmax": 0.84171,
+        "ymax": 0.08027
+      },
+      "range": {
+        "end": 59,
+        "start": 18
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "employer-name.png"
+    },
+    {
+      "path": "employee.designation",
+      "label": "Designation",
+      "value": "XIN-DC SENIOR CONSULTANT",
+      "page": 1,
+      "box": {
+        "xmin": 0.55943,
+        "ymin": 0.34515,
+        "xmax": 0.80365,
+        "ymax": 0.35609
+      },
+      "range": {
+        "end": 447,
+        "start": 423
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "employee-designation.png"
+    },
+    {
+      "path": "employee.employed_since",
+      "label": "Employed since",
+      "value": "June 05, 2017",
+      "page": 1,
+      "box": {
+        "xmin": 0.2266,
+        "ymin": 0.34529,
+        "xmax": 0.33368,
+        "ymax": 0.35808
+      },
+      "range": {
+        "end": 391,
+        "start": 378
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "employee-employed_since.png"
+    },
+    {
+      "path": "signatures[0].signature_date",
+      "label": "Signature date",
+      "value": "04.25.2022; 19:22:46 IST",
+      "page": 1,
+      "box": {
+        "xmin": 0.08082,
+        "ymin": 0.68023,
+        "xmax": 0.31532,
+        "ymax": 0.76897
+      },
+      "range": {
+        "end": 1096,
+        "start": 1072
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "signatures-0-signature_date.png"
+    }
+  ]
+}

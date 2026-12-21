@@ -1,0 +1,106 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 1,
+  "preview_pages": [
+    1
+  ],
+  "fields": [
+    {
+      "path": "invoice_info.invoice_number",
+      "label": "Invoice number",
+      "value": "138277",
+      "page": 1,
+      "box": {
+        "xmin": 0.70451,
+        "ymin": 0.09792,
+        "xmax": 0.75889,
+        "ymax": 0.10946
+      },
+      "range": {
+        "end": 227,
+        "start": 221
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "invoice_info-invoice_number.png"
+    },
+    {
+      "path": "company_info.supplier_name",
+      "label": "Supplier",
+      "value": "A.E. Blake Sales Ltd.",
+      "page": 1,
+      "box": {
+        "xmin": 0.55569,
+        "ymin": 0.02259,
+        "xmax": 0.67789,
+        "ymax": 0.03081
+      },
+      "range": {
+        "end": 85,
+        "start": 64
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "company_info-supplier_name.png"
+    },
+    {
+      "path": "customer_info.sold_to_name",
+      "label": "Sold to",
+      "value": "NELSON INDUSTRIAL FABRICATORS",
+      "page": 1,
+      "box": {
+        "xmin": 0.14469,
+        "ymin": 0.15957,
+        "xmax": 0.41153,
+        "ymax": 0.1692
+      },
+      "range": {
+        "end": 295,
+        "start": 266
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "customer_info-sold_to_name.png"
+    },
+    {
+      "path": "line_items[1].description",
+      "label": "Line item description",
+      "value": "3M 777F RBC Belt 6\"x202\" 60YF 10belts/case (+/-10%)",
+      "page": 1,
+      "box": {
+        "xmin": 0.22727,
+        "ymin": 0.47358,
+        "xmax": 0.44202,
+        "ymax": 0.5006
+      },
+      "range": {
+        "end": 1415,
+        "start": 1364
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "line_items-1-description.png"
+    },
+    {
+      "path": "totals_summary.total_due",
+      "label": "Total due",
+      "value": 3099.67,
+      "page": 1,
+      "box": {
+        "xmin": 0.85484,
+        "ymin": 0.89787,
+        "xmax": 0.92144,
+        "ymax": 0.92089
+      },
+      "range": {
+        "end": 2018,
+        "start": 2004
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "totals_summary-total_due.png"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 2,
+  "page_count": 6,
+  "preview_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "fields": [
+    {
+      "path": "business.business_type",
+      "label": "Business type",
+      "value": "Sole Proprietor",
+      "page": 2,
+      "box": {
+        "xmin": 0.60998,
+        "ymin": 0.24565,
+        "xmax": 0.72281,
+        "ymax": 0.25764
+      },
+      "range": {
+        "end": 5663,
+        "start": 5648
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "business-business_type.png"
+    },
+    {
+      "path": "assets.total_assets",
+      "label": "Total assets",
+      "value": 23000,
+      "page": 2,
+      "box": {
+        "xmin": 0.38456,
+        "ymin": 0.6075,
+        "xmax": 0.44146,
+        "ymax": 0.61866
+      },
+      "range": {
+        "end": 7817,
+        "start": 7809
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "assets-total_assets.png"
+    },
+    {
+      "path": "liabilities.total",
+      "label": "Total",
+      "value": 23000,
+      "page": 2,
+      "box": {
+        "xmin": 0.83976,
+        "ymin": 0.58191,
+        "xmax": 0.89706,
+        "ymax": 0.59314
+      },
+      "range": {
+        "end": 7753,
+        "start": 7745
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "liabilities-total.png"
+    },
+    {
+      "path": "liabilities.net_worth",
+      "label": "Net worth",
+      "value": 23000,
+      "page": 2,
+      "box": {
+        "xmin": 0.83836,
+        "ymin": 0.55719,
+        "xmax": 0.89552,
+        "ymax": 0.56813
+      },
+      "range": {
+        "end": 7648,
+        "start": 7640
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "liabilities-net_worth.png"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 4,
+  "preview_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "fields": [
+    {
+      "path": "loan_number",
+      "label": "Loan number",
+      "value": "123456789",
+      "page": 1,
+      "box": {
+        "xmin": 0.18745,
+        "ymin": 0.13657,
+        "xmax": 0.27583,
+        "ymax": 0.14807
+      },
+      "range": {
+        "end": 34,
+        "start": 25
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "loan_number.png"
+    },
+    {
+      "path": "letter_date",
+      "label": "Letter date",
+      "value": "2024-12-12",
+      "page": 1,
+      "box": {
+        "xmin": 0.1043,
+        "ymin": 0.20998,
+        "xmax": 0.24097,
+        "ymax": 0.2215
+      },
+      "range": {
+        "end": 73,
+        "start": 57
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "letter_date.png"
+    },
+    {
+      "path": "payee.name",
+      "label": "Investor (payee)",
+      "value": "Fake Home Mortgage",
+      "page": 1,
+      "box": {
+        "xmin": 0.23124,
+        "ymin": 0.24689,
+        "xmax": 0.40362,
+        "ymax": 0.26085
+      },
+      "range": {
+        "end": 108,
+        "start": 90
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "payee-name.png"
+    },
+    {
+      "path": "warehouse_lender_name",
+      "label": "Warehouse lender",
+      "value": "ABC Sample Inc.",
+      "page": 1,
+      "box": {
+        "xmin": 0.69558,
+        "ymin": 0.41205,
+        "xmax": 0.83886,
+        "ymax": 0.42571
+      },
+      "range": {
+        "end": 554,
+        "start": 539
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "warehouse_lender_name.png"
+    },
+    {
+      "path": "funding_expiration_days",
+      "label": "Funding window (business days)",
+      "value": 10,
+      "page": 1,
+      "box": {
+        "xmin": 0.56731,
+        "ymin": 0.68707,
+        "xmax": 0.59858,
+        "ymax": 0.70117
+      },
+      "range": {
+        "end": 1820,
+        "start": 1818
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "funding_expiration_days.png"
+    }
+  ]
+}

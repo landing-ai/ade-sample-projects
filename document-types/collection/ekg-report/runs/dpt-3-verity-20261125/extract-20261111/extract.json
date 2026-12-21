@@ -1,0 +1,478 @@
+{
+  "extraction": {
+    "interpretation": {
+      "comments": null,
+      "statements": [
+        {
+          "code": "004",
+          "text": "Normal sinus rhythm"
+        },
+        {
+          "code": "193",
+          "text": "Anteroseptal infarction, probably old"
+        },
+        {
+          "code": "239",
+          "text": "Ischemic ST-T changes in posterior leads"
+        }
+      ],
+      "status": "Unconfirmed"
+    },
+    "leads": [
+      "I",
+      "aVR",
+      "V1",
+      "V4",
+      "II (×2)",
+      "aVL",
+      "V2",
+      "V5",
+      "III",
+      "aVF",
+      "V3",
+      "V6"
+    ],
+    "measurements": {
+      "heart_rate_bpm": 80,
+      "p_duration_ms": 102,
+      "p_qrs_t_axes": "49°, 50°, 49°",
+      "pr_interval_ms": 186,
+      "qrs_duration_ms": 100,
+      "qt_interval_ms": 360,
+      "qtc_interval_ms": 416
+    },
+    "patient": {
+      "age_years": 61,
+      "date_of_birth": "1/25/1950",
+      "gender": "Male",
+      "height": "6 ft 3 in",
+      "id": "123123",
+      "name": "John Sample",
+      "weight": "223 lbs"
+    },
+    "recording": {
+      "device": "CL 131568",
+      "location": null,
+      "recorded_at": "2/17/2011 2:21:27 PM"
+    },
+    "report_title": "3x4 Simultaneous ECG Report",
+    "settings": {
+      "filters": "0.05 - 150 Hz",
+      "gain": "10.0 mm/mV",
+      "paper_speed": "25.0 mm/s"
+    }
+  },
+  "extraction_metadata": {
+    "interpretation": {
+      "comments": {
+        "ranges": null,
+        "value": null
+      },
+      "statements": [
+        {
+          "code": {
+            "ranges": [
+              {
+                "end": 291,
+                "start": 288
+              }
+            ],
+            "value": "004"
+          },
+          "text": {
+            "ranges": [
+              {
+                "end": 312,
+                "start": 288
+              },
+              {
+                "end": 325,
+                "start": 313
+              }
+            ],
+            "value": "Normal sinus rhythm"
+          }
+        },
+        {
+          "code": {
+            "ranges": [
+              {
+                "end": 351,
+                "start": 348
+              }
+            ],
+            "value": "193"
+          },
+          "text": {
+            "ranges": [
+              {
+                "end": 389,
+                "start": 352
+              }
+            ],
+            "value": "Anteroseptal infarction, probably old"
+          }
+        },
+        {
+          "code": {
+            "ranges": [
+              {
+                "end": 416,
+                "start": 413
+              }
+            ],
+            "value": "239"
+          },
+          "text": {
+            "ranges": [
+              {
+                "end": 451,
+                "start": 413
+              },
+              {
+                "end": 481,
+                "start": 476
+              }
+            ],
+            "value": "Ischemic ST-T changes in posterior leads"
+          }
+        }
+      ],
+      "status": {
+        "ranges": [
+          {
+            "end": 311,
+            "start": 300
+          }
+        ],
+        "value": "Unconfirmed"
+      }
+    },
+    "leads": [
+      {
+        "ranges": [
+          {
+            "end": 570,
+            "start": 569
+          }
+        ],
+        "value": "I"
+      },
+      {
+        "ranges": [
+          {
+            "end": 595,
+            "start": 592
+          }
+        ],
+        "value": "aVR"
+      },
+      {
+        "ranges": [
+          {
+            "end": 598,
+            "start": 596
+          }
+        ],
+        "value": "V1"
+      },
+      {
+        "ranges": [
+          {
+            "end": 601,
+            "start": 599
+          }
+        ],
+        "value": "V4"
+      },
+      {
+        "ranges": [
+          {
+            "end": 609,
+            "start": 602
+          }
+        ],
+        "value": "II (×2)"
+      },
+      {
+        "ranges": [
+          {
+            "end": 613,
+            "start": 610
+          }
+        ],
+        "value": "aVL"
+      },
+      {
+        "ranges": [
+          {
+            "end": 616,
+            "start": 614
+          }
+        ],
+        "value": "V2"
+      },
+      {
+        "ranges": [
+          {
+            "end": 619,
+            "start": 617
+          }
+        ],
+        "value": "V5"
+      },
+      {
+        "ranges": [
+          {
+            "end": 623,
+            "start": 620
+          }
+        ],
+        "value": "III"
+      },
+      {
+        "ranges": [
+          {
+            "end": 627,
+            "start": 624
+          }
+        ],
+        "value": "aVF"
+      },
+      {
+        "ranges": [
+          {
+            "end": 630,
+            "start": 628
+          }
+        ],
+        "value": "V3"
+      },
+      {
+        "ranges": [
+          {
+            "end": 633,
+            "start": 631
+          }
+        ],
+        "value": "V6"
+      }
+    ],
+    "measurements": {
+      "heart_rate_bpm": {
+        "ranges": [
+          {
+            "end": 282,
+            "start": 280
+          }
+        ],
+        "value": 80
+      },
+      "p_duration_ms": {
+        "ranges": [
+          {
+            "end": 343,
+            "start": 340
+          }
+        ],
+        "value": 102
+      },
+      "p_qrs_t_axes": {
+        "ranges": [
+          {
+            "end": 553,
+            "start": 540
+          }
+        ],
+        "value": "49°, 50°, 49°"
+      },
+      "pr_interval_ms": {
+        "ranges": [
+          {
+            "end": 408,
+            "start": 405
+          }
+        ],
+        "value": 186
+      },
+      "qrs_duration_ms": {
+        "ranges": [
+          {
+            "end": 471,
+            "start": 468
+          }
+        ],
+        "value": 100
+      },
+      "qt_interval_ms": {
+        "ranges": [
+          {
+            "end": 500,
+            "start": 497
+          }
+        ],
+        "value": 360
+      },
+      "qtc_interval_ms": {
+        "ranges": [
+          {
+            "end": 522,
+            "start": 519
+          }
+        ],
+        "value": 416
+      }
+    },
+    "patient": {
+      "age_years": {
+        "ranges": [
+          {
+            "end": 115,
+            "start": 113
+          }
+        ],
+        "value": 61
+      },
+      "date_of_birth": {
+        "ranges": [
+          {
+            "end": 111,
+            "start": 102
+          }
+        ],
+        "value": "1/25/1950"
+      },
+      "gender": {
+        "ranges": [
+          {
+            "end": 86,
+            "start": 82
+          }
+        ],
+        "value": "Male"
+      },
+      "height": {
+        "ranges": [
+          {
+            "end": 140,
+            "start": 131
+          }
+        ],
+        "value": "6 ft 3 in"
+      },
+      "id": {
+        "ranges": [
+          {
+            "end": 73,
+            "start": 67
+          }
+        ],
+        "value": "123123"
+      },
+      "name": {
+        "ranges": [
+          {
+            "end": 62,
+            "start": 51
+          }
+        ],
+        "value": "John Sample"
+      },
+      "weight": {
+        "ranges": [
+          {
+            "end": 156,
+            "start": 149
+          }
+        ],
+        "value": "223 lbs"
+      }
+    },
+    "recording": {
+      "device": {
+        "ranges": [
+          {
+            "end": 226,
+            "start": 217
+          }
+        ],
+        "value": "CL 131568"
+      },
+      "location": {
+        "ranges": null,
+        "value": null
+      },
+      "recorded_at": {
+        "ranges": [
+          {
+            "end": 207,
+            "start": 187
+          }
+        ],
+        "value": "2/17/2011 2:21:27 PM"
+      }
+    },
+    "report_title": {
+      "ranges": [
+        {
+          "end": 27,
+          "start": 0
+        }
+      ],
+      "value": "3x4 Simultaneous ECG Report"
+    },
+    "settings": {
+      "filters": {
+        "ranges": [
+          {
+            "end": 741,
+            "start": 728
+          }
+        ],
+        "value": "0.05 - 150 Hz"
+      },
+      "gain": {
+        "ranges": [
+          {
+            "end": 661,
+            "start": 651
+          }
+        ],
+        "value": "10.0 mm/mV"
+      },
+      "paper_speed": {
+        "ranges": [
+          {
+            "end": 650,
+            "start": 641
+          }
+        ],
+        "value": "25.0 mm/s"
+      }
+    }
+  },
+  "markdown": "3x4 Simultaneous ECG Report\n\nPatient Details\nName: John Sample\nID: 123123\nGender: Male\nDate of Birth: 1/25/1950 (61 years)\nHeight: 6 ft 3 in\nWeight: 223 lbs\n\nRecording Details\n\nRecorded: 2/17/2011 2:21:27 PM\n\nDevice: CL 131568\nLocation:\n\nMeasurements\n\nInterpretation Heart Rate:\n\n80 bpm\n\n004 Normal (Unconfirmed)\nsinus rhythm\n\nP Duration:\n\n102 ms\n\n193 Anteroseptal infarction, probably old\n\nPR Interval:\n\n186 ms\n\n239 Ischemic ST-T changes in posterior\n\nQRS Duration:\n\n100 ms\n\nleads\n\nQT Interval:\n\n360 ms\n\nQTc Interval:\n416 ms\nP,QRS,T Axis: 49°, 50°, 49°\n\nComments :\n\n<figure type=\"DIAGRAM\">I\naVR\nV1\nV4\nII (×2)\naVL\nV2\nV5\nIII\naVF\nV3\nV6\nScale: 25.0 mm/s 10.0 mm/mV 5mm/sqr.\nData must be reviewed by a qualified physician.\nFilters: 0.05 - 150 Hz</figure>\n\nPage 1 of 9 Printed: Wednesday, March 02, 2011\n\nCopyright QRS Diagnostic\n\nML122 Rev.6/11\n\n<!-- doc_id=parse-01mad7jk1nkbq5ksfyzdra7208 -->",
+  "metadata": {
+    "job_id": "extract-01mad7jvxtc505c6st4pvfb2mv",
+    "version": null,
+    "model_version": "extract-20261111",
+    "duration_ms": 34143,
+    "doc_id": "parse-01mad7jk1nkbq5ksfyzdra7208",
+    "credit_usage": 0.0,
+    "billing": {
+      "service_tier": "standard",
+      "total_credits": 1.1,
+      "input_markdown_chars": null,
+      "output_extraction_chars": null
+    },
+    "input_markdown_chars": 890,
+    "output_extraction_chars": 861,
+    "range_units": "unicode_codepoints",
+    "openapi_spec": "https://api.ade.landing.ai/openapi.json",
+    "filename": "inline_markdown.md",
+    "org_id": "u3z0u1hn4acl"
+  },
+  "output_ref": null,
+  "schema_violation_error": null,
+  "warnings": []
+}

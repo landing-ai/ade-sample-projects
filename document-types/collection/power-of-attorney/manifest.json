@@ -34,7 +34,10 @@
     {
       "path": "notary.acknowledgment_date",
       "label": "Notarized on",
-      "occurrence": 0
+      "occurrence": {
+        "pro": 0,
+        "verity": 1
+      }
     },
     {
       "path": "notary.commission_expiration",
@@ -60,7 +63,7 @@
       "pages": 1,
       "service_tier": "standard",
       "parse_credits": 1.5,
-      "extract_credits": 2.0
+      "extract_credits": 1.9
     },
     {
       "parse_model": "dpt-3-verity-20261111",
@@ -70,6 +73,15 @@
       "service_tier": "standard",
       "parse_credits": 0.6,
       "extract_credits": 1.8
+    },
+    {
+      "parse_model": "dpt-3-verity-20261125",
+      "extract_model": "extract-20261111",
+      "path": "runs/dpt-3-verity-20261125/extract-20261111",
+      "pages": 1,
+      "service_tier": "standard",
+      "parse_credits": 0.6,
+      "extract_credits": 2.0
     }
   ]
 }

@@ -1,10 +1,13 @@
-**旅券 PASSPORT**
+旅券 / PASSPORT
 
-日本国 JAPAN
+日本国 / JAPAN
 
-- **Type / 型**: PP
-- **Issuing country / 発行国**: JPN
-- **Passport No. / 旅券番号**: ZZ0000826
+型 / Type: PP
+
+発行国 / Issuing country: JPN
+
+Passport No. / 旅券番号: ZZ0000826
+
 - **Surname / 姓**: GAIMU
 - **Given name / 名**: SAKURA
 - **Nationality / 国籍**: JAPAN
@@ -16,12 +19,12 @@
 - **Authority / 発行官庁**: MINISTRY OF FOREIGN AFFAIRS
 - **Signature of bearer / 所持人自署**: 外務 さくら
 
-[image: passport photo of woman]
+[image: passport holder photo]
 
 [seal: SPECIMEN]
 
-PPJPNGAIMU<<SAKURA<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+PPJPNGAIMU<<SAKURA<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
 
-ZZ00008268JPN0002200F3003242<<<<<<<<<<<<<<<<<<<<<<06
+ZZ00008268JPN0002200F3003242<<<<<<<<<<<<<<<<<<<<<<<<<<06
 
-<!-- doc_id=parse-01m7rya49ztrpqt83zknmccwas -->
+<!-- doc_id=parse-01mad644zqm48xgcdpjzz3n7br -->

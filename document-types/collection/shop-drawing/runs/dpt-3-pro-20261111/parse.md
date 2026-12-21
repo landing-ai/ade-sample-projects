@@ -1,12 +1,91 @@
-<figure type="DIAGRAM">3 face of 15M dowel @ 400 o/c Se detail 1, 4, AND 5 S301 and S302 DWL 6E 2x37 15M A11 @400 VERTICAL A11 BEING USE AS VERT AND DWL BARS 5 15M A15 CONT. TUL 4 15M A14 @400 TUL 37 15M A2 @400 TLL 8 15M 7520 CONT. TLL 8 15M 9000 CONT. BUL 8 15M 7520 CONT. BUL 8 15M 9000 CONT. BLL 71 15M A2 @200 BLL 4 15M A14 @200 VERTICAL A11 BEING USE AS VERT AND DWL DWL 42 15M A11 @300 TUL 31 15M A12 @400 TLL 5 15M 3230 CONT. TLL 5 15M 9000 CONT. BUL 5 15M 3230 CONT. BLL 31 15M A12 @400 3 face of 15M dowel @ 400 o/c Se detail 1, 4, AND 5 S301 and S302 TBIL Comment: Extent of Step-down footing at retaining wall. Exact dimension to be confirmed on site. Ensure to follow step footing detail as per Typical Stepped Footing Detail S02. P3 to be embedded in foundation walls. Ties are TIES 2x3 10M A6 @300 VERT 2x4 25M A5 BEW 2x7 15M A3 BEW 2x7 15M A3 FOUNDATION PLAN 
+<figure type="DIAGRAM">
+FOUNDATION PLAN
 
-<description>Foundation plan drawing with gridlines labeled 1, 2, 3, 4, 5, 6 and A, B, C, xB. Multiple wall lines (WF1, WF2, WF3) run as solid dark lines with rebar schedule callouts in monospace text. Two square mesh rebar grids labeled BEW 2x7 15M A3 sit in the lower central and right areas. A red-outlined step-down footing detail sits near the center-left with a leader line to a callout. A square column/pier P1 with ties and vertical bars appears at lower left next to grid 5. Red revision clouds and leader callouts annotate dowel requirements and footing notes.</description></figure>
+3 face of 15M
+dowel @ 400 o/c
+Se detail 1, 4, AND
+5 S301 and S302
 
-<figure type="DIAGRAM">Structural engineering detail drawing with a circled grid marker "1" at top center and a dash-dot vertical grid line running down through the drawing. A tall rectangular column outline sits on the left, rising from a dashed-outline footing/foundation band at the bottom center. A narrow rectangular pier or pile section with horizontal ties is attached beside the column base, sitting on a solid horizontal base line. A callout labeled "P2" with a rectangular reinforcement section (double-line outline with internal bars) at upper right reads "TIES 6x3 10M A4 @400" and "VERT 6x4 25M A5". A second callout labeled "P3" at bottom left shows a square reinforcement section with corner bars and reads "VERT 2x4 20M A8".</figure>
+DWL 6F 2x37 15M A11 @400 VERTICAL A11 BEING USE AS VERT AND DWL
+BARS 5 15M A15 CONT.
+TUL 4 15M A14 @400
+TUL 37 15M A2 @400
+TLL 8 15M 7520 CONT.
+TLL 8 15M 9000 CONT.
+BUL 8 15M 7520 CONT.
+BUL 8 15M 9000 CONT.
+BLL 71 15M A2 @200
+BLL 4 15M A14 @200
+
+WF2
+WF1
+WF3
+WF1
+
+3 face of 15M
+dowel @ 400 o/c
+Se detail 1, 4, AND
+5 S301 and S302
+
+DWL 42 15M A11 @300
+TUL 31 15M A12 @400
+TLL 5 15M 3230 CONT.
+TLL 5 15M 9000 CONT.
+BUL 5 15M 3230 CONT.
+BLL 31 15M A12 @400
+
+VERTICAL A11 BEING USE AS VERT AND DWL
+DWL 4 15M A11 @400
+DD TLL 5 15M 1260 1150 EMBEDMENT!
+TUL 20 15M A1 @400
+TUL 5 15M 6380 CONT.
+ILL 5 15M 6380 CONT.
+BUL 5 15M 6380 CONT.
+BLL 33 15M A6 @200
+
+Z BARS 5 15M A15 CONT.
+TLL 5 15M 3880 CONT.
+TLL 5 15M 3880 CONT.
+BUL 5 15M 3880 CONT.
+BLL 18 15M A13 @200
+
+BEW 2x7 15M A3 (×2)
+Ft (×2)
+
+TBIL Comment:
+Extent of Step-down footing at retaining wall. Exact dimension to be confirmed on site.
+Ensure to follow step footing detail as per Typical Stepped Footing Detail S02.
+P3 to be embedded in foundation walls. Ties are
+
+P1 (×2)
+TIES 2x3 10M A6 @300
+VERT 2x4 25M A5
+
+VERTICAL A11 BEING USE AS VERT AND DWL
+DWL 4 15M A11 @400
+DD TLL 5 15M 1260 1150 EMBEDMENT!
+
+Grid labels: 1, 2, 3, 4, 5, 6, A, B, C, XB
+
+<description>Foundation plan drawing with gridlines and circled grid labels; red markup callouts overlay the plan. Reinforcing schedules are printed as text blocks; red callouts point to specific footing and wall locations. The two boxed grids of rebar marked BEW are footing reinforcement mats. Callout "3 face of 15M dowel @ 400 o/c" points to the wall at grid B. Text is partially cut off at the bottom edge of the crop.</description>
+</figure>
+
+<figure type="DIAGRAM">
+1
+P2
+TIES 6x3 10M A4 @400
+VERT 6x4 25M A5
+P3
+VERT 2x4 20M A8
+
+<description>Structural detail drawing with a grid-line callout bubble above a column elevation on a dashed footing. 1 → grid bubble on the vertical centreline. P2 → rectangular column cross-section with perimeter ties and corner bars. P3 → square column cross-section with corner bars.</description>
+</figure>
 
 P3 to be embedded in foundation walls. Ties are not required
 
-290x290 [image: column section with reinforcing bars and leader arrow] 20M vert in fnd wall.
+290x290
+
+20M vert in fnd wall.
 
 <table>
 <tr><td rowspan="2">QTY</td><td></td><td></td><td rowspan="2">BAR<br>MARK</td><td rowspan="2">V</td><td rowspan="2">BND<br>TYP</td><td></td><td colspan="11">BENDING DIMENSIONS</td></tr>
@@ -36,38 +115,65 @@ SHOP DRAWING REVIEW
 
 REVIEWED ✓
 
-REVIEWED AS NOTED ☐
+REVIEWED AS NOTED [ ]
 
-REVISE AND RESUBMIT ☐
+REVISE AND RESUBMIT [ ]
 
 [logo: HOBIN ARCHITECTURE]
 
-“This review is for the sole purpose of ascertaining conformance with the general design
-concept for architectural features only, and does not in any way constitute review of the
-design of engineering elements which form part of the Contract Documents prepared by
-others. This review shall not mean that the Architect approves the detail design inherent in
-the shop drawings. This responsibility shall remain with the Contractor submitting same,
-and such review shall not relieve the Contractor of his responsibility for errors or omissions
-in the shop drawings or of his responsibility for meeting all requirements of the Contract
-Documents. The Contractor is responsible for dimensions to be confirmed and correlated
-at the job site, for information that pertains solely to fabrication processes, or to techniques
-of construction and installation and for co-ordination for the work of all trades.”
+"This review is for the sole purpose of ascertaining conformance with the general design concept for architectural features only, and does not in any way constitute review of the design of engineering elements which form part of the Contract Documents prepared by others. This review shall not mean that the Architect approves the detail design inherent in the shop drawings. This responsibility shall remain with the Contractor submitting same, and such review shall not relieve the Contractor of his responsibility for errors or omissions in the shop drawings or of his responsibility for meeting all requirements of the Contract Documents. The Contractor is responsible for dimensions to be confirmed and correlated at the job site, for information that pertains solely to fabrication processes, or to techniques of construction and installation and for co-ordination for the work of all trades."
 
-By: Jane Q Sample  Date: Nov. 13, 2018
+By: [e-signature] Jane Q Sample Date: Nov. 13, 2018
 
 HOBIN ARCHITECTURE INCORPORATED
 
-<table>
-<tr><td colspan="2">SHOP DRAWING REVIEW</td></tr>
-<tr><td colspan="2">CUNLIFFE &amp; ASSOCIATES</td></tr>
-<tr><td colspan="2">This review is for the sole purpose of determining general conformance with the Structural Drawings. This review does not mean that Cunliffe &amp; Associates approves the detail design inherent in the shop drawings. The responsibility for which remains with the Contractor submitting the shop drawings. Our review does not relieve the contractor of his responsibility for errors or omissions in the shop drawings or meeting the requirements of the Contract Documents. The Contractor is responsible for dimensions to be confirmed and correlated at the job site and information that pertains solely to fabrication processes or to techniques of contstruction installation and for co-ordination of the work of all subtrades.</td></tr>
-<tr><td>[x] REVIEWED AS NOTED<br>[ ] REVIEWED<br>[ ] RESUBMIT</td><td>CHK'D BY JD<br>DATE 11/13/18</td></tr>
-</table>
+# SHOP DRAWING REVIEW
 
-<figure type="DIAGRAM">1 A J B G 2 A B G 6 B O A C H K D G T2 G A B C D E
+## CUNLIFFE & ASSOCIATES
 
+This review is for the sole purpose of determining general conformance with the Structural Drawings. This review does not mean that Cunliffe & Associates approves the detail design inherent in the shop drawings. The responsibility for which remains with the Contractor submitting the shop drawings. Our review does not relieve the contractor of his responsibility for errors or omissions in the shop drawings or meeting the requirements of the Contract Documents. The Contractor is responsible for dimensions to be confirmed and correlated at the job site and information that pertains solely to fabrication processes or to techniques of contstruction installation and for co-ordination of the work of all subtrades.
 
-<description>Four rebar bending-shape diagrams stacked vertically in bbordered panels with black line drawings and capital-letter dimension labels. Panel 1 (circled numeral 1): a long horizontal bar with rounded hook ends curving back at the left (A) and right (G); a small tick dimension J sits near the upper left and B is centered below the bar. Panel 2 (circled numeral 2): a U-shape open upward with straight vertical legs ending at A (left) and G (right) and base labeled B. Panel 6 (circled numeral 6): a horizontal top segment from A with a short upward lip, dimension B above it, a diagonal step down labeled C with offset dimensions H and K below, a lower horizontal run labeled D, a short upturned end at G, and an overall dimension O spanning the top from A to G. Panel T2 (circled label T2): a closed square outline with sides labeled B (top), C (left), D (bottom), and E (right), with a small flange at the top-right corner marked G and A.</description></figure>
+- [x] REVIEWED AS NOTED
+- [ ] REVIEWED
+- [ ] RESUBMIT
+
+- **CHK'D BY**: JD
+- **DATE**: 11/13/18
+
+<figure type="DIAGRAM">
+Bar bending shape codes
+
+1
+A
+J
+B
+G
+
+2
+A
+B
+G
+
+6
+O
+B
+A
+H
+C
+D
+G
+K
+
+T2
+G
+B
+A
+C
+E
+D
+
+<description>Diagram of four reinforcing-bar bending shapes, each in its own panel and marked with a shape code (1, 2, 6, T2). Each letter marks a bar segment or dimension: in shape 1, A and G are the hooked ends, B the straight run and J the bend dimension; in shape 2, A and G are the ends and B the run; in shape 6, O is the overall length, B and D are straight runs, H and K are offsets, and C is the bend; in shape T2, a square stirrup with sides B, C, D and E and hooks at A and G.</description>
+</figure>
 
 <table>
 <tr><td colspan="2">DETAILING NOTES</td></tr>
@@ -131,39 +237,113 @@ HOBIN ARCHITECTURE INCORPORATED
 <tr><td>V</td><td>VERTICAL</td></tr>
 </table>
 
-<table>
-<tr><td>3</td><td>SUBMITTED FOR REVIEW</td><td>6-NOV-18</td><td>J.DOE</td></tr>
-<tr><td>2</td><td>REVEIW AS NOTED AS PER CUNLIFE &amp; ASSOCIATES</td><td>9-OCTOBER-18</td><td>J.DOE</td></tr>
-<tr><td>1</td><td>SUBMITTED FOR REVIEW</td><td>1-OCTOBER-18</td><td>J.DOE</td></tr>
-<tr><td>REV</td><td>REMARKS</td><td>DATE</td><td>BY</td></tr>
-</table>
+| 3 | SUBMITTED FOR REVIEW | 6-NOV-18 | J.DOE |
+| 2 | REVEIW AS NOTED AS PER CUNLIFE & ASSOCIATES | 9-OCTOBER-18 | J.DOE |
+| 1 | SUBMITTED FOR REVIEW | 1-OCTOBER-18 | J.DOE |
+| **REV** | **REMARKS** | **DATE** | **BY** |
 
-<table>
-<tr><td>PROJECT<br>TURNBULL SCHOOL MUSIC ROOM ADDITION</td><td></td></tr>
-<tr><td>BY<br>TAL-CO BUILDING INNOVATIONS LTD</td><td></td></tr>
-<tr><td>DRAWING TITLE<br>FOOTING</td><td></td></tr>
-<tr><td>AGF STEEL - OTTAWA<br>3419 Hawthorne Rd.<br>Ottawa Ontario K1G 4G2</td><td>WWW.AGFSTEEL.COM<br>613-736-1500 Ext. 7097<br>detailer@example.com</td></tr>
-</table>
+- **PROJECT**: TURNBULL SCHOOL MUSIC ROOM ADDITION
 
-<table>
-<tr><td rowspan="2">[image: AGF Ottawa logo]</td><td>DETAILED BY<br>J.DOE</td><td>SCALE<br>NTS</td></tr>
-<tr><td>CONTRACT NO.<br>CP9667F</td><td>[image: large letter P1 in box]</td></tr>
-</table>
+- **BY**: TAL-CO BUILDING INNOVATIONS LTD
 
-<figure type="DIAGRAM">1
+- **DRAWING TITLE**: FOOTING
 
+***AGF STEEL - OTTAWA*** WWW.AGFSTEEL.COM
 
-<description>Structural engineering detail drawing with a circled grid marker "1" at top, with a dash-dot centerline running vertically from it. A tall vertical column rectangle sits to the left of the centerline, resting on a dashed-outline footing/foundation slab at the bottom. A smaller stepped pier/pedestal section sits at the centerline base, connecting into the footing with short vertical lines. To the right of the column at mid-height, a rectangular reinforcement section labeled "P2" shows a rectangular outline with inner double-line bar representation, with annotations to its right reading "TIES 6x3 10M A4 @400" and "VERT 6x4 25M A5". Below, a separate square reinforcement section labeled "P3" shows a square outline with inner double-line bars, annotated to its right with "VERT 2x4 20M A8".</description></figure>
+3419 Hawthorne Rd. 613-736-1500 Ext. 7097
 
-**REVIEWED**
+**Ottawa Ontario K1G 4G2** detailer@example.com
+
+[logo: AGF OTTAWA]
+
+- **DETAILED BY**: J.DOE
+
+- **SCALE**: NTS
+
+- **CONTRACT NO.**: CP9667F
+
+P1
+
+<figure type="DIAGRAM">
+1
+P2
+TIES 6x3 10M A4 @400
+VERT 6x4 25M A5
+P3
+VERT 2x4 20M A8
+
+<description>Structural reinforcement drawing of a column elevation on grid line 1, with a footing shown dashed below. Callouts: 1 → grid line bubble at the top of the dash-dot centreline; P2 → rectangular column section with tie and bar outline, beside the column; P3 → square column section with bar outline, separate below the elevation.</description>
+</figure>
+
+REVIEWED
 
 By Pat Sample at 3:04 pm, Nov 07, 2018
 
 <!-- PAGE BREAK -->
 
-xB C B A ... H TOP& BOT 2x1 20W 8760 CONT. Y 23 15W A11 @400 H 1 15W 8760 CONT. FL=179.60 FL=179.70 WALL 1 INSIDE FACE xB C B A 2x23 15W 1600 @400 DG 2x2 20W 900 TOP & BOT DG 2x3 15W 350 @400 HEF 2x2 20W 8760 TOP & BOT HEF 2x3 15W 8760 CONT. FL=180.60 FL=179.70 WALL 1 OUTSIDE FACE 6 5 4 3 2 1 CB 2x2 20W A10 CB 2x2 15W A9 H TOP& BOT 2x1 20W 5870 CONT. H TOP& BOT 2x1 20W 9000 CONT. H 1 15W 9000 CONT. H 1 15W 5720 CONT. 3 2 1 Y 31 15W A11 @400 FL=179.60 FL=179.70 @400 WALL 2 INSIDE FACE @400 FOUNDATION PLAN 1:1 Ensure to follow step footing detail as per Typical Stepped Footing Detail S02.
+<figure type="DIAGRAM">
+Foundation plan with wall elevations
 
-<figure type="DIAGRAM">WALL 2 INSIDE FACE
+WALL 1 INSIDE FACE
+H TOP& BOT 2x1 20W 8760 CONT.
+H 1 15W 8760 CONT.
+V 23 15W A11 @400
+EL.-179.60
+EL.-179.20
+xB
+C
+B
+A
+WALL 1 OUTSIDE FACE
+DG 2x2 20W 900 TOP & BOT
+DG 2x3 15W 350 @400
+HEF 2x2 20W 8760 TOP & BOT
+HEF 2x3 15W 8760 CONT.
+HEF 2x3 15W 1600 @400
+EL.-180.60
+EL.-179.20
+xB
+C
+B
+A
+6
+5
+4
+3
+2
+1
+CB 2x2 20W A10
+CB 2x1 15W A9
+H TOP& BOT 2x1 20W 5870 CONT.
+H TOP& BOT 2x1 20W 9000 CONT.
+H 1 15W 9000 CONT.
+H 1 15W 5720 CONT.
+V 37 15W A11 @400
+WALL 2 INSIDE FACE
+@400
+EL.-179.60
+EL.-179.20
+Ensure to follow step footing detail as per Typical Stepped Footing Detail S02.
+1
+2
+3
+4
+5
+6
+A
+B
+C
+xB
+WF2
+WF1
+FOUNDATION PLAN
+1:1
+
+<description>Technical drawing: foundation plan (right) with three wall elevations (left). Grid lines 1-6 and A, B, C, xB; the red-outlined note is a callout added to the elevations. Plan pad footings are small squares marked P1 and F1 along the walls. The plan's labels are only partly legible and are not transcribed beyond the printed text above.</description>
+</figure>
+
+<figure type="DIAGRAM">
+WALL 2 INSIDE FACE
 VEF 2x20 15M 1600 @400
 VEF 2x19 15M 1600 @400
 6
@@ -174,93 +354,95 @@ VEF 2x19 15M 1600 @400
 1
 CB 2x1 20M A10
 CB 2x3 15M A9 @400
-EL.180.60
 HEF 2x2 20M 9000 TOP & BOT
 HEF 2x2 20M 5870 TOP & BOT
+EL.180.60
 HEF 2x3 15M 9000 CONT.
 HEF 2x3 15M 5720 CONT.
-EL.178.70
+EL.170.70
 WALL 2 OUTSIDE FACE
 
+<description>Elevation drawing of a concrete wall with reinforcement callouts. Circled numbers 1 to 6 mark grid lines, shown as dash-dot verticals. Two vertical bars labelled VEF run through the wall section, with the 1600 @400 spacing printed at the top edge. Dashed lines mark the inside and outside wall faces, and the solid horizontal lines are the HEF bars. The labels in this figure are printed text only.</description>
+</figure>
 
-<description>Structural wall elevation section drawing, shown as a long horizontal rectangle with dashed outlines for the wall faces at top and bottom. Grid bubbles numbered 6, 5, 4, 3, 2, 1 are placed left to right along the top, with dash-dot grid lines running down from each. Two vertical bars labeled VEF 2x20 15M 1600 @400 and VEF 2x19 15M 1600 @400 rise from the bottom wall edge to the top of the wall, with small hooked ends near the bottom left. Horizontal solid reinforcement lines run across the upper part (HEF 2x2 20M at top and bottom, spanning from the left toward the middle and right) and in the lower part (HEF 2x3 15M continuous bars). Elevation markers EL.180.60 at top right and EL.178.70 at bottom right. The lower outline steps down with a sloped transition at the bottom left into a lower dashed band labeled WALL 2 OUTSIDE FACE.</description></figure>
+<figure type="DIAGRAM">
+A
+B
+C
+xB
+H TOP& BOT 2x1 20M 8760 CONT.
+H 1 15M 8760 CONT.
+V 23 15M A11 @400
+EL.:79.60
+EL.:78.70
+WALL 3 INSIDE FACE
 
-<figure type="DIAGRAM">A structural wall elevation drawing with grid bubbles labeled A, B, C, and xB positioned along the top, each with vertical dash-dot gridlines extending downward. Horizontal reinforcement lines are shown: a solid line labeled "H TOP& BOT 2x1 20M 8760 CONT." at the upper level and a lower solid line labeled "H 1 15M 8760 CONT." Dashed rectangular outlines mark wall segments and openings around gridlines A, B, and C. A vertical bar label "V 23 15M A11 @400" is written vertically with a leader line to a vertical bar near the right of center. Elevation markers "EL.:79.60" at the upper right and "EL.:78.70" at the lower right indicate levels. The bottom text reads "WALL 3 INSIDE FACE".</figure>
+<description>Technical drawing (rebar detail elevation) of a wall with grid bubbles A, B, C and xB along the top. Dashed outlines mark the wall and bar lap or hook zones; solid horizontal lines are reinforcing bars. The vertical bar callout sits at the right of the B-C span, with a leader line to the lower dashed boundary. Elevation labels EL.:79.60 and EL.:78.70 mark the top and bottom levels.</description>
+</figure>
 
-<figure type="DIAGRAM">PLEASE CONFIRM DIMENTION FOR INFILLING
-DWL 3x6 15M 750 @400( 114 EMBEDMENT)
-DWL 3x5 15M 750 @400(150 EMBEDMENT)
+<figure type="DIAGRAM">
+PLEASE CONFIRM DIMENTION FOR INFILLING
+DWL 3x6 15M 750 @400( 114 EMBEDMENT )
+DWL 3x5 15M 750 @400(150 EMBEDMENT )
 INFILL DETAIL
 PLEASE CONFIRM DIMENTION FOR SCHEMATIC
 DETAIL CONCRETE PAD
 
+<description>Technical drawing of a wall infill detail with reinforcing bars shown as vertical and horizontal lines, two dashed outlines (an upper one over the top bars and a lower one under the infill), and an unlabelled rectangle for the concrete pad below. The bar callouts sit beside the upper and lower dashed outlines.</description>
+</figure>
 
-<description>Technical construction drawing enclosed by a dash-dot border. At top, a dashed-outline rectangle contains vertical reinforcing bar lines with horizontal bars and a label DWL 3x6 15M 750 @400( 114 EMBEDMENT) to its right. Below, a smaller dashed outline encloses vertical bars with horizontal lines and the label DWL 3x5 15M 750 @400(150 EMBEDMENT), captioned INFILL DETAIL. Beneath, a separate empty solid rectangle is labeled as a schematic detail for a concrete pad, with a note to confirm its dimension.</description></figure>
-
-A B @400 C xB EL.:80.60 EL.:78.70
-
-<table>
-<tr><td></td><td>HEF</td><td>2x2 20M 8760 TOP &amp; BOT</td><td>1600</td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td>15M</td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td>x23</td><td></td><td></td></tr>
-<tr><td></td><td>HEF</td><td>2x3 15M 8760 CONT.</td><td>2</td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td>VEF</td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td>WALL 3 OUTSIDE FACE</td><td></td></tr>
-</table>
+- **EL.**: 80.60
+- HEF 2x2 20M 8760 TOP & BOT
+- DG 2x2 20M 900 TOP & BOT
+- DG 2x3 15M 750 @400
+- HEF 2x3 15M 8760 CONT.
+- VEF 2x23 15M 1600 @400
+- **EL.**: 78.70
+- WALL 3 OUTSIDE FACE
 
 CB 2x10 15M A9 @300
-
-<table>
-<tr><td>HEF 2x2 15M 9000 CONT. TOP &amp; BOT</td><td>D</td><td></td></tr>
-<tr><td></td><td>O</td><td>HEF 2x2 15M 3860 CONT. TOP &amp; BOT</td></tr>
-<tr><td></td><td>U</td><td></td></tr>
-<tr><td></td><td>C</td><td></td></tr>
-<tr><td>H 4 15M 9000 @300</td><td>N</td><td></td></tr>
-<tr><td></td><td>I</td><td>H 4 15M 3860 @300</td></tr>
-<tr><td></td><td>Z</td><td></td></tr>
-<tr><td></td><td>4</td><td></td></tr>
-<tr><td></td><td>V</td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-</table>
-
+HEF 2x2 15M 9000 CONT. TOP & BOT
+HEF 2x2 15M 3860 CONT. TOP & BOT
+H 4 15M 9000 @300
+H 4 15M 3860 @300
+W 42 15M 1510 @300
 RETAINING WALL
-
 TBIL Comment:
 Step Down footing at Grid 1 side due to site services interference.
 
-SHOP DRAWING REVIEW
+# SHOP DRAWING REVIEW
 
-REVIEWED ☑
+REVIEWED ✓
 
-REVIEWED AS NOTED ☐
+REVIEWED AS NOTED [ ]
 
-REVISE AND RESUBMIT ☐
+REVISE AND RESUBMIT [ ]
 
 [logo: HOBIN ARCHITECTURE]
 
 "This review is for the sole purpose of ascertaining conformance with the general design concept for architectural features only, and does not in any way constitute review of the design of engineering elements which form part of the Contract Documents prepared by others. This review shall not mean that the Architect approves the detail design inherent in the shop drawings. This responsibility shall remain with the Contractor submitting same, and such review shall not relieve the Contractor of his responsibility for errors or omissions in the shop drawings or of his responsibility for meeting all requirements of the Contract Documents. The Contractor is responsible for dimensions to be confirmed and correlated at the job site, for information that pertains solely to fabrication processes, or to techniques of construction and installation and for co-ordination for the work of all trades."
 
-By: Jane Q Sample Date: Nov. 13, 2018
+By: Jane Q Sample    Date: Nov. 13, 2018
 
 HOBIN ARCHITECTURE INCORPORATED
 
-<table>
-<tr><td colspan="2">SHOP DRAWING REVIEW</td></tr>
-<tr><td colspan="2">CUNLIFFE &amp; ASSOCIATES</td></tr>
-<tr><td colspan="2">This review is for the sole purpose of determining general conformance with the Structural Drawings. This review does not mean that Cunliffe &amp; Associates approves the detail design inherent in the shop drawings. The responsibility for which remains with the Contractor submitting the shop drawings. Our review does not relieve the contractor of his responsibility for errors or omissions in the shop drawings or meeting the requirements of the Contract Documents. The Contractor is responsible for dimensions to be confirmed and correlated at the job site and information that pertains solely to fabrication processes or to techniques of contstruction installation and for co—ordination of the work of all subtrades.</td></tr>
-<tr><td>[x] REVIEWED AS NOTED<br>[ ] REVIEWED<br>[ ] RESUBMIT</td><td>CHK'D BY JD<br>DATE 11/13/18</td></tr>
-</table>
+# SHOP DRAWING REVIEW
 
-**REVIEWED**
+## CUNLIFFE & ASSOCIATES
+
+This review is for the sole purpose of determining general conformance with the Structural Drawings. This review does not mean that Cunliffe & Associates approves the detail design inherent in the shop drawings. The responsibility for which remains with the Contractor submitting the shop drawings. Our review does not relieve the contractor of his responsibility for errors or omissions in the shop drawings or meeting the requirements of the Contract Documents. The Contractor is responsible for dimensions to be confirmed and correlated at the job site and information that pertains solely to fabrication processes or to techniques of contstruction installation and for co-ordination of the work of all subtrades.
+
+- [x] REVIEWED AS NOTED
+- [ ] REVIEWED
+- [ ] RESUBMIT
+
+- **CHK'D BY**: JD
+- **DATE**: 11/13/18
+
+REVIEWED
 By Pat Sample at 3:09 pm, Nov 07, 2018
 
-<figure type="DIAGRAM">2
-
-
-<description>Line drawing of a rectangular frame with a circled number 2 in the upper-left corner. Inside the frame is a U-shaped open bracket path with labeled points: A at the top-left end, B at the bottom center, and C (rendered as G) at the top-right end. The bracket has short vertical ends rising from a horizontal base, all in black line work on a white background, with the frame's right edge shown as a double vertical line.</description></figure>
+- ② A B C
 
 <table>
 <tr><td rowspan="2">QTY</td><td></td><td></td><td rowspan="2">BAR<br>MARK</td><td rowspan="2">V</td><td rowspan="2">BND<br>TYP</td><td></td><td colspan="11">BENDING DIMENSIONS</td></tr>
@@ -282,23 +464,25 @@ By Pat Sample at 3:09 pm, Nov 07, 2018
 </table>
 
 <table>
-<tr><td colspan="6">DETAILING NOTES</td></tr>
-<tr><td>GRADE 400 W</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>-</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>-</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>-</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>-</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>-</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>-</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>-</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>-</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td colspan="3">CONCRETE STRENGTHS</td><td colspan="3">CONCRETE COVERS</td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td colspan="2">FOUNDATION WALL</td><td>25MPa</td><td colspan="2">FOOTING (SIDE &amp; TOP)</td><td>50mm</td></tr>
-<tr><td>FOOTING</td><td></td><td>25MPa</td><td colspan="2">FOOTING BOTTOM</td><td>75mm</td></tr>
-<tr><td colspan="2">SLAB ON GRADE</td><td>25MPa</td><td>WALLS</td><td></td><td>50mm</td></tr>
-<tr><td colspan="2">RETAINING WALL</td><td>31MPa</td><td>COLUMNS</td><td></td><td>40mm</td></tr>
-<tr><td>-</td><td></td><td>-</td><td>-</td><td></td><td>-</td></tr>
+<tr><td colspan="3">DETAILING NOTES</td></tr>
+<tr><td>GRADE 400 W</td><td></td><td></td></tr>
+<tr><td>-</td><td></td><td></td></tr>
+<tr><td>-</td><td></td><td></td></tr>
+<tr><td>-</td><td></td><td></td></tr>
+<tr><td>-</td><td></td><td></td></tr>
+<tr><td>-</td><td></td><td></td></tr>
+<tr><td>-</td><td></td><td></td></tr>
+<tr><td>-</td><td></td><td></td></tr>
+<tr><td>-</td><td></td><td></td></tr>
+<tr><td colspan="2">CONCRETE STRENGTHS</td><td>CONCRETE COVERS</td></tr>
+<tr><td>FOUNDATION WALL</td><td>25MPa</td><td>FOOTING (SIDE &amp; TOP) 50mm</td></tr>
+<tr><td>FOOTING</td><td>25MPa</td><td>FOOTING BOTTOM 75mm</td></tr>
+<tr><td>SLAB ON GRADE</td><td>25MPa</td><td>WALLS 50mm</td></tr>
+<tr><td>RETAINING WALL</td><td>31MPa</td><td>COLUMNS 40mm</td></tr>
+<tr><td>-</td><td>-</td><td>-</td></tr>
+</table>
+
+<table>
 <tr><td colspan="3">CLASS B TENSIONS LAP</td><td colspan="3">CLASS B TENSIONS LAP</td></tr>
 <tr><td>XX MPA</td><td>TOP BARS</td><td>OTHERS</td><td>XX MPA</td><td>TOP BARS</td><td>OTHERS</td></tr>
 <tr><td>10M</td><td>-</td><td>-</td><td>10M</td><td>-</td><td>-</td></tr>
@@ -310,7 +494,7 @@ By Pat Sample at 3:09 pm, Nov 07, 2018
 </table>
 
 <table>
-<tr><td colspan="2">**LEGEND**</td></tr>
+<tr><td colspan="2">LEGEND</td></tr>
 <tr><td>ADD</td><td>ADDITIONAL</td></tr>
 <tr><td>B</td><td>BOTTOM</td></tr>
 <tr><td>BB</td><td>BOND BEAM</td></tr>
@@ -338,20 +522,30 @@ By Pat Sample at 3:09 pm, Nov 07, 2018
 <tr><td>V</td><td>VERTICAL</td></tr>
 </table>
 
-<table>
-<tr><td>3</td><td>SUBMITTED FOR REVIEW</td><td>6-NOV-18</td><td>J.DOE</td></tr>
-<tr><td>2</td><td>REVIEW AS NOTED AS PER CUNLIFE &amp; ASSOCIATES</td><td>9-OCTOBER-18</td><td>J.DOE</td></tr>
-<tr><td>1</td><td>SUBMITTED FOR REVIEW</td><td>1-OCTOBER-18</td><td>J.DOE</td></tr>
-<tr><td>REV</td><td>REMARKS</td><td>DATE</td><td>BY</td></tr>
-<tr><td colspan="4"><u>**PROJECT**</u><br>TURNBULL SCHOOL MUSIC ROOM ADDITION</td></tr>
-<tr><td colspan="4">**BY** TAL-CO BUILDING INNOVATIONS LTD.</td></tr>
-<tr><td colspan="4">**DRAWING TITLE**<br>FOUNDATION</td></tr>
-<tr><td colspan="4">***AGF STEEL - OTTAWA*** WWW.AGFSTEEL.COM<br>**3419 Hawthorne Rd.** 613-736-1500 ExExt. 7097<br>**Ottawa Ontario K1G 4G2** detailer@example.com</td></tr>
-</table>
+| 3 | SUBMITTED FOR REVIEW | 6-NOV-18 | J.DOE |
+| 2 | REVIEW AS NOTED AS PER CUNLIFE & ASSOCIATES | 9-OCTOBER-18 | J.DOE |
+| 1 | SUBMITTED FOR REVIEW | 1-OCTOBER-18 | J.DOE |
+| REV | REMARKS | DATE | BY |
 
-<table>
-<tr><td rowspan="2">[image: AGF Ottawa logo] AGF<br>OTTAWA</td><td>DETAILED BY<br>J.DOE</td><td>SCALE<br>NTS</td></tr>
-<tr><td>CONTRACT NO.<br>CP9667F</td><td>[image: large letter P2 in box]</td></tr>
-</table>
+- **PROJECT**: TURNBULL SCHOOL MUSIC ROOM ADDITION
+- **BY**: TAL-CO BUILDING INNOVATIONS LTD.
+- **DRAWING TITLE**: FOUNDATION
 
-<!-- doc_id=parse-01m7ryzb05qcrzn1mca1eva070 -->
+***AGF STEEL - OTTAWA***
+
+WWW.AGFSTEEL.COM
+
+**3419 Hawthorne Rd.**
+**Ottawa Ontario K1G 4G2**
+detailer@example.com
+
+[logo: AGF OTTAWA]
+
+- **DETAILED BY**: J.DOE
+- **SCALE**: NTS
+- **CONTRACT NO.**: CP9667F
+- **P2**
+
+613-736-1500 ExExt. 7097
+
+<!-- doc_id=parse-01mad6h2qtd54rkzcmk8s2vwnz -->

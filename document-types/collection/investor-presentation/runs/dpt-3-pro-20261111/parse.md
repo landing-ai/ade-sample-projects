@@ -1,31 +1,33 @@
 # Park National Corporation
 
+P A R K  N A T I O N A L  C O R P O R A T I O N
+
+<figure type="ILLUSTRATION">
+Park National Corporation
 PARK NATIONAL CORPORATION
 
-<figure type="ILLUSTRATION">Park National Corporation
-
-
-<description>Abstract decorative background composed of thick curved and rectilinear bands in layered blues: light sky blue at top left, dark navy bands forming large arcs and corners, medium teal-blue bands, and a bottom-right corner with olive-green and lime-green curved bands. The white serif title "Park National Corporation" sits across the center-left over the teal and navy bands with a subtle drop shadow. Small letter-spaced navy uppercase text "PARK NATIONAL CORPORATION" appears at the bottom right over the olive band.</description></figure>
+<description>Abstract decorative title background of layered curved bands in navy, light and mid blues, and olive-green, with no chart or data content. The large white title sits at left-centre and the small spaced caps line sits at bottom right.</description>
+</figure>
 
 <!-- PAGE BREAK -->
 
 # Safe Harbor Statement
 
-* This presentation contains forward-looking statements that are provided to assist in the understanding of anticipated future financial performance and the plans, expectations, projections, and benefits of the recently completed merger (the “Merger”) of Park National Corporation (“Park”) and First Citizens Bancshares, Inc. (“First Citizens”). Forward-looking statements provide current expectations or forecasts of future events and are not guarantees of future performance. The forward-looking statements are based on management’s expectations and are subject to a number of risks and uncertainties, including those described in Park's Annual Report on Form 10-K for the fiscal year ended December 31, 2024, as updated by our filings with the SEC. Although management believes that the expectations reflected in such forward-looking statements are reasonable, actual results may differ materially from those expressed or implied in such statements.
+* This presentation contains forward-looking statements that are provided to assist in the understanding of anticipated future financial performance and the plans, expectations, projections, and benefits of the recently completed merger (the "Merger") of Park National Corporation ("Park") and First Citizens Bancshares, Inc. ("First Citizens"). Forward-looking statements provide current expectations or forecasts of future events and are not guarantees of future performance. The forward-looking statements are based on management's expectations and are subject to a number of risks and uncertainties, including those described in Park's Annual Report on Form 10-K for the fiscal year ended December 31, 2024, as updated by our filings with the SEC. Although management believes that the expectations reflected in such forward-looking statements are reasonable, actual results may differ materially from those expressed or implied in such statements.
 
-* Risks and uncertainties that could cause actual results to differ include, without limitation: (1) the ability to execute our business plan successfully and manage strategic initiatives; (2) the impact of current and future economic and financial market conditions, including unemployment rates, inflation, interest rates, supply-demand imbalances, and geopolitical matters; (3) factors impacting the performance of our loan portfolio, including real estate values, financial health of borrowers, and loan concentrations; (4) the effects of monetary and fiscal policies, including interest rates, money supply, and inflation; (5) changes in federal, state, or local tax laws; (6) the impact of changes in governmental policy and regulatory requirements on our operations; (7) changes in consumer spending, borrowing, and saving habits; (8) changes in the performance and creditworthiness of customers, suppliers, and counterparties; (9) increased credit risk and higher credit losses due to loan concentrations; (10) volatility in mortgage banking income due to interest rates and demand; (11) adequacy of our internal controls and risk management programs; (12) competitive pressures among financial services organizations; (13) uncertainty regarding changes in banking regulations and other regulatory requirements; (14) our ability to meet heightened supervisory requirements and expectations; (15) the impact of changes in accounting policies and practices on our financial condition; (16) the reliability and accuracy of assumptions and estimates used in applying critical accounting estimates; (17) the potential for higher future credit losses due to changes in economic assumptions; (18) the ability to anticipate and respond to technological changes and our reliance on third-party vendors; (19) operational issues related to and capital spending necessitated by the implementation of information technology systems on which we are highly dependent; (20) the ability to secure confidential information and deliver products and services through computer systems and telecommunications networks; (21) the impact of security breaches or failures in operational systems; (22) the impact of geopolitical instability and trade policies on our operations including the imposition of tariffs and retaliatory tariffs; (23) the impact of changes in credit ratings of government debt and financial stability of sovereign governments; (24) the effect of stock market price fluctuations on our asset and wealth management businesses; (25) litigation and regulatory compliance exposure; (26) availability of earnings and excess capital for dividend declarations; (27) the impact of fraud, scams, and schemes on our business; (28) the impact of natural disasters, pandemics, and other emergencies on our operations; (29) potential deterioration of the economy due to financial, political, or other shocks; (30) impact of healthcare laws and potential changes on our costs and operations; (31) the ability to grow deposits and maintain adequate deposit levels, including by mitigating the effect of unexpected deposit outflows on our financial condition; (32) the possibility that the anticipated benefits of the Merger, including anticipated cost savings and strategic gains, are not realized when expected or at all; (33) the possibility that the integration of the two companies may be more difficult, time-consuming or costly than expected; (34) the impact of purchase accounting with respect to the Merger, or any change in the assumptions used regarding the assets acquired and liabilities assumed to determine their fair value and credit marks; (35) potential adverse reactions of Park’s or First Citizens’ customers or changes to business or employee relationships, including those resulting from the completion of the Merger; (36) risks relating to the dilutive effect of shares of Park’s common stock that were issued in the Merger; and (37) other risk factors related to the banking industry.
+* Risks and uncertainties that could cause actual results to differ include, without limitation: (1) the ability to execute our business plan successfully and manage strategic initiatives; (2) the impact of current and future economic and financial market conditions, including unemployment rates, inflation, interest rates, supply-demand imbalances, and geopolitical matters; (3) factors impacting the performance of our loan portfolio, including real estate values, financial health of borrowers, and loan concentrations; (4) the effects of monetary and fiscal policies, including interest rates, money supply, and inflation; (5) changes in federal, state, or local tax laws; (6) the impact of changes in governmental policy and regulatory requirements on our operations; (7) changes in consumer spending, borrowing, and saving habits; (8) changes in the performance and creditworthiness of customers, suppliers, and counterparties; (9) increased credit risk and higher credit losses due to loan concentrations; (10) volatility in mortgage banking income due to interest rates and demand; (11) adequacy of our internal controls and risk management programs; (12) competitive pressures among financial services organizations; (13) uncertainty regarding changes in banking regulations and other regulatory requirements; (14) our ability to meet heightened supervisory requirements and expectations; (15) the impact of changes in accounting policies and practices on our financial condition; (16) the reliability and accuracy of assumptions and estimates used in applying critical accounting estimates; (17) the potential for higher future credit losses due to changes in economic assumptions; (18) the ability to anticipate and respond to technological changes and our reliance on third-party vendors; (19) operational issues related to and capital spending necessitated by the implementation of information technology systems on which we are highly dependent; (20) the ability to secure confidential information and deliver products and services through computer systems and telecommunications networks; (21) the impact of security breaches or failures in operational systems; (22) the impact of geopolitical instability and trade policies on our operations including the imposition of tariffs and retaliatory tariffs; (23) the impact of changes in credit ratings of government debt and financial stability of sovereign governments; (24) the effect of stock market price fluctuations on our asset and wealth management businesses; (25) litigation and regulatory compliance exposure; (26) availability of earnings and excess capital for dividend declarations; (27) the impact of fraud, scams, and schemes on our business; (28) the impact of natural disasters, pandemics, and other emergencies on our operations; (29) potential deterioration of the economy due to financial, political, or other shocks; (30) impact of healthcare laws and potential changes on our costs and operations; (31) the ability to grow deposits and maintain adequate deposit levels, including by mitigating the effect of unexpected deposit outflows on our financial condition; (32) the possibility that the anticipated benefits of the Merger, including anticipated cost savings and strategic gains, are not realized when expected or at all; (33) the possibility that the integration of the two companies may be more difficult, time-consuming or costly than expected; (34) the impact of purchase accounting with respect to the Merger, or any change in the assumptions used regarding the assets acquired and liabilities assumed to determine their fair value and credit marks; (35) potential adverse reactions of Park's or First Citizens' customers or changes to business or employee relationships, including those resulting from the completion of the Merger; (36) risks relating to the dilutive effect of shares of Park's common stock that were issued in the Merger; and (37) other risk factors related to the banking industry.
 
 2
 
-P A R K  N A T I O N A L  C O R P O R A T I O N
+P A R K   N A T I O N A L   C O R P O R A T I O N
 
 <!-- PAGE BREAK -->
 
 # Disclaimer
 
-**Non-GAAP Financial Measures**
+# Non-GAAP Financial Measures
 
-This presentation contains certain financial information determined by methods other than in accordance with accounting principles generally accepted in the U.S. (“GAAP”).
+This presentation contains certain financial information determined by methods other than in accordance with accounting principles generally accepted in the U.S. ("GAAP").
 
 Management believes that the disclosure of these "non-GAAP" financial measures presents additional information which, when read in conjunction with Park's consolidated financial statements prepared in accordance with GAAP, assists in analyzing Park's operating performance, ensures comparability of operating performance from period to period, and facilitates comparisons with the performance of Park's peer financial holding companies, while eliminating certain non-operational effects of acquisitions. Additionally, Park believes this financial information is utilized by regulators and market analysts to evaluate a company's financial condition, and therefore, such information is useful to investors. The non-GAAP financial measures should not be viewed as substitutes for operating results determined in accordance with GAAP, nor are they necessarily comparable to non-GAAP performance measures that may be presented by other companies. A reconciliation from the most directly comparable GAAP financial measures to the non-GAAP financial measures used in this presentation is provided on pages 40 to 42 of this presentation.
 
@@ -39,7 +41,7 @@ P A R K   N A T I O N A L   C O R P O R A T I O N
 
 * As of December 31, 2025, Park National Corporation (NYSE American: PRK) was a $9.8 billion asset financial holding company headquartered in Newark, OH, and it conducts banking operations through its wholly-owned subsidiary, The Park National Bank.
 
-* **On February 1, 2026, PRK closed the previously announced deal to acquire First Citizens Bancshares, Inc., the parent company of First Citizens National Bank, a Tennessee headquartered bank with $2.6 billion in assets, through a merger. See slides 9 through 14 for details of this combination.**
+* On February 1, 2026, PRK closed the previously announced deal to acquire First Citizens Bancshares, Inc., the parent company of First Citizens National Bank, a Tennessee headquartered bank with $2.6 billion in assets, through a merger. See slides 9 through 14 for details of this combination.
 
 * **Long-tenured management team helps to sustain unique culture.** Our senior leaders have been with PRK for an average of 20 years.
 
@@ -47,16 +49,16 @@ P A R K   N A T I O N A L   C O R P O R A T I O N
 
 * **High-quality funding base.** 32% of PRK's total deposits are non-interest bearing. PRK's low-cost, core deposit funding profile supports durable net interest margin and extended trend of stable operating results.
 
-* **Diversified revenue sources.** Over 21% of PRK’s revenues come from fee income.
-* **Historically strong credit quality.** PRK’s net charge-offs have historically and currently been well below peer levels.
+* **Diversified revenue sources.** Over 21% of PRK's revenues come from fee income.
+* **Historically strong credit quality.** PRK's net charge-offs have historically and currently been well below peer levels.
 
 * **Strong capital base.** PRK has a 14.0% CET1<sup>(2)</sup> ratio (600+ bps above the minimum regulatory requirement).
 
-(1) See “Reconciliation of Non-GAAP Financial Measures” shown on pages 40 to 42.
+(1) See "Reconciliation of Non-GAAP Financial Measures" shown on pages 40 to 42.
 (2) Capital ratios are draft figures.
 Note: Financial data as of December 31, 2025 unless otherwise noted; Source: S&P Global Market Intelligence.
 
-P A R K  N A T I O N A L  C O R P O R A T I O N
+P A R K   N A T I O N A L   C O R P O R A T I O N
 
 4
 
@@ -81,7 +83,10 @@ P A R K   N A T I O N A L   C O R P O R A T I O N
 * Low-cost funding profile supports durable net interest margin and extended trend of stable operating results.
 * Of Park's $8.2 billion in total deposits, 32% of those are non-interest bearing.
 
-<figure type="DIAGRAM"><description>Map of the eastern United States with states shaded in gray, navy blue, and lime green. Navy blue states are Ohio, Kentucky, North Carolina, and South Carolina; lime green state is Tennessee; all other visible states (Michigan's peninsula area, Indiana, Illinois, Missouri, Arkansas, West Virginia, Virginia, Pennsylvania, Maryland, Georgia and others) are gray. White dots mark locations scattered within Ohio (dense cluster in the north-central part), Tennessee (concentrated in the western portion), Kentucky/North Carolina border area, and South Carolina and North Carolina (sparse dots in central and eastern parts). The map is shown with the Great Lakes at top-left.</description></figure>
+<figure type="DIAGRAM">
+
+<description>Map of the eastern United States with no printed labels. Ohio, Kentucky, North Carolina and South Carolina are shaded dark navy, Tennessee is shaded green, and all other states are grey. Small white dots mark locations, clustered mainly in Ohio, western Tennessee, and North and South Carolina. The dots carry no values.</description>
+</figure>
 
 <table>
 <tr><td></td><td colspan="3">Year Ended</td></tr>
@@ -104,37 +109,36 @@ P A R K   N A T I O N A L   C O R P O R A T I O N
 (2) See "Reconciliation of Non-GAAP Financial Measures" shown on pages 40 to 42.
 (3) NPAs exclude loans 90+ days past due.
 (4) Net interest margin shown on a fully taxable equivalent basis assuming a 21% corporate federal income tax rate.
-(5) Definitions: TE – Tangible Equity; TA – Tangible Assets; ACL – Allowance for Credit Losses; NPA – Non-Performing Assets, ROAA – Return on Average Assets; ROATE – Return on Average Tangible Equity; Operating Revenue = Non-Interest Income + Net Interest Income
+(5) Definitions: TE - Tangible Equity; TA - Tangible Assets; ACL - Allowance for Credit Losses; NPA - Non-Performing Assets, ROAA - Return on Average Assets; ROATE - Return on Average Tangible Equity; Operating Revenue = Non-Interest Income + Net Interest Income
 (6) For the purpose of calculating the return on average tangible equity, a non-U.S. GAAP financial measure, net income for each period is divided by average tangible equity during the period.
 Note: Financial data as of December 31, 2025 unless otherwise noted; Source: S&P Global Market Intelligence.
-PARK NATIONAL CORPORA
+P A R K   N A T I O N A L   C O R P O R A
 
 6
 
-P A R K  N A T I O N A L  C O R P O R A T I O N
+P A R K   N A T I O N A L   C O R P O R A T I O N
 
 <!-- PAGE BREAK -->
 
 # Attractive Geographic Footprint
 
-<figure type="DIAGRAM">Ohio
+<figure type="DIAGRAM">
+Ohio
 Kentucky
 Tennessee
 
+<description>Map figure of three state county maps (Ohio, Kentucky, Tennessee) with no printed values; several counties are shaded in colours (navy, green, brown, light blue, red in Ohio and Kentucky; gold in Tennessee) that group regions but no legend is printed.</description>
+</figure>
 
-<description>Three county-level choropleth maps of Ohio, Kentucky, and Tennessee shown in light gray with colored highlighted counties. Ohio map is at top-left: a cluster of counties in the north-central area is shaded green, brown counties are adjacent to the east and south of the green cluster, light blue counties are below them, red counties sit in the west-central and southwest areas, and dark navy counties form a block along the western border. Kentucky map is in the center-right: a single red county sits in the northern border area near the Ohio River. Tennessee map is at the bottom: gold/yellow counties are scattered across the western part, a central-north area, and the eastern edge near the southern border. A partial map fragment appears at the far right edge near the Kentucky map.</description></figure>
-
-<figure type="DIAGRAM">North Carolina
-
-
-<description>Map of North Carolina with counties shown in light gray outlines; four counties are highlighted: one in the western area colored purple, two in red-brown (one in the north-central region and one in the central-east area near the Piedmont), and one red-brown county in the south-central region. The title 'North Carolina' appears above the map in teal text.</description>
+<figure type="DIAGRAM">
+North Carolina
 South Carolina
 
-
-<description>Map of South Carolina with counties shown in light gray outlines; three northwestern counties are highlighted in purple, forming a cluster along the western border. The title 'South Carolina' appears above the map in teal text.</description></figure>
+<description>Two county-level maps of North Carolina and South Carolina, with all counties in light grey. In North Carolina, four counties are shaded: three dark red (one central, one east of it, one in the south-central area) and one purple in the west. In South Carolina, four counties in the northwest are shaded purple. No values or legend labels are printed.</description>
+</figure>
 
 <table>
-<tr><td></td><td>Region</td><td>Deposits</td><td>Trust AUM<sup>(1)</sup></td><td>Full-Time<sup>(2)</sup><br>Employees</td><td>Counties<br>Served</td><td>Offices</td></tr>
+<tr><td></td><td>Region</td><td>Deposits</td><td>Trust AUM<sup>(1)</sup></td><td>Full-Time<sup>(2)</sup> Employees</td><td>Counties Served</td><td>Offices</td></tr>
 <tr><td></td><td>Western Ohio</td><td>$1.67B</td><td>$1.62B</td><td>164</td><td>6</td><td>20</td></tr>
 <tr><td></td><td>Northern Ohio</td><td>$1.85B</td><td>$1.57B</td><td>199</td><td>7</td><td>22</td></tr>
 <tr><td></td><td>Metro</td><td>$1.10B</td><td>$1.34B</td><td>190</td><td>7</td><td>14</td></tr>
@@ -151,10 +155,21 @@ South Carolina
   - These new markets have strong population growth and low rates of unemployment<sup>(3)</sup>.
   - Combined with Park's solid deposit franchise, these expansion markets present a promising opportunity for customer and revenue growth.
 
-<figure type="CHART">November 2025 Unemployment Rate (%)(3)
+<figure type="CHART">
+November 2025 Unemployment Rate (%)(3)
 
+<table>
+<tr><td></td><td>November 2025 Unemployment Rate (%)</td></tr>
+<tr><td>ASHEVILLE, NC</td><td>4.0%</td></tr>
+<tr><td>CHARLOTTE, NC</td><td>4.2%</td></tr>
+<tr><td>CINCINNATI, OH</td><td>3.8%</td></tr>
+<tr><td>COLUMBUS, OH</td><td>3.6%</td></tr>
+<tr><td>LOUISVILLE, KY</td><td>4.0%</td></tr>
+<tr><td>USA</td><td>4.4%</td></tr>
+</table>
 
-<description>Bar chart titled "November 2025 Unemployment Rate (%)(3)" in a dark navy header bar. Six vertical dark blue bars on a light gray gradient background with a horizontal baseline. Values labeled above the x-axis labels: <table><tr><th>Location</th><th>Unemployment Rate (%)</th></tr><tr><td>ASHEVILLE, NC</td><td>4.0%</td></tr><tr><td>CHARLOTTE, NC</td><td>4.2%</td></tr><tr><td>CINCINNATI, OH</td><td>3.8%</td></tr><tr><td>COLUMBUS, OH</td><td>3.6%</td></tr><tr><td>LOUISVILLE, KY</td><td>4.0%</td></tr><tr><td>USA</td><td>4.4%</td></tr></table></description></figure>
+<description>Bar chart. Single series of dark blue bars, each with its value printed inside the bar top; the USA bar is the rightmost and is the highest.</description>
+</figure>
 
 (1) Market value of assets under management.
 (2) Full-time employees do not include 943 full-time employees at Park's operational support centers.
@@ -162,7 +177,7 @@ South Carolina
 (4) Tennessee is based on First Citizens' standalone information since the merger was not completed by December 31, 2025.
 Note: Financial data as of December 31, 2025 unless otherwise noted.
 
-P A R K  N A T I O N A L  C O R P O R A T I O N
+P A R K   N A T I O N A L   C O R P O R A T I O N
 
 7
 
@@ -170,7 +185,7 @@ P A R K  N A T I O N A L  C O R P O R A T I O N
 
 # Community Bank Regions
 
-* Strong history of operating in Park’s regional bank model.
+* Strong history of operating in Park's regional bank model.
 * Regional leadership team averages approximately 30 years of banking experience and 22 years of leadership tenure with Park.
 
 <table>
@@ -200,6 +215,7 @@ P A R K   N A T I O N A L   C O R P O R A T I O N
 Two-prong strategy guidelines:
 
 1. **Traditional M&A**
+
   * Strong franchise, good reputation and asset quality
   * Competitive market share
   * Continuity of management and leadership
@@ -208,47 +224,73 @@ Two-prong strategy guidelines:
   * Disciplined approach to pricing and diligence
 
 2. **Metro Strategy**
+
   * Certain attractive markets in the Midwest, Southeast, and Mid-Atlantic regions
-  * De novo branching – mirror successful Columbus, Ohio and Louisville, Kentucky de novo offices
+  * De novo branching - mirror successful Columbus, Ohio and Louisville, Kentucky de novo offices
   * Partner with banks that have the following characteristics:
+
     - Consistent loan growth
     - Acceptable asset quality
     - Existing trust and wealth management business, or the potential to grow the business in those areas
     - Commercial focus with potential to grow consumer
     - Proven leadership team
 
-<figure type="CHART"><description>Map of the eastern United States showing a regional footprint. Most states are gray. Ohio, Kentucky, North Carolina, and South Carolina are navy blue. Tennessee is lime green. Small white dots mark locations, with a dense cluster in central-northeast Ohio, scattered dots in western Ohio and northern Kentucky, several in Tennessee (concentrated in the west and along the southern border), a few in western North Carolina and South Carolina, and one in eastern North Carolina. The map shows Michigan's Upper and Lower Peninsulas at top, Pennsylvania and Virginia to the east, and Georgia at bottom.</description></figure>
+<figure type="DIAGRAM">
+Map of the eastern United States with states shaded in three colours
+
+<description>Map illustration. Ohio, Kentucky and North Carolina are shaded dark navy, Tennessee is shaded lime green, and the other states are grey. White dots mark locations, dense in Ohio, scattered in Tennessee, Kentucky, North Carolina and South Carolina. No printed labels, values or legend appear in the crop.</description>
+</figure>
 
 * **What We Seek:** Opportunities that align with our traditional M&A and Metro Strategy expansion guidelines
 * **Tennessee Market:** For the past decade, PRK has focused on and openly communicated its desire to expand into Tennessee, which it has accomplished with the acquisition of First Citizens
 * **Crossing $10B Assets:** PRK has been preparing to cross $10 billion in assets for over 5 years and has communicated that it planned to cross organically in Q1 2026. The acquisition of First Citizens cemented PRK's asset size at over $10 billion.
 * **Market Expansion:** Expansion to Louisville, KY and acquisitions in Charlotte and Asheville, NC and upstate SC (Spartanburg, Greenville) reflect PRK's consistent strategy of market extension into attractive new markets with strong local leadership.
-9
 
 P A R K   N A T I O N A L   C O R P O R A T I O N
 
 <!-- PAGE BREAK -->
 
-**First Citizens Bancshares, Inc.** | **Company Overview**
+# **First Citizens Bancshares, Inc. | Company Overview**
 
-### Company Overview
+## Company Overview
 
-- **1889**: Year Founded
-- **Dyersburg, TN**: Headquarters
-- **5<sup>th</sup> in Deposits<sup>1</sup>**: TN Community Banks
+- **1889** Year Founded | **Dyersburg, TN** Headquarters | **5<sup>th</sup> in Deposits<sup>1</sup>** TN Community Banks
 
-- **Dyersburg, TN:** Like many current PRK markets, FIZN has #1 deposit market share in its headquarter MSA
-- **Concentrated in Attractive Markets**: Memphis, Nashville, Chattanooga, and Cleveland
-- **Compelling Loan Growth<sup>(2)</sup>:** 7.6% compounded annual growth rate over the past 10 years
-- **Consistent Deposit Growth<sup>(2)</sup>:** 5.4% compounded annual growth rate over the past 10 years
-- **Excess Liquidity:** Approximately $600 million excess deposits, which PRK expects to utilize for loan growth in the combined franchise
-- **Pristine Credit<sup>(2)</sup>**: Average NCO / Average Loans of 0.06% in the last 10 years
+* **Dyersburg, TN:** Like many current PRK markets, FIZN has #1 deposit market share in its headquarter MSA
+* **Concentrated in Attractive Markets**: Memphis, Nashville, Chattanooga, and Cleveland
+* **Compelling Loan Growth<sup>(2)</sup>:** 7.6% compounded annual growth rate over the past 10 years
+* **Consistent Deposit Growth<sup>(2)</sup>:** 5.4% compounded annual growth rate over the past 10 years
+* **Excess Liquidity:** Approximately $600 million excess deposits, which PRK expects to utilize for loan growth in the combined franchise
+* **Pristine Credit<sup>(2)</sup>**: Average NCO / Average Loans of 0.06% in the last 10 years
 
-<figure type="DIAGRAM">Overview of Branch Locations
+<figure type="DIAGRAM">
+Overview of Branch Locations
+St Louis
+Louisville
+erson
+City
+SSOURI
+KENTUCKY
+VIRG
+Greensboro
+Rale
+Nashville
+TENNESSEE
+Knoxville
+ANSAS
+Charlotte
+e Rock
+Chattanooga
+Greenville
+Memphis
+Columbia
+Birmingham
+Atlanta
+FIZN (24)
+Headquarters
 
-
-
-<description>Map of the southeastern United States showing the state of Tennessee highlighted in gray, with surrounding states and cities labeled including St Louis, Louisville, Kentucky, Nashville, Knoxville, Chattanooga, Memphis, Birmingham, Atlanta, Greensboro, Charlotte, Greenville, Columbia, Missouri, Arkansas, and Virginia. Green circular markers indicate FIZN branch locations, numbering 24 total, clustered mainly in western Tennessee around Memphis and the Tennessee-Mississippi border, with a few near Nashville and a cluster near Chattanooga. A single yellow star marks the Headquarters near the western border in the Memphis area. A legend in the upper right corner shows a green circle labeled FIZN (24) and a yellow star labeled Headquarters.</description></figure>
+<description>Map of Tennessee and surrounding states showing branch locations. Green circles mark FIZN branches (legend: FIZN (24)), clustered mainly around Memphis in the southwest, with a smaller group near Nashville and another near Chattanooga. A yellow star marks Headquarters just northwest of Memphis, at the Tennessee-Arkansas border area. Legend box sits in the upper right of the map.</description>
+</figure>
 
 # Financial Highlights
 
@@ -265,7 +307,7 @@ P A R K   N A T I O N A L   C O R P O R A T I O N
 <tr><td>Efficiency Ratio</td><td>59.9%</td><td>69.9%</td><td>73.2%</td><td>65.9%</td></tr>
 </table>
 
-# Deposit Market Share by MSA <sup>(3)</sup>
+## Deposit Market Share by MSA <sup>(3)</sup>
 
 <table>
 <tr><td>MSA</td><td>Market Rank</td><td>Branch Count</td><td>Deposits</td><td>Market Share</td><td>% of National Franchise</td></tr>
@@ -295,43 +337,65 @@ P A R K   N A T I O N A L   C O R P O R A T I O N
 
 PRK has expanded into the attractive Tennessee market with a quality, established franchise, creating opportunity to further scale relationships
 
-* Attractive markets that PRK intends to invest in and grow post-closing
+- Attractive markets that PRK intends to invest in and grow post-closing
+- PRK's proactive M&A strategy is positioning the firm to capture significant upside in the growing Tennessee markets
+- Tennessee projected household income and population growth exceeds PRK's core Ohio market
 
-* PRK's proactive M&A strategy is positioning the firm to capture significant upside in the growing Tennessee markets
+<figure type="CHART">
+Pro Forma Deposit Mix
 
-* Tennessee projected household income and population growth exceeds PRK's core Ohio market
-
-<figure type="CHART">Pro Forma Deposit Mix
-
-
-<description>Donut chart titled "Pro Forma Deposit Mix" with a vertical side label "Deposits" on the left in a bordered box. Center text reads "~$10B Deposits". Segments clockwise from top: Ohio 71.3% (large teal-blue, bottom right), Tennessee 20.4% (dark blue, left), South Carolina 5.1% (yellow-green, upper left), North Carolina 2.9% (gray, top), Kentucky 0.3% (light blue, thin sliver at top with leader line). Legend on right lists Ohio, Tennessee (highlighted with a green dashed box), South Carolina, North Carolina, Kentucky.</description>
-<table><tr><th>State</th><th>Deposit Mix (%)</th></tr><tr><td>Ohio</td><td>71.3%</td></tr><tr><td>Tennessee</td><td>20.4%</td></tr><tr><td>South Carolina</td><td>5.1%</td></tr><tr><td>North Carolina</td><td>2.9%</td></tr><tr><td>Kentucky</td><td>0.3%</td></tr></table></figure>
-
-<figure type="CHART"><description>Map of a multi-state region (Ohio, Kentucky, Tennessee, Virginia/West Virginia area, South Carolina, North Carolina) in light gray outline. Legend box at upper right with a dark navy circle labeled "PRK (84)" and a green circle labeled "FIZN (24)". Navy PRK markers are densely clustered in northern Ohio (upper center-right), with a scattered group to the west in northern Indiana/Ohio area, a single marker in central Kentucky, and a few markers in the South Carolina area and one near the North Carolina border. Green FIZN markers are concentrated in the far western Tennessee area, with a cluster of about ten at the left edge, a few in the center-left, and a small group near the center-right of Tennessee.</description></figure>
-
-<figure type="CHART">Projected Household Income Growth '26 – '31
-
-
-<description>
 <table>
-<tr><th>State</th><th>Projected Household Income Growth '26 – '31</th></tr>
+<tr><td></td><td>Deposits</td></tr>
+<tr><td>Ohio</td><td>71.3%</td></tr>
+<tr><td>Tennessee</td><td>20.4%</td></tr>
+<tr><td>South Carolina</td><td>5.1%</td></tr>
+<tr><td>North Carolina</td><td>2.9%</td></tr>
+<tr><td>Kentucky</td><td>0.3%</td></tr>
+</table>
+
+~$10B Deposits
+Deposits
+
+<description>Donut chart. Centre reads "~$10B Deposits". Tennessee's legend entry is enclosed in a dashed green outline. Slices run clockwise from the top in legend order.</description>
+</figure>
+
+<figure type="DIAGRAM">
+PRK (84)
+FIZN (24)
+
+<description>Map of a multi-state region (Ohio at top, Kentucky and Tennessee in the middle, the Carolinas at lower right) with dot markers. Dark blue dots (PRK) cluster in northern Ohio and a few sit in western Kentucky and South Carolina. Bright green dots (FIZN) cluster at the far western edge of Kentucky and Tennessee, with a few further east.</description>
+</figure>
+
+<figure type="CHART">
+Projected Household Income Growth '26 - '31
+
+<table>
 <tr><td>South Carolina</td><td>13.7%</td></tr>
 <tr><td>North Carolina</td><td>13.5%</td></tr>
 <tr><td>Tennessee</td><td>12.9%</td></tr>
 <tr><td>Ohio</td><td>12.1%</td></tr>
 <tr><td>Kentucky</td><td>9.2%</td></tr>
 </table>
-Vertical bar chart with y-axis from 0.0% to 20.0% in 5.0% steps. Bars from left to right: South Carolina (yellow-green, 13.7%), North Carolina (gray, 13.5%), Tennessee (dark blue, 12.9%, highlighted by a green dashed rectangle), Ohio (teal, 12.1%), Kentucky (light blue, 9.2%). Value labels appear above each bar in bold.
-</description>
-Projected Population Growth '26 – '31
 
+Projected Population Growth '26 - '31
 
-<description>Projected population growth chart for the same states, shown below the household income chart; the chart body is not visible in this image, only the title is present.</description></figure>
+<description>Grouped bar chart of projected household income growth with five single-colour bars and no legend. Tennessee's bar is dark blue and is enclosed in a green dashed box. The lower title belongs to a population growth chart whose plot is not in the crop.</description>
+</figure>
 
-<figure type="CHART"><table><tr><th>State</th><th>Value</th></tr><tr><td>South Carolina</td><td>6.1%</td></tr><tr><td>North Carolina</td><td>5.1%</td></tr><tr><td>Tennessee</td><td>3.9%</td></tr><tr><td>Kentucky</td><td>1.8%</td></tr><tr><td>Ohio</td><td>0.6%</td></tr></table>
+<figure type="CHART">
 
+<table>
+<tr><td>South Carolina</td><td>6.1%</td></tr>
+<tr><td>North Carolina</td><td>5.1%</td></tr>
+<tr><td>Tennessee</td><td>3.9%</td></tr>
+<tr><td>Kentucky</td><td>1.8%</td></tr>
+<tr><td>Ohio</td><td>0.6%</td></tr>
+</table>
 
-<description>Vertical bar chart with y-axis ticks from 0.0% to 8.0% in 2.0% steps. Bars from left to right: South Carolina (yellow-green, 6.1%), North Carolina (gray, 5.1%), Tennessee (dark blue, 3.9%, highlighted by a dashed green rectangle), Kentucky (light blue, 1.8%), Ohio (teal, 0.6%). Each bar has its value printed above it in bold gray text. Page number 11 appears at the bottom right.</description></figure>
+11
+
+<description>Bar chart of five states, each bar with its value printed above it. The Tennessee bar is outlined by a green dashed box that highlights it.</description>
+</figure>
 
 Note: Deposit market share data as of June 30, 2025 per FDIC; Balances exclude purchase accounting adjustments Source: S&P Capital IQ Pro, data as of September 30, 2025.
 
@@ -341,30 +405,48 @@ P A R K   N A T I O N A L   C O R P O R A T I O N
 
 **Park & First Citizens | Key Transaction Terms (from Announcement on October 27, 2025)**
 
-<table>
-<tr><td>Transaction Structure &amp; Timing</td><td>100% stock consideration<br>Fixed exchange ratio of 0.5200x PRK shares for each FIZN share (amortized over 10 years, sum-of-years-digits)<br>Anticipated system integration will occur Q3 2026</td></tr>
-<tr><td>Transaction Value &amp; Multiples <sup>1 2</sup></td><td>Aggregate Transaction Value: approximately $324.1 million<br>Per Share Consideration: approximately $82.96<br>Price / Tangible Book Value Per Share of 168%<br>Price / LTM EPS of 13.5x<br>Price / 2026E EPS + fully phased cost savings of 7.4x<br>Pay-to-Trade ratio of 76%</td></tr>
-<tr><td>Personnel and Projected Ownership</td><td>PRK named FIZN's former CEO and Chairman, Jeff Agee, as CEO of the newly formed Tennessee Region of PNB<br>PRK added Jeff Agee to PRK's board of directors<br>Proforma ownership of approximately 89% per-merger PRK / 11% former FIZN shareholders</td></tr>
-<tr><td>Earnings &amp; Cost Savings <sup>3</sup></td><td>Cost savings of 30% of FIZN's noninterest expense base (50% realized in 2026, 100% thereafter)<br>Pre-tax transaction costs of $36.2 million: $28.7 million recognized at close, $5.4 million in Year 1, and $2.1 million in Year 2<br>Core deposit intangible of 3.0% of FIZN's core deposits.<br>$60.1 million unrealized AFS loss already in equity, accreted over 5.5 years using the straight-line methodology<br>Likely liquidation of approximately $100 million of FIZN's lower yielding securities and pay down/off high-cost funding (incremental pre-tax loss of $1.4 million from sale)<br>Approximately $2.4 million (FIZN) and $14.5 million (PRK) fully phased-in pre-tax reduction in non-interest income related to Durbin interchange impact</td></tr>
-</table>
+- **Transaction Structure & Timing**:
+  - 100% stock consideration
+  - Fixed exchange ratio of 0.5200x PRK shares for each FIZN share (amortized over 10 years, sum-of-years-digits)
+  - Anticipated system integration will occur Q3 2026
 
-<table>
-<tr><td>PRO FORMA Estimates at Close</td></tr>
-<tr><td>2026E EPS Accretion<sup>3</sup> <br>15%</td></tr>
-<tr><td>TBV Impact <br>Slightly Accretive</td></tr>
-<tr><td>Total Assets <br>$12.7B</td></tr>
-<tr><td>Internal Rate of Return <br>20%</td></tr>
-<tr><td>TCE / TA <br>11%</td></tr>
-<tr><td>CET1 Ratio <br>13%</td></tr>
-<tr><td>Total Risk-Based Capital Ratio <br>14%</td></tr>
-</table>
+- **Transaction Value & Multiples <sup>1 2</sup>**:
+  - Aggregate Transaction Value: approximately $324.1 million
+  - Per Share Consideration: approximately $82.96
+  - Price / Tangible Book Value Per Share of 168%
+  - Price / LTM EPS of 13.5x
+  - Price / 2026E EPS + fully phased cost savings of 7.4x
+  - Pay-to-Trade ratio of 76%
+
+- **Personnel and Projected Ownership**:
+  - PRK named FIZN's former CEO and Chairman, Jeff Agee, as CEO of the newly formed Tennessee Region of PNB
+  - PRK added Jeff Agee to PRK's board of directors
+  - Proforma ownership of approximately 89% per-merger PRK / 11% former FIZN shareholders
+
+- **Earnings & Cost Savings <sup>3</sup>**:
+  - Cost savings of 30% of FIZN's noninterest expense base (50% realized in 2026, 100% thereafter)
+  - Pre-tax transaction costs of $36.2 million: $28.7 million recognized at close, $5.4 million in Year 1, and $2.1 million in Year 2
+  - Core deposit intangible of 3.0% of FIZN's core deposits.
+  - $60.1 million unrealized AFS loss already in equity, accreted over 5.5 years using the straight-line methodology
+  - Likely liquidation of approximately $100 million of FIZN's lower yielding securities and pay down/off high-cost funding (incremental pre-tax loss of $1.4 million from sale)
+  - Approximately $2.4 million (FIZN) and $14.5 million (PRK) fully phased-in pre-tax reduction in non-interest income related to Durbin interchange impact
+
+# PRO FORMA
+**Estimates at Close**
+
+- **2026E EPS Accretion<sup>3</sup>**: 15%
+- **TBV Impact**: Slightly Accretive
+- **Total Assets**: $12.7B
+- **Internal Rate of Return**: 20%
+- **TCE / TA**: 11%
+- **CET1 Ratio**: 13%
+- **Total Risk-Based Capital Ratio**: 14%
 
 12
 
 1) Based on FIZN common and Class A shares outstanding of 3,824,578
 2) Based on PRK's closing stock price of $162.94 as of February 1, 2026
 3) For illustrative purposes, excludes transaction expenses, assumes transaction closes on December 31, 2025, and cost savings are fully phased-in
-
 Note: Financial data as of September 30, 2025; S&P Capital IQ Pro
 
 <!-- PAGE BREAK -->
@@ -373,54 +455,123 @@ Note: Financial data as of September 30, 2025; S&P Capital IQ Pro
 
 **2025Q2 Pro Forma Loan and Deposit Composition**
 
-<figure type="CHART">Park National Bank
-
+<figure type="CHART">
 Loan Composition
 
+<table>
+<tr><td>1-4</td><td>26%</td></tr>
+<tr><td>Multi</td><td>3%</td></tr>
+<tr><td>CRE</td><td>25%</td></tr>
+<tr><td>C&I</td><td>9%</td></tr>
+<tr><td>C&D</td><td>5%</td></tr>
+<tr><td>Farm + Ag.</td><td>2%</td></tr>
+<tr><td>Cons. + Other</td><td>29%</td></tr>
+</table>
 
+$8.0B Loans
+Yield on Loans: 6.37%
+Park National Bank
 
-<description>Donut chart titled "$8.0B Loans" showing loan composition by category. Segments: 1-4 26%, Multi 3%, CRE 25%, C&I 9%, C&D 5%, Farm + Ag. 2%, Cons. + Other 29%. Yield on Loans: 6.37%.</description>
+<description>Donut chart of loan composition, segments sized by share of loans, with the total printed in the centre. The legend names each segment and its colour, and the printed percentages sit on the segments. Segments run clockwise from the top: 1-4 in blue, Multi in light blue, CRE in navy, C&I in light green, C&D in dark grey, Farm + Ag. in teal, Cons. + Other in grey.</description>
+</figure>
 
-<table><tr><th>Category</th><th>Share</th></tr><tr><td>1-4</td><td>26%</td></tr><tr><td>Multi</td><td>3%</td></tr><tr><td>CRE</td><td>25%</td></tr><tr><td>C&amp;I</td><td>9%</td></tr><tr><td>C&amp;D</td><td>5%</td></tr><tr><td>Farm + Ag.</td><td>2%</td></tr><tr><td>Cons. + Other</td><td>29%</td></tr></table></figure>
+<figure type="CHART">
+$1.6B Loans
 
-<figure type="CHART">First Citizens National Bank logo (green circular emblem with stylized figure, followed by bank name in green uppercase text 'FIRST CITIZENS NATIONAL BANK') above a horizontal rule.
+<table>
+<tr><td>1-4</td><td>22%</td></tr>
+<tr><td>Multi</td><td>5%</td></tr>
+<tr><td>CRE</td><td>45%</td></tr>
+<tr><td>C&amp;I</td><td>6%</td></tr>
+<tr><td>C&amp;D</td><td>13%</td></tr>
+<tr><td>Farm + Ag.</td><td>6%</td></tr>
+<tr><td>Cons. + Other</td><td>3%</td></tr>
+</table>
 
+Yield on Loans: 6.43%
 
+<description>Donut chart of loan categories, with the total "$1.6B Loans" in the centre and the logo of First Citizens National Bank above. Segments run clockwise from the top; the legend lists the seven categories in the same order, with a different shade for each. The printed percentages sit on the segments.</description>
+</figure>
 
-<description>Donut chart titled '$1.6B Loans' in the center. Segments with labels and legend (clockwise from top): 1-4 (teal, 22%), Multi (light blue, 5%), CRE (dark navy, 45%), C&I (light green, 6%), C&D (dark gray, 13%), Farm + Ag. (medium blue, 6%), Cons. + Other (gray, 3%). Below the chart in bold italic text: 'Yield on Loans: 6.43%'.
+<figure type="CHART">
+MRQ Pro Forma <sup>1</sup>
 
-<table><tr><th>Loan Category</th><th>Share (%)</th></tr><tr><td>1-4</td><td>22</td></tr><tr><td>Multi</td><td>5</td></tr><tr><td>CRE</td><td>45</td></tr><tr><td>C&amp;I</td><td>6</td></tr><tr><td>C&amp;D</td><td>13</td></tr><tr><td>Farm + Ag.</td><td>6</td></tr><tr><td>Cons. + Other</td><td>3</td></tr></table></figure>
+<table>
+<tr><td>1-4</td><td>25%</td></tr>
+<tr><td>Multi</td><td>4%</td></tr>
+<tr><td>CRE</td><td>28%</td></tr>
+<tr><td>C&I</td><td>9%</td></tr>
+<tr><td>C&D</td><td>7%</td></tr>
+<tr><td>Farm + Ag.</td><td>3%</td></tr>
+<tr><td>Cons. + Other</td><td>25%</td></tr>
+</table>
 
-<figure type="CHART">MRQ Pro Forma ¹
+$9.5B Loans
+Yield on Loans: 6.38%
 
+<description>Donut chart of loan mix, with slices running clockwise from the top. The centre reads $9.5B Loans. Slices are dark teal, light blue, navy, light green, dark grey, bright blue and grey, matching the legend order.</description>
+</figure>
 
-<description>Donut chart titled "MRQ Pro Forma ¹" showing loan portfolio composition totaling $9.5B Loans in the center. Segments: 1-4 25% (teal), Multi 4% (light blue), CRE 28% (dark navy), C&I 9% (light green), C&D 7% (dark gray), Farm + Ag. 3% (blue), Cons. + Other 25% (gray). Legend lies to the right of the donut. Below the chart text reads "Yield on Loans: 6.38%".</description>
-<table><tr><th>Loan Category</th><th>Share</th></tr><tr><td>1-4</td><td>25%</td></tr><tr><td>Multi</td><td>4%</td></tr><tr><td>CRE</td><td>28%</td></tr><tr><td>C&amp;I</td><td>9%</td></tr><tr><td>C&amp;D</td><td>7%</td></tr><tr><td>Farm + Ag.</td><td>3%</td></tr><tr><td>Cons. + Other</td><td>25%</td></tr></table>
-Yield on Loans: 6.38%</figure>
+<figure type="CHART">
+Deposit Composition
 
-<figure type="CHART">Deposit Composition
+<table>
+<tr><td>Nonint. Bearing</td><td>32%</td></tr>
+<tr><td>Trans.</td><td>20%</td></tr>
+<tr><td>MMDA + Savings</td><td>39%</td></tr>
+<tr><td>Retail</td><td>7%</td></tr>
+<tr><td>Jumbo</td><td>3%</td></tr>
+</table>
 
+$8.2B Deposits
+Cost of Deposits: 1.19%
 
-<description>Donut chart titled "Deposit Composition" with a vertical dark navy label bar on the left. Center text reads "$8.2B Deposits". Segments clockwise from top: Nonint. Bearing 32% (teal blue, upper right), Trans. 20% (light blue, lower right), MMDA + Savings 39% (dark navy, left side), Retail 7% (light green, upper left), Jumbo 3% (gray, top just left of center). Legend on the right lists the categories with matching colors. Below the chart: "Cost of Deposits: 1.19%" in bold italic.</description>
-<table><tr><th>Category</th><th>Share (%)</th></tr><tr><td>Nonint. Bearing</td><td>32</td></tr><tr><td>Trans.</td><td>20</td></tr><tr><td>MMDA + Savings</td><td>39</td></tr><tr><td>Retail</td><td>7</td></tr><tr><td>Jumbo</td><td>3</td></tr></table></figure>
+<description>Donut chart. Slices run clockwise from the top; the centre prints the total. Nonint. Bearing and MMDA + Savings are the largest slices, dark blue for MMDA + Savings.</description>
+</figure>
 
-<figure type="CHART"><description>Donut chart titled "$2.2B Deposits" in the center. Segments clockwise from top: Nonint. Bearing 16% (teal), Trans. 7% (light blue), MMDA + Savings 44% (dark navy, largest, lower right), Retail 15% (light green, lower left), Jumbo 17% (gray, upper left). Legend on the right lists the same five categories with matching colors. Below the chart, italic bold text reads "Cost of Deposits: 2.50%".</description><table><tr><th>Category</th><th>Share</th></tr><tr><td>Nonint. Bearing</td><td>16%</td></tr><tr><td>Trans.</td><td>7%</td></tr><tr><td>MMDA + Savings</td><td>44%</td></tr><tr><td>Retail</td><td>15%</td></tr><tr><td>Jumbo</td><td>17%</td></tr></table>Cost of Deposits: 2.50%</figure>
+<figure type="CHART">
+$2.2B Deposits
+Cost of Deposits: 2.50%
 
-<figure type="CHART">Cost of Deposits: 1.46% <table><tr><th>Category</th><th>Share of Deposits</th></tr><tr><td>Nonint. Bearing</td><td>29%</td></tr><tr><td>Trans.</td><td>17%</td></tr><tr><td>MMDA + Savings</td><td>40%</td></tr><tr><td>Retail</td><td>9%</td></tr><tr><td>Jumbo</td><td>6%</td></tr></table> 
+<table>
+<tr><td>Nonint. Bearing</td><td>16%</td></tr>
+<tr><td>Trans.</td><td>7%</td></tr>
+<tr><td>MMDA + Savings</td><td>44%</td></tr>
+<tr><td>Retail</td><td>15%</td></tr>
+<tr><td>Jumbo</td><td>17%</td></tr>
+</table>
 
-<description>Donut chart with a total of $10.4B Deposits printed in bold black text in the center. Segments: Nonint. Bearing 29% in teal at upper right, Trans. 17% in light blue at lower right, MMDA + Savings 40% in navy as the largest segment on the left, Retail 9% in lime green at upper left, and Jumbo 6% in gray at top. Labels are white percentages on the segments. A legend with colored squares sits to the right of the chart. Below the chart, bold italic gray text reads Cost of Deposits: 1.46%.</description></figure>
+$2.2B Deposits
+Cost of Deposits: 2.50%
+
+<description>Donut chart of deposit mix. Segments run clockwise from the top: Nonint. Bearing (dark teal), Trans. (light blue), MMDA + Savings (dark navy, the largest), Retail (lime green), Jumbo (grey). Percentages are printed on the segments.</description>
+</figure>
+
+<figure type="CHART">
+$10.4B Deposits
+
+<table>
+<tr><td>Nonint. Bearing</td><td>29%</td></tr>
+<tr><td>Trans.</td><td>17%</td></tr>
+<tr><td>MMDA + Savings</td><td>40%</td></tr>
+<tr><td>Retail</td><td>9%</td></tr>
+<tr><td>Jumbo</td><td>6%</td></tr>
+</table>
+
+Cost of Deposits: 1.46%
+
+<description>Donut chart with a centre label. Slices run clockwise from the top and follow the legend order. The slices are coloured in shades of teal, blue and green-grey, and the Jumbo slice is grey.</description>
+</figure>
 
 13
 
 1)    Composition and balances exclude purchase accounting adjustments
-
 Note: Loan and Deposit composition per regulatory data; Financial data as of June 30, 2025; Total percentages may not sum to 100% due to rounding
-
 Source: S&P Capital IQ Pro
 
-PARK NAT
+P A R K   N A T
 
-[logo: IONAL CORPORATION]
+IONAL CORPORATION
 
 <!-- PAGE BREAK -->
 
@@ -428,13 +579,9 @@ PARK NAT
 
 - **Footprint Expansion**: Continues PRK's expansion strategy into higher-growth, demographically attractive markets
 - **Crossing $10B Assets**: Proactive preparation over the last five years with considerable investments<br>Incremental earnings from the transaction offset the financial impacts of crossing $10 billion. Does not accelerate Durbin impact as PRK expected to go over $10 billion in Q1 2026.
-- **Financially Attractive**: 15% 2026E EPS accretion¹ and slightly accretive to tangible book value<br>20% internal rate of return<br>All-stock transaction utilizes PRK's currency and maintains strong capital ratios
+- **Financially Attractive**: 15% 2026E EPS accretion<sup>1</sup> and slightly accretive to tangible book value<br>20% internal rate of return<br>All-stock transaction utilizes PRK's currency and maintains strong capital ratios
 - **Cultural Fit**: Consistent approach to care for all stakeholders, including associates, customers, communities and shareholders<br>History of being focused on personal service and community involvement<br>Principles and core values are closely aligned
 - **Upside Opportunity**: Opportunity to further FIZN's growth momentum and offer PRK's full product suite to FIZN's customer base
-
-[logo: Park National Corporation]
-
-[logo: First Citizens National Bank]
 
 1) For illustrative purposes, excludes transaction expenses, assumes transaction closes on December 31, 2025, and cost savings are fully phased-in
 
@@ -446,7 +593,7 @@ P A R K   N A T I O N A L   C O R P O R A T I O N
 
 # Financial Summary
 
-P A R K  N A T I O N A L  C O R P O R A T I O N
+P A R K   N A T I O N A L   C O R P O R A T I O N
 
 <!-- PAGE BREAK -->
 
@@ -468,7 +615,7 @@ P A R K  N A T I O N A L  C O R P O R A T I O N
 * Loans grew to $8.05 billion at December 31, 2025 from $7.99 billion at September 30, 2025.
 * ACL / Loans was reported at 1.15% at both December 31, 2025 and September 30, 2025.
 
-(1) See “Reconciliation of Non-GAAP Financial Measures” shown on pages 40 to 42.
+(1) See "Reconciliation of Non-GAAP Financial Measures" shown on pages 40 to 42.
 (2) Capital ratios are draft figures.
 
 16
@@ -479,60 +626,145 @@ P A R K   N A T I O N A L   C O R P O R A T I O N
 
 # Strong Balance Sheet
 
-<figure type="CHART">Total Assets
+<figure type="CHART">
+Total Assets
 (Dollars in millions)
+<table>
+<tr><td></td><td>Total Assets</td></tr>
+<tr><td>2021Y</td><td>$9,560</td></tr>
+<tr><td>2022Y</td><td>$9,855</td></tr>
+<tr><td>2023Y</td><td>$9,837</td></tr>
+<tr><td>2024Y</td><td>$9,805</td></tr>
+<tr><td>2025Y</td><td>$9,805</td></tr>
+</table>
 
-
-<description>Two stacked bar charts. Top chart titled "Total Assets" shows dark navy bars for 2021Y through 2024Y and a light blue bar for 2025Y, with values labeled above each bar.</description>
-<table><tr><th>Year</th><th>Total Assets (Dollars in millions)</th></tr><tr><td>2021Y</td><td>$9,560</td></tr><tr><td>2022Y</td><td>$9,855</td></tr><tr><td>2023Y</td><td>$9,837</td></tr><tr><td>2024Y</td><td>$9,805</td></tr><tr><td>2025Y</td><td>$9,805</td></tr></table>
 Total Deposits (includes off balance sheet) (2)
 (Dollars in millions)
 
+<table>
+<tr><td></td><td>Total Deposits (includes off balance sheet)</td></tr>
+<tr><td>2021Y</td><td>$8,888</td></tr>
+<tr><td>2022Y</td><td>$8,431</td></tr>
+<tr><td>2023Y</td><td>$8,044</td></tr>
+<tr><td>2024Y</td><td>$8,259</td></tr>
+<tr><td>2025Y</td><td>$8,349</td></tr>
+</table>
 
-<description>Bottom bar chart titled "Total Deposits (includes off balance sheet) (2)" shows dark navy bars for 2021Y through 2024Y and a light blue bar for 2025Y, with values labeled above each bar.</description>
-<table><tr><th>Year</th><th>Total Deposits (Dollars in millions)</th></tr><tr><td>2021Y</td><td>$8,888</td></tr><tr><td>2022Y</td><td>$8,431</td></tr><tr><td>2023Y</td><td>$8,044</td></tr><tr><td>2024Y</td><td>$8,259</td></tr><tr><td>2025Y</td><td>$8,349</td></tr></table></figure>
+(2)
 
-<figure type="CHART">Total Loans (excluding PPP) (1)
-(Dollars in millions) CAGR(3) 4.3%
+<description>Grouped pair of bar charts stacked vertically: two panels of five bars each, years 2021Y to 2025Y. Total Assets bars are dark navy with the 2025Y bar light blue; Total Deposits bars follow the same coding. Values are printed above each bar.</description>
+</figure>
 
+<figure type="CHART">
+Total Loans (excluding PPP) (1)
+(Dollars in millions)
+CAGR(3) 4.3%
 
-<description>Table of bar chart values for Total Loans (excluding PPP) and Total Shareholders' Equity, dollars in millions.</description>
-<table><thead><tr><th>Year</th><th>Total Loans (excluding PPP) ($ millions)</th><th>Total Shareholders' Equity ($ millions)</th></tr></thead><tbody><tr><td>2021Y</td><td>$6,797</td><td>$1,111</td></tr><tr><td>2022Y</td><td>$7,138</td><td>$1,069</td></tr><tr><td>2023Y</td><td>$7,474</td><td>$1,145</td></tr><tr><td>2024Y</td><td>$7,816</td><td>$1,244</td></tr><tr><td>2025Y</td><td>$8,051</td><td>$1,353</td></tr></tbody></table>
+<table>
+<tr><td></td><td>Dollars in millions</td></tr>
+<tr><td>2021Y</td><td>$6,797</td></tr>
+<tr><td>2022Y</td><td>$7,138</td></tr>
+<tr><td>2023Y</td><td>$7,474</td></tr>
+<tr><td>2024Y</td><td>$7,816</td></tr>
+<tr><td>2025Y</td><td>$8,051</td></tr>
+</table>
+
 Total Shareholders' Equity
-(Dollars in millions) CAGR(3) 5.0%
+(Dollars in millions)
+CAGR(3) 5.0%
 
+<table>
+<tr><td></td><td>Dollars in millions</td></tr>
+<tr><td>2021Y</td><td>$1,111</td></tr>
+<tr><td>2022Y</td><td>$1,069</td></tr>
+<tr><td>2023Y</td><td>$1,145</td></tr>
+<tr><td>2024Y</td><td>$1,244</td></tr>
+<tr><td>2025Y</td><td>$1,353</td></tr>
+</table>
 
-<description>Two vertical bar charts stacked. The top chart shows Total Loans (excluding PPP) rising from $6,797 million in 2021Y to $8,051 million in 2025Y, with a CAGR of 4.3%; the 2025Y bar is highlighted in light blue while the others are dark navy. The bottom chart shows Total Shareholders' Equity rising from $1,111 million in 2021Y, dipping to $1,069 million in 2022Y, then increasing to $1,145 million in 2023Y, $1,244 million in 2024Y, and $1,353 million in 2025Y, with a CAGR of 5.0%; the 2025Y bar is highlighted in light blue. Both charts have navy header bars with white bold titles and year labels below the x-axis.</description></figure>
+<description>Two stacked bar charts with dark navy bars for 2021Y to 2024Y and a light blue bar for 2025Y in each panel; values are printed above each bar, and the CAGR figures are printed under each title.</description>
+</figure>
 
 (1) Excludes PPP loans of $0.2MM, $1MM, $2MM, $4MM and $74MM at end of 2025Y, 2024Y, 2023Y, 2022Y and 2021Y, respectively.
 (2) Includes off balance sheet deposits of $105MM, $115MM, $1MM, $196MM and $983MM at end of 2025Y, 2024Y, 2023Y, 2022Y and 2021Y, respectively.
-(3) CAGR = Compound annual growth rate, a calculation of annual growth that considers compounding balances. 17 PARK NATIONAL CORPORATION
+(3) CAGR = Compound annual growth rate, a calculation of annual growth that considers compounding balances.  17  PARK NATIONAL CORPORATION
 
 <!-- PAGE BREAK -->
 
 # Strong Earnings
 
-<figure type="CHART">Net Income, ROAA & ROATE(1)
+<figure type="CHART">
+Net Income, ROAA & ROATE(1)
 (Dollars in millions)
 
+<table>
+<tr><td></td><td>Net Income</td><td>ROAA</td><td>ROATE</td></tr>
+<tr><td>2021Y</td><td>$153.9</td><td>1.6%</td><td>17.2%</td></tr>
+<tr><td>2022Y</td><td>$148.4</td><td>1.5%</td><td>16.3%</td></tr>
+<tr><td>2023Y</td><td>$126.7</td><td>1.3%</td><td>13.6%</td></tr>
+<tr><td>2024Y</td><td>$151.4</td><td>1.5%</td><td>14.7%</td></tr>
+<tr><td>2025Y</td><td>$180.1</td><td>1.8%</td><td>15.8%</td></tr>
+</table>
 
-<description><table><thead><tr><th>Year</th><th>Net Income (Dollars in millions)</th><th>ROAA</th><th>ROATE</th></tr></thead><tbody><tr><td>2021Y</td><td>$153.9</td><td>1.6%</td><td>17.2%</td></tr><tr><td>2022Y</td><td>$148.4</td><td>1.5%</td><td>16.3%</td></tr><tr><td>2023Y</td><td>$126.7</td><td>1.3%</td><td>13.6%</td></tr><tr><td>2024Y</td><td>$151.4</td><td>1.5%</td><td>14.7%</td></tr><tr><td>2025Y</td><td>$180.1</td><td>1.8%</td><td>15.8%</td></tr></tbody></table></description></figure>
+(1)
 
-<figure type="CHART"><table><tr><th>Year</th><th>Net Interest Income (Dollars in millions)</th><th>Non-Interest Income (Dollars in millions)</th><th>Non-Interest Income / Op. Rev.</th></tr><tr><td>2021Y</td><td>$329.9</td><td>$129.9</td><td>28.3%</td></tr><tr><td>2022Y</td><td>$347.1</td><td>$135.9</td><td>28.1%</td></tr><tr><td>2023Y</td><td>$373.1</td><td>$92.6</td><td>19.9%</td></tr><tr><td>2024Y</td><td>$398.0</td><td>$122.6</td><td>23.5%</td></tr><tr><td>2025Y</td><td>$437.3</td><td>$119.9</td><td>21.5%</td></tr></table></figure>
+<description>Grouped bar and line chart. Net Income is shown as dark navy bars, ROAA as a light blue line, and ROATE as a green line, all with values printed on or beside the marks.</description>
+</figure>
 
-<figure type="CHART">Pre-Tax, Pre-Provision Income / Avg. Assets(1) (Dollars in millions) 
+<figure type="CHART">
+Non-Interest Income / Operating Revenue (2)
 
-<description><table><tr><th>Year</th><th>PPNR (Dollars in millions)</th><th>PPNR/Avg. Assets</th></tr><tr><td>2021Y</td><td>$176.3</td><td>1.79%</td></tr><tr><td>2022Y</td><td>$185.0</td><td>1.84%</td></tr><tr><td>2023Y</td><td>$156.5</td><td>1.57%</td></tr><tr><td>2024Y</td><td>$199.3</td><td>2.01%</td></tr><tr><td>2025Y</td><td>$232.8</td><td>2.30%</td></tr></table> The chart combines dark navy vertical bars for PPNR with a lime green line with circular markers for PPNR/Avg. Assets, plotted against a shared year axis from 2021Y to 2025Y. Bar values are printed inside the top of each bar in white text, and line percentages are printed above each marker. The bars rise overall from $176.3 to $232.8 with a dip in 2023Y, while the line follows a similar pattern, dipping in 2023Y and ending highest at 2.30% in 2025Y. The legend sits above the plot with PPNR and PPNR/Avg. Assets entries.</description></figure>
+<table>
+<tr><td></td><td>Net Interest Income</td><td>Non-Interest Income</td><td>Non-Interest Income / Op. Rev.</td></tr>
+<tr><td>2021Y</td><td>$329.9</td><td>$129.9</td><td>28.3%</td></tr>
+<tr><td>2022Y</td><td>$347.1</td><td>$135.9</td><td>28.1%</td></tr>
+<tr><td>2023Y</td><td>$373.1</td><td>$92.6</td><td>19.9%</td></tr>
+<tr><td>2024Y</td><td>$398.0</td><td>$122.6</td><td>23.5%</td></tr>
+<tr><td>2025Y</td><td>$437.3</td><td>$119.9</td><td>21.5%</td></tr>
+</table>
 
-<figure type="CHART">Efficiency Ratio & Non-Int. Exp. / Avg. Assets(1) 
+(Dollars in millions)
 
-<description>Combo chart with a dark navy header banner containing the bold white title. Five navy vertical bars for 2021Y to 2025Y, each with its efficiency ratio label inside the bar near the bottom. A lime-green line with circular markers runs across the top of the bars, with its value labels printed above each point. Legend at top left: navy square for Efficiency Ratio and green line with marker for Non-Int. Exp. / Avg. Assets. Data table: <table><tr><th>Year</th><th>Efficiency Ratio</th><th>Non-Int. Exp. / Avg. Assets</th></tr><tr><td>2021Y</td><td>61.3%</td><td>2.88%</td></tr><tr><td>2022Y</td><td>61.2%</td><td>2.97%</td></tr><tr><td>2023Y</td><td>65.9%</td><td>3.11%</td></tr><tr><td>2024Y</td><td>61.4%</td><td>3.25%</td></tr><tr><td>2025Y</td><td>57.9%</td><td>3.21%</td></tr></table></description></figure>
+<description>Stacked bar chart with a line for the ratio. Net Interest Income is the dark navy top segment and Non-Interest Income the light blue bottom segment; the green line with labelled percentages is the Non-Interest Income / Op. Rev. ratio.</description>
+</figure>
+
+<figure type="CHART">
+Pre-Tax, Pre-Provision Income / Avg. Assets(1)
+
+<table>
+<tr><td></td><td>PPNR</td><td>PPNR/Avg. Assets</td></tr>
+<tr><td>2021Y</td><td>$176.3</td><td>1.79%</td></tr>
+<tr><td>2022Y</td><td>$185.0</td><td>1.84%</td></tr>
+<tr><td>2023Y</td><td>$156.5</td><td>1.57%</td></tr>
+<tr><td>2024Y</td><td>$199.3</td><td>2.01%</td></tr>
+<tr><td>2025Y</td><td>$232.8</td><td>2.30%</td></tr>
+</table>
+
+(Dollars in millions)
+
+<description>Combined bar and line chart. Dark navy bars are PPNR, dollar values printed inside the bars; a green line with markers is PPNR/Avg. Assets, its percentages printed above each point.</description>
+</figure>
+
+<figure type="CHART">
+Efficiency Ratio & Non-Int. Exp. / Avg. Assets(1)
+
+<table>
+<tr><td></td><td>Efficiency Ratio</td><td>Non-Int. Exp. / Avg. Assets</td></tr>
+<tr><td>2021Y</td><td>61.3%</td><td>2.88%</td></tr>
+<tr><td>2022Y</td><td>61.2%</td><td>2.97%</td></tr>
+<tr><td>2023Y</td><td>65.9%</td><td>3.11%</td></tr>
+<tr><td>2024Y</td><td>61.4%</td><td>3.25%</td></tr>
+<tr><td>2025Y</td><td>57.9%</td><td>3.21%</td></tr>
+</table>
+
+<description>Combined bar and line chart. Efficiency Ratio is shown as dark navy bars with values printed inside them; Non-Int. Exp. / Avg. Assets is a green line with markers and values printed above each point.</description>
+</figure>
 
 (1) See Reconciliation of Non-GAAP Financial Measures shown on pages 40 to 42.
 (2) The decrease of non-interest income for 2023 includes a loss on sale of debt securities of $7.9MM.
 Note: Financial data as of December 31, 2025 unless otherwise noted.
 
-P A R K  N A T I O N A L  C O R P O R A T I O N
+P A R K   N A T I O N A L   C O R P O R A T I O N
 
 18
 
@@ -542,12 +774,20 @@ P A R K  N A T I O N A L  C O R P O R A T I O N
 
 <figure type="CHART">Asset Yields, Liability Costs, and Net Interest Margin(1)
 
+<table>
+<tr><td></td><td>Interest Earning Asset Yield (%)</td><td>Net Interest Margin (%)</td><td>Interest Bearing Liability Cost (%)</td><td>All Deposit Cost (%)</td><td>Interest Bearing Deposit Cost (%)</td></tr>
+<tr><td>FY2021</td><td>3.86%</td><td>3.69%</td><td>0.28%</td><td>0.08%</td><td>0.12%</td></tr>
+<tr><td>FY2022</td><td>4.14%</td><td>3.80%</td><td>0.54%</td><td>0.25%</td><td>0.39%</td></tr>
+<tr><td>FY2023</td><td>5.18%</td><td>4.11%</td><td>1.67%</td><td>1.01%</td><td>1.52%</td></tr>
+<tr><td>FY2024</td><td>5.78%</td><td>4.41%</td><td>2.08%</td><td>1.36%</td><td>1.97%</td></tr>
+<tr><td>FY2025</td><td>5.90%</td><td>4.75%</td><td>1.77%</td><td>1.18%</td><td>1.71%</td></tr>
+</table>
 
-<description><table><thead><tr><th>Period</th><th>Interest Earning Asset Yield (%)</th><th>Net Interest Margin (%)</th><th>Interest Bearing Liability Cost (%)</th><th>All Deposit Cost (%)</th><th>Interest Bearing Deposit Cost (%)</th></tr></thead><tbody><tr><td>FY2021</td><td>3.86</td><td>3.69</td><td>0.28</td><td>0.08</td><td>0.12</td></tr><tr><td>FY2022</td><td>4.14</td><td>3.80</td><td>0.54</td><td>0.25</td><td>0.39</td></tr><tr><td>FY2023</td><td>5.18</td><td>4.11</td><td>1.67</td><td>1.01</td><td>1.52</td></tr><tr><td>FY2024</td><td>5.78</td><td>4.41</td><td>2.08</td><td>1.36</td><td>1.97</td></tr><tr><td>FY2025</td><td>5.90</td><td>4.75</td><td>1.77</td><td>1.18</td><td>1.71</td></tr></tbody></table></description></figure>
+<description>Line chart in two stacked panels: the upper panel (3.00%-7.00%) holds Interest Earning Asset Yield and Net Interest Margin, the lower panel (0-3.00%) holds the three cost series. Dark navy is asset yield, lime green is net interest margin, and the three blues are the cost lines, with All Deposit Cost the darkest. Leader lines point the FY2021 0.08% and 0.12% and the FY2022 0.25% and 0.39% labels to their lines.</description></figure>
 
 19
 
-(1) Net interest margin shown on a fully taxable equivalent basis assuming a 21% corporate federal income tax rate. See "Reconciliation of Non-GAAP Financial Measures" shown on pages 40 to 42. P A R K  N A T I O N A L  C O R P O R A T I O N
+(1) Net interest margin shown on a fully taxable equivalent basis assuming a 21% corporate federal income tax rate. See "Reconciliation of Non-GAAP Financial Measures" shown on pages 40 to 42. P A R K N A T I O N A L C O R P O R A T I O N
 
 <!-- PAGE BREAK -->
 
@@ -562,22 +802,43 @@ P A R K  N A T I O N A L  C O R P O R A T I O N
 * Anchored by wealth management business line, that had aggregate assets under management of $9.3 billion<sup>(1)</sup> at December 31, 2025.
 
 (1) Market value of assets under management.
-
 (2) Fluctuations driven heavily by increased mortgage fees in 2021 due to increased mortgage originations. 2022 included $12.0MM of OREO valuation markups and $5.6MM of OREO gains related to Vision Bank. 2023 included a loss on sale of debt securities of $7.9MM. 2024 included a pension settlement gain of $6.1MM and a 19.8% increase from wealth management compared to the prior year.
 
-<figure type="CHART">Non-Interest Income / Operating Revenue
+<figure type="CHART">
+Non-Interest Income / Operating Revenue
+
+<table>
+<tr><td></td><td>Net Interest Income</td><td>Non-Interest Income</td><td>Non-Interest Income / Op. Rev.</td></tr>
+<tr><td>2021Y</td><td>$329.9</td><td>$129.9</td><td>28.3%</td></tr>
+<tr><td>2022Y</td><td>$347.1</td><td>$135.9</td><td>28.1%</td></tr>
+<tr><td>2023Y</td><td>$373.1</td><td>$92.6</td><td>19.9%</td></tr>
+<tr><td>2024Y</td><td>$398.0</td><td>$122.6</td><td>23.5%</td></tr>
+<tr><td>2025Y</td><td>$437.3</td><td>$119.9</td><td>21.5%</td></tr>
+</table>
+
 (Dollars in millions)
+
 (2)
 
+<description>Stacked bar chart with a line overlay. Navy bars are Net Interest Income and light blue bars are Non-Interest Income, stacked; the line in yellow-green is the ratio on the same years, with its percentages printed above each point. The footnote marker (2) follows the Non-Interest Income legend entry.</description>
+</figure>
 
-<description>Stacked bar chart with a line overlay showing Net Interest Income (dark navy segments on top) and Non-Interest Income (light blue segments on bottom) for 2021Y to 2025Y, with a lime-green line showing Non-Interest Income / Operating Revenue percentages. Legend at top-left lists Net Interest Income, Non-Interest Income (2), and Non-Interest Income / Op. Rev.</description>
-<table><thead><tr><th>Year</th><th>Net Interest Income ($ millions)</th><th>Non-Interest Income ($ millions)</th><th>Non-Interest Income / Op. Rev. (%)</th></tr></thead><tbody><tr><td>2021Y</td><td>329.9</td><td>129.9</td><td>28.3%</td></tr><tr><td>2022Y</td><td>347.1</td><td>135.9</td><td>28.1%</td></tr><tr><td>2023Y</td><td>373.1</td><td>92.6</td><td>19.9%</td></tr><tr><td>2024Y</td><td>398.0</td><td>122.6</td><td>23.5%</td></tr><tr><td>2025Y</td><td>437.3</td><td>119.9</td><td>21.5%</td></tr></tbody></table></figure>
+<figure type="CHART">
+Sources of Non-Interest Income (YTD)
 
-<figure type="CHART">Sources of Non-Interest Income (YTD)
+<table>
+<tr><td>Fiduciary Activities</td><td>38%</td></tr>
+<tr><td>Service Charges</td><td>8%</td></tr>
+<tr><td>Other Service Income</td><td>12%</td></tr>
+<tr><td>Interchange Income</td><td>22%</td></tr>
+<tr><td>BOLI</td><td>6%</td></tr>
+<tr><td>Other Fee Income</td><td>14%</td></tr>
+</table>
 
+20
 
-<description>Pie chart titled "Sources of Non-Interest Income (YTD)" in white bold text on a dark navy banner. Slices, starting from the top and going clockwise: Fiduciary Activities 38% (largest, dark navy, labeled in white inside the slice), Service Charges 8% (teal blue), Other Service Income 12% (olive green), Interchange Income 22% (light lavender blue), BOLI 6% (pale yellow-green), Other Fee Income 14% (light sky blue). Labels are placed outside the slices except Fiduciary Activities. Partial text fragments at the left edge ("d to", "ar.") and page number "20" at bottom right are outside the figure.</description>
-<table><tr><th>Source</th><th>Percentage</th></tr><tr><td>Fiduciary Activities</td><td>38%</td></tr><tr><td>Service Charges</td><td>8%</td></tr><tr><td>Other Service Income</td><td>12%</td></tr><tr><td>Interchange Income</td><td>22%</td></tr><tr><td>BOLI</td><td>6%</td></tr><tr><td>Other Fee Income</td><td>14%</td></tr></table></figure>
+<description>Pie chart. Slices run clockwise from the top in the order listed, each with its percentage printed on or beside it. Fiduciary Activities is the dark navy slice, the largest, and Other Fee Income is the light blue slice.</description>
+</figure>
 
 Note: Financial data as of December 31, 2025 unless otherwise noted.
 
@@ -589,8 +850,34 @@ P A R K   N A T I O N A L   C O R P O R A T I O N
 
 # Disciplined Approach to Managing Operating Expenses
 
-<figure type="CHART"><description>Two stacked charts. Top chart titled "Efficiency Ratio & Non-interest Expense" with subtitle "(Dollars in millions)" and legend: Non-interest Expense (dark navy bars) and Efficiency Ratio (lime green line with markers). Bars for 2021 to 2025 show Non-interest Expense values of $283.5, $298.0, $309.2, $321.3, $324.4. Efficiency Ratio line labels: 61.3%, 61.2%, 65.9%, 61.4%, 57.9%. Bottom chart titled "Non-interest Expense Composition (YTD)" is a pie chart with segments: Salaries & Benefits 59% (largest, dark navy), Occupancy 4% (teal), FF&E 3% (olive), Data Processing 14% (light blue-lavender), Professional Fees 10% (pale yellow-green), Insurance 2% (olive), Other Non-interest Expense 8% (light sky blue).</description>
-<table><thead><tr><th>Year</th><th>Non-interest Expense ($ millions)</th><th>Efficiency Ratio</th></tr></thead><tbody><tr><td>2021</td><td>$283.5</td><td>61.3%</td></tr><tr><td>2022</td><td>$298.0</td><td>61.2%</td></tr><tr><td>2023</td><td>$309.2</td><td>65.9%</td></tr><tr><td>2024</td><td>$321.3</td><td>61.4%</td></tr><tr><td>2025</td><td>$324.4</td><td>57.9%</td></tr></tbody></table></figure>
+<figure type="CHART">
+Efficiency Ratio & Non-interest Expense
+
+<table>
+<tr><td></td><td>Non-interest Expense</td><td>Efficiency Ratio</td></tr>
+<tr><td>2021</td><td>$283.5</td><td>61.3%</td></tr>
+<tr><td>2022</td><td>$298.0</td><td>61.2%</td></tr>
+<tr><td>2023</td><td>$309.2</td><td>65.9%</td></tr>
+<tr><td>2024</td><td>$321.3</td><td>61.4%</td></tr>
+<tr><td>2025</td><td>$324.4</td><td>57.9%</td></tr>
+</table>
+
+(Dollars in millions)
+
+Non-interest Expense Composition (YTD)
+
+<table>
+<tr><td>Salaries & Benefits</td><td>59%</td></tr>
+<tr><td>Occupancy</td><td>4%</td></tr>
+<tr><td>FF&E</td><td>3%</td></tr>
+<tr><td>Data Processing</td><td>14%</td></tr>
+<tr><td>Professional Fees</td><td>10%</td></tr>
+<tr><td>Insurance</td><td>2%</td></tr>
+<tr><td>Other Non-interest Expense</td><td>8%</td></tr>
+</table>
+
+<description>Combined bar and line chart above a pie chart. Non-interest Expense bars are dark navy with values printed inside them; the Efficiency Ratio is a lime green line with markers and values printed above. The pie runs clockwise from the top, with Salaries & Benefits as the large dark navy slice and the other slices in shades of blue, green and grey.</description>
+</figure>
 
 * Significant investment in people, processes, and technology over the last five years to prepare for crossing $10 billion.
 * Well positioned for growth.
@@ -607,18 +894,21 @@ P A R K   N A T I O N A L   C O R P O R A T I O N
 
 # High Quality Capital Structure
 
-<figure type="CHART">Regulatory Capital at December 31, 2025 (Dollars in millions)
+<figure type="CHART">
+Regulatory Capital at December 31, 2025
+(Dollars in millions)
 
+<table>
+<tr><td></td><td>Common Equity Tier 1</td><td>Allowance for Credit Losses</td></tr>
+<tr><td></td><td>$1,201.9</td><td>$98.2</td></tr>
+</table>
 
-
-<description>A single stacked vertical bar chart with a dark navy segment labeled "Common Equity Tier 1 $1,201.9" occupying most of the bar, and a small bright blue segment at the bottom labeled "ACL $98.2". Curly brace connectors link the bar segments to two rounded rectangular labels on the right: a dark navy box reading "Common Equity Tier 1" aligned with the navy segment, and a lighter blue box reading "Allowance for Credit Losses" aligned with the small bottom segment. The bar sits on a thin horizontal baseline.</description>
-
-<table><tr><th>Component</th><th>Value (Dollars in millions)</th></tr><tr><td>Common Equity Tier 1</td><td>$1,201.9</td></tr><tr><td>Allowance for Credit Losses (ACL)</td><td>$98.2</td></tr></table></figure>
+<description>Chart.</description></figure>
 
 Capital figures as of December 31, 2025 are draft.
 Note: Financial data as of December 31, 2025 unless otherwise noted.
 
-P A R K   N A T I O N A L   C O R P O R A T I O N
+P A R K  N A T I O N A L  C O R P O R A T I O N
 
 22
 
@@ -626,26 +916,71 @@ P A R K   N A T I O N A L   C O R P O R A T I O N
 
 # Robust Capital Ratios
 
-<figure type="CHART"><description>Tier 1 Leverage Ratio</description><table><tr><th>Period</th><th>Tier 1 Leverage Ratio</th></tr><tr><td>2021Q4</td><td>9.8%</td></tr><tr><td>2022Q4</td><td>9.9%</td></tr><tr><td>2023 Q4</td><td>10.7%</td></tr><tr><td>2024 Q4</td><td>11.5%</td></tr><tr><td>2025 Q4</td><td>12.1%</td></tr></table>
+<figure type="CHART">
+Tier 1 Leverage Ratio
 
-<description>Bar chart titled 'Tier 1 Leverage Ratio' on a dark navy title bar. Five vertical navy bars for 2021Q4 through 2024 Q4 with the 2025 Q4 bar highlighted in light blue, each labeled with its value (9.8%, 9.9%, 10.7%, 11.5%, 12.1%). A gray line runs across the top of the bars showing a gently rising trend. A horizontal lime green dashed line sits at 4.0% with superscript (1) label to the right.</description></figure>
+<table>
+<tr><td>2021Q4</td><td>9.8%</td></tr>
+<tr><td>2022Q4</td><td>9.9%</td></tr>
+<tr><td>2023 Q4</td><td>10.7%</td></tr>
+<tr><td>2024 Q4</td><td>11.5%</td></tr>
+<tr><td>2025 Q4</td><td>12.1%</td></tr>
+</table>
 
-<figure type="CHART">Tier 1 Risk-based Capital Ratio
+4.0%(1)
 
+<description>Bar chart with five bars, one per year-end quarter. The 2021Q4 to 2024 Q4 bars are dark navy and the 2025 Q4 bar is light blue. A grey line with no printed name runs across the bars and is not tabulated. A green dashed horizontal line at 4.0% marks a reference level, labelled 4.0%(1).</description>
+</figure>
 
+<figure type="CHART">
+Tier 1 Risk-based Capital Ratio
 
-<description><table><thead><tr><th>Period</th><th>Tier 1 Risk-based Capital Ratio</th></tr></thead><tbody><tr><td>2021Q4</td><td>12.6%</td></tr><tr><td>2022Q4</td><td>12.8%</td></tr><tr><td>2023 Q4</td><td>13.0%</td></tr><tr><td>2024 Q4</td><td>13.5%</td></tr><tr><td>2025 Q4</td><td>14.0%</td></tr></tbody></table>Bar chart with navy bars for 2021Q4 through 2024 Q4 and a light blue bar for 2025 Q4 highlighting the latest value. A gray line tracks Peer Median Data(2) across periods, sitting slightly above the bars. A dashed green horizontal line at 8.5% (1) serves as a regulatory reference threshold.</description></figure>
+<table>
+<tr><td>2021Q4</td><td>12.6%</td></tr>
+<tr><td>2022Q4</td><td>12.8%</td></tr>
+<tr><td>2023 Q4</td><td>13.0%</td></tr>
+<tr><td>2024 Q4</td><td>13.5%</td></tr>
+<tr><td>2025 Q4</td><td>14.0%</td></tr>
+</table>
 
-<figure type="CHART">Common Equity Tier 1 Ratio
+8.5% (1)
+Peer Median Data (2)
 
+<description>Bar chart with five dark blue bars, the last one light blue, each labelled with its value. A grey line with no printed values runs across the top of the bars, and a green dashed reference line at 8.5% (1) sits across the bars. The value axis prints no numbers.</description>
+</figure>
 
-<description><table><thead><tr><th>Period</th><th>Common Equity Tier 1 Ratio</th></tr></thead><tbody><tr><td>2021Q4</td><td>12.4%</td></tr><tr><td>2022Q4</td><td>12.6%</td></tr><tr><td>2023 Q4</td><td>12.8%</td></tr><tr><td>2024 Q4</td><td>13.3%</td></tr><tr><td>2025 Q4</td><td>14.0%</td></tr></tbody></table>Bar chart titled "Common Equity Tier 1 Ratio" in a dark navy header bar. Five vertical navy bars for 2021Q4 through 2024 Q4 with value labels above, and a final light blue bar for 2025 Q4 labeled 14.0%, showing an upward trend. A gray line runs across the top of the bars roughly tracking the bar tops. A dashed lime-green horizontal line at 7.0% with superscript (1) label at the right end marks the regulatory minimum. X-axis labels below the bars: 2021Q4, 2022Q4, 2023 Q4, 2024 Q4, 2025 Q4.</description></figure>
+<figure type="CHART">
+Common Equity Tier 1 Ratio
 
-<figure type="CHART">Total Risk-based Capital Ratio (3)
+<table>
+<tr><td>2021Q4</td><td>12.4%</td></tr>
+<tr><td>2022Q4</td><td>12.6%</td></tr>
+<tr><td>2023 Q4</td><td>12.8%</td></tr>
+<tr><td>2024 Q4</td><td>13.3%</td></tr>
+<tr><td>2025 Q4</td><td>14.0%</td></tr>
+</table>
 
+7.0%(1)
 
-<description>Bar chart titled "Total Risk-based Capital Ratio (3)" in a dark navy header bar. Five vertical bars in dark navy for 2021Q4 through 2024 Q4, with the final 2025 Q4 bar in light blue. Values above bars: 2021Q4 16.1%, 2022Q4 16.1%, 2023 Q4 16.2%, 2024 Q4 16.6%, 2025 Q4 15.1%. A gray line runs across the top of the bars tracking the ratio trend. A dashed lime-green horizontal line at 10.5%(1) marks the regulatory minimum. A dashed lime-green box at bottom left reads "Regulatory Minimums(1)".</description>
-<table><tr><th>Period</th><th>Total Risk-based Capital Ratio</th></tr><tr><td>2021Q4</td><td>16.1%</td></tr><tr><td>2022Q4</td><td>16.1%</td></tr><tr><td>2023 Q4</td><td>16.2%</td></tr><tr><td>2024 Q4</td><td>16.6%</td></tr><tr><td>2025 Q4</td><td>15.1%</td></tr></table></figure>
+<description>Column chart of bar values with printed labels. The 2025 Q4 bar is light blue and the others are dark navy. A grey line runs across the bars without a printed name and carries no values. A green dashed horizontal reference line sits at 7.0%.</description>
+</figure>
+
+<figure type="CHART">
+Total Risk-based Capital Ratio (3)
+
+<table>
+<tr><td>2021Q4</td><td>16.1%</td></tr>
+<tr><td>2022Q4</td><td>16.1%</td></tr>
+<tr><td>2023 Q4</td><td>16.2%</td></tr>
+<tr><td>2024 Q4</td><td>16.6%</td></tr>
+<tr><td>2025 Q4</td><td>15.1%</td></tr>
+</table>
+
+10.5%(1)
+Regulatory Minimums(1)
+
+<description>Bar chart with one series of dark navy bars for 2021Q4 to 2024 Q4 and a light blue bar for 2025 Q4. An unnamed grey line runs across the bars with no printed values. A green dashed horizontal line at 10.5% marks the regulatory minimum.</description>
+</figure>
 
 (1) Adequately capitalized thresholds plus capital conservation buffer of 2.5%.
 (2) Regional Peer Group was used, as defined in the 2025 proxy. PRK's 2025 Q4 data above is compared to peer median data as of 2025 Q3.
@@ -653,27 +988,32 @@ P A R K   N A T I O N A L   C O R P O R A T I O N
 Note: All ratios presented are as of the end of the period.
 Note: Financial data as of December 31, 2025 unless otherwise noted.
 Note: Capital ratios at 2025 Q4 are draft figures for Park.
-[logo: PARK NATION]
+PARK NATION
 
 23
 
-P A R K  N A T I O N A L  C O R P O R A T I O N
+P A R K   N A T I O N A L   C O R P O R A T I O N
 
 <!-- PAGE BREAK -->
 
 # High-Quality and Diversified Loan Portfolio
 
-<figure type="CHART">Leases 0%
-Commercial, Financial, and Agricultural 15%
-Commercial Real Estate 27%
-Construction Real Estate 5%
-Residential Real Estate 30%
-Consumer 23%
+<figure type="CHART">
+
+<table>
+<tr><td>Commercial, Financial, and Agricultural</td><td>15%</td></tr>
+<tr><td>Comme Real Es</td><td>27%</td></tr>
+<tr><td>Construction Real Estate</td><td>5%</td></tr>
+<tr><td>Residential Real Estate</td><td>30%</td></tr>
+<tr><td>Consumer</td><td>23%</td></tr>
+<tr><td>Leases</td><td>0%</td></tr>
+</table>
+
 Total Loan Portfolio: $8.05B
 QTD Yield on Loans: 6.34%
 
-
-<description><table><tr><th>Category</th><th>Share</th></tr><tr><td>Leases</td><td>0%</td></tr><tr><td>Commercial, Financial, and Agricultural</td><td>15%</td></tr><tr><td>Commercial Real Estate</td><td>27%</td></tr><tr><td>Construction Real Estate</td><td>5%</td></tr><tr><td>Residential Real Estate</td><td>30%</td></tr><tr><td>Consumer</td><td>23%</td></tr></table>Pie chart of loan portfolio composition with slices in clockwise order from top: Leases (thin light blue sliver, 0%), Commercial, Financial, and Agricultural (dark navy, 15%), Commercial Real Estate (teal blue, 27%), Construction Real Estate (olive green, 5%), Residential Real Estate (lavender, 30%), Consumer (pale yellow-green, 23%). White separator lines divide slices. Bold summary text below reports Total Loan Portfolio $8.05B and QTD Yield on Loans 6.34%.</description></figure>
+<description>Pie chart of loan portfolio composition, slices running clockwise from the top. The label for the 27% slice is cut off at the right edge of the crop, so it is written as far as printed. The Leases slice is a thin sliver just left of 12 o'clock.</description>
+</figure>
 
 * Park has a well-secured loan portfolio with geographic and asset class diversity.
 
@@ -693,8 +1033,7 @@ QTD Yield on Loans: 6.34%
 
 * $323.2 million of commercial real estate loans were fully or partially collateralized by non-owner-occupied office space. Of this amount, $320.8 million were accruing.
 
-(1) Agriculture related loans include farm loans and agricultural production loans.
-Note: Financial data as of December 31, 2025 unless otherwise noted.
+(1) Agriculture related loans include farm loans and agricultural production loans. Note: Financial data as of December 31, 2025 unless otherwise noted.
 
 P A R K   N A T I O N A L   C O R P O R A T I O N
 
@@ -704,11 +1043,11 @@ P A R K   N A T I O N A L   C O R P O R A T I O N
 
 # Healthy Allowance Levels Safeguard Shareholders' Equity
 
-## Overview
+**Overview**
 
-* Allowance for credit losses was 1.15% of total loans as of December 31, 2025.
+- Allowance for credit losses was 1.15% of total loans as of December 31, 2025.
 
-* Conservative classification of commercial loans and prudent identification of problem credits.
+- Conservative classification of commercial loans and prudent identification of problem credits.
 
 <table>
 <tr><td>$ in thousands</td><td>Net Charge-Off (Recovery) as % of Total Loans</td><td>Net Charge-Off (Recovery)</td></tr>
@@ -719,18 +1058,37 @@ P A R K   N A T I O N A L   C O R P O R A T I O N
 <tr><td>FY 2021</td><td>-0.05%</td><td>(3,348)</td></tr>
 </table>
 
-<figure type="CHART">Allowance / Total Loans
+<figure type="CHART">
+Allowance / Total Loans
+
+<table>
+<tr><td></td><td>Total Loans</td><td>ACL / Loans</td></tr>
+<tr><td>2021 Q4</td><td>$6,871</td><td>1.21%</td></tr>
+<tr><td>2022 Q4</td><td>$7,142</td><td>1.20%</td></tr>
+<tr><td>2023 Q4</td><td>$7,476</td><td>1.12%</td></tr>
+<tr><td>2024 Q4</td><td>$7,817</td><td>1.13%</td></tr>
+<tr><td>2025 Q4</td><td>$8,051</td><td>1.15%</td></tr>
+</table>
+
 (Dollars in millions)
+
 Provision / Net Charge-Offs (1)
 
+<table>
+<tr><td></td><td>Provision / Net Charge-Offs (1)</td></tr>
+<tr><td>FY 2021</td><td>N.M.</td></tr>
+<tr><td>FY 2022</td><td>1.9x</td></tr>
+<tr><td>FY 2023</td><td>0.6x</td></tr>
+<tr><td>FY 2024</td><td>1.4x</td></tr>
+<tr><td>FY 2025</td><td>1.8x</td></tr>
+</table>
 
-<description>Two-panel bar chart with a combo line overlay. Top panel: vertical navy bars for Total Loans by quarter-end, with a lime-green line with diamond markers for ACL / Loans. Bar values: 2021 Q4 $6,871 (ACL/Loans 1.21%); 2022 Q4 $7,142 (1.20%); 2023 Q4 $7,476 (1.12%); 2024 Q4 $7,817 (1.13%); 2025 Q4 $8,051 shown in light blue bar (1.15%). Legend below: Total Loans (navy), ACL / Loans (green line). Bottom panel: navy bars for Provision / Net Charge-Offs multiple by fiscal year: FY 2021 shown as N.M. (no bar); FY 2022 1.9x; FY 2023 0.6x; FY 2024 1.4x; FY 2025 1.8x.</description>
-<table><thead><tr><th>Period</th><th>Total Loans (Dollars in millions)</th><th>ACL / Loans</th></tr></thead><tbody><tr><td>2021 Q4</td><td>$6,871</td><td>1.21%</td></tr><tr><td>2022 Q4</td><td>$7,142</td><td>1.20%</td></tr><tr><td>2023 Q4</td><td>$7,476</td><td>1.12%</td></tr><tr><td>2024 Q4</td><td>$7,817</td><td>1.13%</td></tr><tr><td>2025 Q4</td><td>$8,051</td><td>1.15%</td></tr></tbody></table>
-<table><thead><tr><th>Fiscal Year</th><th>Provision / Net Charge-Offs (1)</th></tr></thead><tbody><tr><td>FY 2021</td><td>N.M.</td></tr><tr><td>FY 2022</td><td>1.9x</td></tr><tr><td>FY 2023</td><td>0.6x</td></tr><tr><td>FY 2024</td><td>1.4x</td></tr><tr><td>FY 2025</td><td>1.8x</td></tr></tbody></table></figure>
+<description>Two-panel bar chart. Top panel: navy bars for Total Loans with a green line with diamond markers for ACL / Loans; the 2025 Q4 bar is light blue. Bottom panel: navy bars with multiple labels; the FY 2021 position has no bar, only "N.M." and a dash.</description>
+</figure>
 
 (1) Park was in a net recovery position for the fiscal year ended December 31, 2021.
 
-P A R K   N A T I O N A L   C O R P O R A T I O N
+P A R K N A T I O N A L C O R P O R A T I O N
 
 25
 
@@ -740,19 +1098,38 @@ P A R K   N A T I O N A L   C O R P O R A T I O N
 
 **Overview**
 
-- Conservative underwriting and strong asset quality.
+* Conservative underwriting and strong asset quality.
 
-- Of the $66.5 million in nonaccrual loans, $50.5 million, or about 75.9%, were current with contractual payments at December 31, 2025.
+* Of the $66.5 million in nonaccrual loans, $50.5 million, or about 75.9%, were current with contractual payments at December 31, 2025.
 
-<figure type="CHART">NPAs / Total Assets (1)
-<table><tr><th>Period</th><th>NPAs / Total Assets</th></tr><tr><td>2021Q4</td><td>0.80%</td></tr><tr><td>2022Q4</td><td>0.82%</td></tr><tr><td>2023Q4</td><td>0.62%</td></tr><tr><td>2024Q4</td><td>0.70%</td></tr><tr><td>2025Q4</td><td>0.69%</td></tr></table>
+<figure type="CHART">
+NPAs / Total Assets (1)
+
+<table>
+<tr><td></td><td>NPAs / Total Assets</td></tr>
+<tr><td>2021Q4</td><td>0.80%</td></tr>
+<tr><td>2022Q4</td><td>0.82%</td></tr>
+<tr><td>2023Q4</td><td>0.62%</td></tr>
+<tr><td>2024Q4</td><td>0.70%</td></tr>
+<tr><td>2025Q4</td><td>0.69%</td></tr>
+</table>
+
 Classified Loans(2) / Tier 1 Capital + ACL
 
+<description>Chart.</description></figure>
 
-<description>Vertical bar chart titled "NPAs / Total Assets (1)" shown in a dark navy header bar. Five navy bars for 2021Q4 (0.80%), 2022Q4 (0.82%), 2023Q4 (0.62%), 2024Q4 (0.70%), and a lighter sky-blue bar for 2025Q4 (0.69%), with percentage values printed above each bar and period labels below a thin baseline. A second navy header bar below reads "Classified Loans(2) / Tier 1 Capital + ACL" with no chart beneath it in the image.</description></figure>
+<figure type="CHART">
+<table>
+<tr><td></td><td>Value</td></tr>
+<tr><td>2021Q4</td><td>7.27%</td></tr>
+<tr><td>2022Q4</td><td>7.27%</td></tr>
+<tr><td>2023Q4</td><td>4.25%</td></tr>
+<tr><td>2024Q4</td><td>4.61%</td></tr>
+<tr><td>2025Q4</td><td>3.77%</td></tr>
+</table>
 
-<figure type="CHART"><description>Vertical bar chart with five bars on a light gray baseline, no y-axis shown. Bars are navy blue except the last bar, which is light sky blue. Values labeled above each bar: 2021Q4 = 7.27%, 2022Q4 = 7.27%, 2023Q4 = 4.25%, 2024Q4 = 4.61%, 2025Q4 = 3.77%. X-axis labels below bars: 2021Q4, 2022Q4, 2023Q4, 2024Q4, 2025Q4. Bars 1 and 2 are the tallest and equal height; bar 3 is shorter; bar 4 slightly taller than bar 3; bar 5 is the shortest and highlighted in light blue.</description>
-<table><thead><tr><th>Period</th><th>Value</th></tr></thead><tbody><tr><td>2021Q4</td><td>7.27%</td></tr><tr><td>2022Q4</td><td>7.27%</td></tr><tr><td>2023Q4</td><td>4.25%</td></tr><tr><td>2024Q4</td><td>4.61%</td></tr><tr><td>2025Q4</td><td>3.77%</td></tr></tbody></table></figure>
+<description>Bar chart with no axis or title printed. Four dark navy bars for 2021Q4 to 2024Q4 and one light blue bar for 2025Q4, the final bar highlighted; each bar carries its value printed above it.</description>
+</figure>
 
 (1) NPAs exclude accruing troubled debt restructuring loans and loans 90+ days past due.
 (2) Classified loans are defined as those rated substandard or individually evaluated - nonaccrual, excluding accruing purchase credit deteriorated (PCD) loans associated with the acquisitions of NewDominion Bank and CAB Financial Corporation.
@@ -765,18 +1142,24 @@ P A R K   N A T I O N A L   C O R P O R A T I O N
 
 # Stable, Low-Cost Core Deposits
 
-<figure type="CHART">Brokered/BID Deposits 0%
-Non-interest Bearing 32%
-Transaction 25%
-Savings 34%
-CDs 9%
+<figure type="CHART">
+
+<table>
+<tr><td>Non-interest Bearing</td><td>32%</td></tr>
+<tr><td>Transaction</td><td>25%</td></tr>
+<tr><td>Savings</td><td>34%</td></tr>
+<tr><td>Brokered/BID Deposits</td><td>0%</td></tr>
+<tr><td>CDs</td><td>9%</td></tr>
+</table>
+
 Total Deposits: $8.2 billion
 QTD Cost of Interest Bearing Deposits: 1.61%
 QTD Cost of Total Deposits: 1.10%
 Non-CD/Brokered Deposits over Total Deposits: 90%
 
+<description>Pie chart of deposit mix, slices running clockwise from the top. Non-interest Bearing is dark navy, Transaction is bright blue, Savings is olive green, Brokered/BID Deposits is a zero-width sliver, and CDs is pale lavender. The four footer lines are printed below the pie.</description>
 
-<description><table><thead><tr><th>Deposit Type</th><th>Share</th></tr></thead><tbody><tr><td>Brokered/BID Deposits</td><td>0%</td></tr><tr><td>Non-interest Bearing</td><td>32%</td></tr><tr><td>Transaction</td><td>25%</td></tr><tr><td>Savings</td><td>34%</td></tr><tr><td>CDs</td><td>9%</td></tr></tbody></table>Pie chart showing deposit composition: Savings 34% (olive green, left), Non-interest Bearing 32% (dark navy, upper right), Transaction 25% (teal blue, lower right), CDs 9% (light lavender blue, upper left), and Brokered/BID Deposits 0% (thin sliver at top left with label above). Summary text below the chart reports total deposits of $8.2 billion, QTD cost of interest bearing deposits 1.61%, QTD cost of total deposits 1.10%, and non-CD/brokered deposits at 90% of total deposits.</description></figure>
+</figure>
 
 * With minimal reliance on costly time deposits and a relatively high level of non-interest bearing deposits, Park has cultivated a loyal and low-cost source of funds.
 
@@ -796,11 +1179,19 @@ P A R K   N A T I O N A L   C O R P O R A T I O N
 
 # High Quality Securities Portfolio
 
-<figure type="CHART">QTD Yield on Securities: 2.84%
+<figure type="CHART">
+<table>
+<tr><td>States & Political Subdivisions</td><td>31%</td></tr>
+<tr><td>Agency Mortgage-Backed Securities</td><td>58%</td></tr>
+<tr><td>Collateralized Loan Obligations</td><td>8%</td></tr>
+<tr><td>Corporate Debt Securities</td><td>3%</td></tr>
+</table>
+
+QTD Yield on Securities: 2.84%
 Total Debt Securities: $688.7 million
 
-
-<description><table><tr><th>Category</th><th>Share</th></tr><tr><td>Agency Mortgage-Backed Securities</td><td>58%</td></tr><tr><td>States &amp; Political Subdivisions</td><td>31%</td></tr><tr><td>Collateralized Loan Obligations</td><td>8%</td></tr><tr><td>Corporate Debt Securities</td><td>3%</td></tr></table></description></figure>
+<description>Pie chart of debt securities by type, slices running clockwise from the top: navy, light blue, teal, green. Percentages are printed on the slices.</description>
+</figure>
 
 * Park's investment securities portfolio is highly rated<sup>(1)</sup>:
 
@@ -824,12 +1215,10 @@ Total Debt Securities: $688.7 million
 
 * Park did not hold any held-to-maturity securities at December 31, 2025.
 
-28
-
 (1) Securities portfolio ratings as of December 31, 2025.
 Note: Financial data as of December 31, 2025 unless otherwise noted
 
-P A R K  N A T I O N A L  C O R P O R A T I O N
+P A R K   N A T I O N A L   C O R P O R A T I O N
 
 28
 
@@ -843,9 +1232,13 @@ PARK NATIONAL CORPORATION
 
 # Senior Management
 
-<figure type="PHOTOGRAPH"><description>Head-and-shoulders portrait of a smiling middle-aged man with short dark hair, facing the camera slightly off-center. He wears a light gray plaid suit jacket over a white collared shirt and a purple-and-gray striped tie. The background is a plain dark gray studio backdrop, and the image has a white border.</description></figure>
+<figure type="PHOTOGRAPH">
 
-**Matthew R. Miller – CEO and President – Age: 47 (16 years with Park)**
+<description>Photograph of a smiling man with short dark hair in a light grey plaid suit, white shirt and purple patterned tie, posed against a dark grey backdrop. No printed text.</description>
+
+</figure>
+
+**Matthew R. Miller - CEO and President - Age: 47 (16 years with Park)**
 
 * CEO of Park and Park National Bank since January 2026.
 * President of Park and Park National Bank since May 2019.
@@ -855,9 +1248,13 @@ PARK NATIONAL CORPORATION
 * Prior to joining Park, worked for eight years at Deloitte LLP, serving clients in the financial services industry.
 * Earned a B.A. in accounting, graduating summa cum laude, from University of Akron.
 
-<figure type="PHOTOGRAPH"><description>Head-and-shoulders portrait of a smiling bald man with tortoiseshell round eyeglasses, wearing a dark charcoal suit jacket, white collared shirt, and a dark red patterned bow tie. He faces the camera directly, centered in the frame, against a plain dark gray studio backdrop.</description></figure>
+<figure type="PHOTOGRAPH">
 
-**David L. Trautman – Chairman of the Board – Age: 64 (42 years with Park)**
+<description>Photograph of a smiling bald man with tortoiseshell-framed round glasses, wearing a dark suit, white shirt and a dark red patterned bow tie, against a plain grey backdrop. No printed text.</description>
+
+</figure>
+
+**David L. Trautman - Chairman of the Board - Age: 64 (42 years with Park)**
 
 * Chairman of the Board since May 2019.
 * CEO from January 2014 of Park and Park National Bank until December 2025.
@@ -872,14 +1269,21 @@ PARK NATIONAL CORPORATION
 
 # Senior Management (continued)
 
-<figure type="PHOTOGRAPH"><description>Studio portrait of a smiling middle-aged man with wavy, tousled light-brown hair, looking toward the camera with his head slightly tilted. He wears a dark navy pinstripe suit jacket, a light blue collared dress shirt, and a purple, white and red diagonally striped tie. A small American flag lapel pin is on his left lapel, and a navy pocket square is visible in the breast pocket. The background is a soft gray gradient that darkens toward the edges, with even studio lighting on the subject.</description></figure>
+<figure type="PHOTOGRAPH">
+Photograph of a smiling man with wavy, light brown hair in a dark pinstriped suit, light blue shirt, and a red, white and blue striped tie, with a small American flag lapel pin and a blue pocket square, against a grey studio backdrop.
 
-**Brady T. Burt – Chief Financial Officer – Age: 53 (18 years with Park)**
+<description>Photograph.</description></figure>
+
+**Brady T. Burt - Chief Financial Officer - Age: 53 (18 years with Park)**
 
 * Chief Financial Officer of Park and Park National Bank since December 2012.
+
 * Chief Accounting Officer of Park and Park National Bank from April 2007 to December 2012.
+
 * Worked at Vail Banks, Inc. in various capacities from 2002 to 2006, including as CFO.
+
 * Earned a B.S. in accounting from Miami University.
+
 * Member of Board of Directors of Federal Home Loan Bank of Cincinnati, serving on each of the Audit Committee and the Risk Committee.
 
 31
@@ -914,20 +1318,38 @@ P A R K   N A T I O N A L   C O R P O R A T I O N
 
 # Commercial Loan Repricing
 
-<figure type="CHART">Commercial Loan Repricing or Maturing by Year <table><tr><th>Year</th><th>Share</th></tr><tr><td>2026</td><td>40%</td></tr><tr><td>2027</td><td>9%</td></tr><tr><td>2028</td><td>12%</td></tr><tr><td>2029</td><td>14%</td></tr><tr><td>2030</td><td>17%</td></tr><tr><td>2031+</td><td>8%</td></tr></table> 
+<figure type="CHART">
+Commercial Loan Repricing or Maturing by Year
 
-<description>Pie chart titled Commercial Loan Repricing or Maturing by Year with six slices running clockwise from 12 o'clock: 2026 dark navy at 40% (largest, occupying the right half), 2027 light cyan at 9%, 2028 medium cyan at 12%, 2029 yellow-green at 14%, 2030 blue at 17%, and 2031+ olive green at 8%. Slice labels show the year and percentage in white or dark text. To the right, a cropped secondary chart shows y-axis labels from $- up to $1,800,000,000 in $200,000,000 steps and a partial legend entry reading >3%.</description></figure>
+<table>
+<tr><td>2026</td><td>40%</td></tr>
+<tr><td>2027</td><td>9%</td></tr>
+<tr><td>2028</td><td>12%</td></tr>
+<tr><td>2029</td><td>14%</td></tr>
+<tr><td>2030</td><td>17%</td></tr>
+<tr><td>2031+</td><td>8%</td></tr>
+</table>
 
-<figure type="CHART">Commercial Loan Repricing Rate Shock by Year
+<description>Pie chart of six year slices, running clockwise from the top: 2026 dark navy, 2027 light blue, 2028 teal, 2029 yellow-green, 2030 blue, 2031+ olive. A cropped axis of dollar amounts ($-to $1,800,000,000) and a partial legend entry (">3%") sit at the right edge and do not belong to the pie.</description>
+</figure>
 
+<figure type="CHART">
+Commercial Loan Repricing Rate Shock by Year
 
+<table>
+<tr><td></td><td>2026</td><td>2027</td><td>2028</td><td>2029</td><td>2030</td><td>2031+</td></tr>
+<tr><td>≥3%</td><td>$42,391,466</td><td>$2,169,356</td><td>$545,854</td><td>$799,074</td><td>$2,035,710</td><td>$2,520,030</td></tr>
+<tr><td><3%</td><td>$1,571,464,50</td><td>$286,001,747</td><td>$353,134,672</td><td>$355,720,849</td><td>$482,860,608</td><td>$143,827,253</td></tr>
+</table>
 
-<description>Vertical bar chart titled "Commercial Loan Repricing Rate Shock by Year" with legend: dark navy square "<3%" and light blue square "≥3%". Y-axis has unlabeled numeric ticks with gridlines, bottom labeled "$-". X-axis categories: 2026, 2027, 2028, 2029, 2030, 2031+. The 2026 bar is by far the tallest, dark navy (<3%) with a small light blue (≥3%) segment on top; a red rectangle outlines the top of the 2026 bar with a callout line to the text "1.3% of commercial repricing loans (1)". Bars for 2027 through 2031+ are dark navy only, of much lower heights: 2027 about the same as 2028 and 2029 low-mid level, 2030 somewhat higher, 2031+ very small with a thin light blue top. Data table beneath the chart with rows for ≥3% and <3%: 2026 $42,391,466 / $1,571,464,50 (as printed); 2027 $2,169,356 / $286,001,747; 2028 $545,854 / $353,134,672; 2029 $799,074 / $355,720,849; 2030 $2,035,710 / $482,860,608; 2031+ $2,520,030 / $143,827,253.</description></figure>
+1.3% of commercial repricing loans (1)
+
+<description>Stacked bar chart with a legend of two series, <3% (dark navy) and ≥3% (light blue). The printed grid beneath the bars holds the values. The 2026 bar is the tallest and is outlined by a red box, with a leader line to the callout "1.3% of commercial repricing loans (1)". The value axis has no readable numbers.</description>
+</figure>
 
 (1) Of the $3.2 billion of commercial loans set to reprice at some point prior to maturity, only 1.3% are expected to reprice in 2026 at a rate of 3% or higher over their current rate based on prevailing market rates at 12/31/25
 Note: Financial data as of December 31, 2025
-
-P A R K  N
+P A R K N
 
 P A R K  N A T I O N A L  C O R P O R A T I O N
 
@@ -935,42 +1357,74 @@ P A R K  N A T I O N A L  C O R P O R A T I O N
 
 # CRE Loan Repricing
 
-<figure type="CHART">CRE Loan Repricing or Maturing by Year
+<figure type="CHART">
+CRE Loan Repricing or Maturing by Year
 
+<table>
+<tr><td>2026</td><td>31%</td></tr>
+<tr><td>2027</td><td>9%</td></tr>
+<tr><td>2028</td><td>15%</td></tr>
+<tr><td>2029</td><td>17%</td></tr>
+<tr><td>2030</td><td>18%</td></tr>
+<tr><td>2031+</td><td>10%</td></tr>
+</table>
 
-<description>Pie chart titled "CRE Loan Repricing or Maturing by Year" with a secondary dollar axis on the right ranging from $- to $700,000,000 in $100,000,000 steps. Slices, clockwise from top: 2026 (31%, dark navy, largest), 2027 (9%, light cyan), 2028 (15%, teal blue), 2029 (17%, bright yellow-green), 2030 (18%, medium blue), 2031+ (10%, olive green). Legend at bottom right: ≥3% (light cyan) and <3% (dark navy).</description>
-<table><tr><th>Year</th><th>Percentage</th></tr><tr><td>2026</td><td>31%</td></tr><tr><td>2027</td><td>9%</td></tr><tr><td>2028</td><td>15%</td></tr><tr><td>2029</td><td>17%</td></tr><tr><td>2030</td><td>18%</td></tr><tr><td>2031+</td><td>10%</td></tr></table></figure>
+Legend: ≥3%; <3%
 
-<figure type="CHART">CRE Loan Repricing Rate Shock by Year
+<description>Pie chart of CRE loan repricing or maturing by year, slices running clockwise from the top. Each slice is labelled with its year and share of the total. The legend shows light blue for ≥3% and navy for <3%, and the 2026 slice is navy while the 2027 slice is light blue. The dollar axis labels on the right ($-, $100,000,000 to $700,000,000) are not tied to any slice, so no dollar values are transcribed.</description>
+</figure>
 
+<figure type="CHART">
+CRE Loan Repricing Rate Shock by Year
 
+<table>
+<tr><td></td><td>&lt;3%</td><td>≥3%</td></tr>
+<tr><td>2026</td><td>$582,673,878</td><td>$23,272,409</td></tr>
+<tr><td>2027</td><td>$161,574,083</td><td>$623,016</td></tr>
+<tr><td>2028</td><td>$246,991,302</td><td>$-</td></tr>
+<tr><td>2029</td><td>$240,926,302</td><td>$-</td></tr>
+<tr><td>2030</td><td>$304,912,978</td><td>$2,006,062</td></tr>
+<tr><td>2031+</td><td>$114,957,790</td><td>$1,395,878</td></tr>
+</table>
 
-<description>Stacked bar chart titled "CRE Loan Repricing Rate Shock by Year" with legend "<3%" (dark navy) and "≥3%" (light blue). Y-axis shows dollar amounts from $- at bottom with gridlines up to 1,000,000,000 range (labels partially cropped). Bars by year: 2026 tallest (about 600 million total), with a light blue ≥3% segment at top; a red rectangle highlights the top of the 2026 bar with a callout line to text "1.4% of CRE repricing loans (1)". 2027 bar about 160 million; 2028 about 250 million; 2029 about 240 million; 2030 about 300 million with thin light blue top; 2031+ about 115 million. Data table beneath the chart with rows ≥3% and <3%.</description>
+1.4% of CRE repricing loans (1)
 
-<table><thead><tr><th></th><th>2026</th><th>2027</th><th>2028</th><th>2029</th><th>2030</th><th>2031+</th></tr></thead><tbody><tr><td>≥3%</td><td>$23,272,409</td><td>$623,016</td><td>$-</td><td>$-</td><td>$2,006,062</td><td>$1,395,878</td></tr><tr><td><3%</td><td>$582,673,878</td><td>$161,574,083</td><td>$246,991,302</td><td>$240,926,302</td><td>$304,912,978</td><td>$114,957,790</td></tr></tbody></table></figure>
+</table>
 
-(1) Of the $1.7 billion of CRE loans set to reprice at some point prior to maturity, only 1.4% are expected to reprice in 2026 at a rate of 3% or higher over their current rate based on prevailing market rates at 12/31/25. Note: Financial data as of December 31, 2025 PARK NATIONAL
+<description>Stacked column chart with a dark navy <3% segment and a light blue ≥3% segment per year; the red box highlights the 2026 light blue segment. The value axis prints no numbers beyond "$-" at baseline, so values come from the data grid below the chart.</description>
+</figure>
 
-P A R K   N A T I O N A L   C O R P O R A T I O N
+(1) Of the $1.7 billion of CRE loans set to reprice at some point prior to maturity, only 1.4% are expected to reprice in 2026 at a rate of 3% or higher over their current rate based on prevailing market rates at 12/31/25. Note: Financial data as of December 31, 2025 PARK NATIONA
+
+P A R K  N A T I O N A L  C O R P O R A T I O N
 
 <!-- PAGE BREAK -->
 
-Installment Lending Portfolio
+# Installment Lending Portfolio
 
-<figure type="CHART">Installment Loan Portfolio by Credit Tier
+<figure type="CHART">
+Installment Loan Portfolio by Credit Tier
 
+<table>
+<tr><td>Premier</td><td>52.35%</td></tr>
+<tr><td>A+</td><td>26.98%</td></tr>
+<tr><td>A</td><td>15.14%</td></tr>
+<tr><td>B</td><td>4.64%</td></tr>
+<tr><td>C</td><td>0.50%</td></tr>
+<tr><td>D</td><td>0.40%</td></tr>
+</table>
 
+Installment Loan B
 
-<description><table><tr><th>Credit Tier</th><th>Share</th></tr><tr><td>Premier</td><td>52.35%</td></tr><tr><td>A+</td><td>26.98%</td></tr><tr><td>A</td><td>15.14%</td></tr><tr><td>B</td><td>4.64%</td></tr><tr><td>C</td><td>0.50%</td></tr><tr><td>D</td><td>0.40%</td></tr></table></description>
+<description>Pie chart. Slices run clockwise from the top: Premier (blue, about half the pie), A+ (green), A (teal), B (dark navy), with C and D as very thin slices at the top, labelled by leader lines. The "Installment Loan B..." text at bottom right is cut off by the crop.</description>
+</figure>
 
-Installment Loan B</figure>
-
-- ■ Premier (FICO 780+
-- ■ A+ (FICO 740 - 779)
-- ■ A (FICO 710 - 739)
-- ■ B (FICO 680 - 709)
-- ■ C (FICO 641 - 679)
-- ■ D (FICO < 640)
+- Premier (FICO 780+
+- A+ (FICO 740 - 779)
+- A (FICO 710 - 739)
+- B (FICO 680 - 709)
+- C (FICO 641 - 679)
+- D (FICO < 640)
 
 - Park National Bank's installment portfolio includes $1.6B of indirect loans and $186MM of direct loans.
 
@@ -978,15 +1432,26 @@ Installment Loan B</figure>
 
 - Weighted average FICO credit score of the portfolio is over 780.
 
-<figure type="CHART">Installment Loan Balances by Origination Year/Credit Tier
-<table><thead><tr><th>Origination Year</th><th>Premier (FICO 780+)</th><th>A+ (FICO 740 - 779)</th><th>A (FICO 710 - 739)</th><th>B (FICO 680 - 709)</th><th>C or D (FICO &lt; 680)</th></tr></thead><tbody><tr><td>Pre-2020</td><td>18,429,225</td><td>13,710,092</td><td>8,949,140</td><td>3,312,274</td><td>1,224,235</td></tr><tr><td>2020</td><td>38,573,958</td><td>17,436,253</td><td>9,585,920</td><td>1,883,252</td><td>271,355</td></tr><tr><td>2021</td><td>65,122,516</td><td>33,527,338</td><td>17,772,410</td><td>5,015,638</td><td>873,015</td></tr><tr><td>2022</td><td>151,035,522</td><td>75,950,348</td><td>41,328,540</td><td>10,555,267</td><td>1,651,921</td></tr><tr><td>2023</td><td>152,252,462</td><td>85,736,941</td><td>51,030,918</td><td>15,840,289</td><td>3,305,522</td></tr><tr><td>2024</td><td>222,904,713</td><td>119,574,533</td><td>65,259,130</td><td>23,736,856</td><td>4,470,274</td></tr><tr><td>2025</td><td>322,236,185</td><td>154,206,339</td><td>86,690,645</td><td>25,678,573</td><td>4,894,513</td></tr></tbody></table>
+<figure type="CHART">
+Installment Loan Balances by Origination Year/Credit Tier
 
+<table>
+<tr><td></td><td>Pre-2020</td><td>2020</td><td>2021</td><td>2022</td><td>2023</td><td>2024</td><td>2025</td></tr>
+<tr><td>Premier (FICO 780+)</td><td>18,429,225</td><td>38,573,958</td><td>65,122,516</td><td>151,035,522</td><td>152,252,462</td><td>222,904,713</td><td>322,236,185</td></tr>
+<tr><td>A+ (FICO 740 - 779)</td><td>13,710,092</td><td>17,436,253</td><td>33,527,338</td><td>75,950,348</td><td>85,736,941</td><td>119,574,533</td><td>154,206,339</td></tr>
+<tr><td>A (FICO 710 - 739)</td><td>8,949,140</td><td>9,585,920</td><td>17,772,410</td><td>41,328,540</td><td>51,030,918</td><td>65,259,130</td><td>86,690,645</td></tr>
+<tr><td>B (FICO 680 - 709)</td><td>3,312,274</td><td>1,883,252</td><td>5,015,638</td><td>10,555,267</td><td>15,840,289</td><td>23,736,856</td><td>25,678,573</td></tr>
+<tr><td>C or D (FICO < 680)</td><td>1,224,235</td><td>271,355</td><td>873,015</td><td>1,651,921</td><td>3,305,522</td><td>4,470,274</td><td>4,894,513</td></tr>
+</table>
 
-<description>Stacked column chart titled Installment Loan Balances by Origination Year/Credit Tier, with y-axis labeled ($ in 000s) ranging from 0 to 800,000,000 in 100,000,000 steps. Seven bars for Pre-2020, 2020, 2021, 2022, 2023, 2024 and 2025 grow taller from left to right, with the total balance rising from about 45 million to about 590 million. Each bar is stacked from bottom to top as C or D (FICO &lt; 680, dark olive green, thinnest), B (FICO 680 - 709, dark navy), A (FICO 710 - 739, teal), A+ (FICO 740 - 779, light green) and Premier (FICO 780+, blue, largest segment at top). A data table beneath the chart lists the balances for each tier and year.</description></figure>
+($ in 000s)
+
+<description>Stacked column chart of installment loan balances by origination year, with each column split into five credit-tier segments: Premier (dark blue, top), A+ (green), A (light blue), B (navy), C or D (dark green, bottom). Column totals rise from about 45 million (Pre-2020) to about 590 million (2025). The printed data grid is transcribed in place of the chart marks.</description>
+</figure>
 
 Note: Financial data as of December 31, 2025
 
-P A R K   N A T I O N A L   C O R P O R A T I O N
+P A R K  N A T I O N A L  C O R P O R A T I O N
 
 35
 
@@ -994,11 +1459,24 @@ P A R K   N A T I O N A L   C O R P O R A T I O N
 
 # Installment Lending Portfolio (continued)
 
-<figure type="CHART">Installment Loan Balances by Origination Year/Collateral Type
+<figure type="CHART">
+Installment Loan Balances by Origination Year/Collateral Type
 
+<table>
+<tr><td></td><td>Auto</td><td>RVs</td><td>Watercraft</td><td>All Other</td></tr>
+<tr><td>Pre-2020</td><td>1,759,673</td><td>30,592,372</td><td>8,917,490</td><td>4,355,433</td></tr>
+<tr><td>2020</td><td>18,199,422</td><td>38,922,892</td><td>9,360,864</td><td>1,267,559</td></tr>
+<tr><td>2021</td><td>53,203,008</td><td>56,800,570</td><td>10,223,832</td><td>2,083,507</td></tr>
+<tr><td>2022</td><td>165,632,071</td><td>96,688,700</td><td>16,027,189</td><td>2,173,638</td></tr>
+<tr><td>2023</td><td>219,806,296</td><td>68,670,100</td><td>14,336,392</td><td>5,353,343</td></tr>
+<tr><td>2024</td><td>346,364,006</td><td>63,292,481</td><td>15,583,930</td><td>10,705,090</td></tr>
+<tr><td>2025</td><td>497,348,197</td><td>64,761,088</td><td>14,953,982</td><td>16,642,988</td></tr>
+</table>
 
-<description>Stacked bar chart titled "Installment Loan Balances by Origination Year/Collateral Type" with y-axis labeled "($ in 000s)" ranging from 0 to 800,000,000 in 100,000,000 increments. X-axis categories are Pre-2020, 2020, 2021, 2022, 2023, 2024, 2025. Each bar is stacked by collateral type: Auto (bottom, blue), RVs (green), Watercraft (light blue), All Other (dark navy, top). Bar totals rise from about 45,000,000 for Pre-2020 to about 590,000,000 for 2025.</description>
-<table><thead><tr><th></th><th>Pre-2020</th><th>2020</th><th>2021</th><th>2022</th><th>2023</th><th>2024</th><th>2025</th></tr></thead><tbody><tr><td>All Other</td><td>4,355,433</td><td>1,267,559</td><td>2,083,507</td><td>2,173,638</td><td>5,353,343</td><td>10,705,090</td><td>16,642,988</td></tr><tr><td>Watercraft</td><td>8,917,490</td><td>9,360,864</td><td>10,223,832</td><td>16,027,189</td><td>14,336,392</td><td>15,583,930</td><td>14,953,982</td></tr><tr><td>RVs</td><td>30,592,372</td><td>38,922,892</td><td>56,800,570</td><td>96,688,700</td><td>68,670,100</td><td>63,292,481</td><td>64,761,088</td></tr><tr><td>Auto</td><td>1,759,673</td><td>18,199,422</td><td>53,203,008</td><td>165,632,071</td><td>219,806,296</td><td>346,364,006</td><td>497,348,197</td></tr></tbody></table></figure>
+($ in 000s)
+
+<description>Stacked column chart of installment loan balances by origination year, stacked Auto (bottom), RVs, Watercraft and All Other (top). Values are printed in the grid beneath the chart; the grid is transcribed as printed. Balances grow from about 45 million for Pre-2020 to about 594 million for 2025.</description>
+</figure>
 
 Note: Financial data as of December 31, 2025
 
@@ -1016,25 +1494,43 @@ P A R K   N A T I O N A L   C O R P O R A T I O N
 
 * Park entered the structured finance lending business in 2008. It features a traditional asset-based lending line of business with daily cash collections, periodic customer audits, and an attractive risk/reward dynamic. The structured finance loans consist of loans to non-bank consumer finance companies throughout the nation. These asset-based loans are collateralized by cash flows from individuals, typically from auto loans financed by the non-bank consumer finance company. These loans have conservative underwriting and are subject to intensive loan monitoring. Structured finance loans represented $274.1 million, or 3.40% of total loans, outstanding as of December 31, 2025.
 
-<figure type="CHART">Structured Finance 3.40%
-Scope Aircraft Finance 4.21%
+<figure type="CHART">
 
+<table>
+<tr><td></td><td>Percent</td></tr>
+<tr><td>Structured Finance</td><td>3.40%</td></tr>
+<tr><td>Scope Aircraft Finance</td><td>4.21%</td></tr>
+<tr><td>All Other Loans</td><td>92.39%</td></tr>
+</table>
 
-<description>Pie chart showing loan portfolio composition starting at 12 o'clock. Light blue slice Structured Finance 3.40%, green slice Scope Aircraft Finance 4.21%, and a large dark navy slice All Other Loans 92.39%.</description>
-<table><thead><tr><th>Category</th><th>Percentage</th></tr></thead><tbody><tr><td>Structured Finance</td><td>3.40%</td></tr><tr><td>Scope Aircraft Finance</td><td>4.21%</td></tr><tr><td>All Other Loans</td><td>92.39%</td></tr></tbody></table></figure>
+<description>Pie chart. Three slices run clockwise from the top: a light blue slice for Structured Finance, a light green slice for Scope Aircraft Finance, and a large dark navy slice for All Other Loans, which fills most of the pie.</description>
+</figure>
 
 Note: Financial data as of December 31, 2025 unless otherwise noted.
 
-P A R K  N A T I O N A L  C O R P O R A T I O N
+P A R K   N A T I O N A L   C O R P O R A T I O N
 
 37
 
 <!-- PAGE BREAK -->
 
-<figure type="CHART">Insured Deposits Trend
+<figure type="CHART">
+Insured Deposits Trend
 
+<table>
+<tr><td></td><td>Insured</td><td>Collateralized</td><td>Exposed</td></tr>
+<tr><td>Q1 2024</td><td>83.2%</td><td>4.9%</td><td>11.9%</td></tr>
+<tr><td>Q2 2024</td><td>83.1%</td><td>5.5%</td><td>11.4%</td></tr>
+<tr><td>Q3 2024</td><td>83.1%</td><td>5.0%</td><td>11.9%</td></tr>
+<tr><td>Q4 2024</td><td>82.4%</td><td>4.9%</td><td>12.7%</td></tr>
+<tr><td>Q1 2025</td><td>81.8%</td><td>4.9%</td><td>13.4%</td></tr>
+<tr><td>Q2 2025</td><td>82.1%</td><td>5.1%</td><td>12.8%</td></tr>
+<tr><td>Q3 2025</td><td>81.9%</td><td>4.8%</td><td>13.3%</td></tr>
+<tr><td>Q4 2025</td><td>81.5%</td><td>4.6%</td><td>13.8%</td></tr>
+</table>
 
-<description><table><tr><th>Quarter</th><th>Insured</th><th>Collateralized</th><th>Exposed</th></tr><tr><td>Q1 2024</td><td>83.2%</td><td>4.9%</td><td>11.9%</td></tr><tr><td>Q2 2024</td><td>83.1%</td><td>5.5%</td><td>11.4%</td></tr><tr><td>Q3 2024</td><td>83.1%</td><td>5.0%</td><td>11.9%</td></tr><tr><td>Q4 2024</td><td>82.4%</td><td>4.9%</td><td>12.7%</td></tr><tr><td>Q1 2025</td><td>81.8%</td><td>4.9%</td><td>13.4%</td></tr><tr><td>Q2 2025</td><td>82.1%</td><td>5.1%</td><td>12.8%</td></tr><tr><td>Q3 2025</td><td>81.9%</td><td>4.8%</td><td>13.3%</td></tr><tr><td>Q4 2025</td><td>81.5%</td><td>4.6%</td><td>13.8%</td></tr></table></description></figure>
+<description>Grouped bar chart with three series per quarter: Insured dark navy bars, Collateralized light blue bars, Exposed teal bars. Value axis runs 0.0% to 90.0%.</description>
+</figure>
 
 Uninsured deposits were largely unchanged QoQ and continue to represent a reasonable level of exposure to the overall balance sheet relative to available funding capacities.
 
@@ -1042,9 +1538,40 @@ Note: Financial data as of December 31, 2025 unless otherwise noted.
 
 <!-- PAGE BREAK -->
 
-<figure type="CHART">Historical Borrowing Summary 
+<figure type="CHART">
+Historical Borrowing Summary
 
-<description><table><tr><th>Date</th><th>FHLB Advances (approx.)</th><th>Brokered Deposits (approx.)</th><th>Brokered Repurchase Agreements (approx.)</th><th>FHLB Borrowings and Brokered Deposits/Repurchase Agreements as % of Total Liabilities (approx.)</th></tr><tr><td>12/31/2007</td><td>765,000,000</td><td>0</td><td>325,000,000</td><td>18%</td></tr><tr><td>12/31/2008</td><td>900,000,000</td><td>240,000,000</td><td>325,000,000</td><td>22.8%</td></tr><tr><td>12/31/2009</td><td>380,000,000</td><td>0</td><td>300,000,000</td><td>10.7%</td></tr><tr><td>12/31/2010</td><td>715,000,000</td><td>115,000,000</td><td>300,000,000</td><td>17.1%</td></tr><tr><td>12/31/2011</td><td>545,000,000</td><td>0</td><td>300,000,000</td><td>13.5%</td></tr><tr><td>12/31/2012</td><td>605,000,000</td><td>0</td><td>300,000,000</td><td>14.9%</td></tr><tr><td>12/31/2013</td><td>530,000,000</td><td>0</td><td>300,000,000</td><td>13.8%</td></tr><tr><td>12/31/2014</td><td>505,000,000</td><td>200,000,000</td><td>300,000,000</td><td>15.8%</td></tr><tr><td>12/31/2015</td><td>590,000,000</td><td>200,000,000</td><td>305,000,000</td><td>16.4%</td></tr><tr><td>12/31/2016</td><td>585,000,000</td><td>150,000,000</td><td>300,000,000</td><td>15.2%</td></tr><tr><td>12/31/2017</td><td>705,000,000</td><td>150,000,000</td><td>0</td><td>12.6%</td></tr><tr><td>12/31/2018</td><td>460,000,000</td><td>145,000,000</td><td>0</td><td>9.0%</td></tr><tr><td>12/31/2019</td><td>205,000,000</td><td>75,000,000</td><td>0</td><td>3.6%</td></tr><tr><td>12/31/2020</td><td>30,000,000</td><td>5,000,000</td><td>0</td><td>0.4%</td></tr><tr><td>12/31/2021</td><td>20,000,000</td><td>0</td><td>0</td><td>0.2%</td></tr><tr><td>12/31/2022</td><td>0</td><td>0</td><td>0</td><td>0.0%</td></tr><tr><td>12/31/2023</td><td>220,000,000</td><td>165,000,000</td><td>0</td><td>4.3%</td></tr><tr><td>3/31/2024</td><td>0</td><td>180,000,000</td><td>0</td><td>2.1%</td></tr><tr><td>6/30/2024</td><td>0</td><td>175,000,000</td><td>0</td><td>2.0%</td></tr><tr><td>9/30/2024</td><td>30,000,000</td><td>90,000,000</td><td>0</td><td>1.4%</td></tr><tr><td>12/31/2024</td><td>0</td><td>175,000,000</td><td>0</td><td>2.1%</td></tr><tr><td>3/31/2025</td><td>0</td><td>45,000,000</td><td>0</td><td>0.6%</td></tr><tr><td>6/30/2025</td><td>0</td><td>0</td><td>0</td><td>0.4%</td></tr><tr><td>9/30/2025</td><td>0</td><td>0</td><td>0</td><td>0.3%</td></tr><tr><td>12/31/2025</td><td>0</td><td>20,000,000</td><td>0</td><td>0.2%</td></tr></table>Stacked column chart with left axis from 0 to 1,600,000,000 and right axis from 0% to 24%, showing annual and quarterly borrowing balances from 12/31/2007 to 12/31/2025. Columns are stacked with FHLB Advances (dark navy) at the bottom, Brokered Deposits (yellow) in the middle, and Brokered Repurchase Agreements (light blue) on top. A black line shows FHLB Borrowings and Brokered Deposits/Repurchase Agreements as a percentage of Total Liabilities, peaking near 23% at 12/31/2008 and declining to near 0% by 12/31/2022, with a small rise to about 4.3% at 12/31/2023 and near 0% through 2025.</description></figure>
+<table>
+<tr><td></td><td>Brokered Repurchase Agreements</td><td>Brokered Deposits</td><td>FHLB Advances</td><td>FHLB Borrowings and Brokered Deposits/Repurchase Agreements as % of Total Liabilities</td></tr>
+<tr><td>12/31/2007</td><td>~327,000,000</td><td>0</td><td>~766,000,000</td><td>~18.5%</td></tr>
+<tr><td>12/31/2008</td><td>~327,000,000</td><td>~237,000,000</td><td>~902,000,000</td><td>~22.9%</td></tr>
+<tr><td>12/31/2009</td><td>~301,000,000</td><td>0</td><td>~384,000,000</td><td>~11.0%</td></tr>
+<tr><td>12/31/2010</td><td>~300,000,000</td><td>~110,000,000</td><td>~720,000,000</td><td>~17.4%</td></tr>
+<tr><td>12/31/2011</td><td>~299,000,000</td><td>0</td><td>~546,000,000</td><td>~13.8%</td></tr>
+<tr><td>12/31/2012</td><td>~299,000,000</td><td>0</td><td>~608,000,000</td><td>~15.3%</td></tr>
+<tr><td>12/31/2013</td><td>~300,000,000</td><td>0</td><td>~530,000,000</td><td>~14.1%</td></tr>
+<tr><td>12/31/2014</td><td>~300,000,000</td><td>~198,000,000</td><td>~505,000,000</td><td>~16.2%</td></tr>
+<tr><td>12/31/2015</td><td>~304,000,000</td><td>~199,000,000</td><td>~590,000,000</td><td>~16.8%</td></tr>
+<tr><td>12/31/2016</td><td>~297,000,000</td><td>~153,000,000</td><td>~583,000,000</td><td>~15.6%</td></tr>
+<tr><td>12/31/2017</td><td>0</td><td>~148,000,000</td><td>~708,000,000</td><td>~12.9%</td></tr>
+<tr><td>12/31/2018</td><td>0</td><td>~151,000,000</td><td>~455,000,000</td><td>~9.3%</td></tr>
+<tr><td>12/31/2019</td><td>0</td><td>~71,000,000</td><td>~207,000,000</td><td>~3.4%</td></tr>
+<tr><td>12/31/2020</td><td>0</td><td>~10,000,000</td><td>~25,000,000</td><td>~0.5%</td></tr>
+<tr><td>12/31/2021</td><td>0</td><td>0</td><td>~18,000,000</td><td>~0.3%</td></tr>
+<tr><td>12/31/2022</td><td>0</td><td>0</td><td>0</td><td>0%</td></tr>
+<tr><td>12/31/2023</td><td>0</td><td>~165,000,000</td><td>~222,000,000</td><td>~4.4%</td></tr>
+<tr><td>3/31/2024</td><td>0</td><td>~180,000,000</td><td>0</td><td>~2.1%</td></tr>
+<tr><td>6/30/2024</td><td>0</td><td>~176,000,000</td><td>0</td><td>~2.0%</td></tr>
+<tr><td>9/30/2024</td><td>0</td><td>~93,000,000</td><td>~30,000,000</td><td>~1.4%</td></tr>
+<tr><td>12/31/2024</td><td>0</td><td>~177,000,000</td><td>0</td><td>~2.1%</td></tr>
+<tr><td>3/31/2025</td><td>0</td><td>~47,000,000</td><td>0</td><td>~0.6%</td></tr>
+<tr><td>6/30/2025</td><td>0</td><td>~0</td><td>0</td><td>~0.4%</td></tr>
+<tr><td>9/30/2025</td><td>0</td><td>~0</td><td>0</td><td>~0.3%</td></tr>
+<tr><td>12/31/2025</td><td>0</td><td>~17,000,000</td><td>0</td><td>~0.2%</td></tr>
+</table>
+
+<description>Stacked column chart with a black line on the right-hand percent axis. Columns stack Brokered Repurchase Agreements (light blue, top), Brokered Deposits (yellow) and FHLB Advances (dark navy, bottom) against the left axis; the line reads against the right axis. Values are estimated from bar and line heights.</description>
+</figure>
 
 Note: Financial data as of December 31, 2025 unless otherwise noted.
 
@@ -1065,7 +1592,7 @@ Reconciliation of Average Shareholders' Equity to Average Tangible Equity
 **Reconciliation of Total Shareholders' Equity to Tangible Equity**
 
 <table>
-<tr><td></td><td colspan="4">**As of**</td><td colspan="5">As of</td></tr>
+<tr><td></td><td colspan="4">As of</td><td colspan="5">As of</td></tr>
 <tr><td></td><td>12/31/2021</td><td>12/31/2022</td><td>12/31/2023</td><td>12/31/2024</td><td>12/31/2024</td><td>3/31/2025</td><td>6/30/2025</td><td>9/30/2025</td><td>12/31/2025</td></tr>
 <tr><td>Total Shareholders' Equity</td><td>$ 1,110,759</td><td>$ 1,069,226</td><td>$ 1,145,293</td><td>$ 1,243,848</td><td>$ 1,243,848</td><td>$ 1,279,042</td><td>$ 1,294,480</td><td>$ 1,331,821</td><td>$ 1,352,793</td></tr>
 <tr><td>Less: Goodwill and Other Intangible Assets</td><td>167,057</td><td>165,570</td><td>164,247</td><td>163,032</td><td>163,032</td><td>162,758</td><td>162,485</td><td>162,237</td><td>161,990</td></tr>
@@ -1084,7 +1611,7 @@ Reconciliation of Total Assets to Tangible Assets
 
 40
 
-P A R K  N A T I O N A L  C O R P O R A T I O N
+P A R K   N A T I O N A L   C O R P O R A T I O N
 
 <!-- PAGE BREAK -->
 
@@ -1093,19 +1620,19 @@ P A R K  N A T I O N A L  C O R P O R A T I O N
 Reconciliation of Fully Taxable Equivalent Net Interest Income to Net Interest Income
 
 <table>
-<tr><td></td><td colspan="4">For the Twelve Months Ended</td><td colspan="5">**For the Three Months Ended**</td><td>For the Twelve Months Ended</td></tr>
+<tr><td></td><td colspan="4">For the Twelve Months Ended</td><td colspan="5">For the Three Months Ended</td><td>For the Twelve Months Ended</td></tr>
 <tr><td></td><td>12/31/2021</td><td>12/31/2022</td><td>12/31/2023</td><td>12/31/2024</td><td>12/31/2024</td><td>3/31/2025</td><td>6/30/2025</td><td>9/30/2025</td><td>12/31/2025</td><td>12/31/2025</td></tr>
 <tr><td>Interest Income</td><td>$ 345,853</td><td>$ 378,247</td><td>$ 471,670</td><td>$ 522,965</td><td>$ 133,613</td><td>$ 132,200</td><td>$ 136,496</td><td>$ 138,952</td><td>$ 136,892</td><td>$ 544,540</td></tr>
 <tr><td>Fully Taxable Equivalent Adjustment</td><td>2,911</td><td>3,541</td><td>3,726</td><td>2,432</td><td>617</td><td>607</td><td>675</td><td>685</td><td>687</td><td>2,654</td></tr>
 <tr><td>Fully Taxable Equivalent Interest Income</td><td>$ 348,764</td><td>$ 381,788</td><td>$ 475,396</td><td>$ 425,397</td><td>$ 134,230</td><td>$ 132,807</td><td>$ 137,171</td><td>$ 139,637</td><td>$ 137,579</td><td>$ 547,194</td></tr>
 <tr><td>Less: Interest Expense</td><td>15,960</td><td>31,188</td><td>98,557</td><td>124,946</td><td>30,168</td><td>27,823</td><td>27,505</td><td>27,935</td><td>23,966</td><td>107,229</td></tr>
-<tr><td>Fully Taxable Equivalent<br>Net Interest Income</td><td>$ 332,804</td><td>$ 350,600</td><td>$ 376,839</td><td>$ 400,451</td><td>$ 104,062</td><td>$ 104,984</td><td>$ 109,666</td><td>$ 111,702</td><td>$ 113,613</td><td>$ 439,965</td></tr>
+<tr><td>Fully Taxable Equivalent Net Interest Income</td><td>$ 332,804</td><td>$ 350,600</td><td>$ 376,839</td><td>$ 400,451</td><td>$ 104,062</td><td>$ 104,984</td><td>$ 109,666</td><td>$ 111,702</td><td>$ 113,613</td><td>$ 439,965</td></tr>
 </table>
 
 **Reconciliation of Pre-Tax, Pre-Provision Net Income**
 
 <table>
-<tr><td></td><td colspan="4">**For the Twelve Months Ended**</td><td colspan="5">For the Three Months Ended</td><td>For the Twelve Months Ended</td></tr>
+<tr><td></td><td colspan="4">For the Twelve Months Ended</td><td colspan="5">For the Three Months Ended</td><td>For the Twelve Months Ended</td></tr>
 <tr><td></td><td>12/31/2021</td><td>12/31/2022</td><td>12/31/2023</td><td>12/31/2024</td><td>12/31/2024</td><td>3/31/2025</td><td>6/30/2025</td><td>9/30/2025</td><td>12/31/2025</td><td>12/31/2025</td></tr>
 <tr><td>Net Income</td><td>$ 153,945</td><td>$ 148,351</td><td>$ 126,734</td><td>$ 151,420</td><td>$ 38,630</td><td>$ 42,157</td><td>$ 48,119</td><td>$ 47,158</td><td>$ 42,639</td><td>$ 180,073</td></tr>
 <tr><td>Plus: Income Taxes</td><td>34,290</td><td>32,108</td><td>26,870</td><td>33,305</td><td>8,703</td><td>9,046</td><td>11,228</td><td>10,940</td><td>10,036</td><td>41,250</td></tr>
@@ -1118,7 +1645,7 @@ Reconciliation of Fully Taxable Equivalent Net Interest Income to Net Interest I
 <table>
 <tr><td></td><td colspan="4">As of</td><td colspan="5">As of</td></tr>
 <tr><td></td><td>12/31/2021</td><td>12/31/2022</td><td>12/31/2023</td><td>12/31/2024</td><td>12/31/2024</td><td>3/31/2025</td><td>6/30/2025</td><td>9/30/2025</td><td>12/31/2025</td></tr>
-<tr><td>Allowance for Credit Losses</td><td>$ 83,197</td><td>$ 85,379</td><td>$ 83,745</td><td>$ 87,966</td><td>$ 87,966</td><td>88,130</td><td>89,785</td><td>$ 91,758</td><td>$ 92,973</td></tr>
+<tr><td>Allowance for Credit Losses</td><td>$ 83,197</td><td>$ 85,379</td><td>$ 83,745</td><td>$ 87,966</td><td>$ 87,966</td><td>$ 88,130</td><td>$ 89,785</td><td>$ 91,758</td><td>$ 92,973</td></tr>
 <tr><td>Loans</td><td>6,871,122</td><td>7,141,891</td><td>7,476,221</td><td>7,817,128</td><td>7,817,128</td><td>7,883,735</td><td>7,963,221</td><td>7,992,753</td><td>8,051,242</td></tr>
 <tr><td>Allowance for Credit Losses / Loans</td><td>1.21%</td><td>1.20%</td><td>1.12%</td><td>1.13%</td><td>1.13%</td><td>1.12%</td><td>1.13%</td><td>1.15%</td><td>1.15%</td></tr>
 </table>
@@ -1127,18 +1654,18 @@ Reconciliation of Fully Taxable Equivalent Net Interest Income to Net Interest I
 
 *Net interest margin is calculated on a fully taxable equivalent basis by dividing fully taxable equivalent net interest income by average interest earning assets, in each case during the applicable period.
 
-4 I
+4 1
 
-PARK NATIONAL CORPORATION
+P A R K  N A T I O N A L  C O R P O R A T I O N
 
 <!-- PAGE BREAK -->
 
 # Reconciliation of Non-GAAP Financial Measures (continued)
 
 <table>
-<tr><td colspan="5">Reconciliation of Shareholders’ Equity to Tangible Common Equity</td></tr>
+<tr><td colspan="5">Reconciliation of Shareholders' Equity to Tangible Common Equity</td></tr>
 <tr><td colspan="5">First Citizens Bancshares, Inc.</td></tr>
-<tr><td></td><td colspan="3">**Year Ended December 31,**</td><td></td></tr>
+<tr><td></td><td colspan="3">Year Ended December 31,</td><td></td></tr>
 <tr><td>($ in thousands)</td><td>2022</td><td>2023</td><td>2024</td><td>2025</td></tr>
 <tr><td>Shareholders' Common Equity</td><td>$ 153,355</td><td>$ 180,722</td><td>$ 180,634</td><td>$ 224,296</td></tr>
 <tr><td>( - ) Goodwill and other intangible assets</td><td>22,602</td><td>22,452</td><td>22,340</td><td>22,340</td></tr>
@@ -1147,17 +1674,20 @@ PARK NATIONAL CORPORATION
 
 42
 
-P A R K  N A T I O N A L  C O R P O R A T I O N
+P A R K   N A T I O N A L   C O R P O R A T I O N
 
 <!-- PAGE BREAK -->
 
 # Park National Corporation
 
+P A R K   N A T I O N A L   C O R P O R A T I O N
+
+<figure type="ILLUSTRATION">
+Park National Corporation
+
 PARK NATIONAL CORPORATION
 
-<figure type="ILLUSTRATION">Park National Corporation
+<description>Title slide graphic of abstract curved bands in navy, mid blue, light blue and olive green. The large white serif title sits on the left-centre, and a small spaced-out caps line sits in the lower right.</description>
+</figure>
 
-
-<description>Abstract corporate title slide background made of bold curved and rectangular bands in layered blues: dark navy, medium teal-blue, and light sky blue, with a bright cyan strip at the upper left. Large white serif title text "Park National Corporation" sits across the center-left over the blue bands, with a subtle drop shadow. In the lower right, a small widely letter-spaced navy sans-serif line reads "PARK NATIONAL CORPORATION" over olive-green and lime-green curved shapes at the bottom right corner.</description></figure>
-
-<!-- doc_id=parse-01m7rwythm0w1717gvsmzyyh6j -->
+<!-- doc_id=parse-01mad5kbanmy3tk6zjnys8jjya -->

@@ -1,0 +1,106 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 1,
+  "preview_pages": [
+    1
+  ],
+  "fields": [
+    {
+      "path": "insurers[0].name",
+      "label": "Insurer A",
+      "value": "Sirius American Insurance Company",
+      "page": 1,
+      "box": {
+        "xmin": 0.57273,
+        "ymin": 0.21496,
+        "xmax": 0.76422,
+        "ymax": 0.22455
+      },
+      "range": {
+        "end": 1420,
+        "start": 1387
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "insurers-0-name.png"
+    },
+    {
+      "path": "coverages[0].policy_number",
+      "label": "General liability policy number",
+      "value": "PLH03GL00001432",
+      "page": 1,
+      "box": {
+        "xmin": 0.35504,
+        "ymin": 0.44229,
+        "xmax": 0.45992,
+        "ymax": 0.45046
+      },
+      "range": {
+        "end": 2826,
+        "start": 2811
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "coverages-0-policy_number.png"
+    },
+    {
+      "path": "coverages[0].effective_date",
+      "label": "Policy effective date",
+      "value": "09/01/2026",
+      "page": 1,
+      "box": {
+        "xmin": 0.54995,
+        "ymin": 0.4422,
+        "xmax": 0.60943,
+        "ymax": 0.45041
+      },
+      "range": {
+        "end": 2857,
+        "start": 2847
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "coverages-0-effective_date.png"
+    },
+    {
+      "path": "coverages[0].expiration_date",
+      "label": "Policy expiration date",
+      "value": "09/01/2027",
+      "page": 1,
+      "box": {
+        "xmin": 0.62662,
+        "ymin": 0.44225,
+        "xmax": 0.68624,
+        "ymax": 0.45042
+      },
+      "range": {
+        "end": 2888,
+        "start": 2878
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "coverages-0-expiration_date.png"
+    },
+    {
+      "path": "coverages[0].limits[0].amount",
+      "label": "Each occurrence limit",
+      "value": "$ 1,000,000",
+      "page": 1,
+      "box": {
+        "xmin": 0.8475,
+        "ymin": 0.39696,
+        "xmax": 0.96376,
+        "ymax": 0.40842
+      },
+      "range": {
+        "end": 2932,
+        "start": 2921
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "coverages-0-limits-0-amount.png"
+    }
+  ]
+}

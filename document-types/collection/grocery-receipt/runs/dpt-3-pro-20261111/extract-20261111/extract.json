@@ -94,6 +94,10 @@
             {
               "end": 158,
               "start": 157
+            },
+            {
+              "end": 201,
+              "start": 194
             }
           ],
           "value": false
@@ -163,6 +167,10 @@
             {
               "end": 221,
               "start": 220
+            },
+            {
+              "end": 263,
+              "start": 257
             }
           ],
           "value": false
@@ -232,6 +240,10 @@
             {
               "end": 283,
               "start": 282
+            },
+            {
+              "end": 324,
+              "start": 317
             }
           ],
           "value": false
@@ -260,8 +272,8 @@
       "amount_charged": {
         "ranges": [
           {
-            "end": 669,
-            "start": 664
+            "end": 665,
+            "start": 660
           }
         ],
         "value": 38.48
@@ -269,8 +281,12 @@
       "approval_status": {
         "ranges": [
           {
-            "end": 587,
-            "start": 579
+            "end": 583,
+            "start": 575
+          },
+          {
+            "end": 650,
+            "start": 631
           }
         ],
         "value": "APPROVED"
@@ -278,8 +294,8 @@
       "card_last_four": {
         "ranges": [
           {
-            "end": 507,
-            "start": 503
+            "end": 502,
+            "start": 498
           }
         ],
         "value": "2398"
@@ -287,8 +303,8 @@
       "card_type": {
         "ranges": [
           {
-            "end": 712,
-            "start": 701
+            "end": 710,
+            "start": 699
           }
         ],
         "value": "Costco Visa"
@@ -296,8 +312,8 @@
       "entry_method": {
         "ranges": [
           {
-            "end": 517,
-            "start": 508
+            "end": 512,
+            "start": 503
           }
         ],
         "value": "CHIP Read"
@@ -357,8 +373,12 @@
     "total": {
       "ranges": [
         {
-          "end": 470,
-          "start": 465
+          "end": 665,
+          "start": 660
+        },
+        {
+          "end": 374,
+          "start": 369
         }
       ],
       "value": 38.48
@@ -366,20 +386,20 @@
     "transaction_datetime": {
       "ranges": [
         {
-          "end": 686,
-          "start": 670
+          "end": 682,
+          "start": 666
         }
       ],
       "value": "03/31/2019 10:31"
     }
   },
-  "markdown": "[logo: COSTCO WHOLESALE]\n\nGreenville #1005\n1021 Woodruff Rd.\nGreenville, SC 29607\n\n<table>\n<tr><td>V5</td><td>Member 948355757693</td><td></td></tr>\n<tr><td>E</td><td>33841 BNLS/SL BRST</td><td>22.10 E</td></tr>\n<tr><td>E</td><td>77053 GRAPE TOMATO</td><td>5.99 E</td></tr>\n<tr><td>E</td><td>384881 KS BUTTER</td><td>10.39 E</td></tr>\n<tr><td></td><td>SUBTOTAL</td><td>38.48</td></tr>\n<tr><td></td><td>TAX</td><td>0.00</td></tr>\n<tr><td></td><td>**** TOTAL</td><td>38.48</td></tr>\n</table>\n\nXXXXXXXXXXXX2398 CHIP Read\nAID: A0000000031010\nSeq# 9927 App#: 86123C\nCostco Visa Resp: APPROVED\nTran ID#: 909000009927...\nMerchant ID: 991005\n\nAPPROVED - Purchase\nAMOUNT: $38.48\n03/31/2019 10:31 1005 9 45 56\n\nCostco Visa 38.48\n\n<!-- doc_id=parse-01m7rwqrgs9p5j0g0hbk6d52hb -->",
+  "markdown": "[logo: COSTCO WHOLESALE]\n\nGreenville #1005\n1021 Woodruff Rd.\nGreenville, SC 29607\n\n<table>\n<tr><td>V5</td><td>Member 948355757693</td><td></td></tr>\n<tr><td>E</td><td>33841 BNLS/SL BRST</td><td>22.10 E</td></tr>\n<tr><td>E</td><td>77053 GRAPE TOMATO</td><td>5.99 E</td></tr>\n<tr><td>E</td><td>384881 KS BUTTER</td><td>10.39 E</td></tr>\n<tr><td></td><td>SUBTOTAL</td><td>38.48</td></tr>\n<tr><td></td><td>TAX</td><td>0.00</td></tr>\n<tr><td></td><td>**** TOTAL</td><td></td></tr>\n</table>\n\nXXXXXXXXXXXX2398 CHIP Read\nAID: A0000000031010\nSeq#: 9927 App#: 86123C\nCostco Visa Resp: APPROVED\nTran ID#: 909000009927...\nMerchant ID: 991005\n\nAPPROVED - Purchase\nAMOUNT: $38.48\n03/31/2019 10:31 1005 9 45 56\n\n- Costco Visa 38.48\n\n<!-- doc_id=parse-01mad5gh1gbn7nnee7tn5btsst -->",
   "metadata": {
-    "job_id": "extract-01m7rwr1d1j4fn23pkmngqnbcj",
+    "job_id": "extract-01mad5gt3cd8xcbk0qpf4hjsxr",
     "version": null,
     "model_version": "extract-20261111",
-    "duration_ms": 191198,
-    "doc_id": "parse-01m7rwqrgs9p5j0g0hbk6d52hb",
+    "duration_ms": 21499,
+    "doc_id": "parse-01mad5gh1gbn7nnee7tn5btsst",
     "credit_usage": 0.0,
     "billing": {
       "service_tier": "standard",
@@ -387,7 +407,7 @@
       "input_markdown_chars": null,
       "output_extraction_chars": null
     },
-    "input_markdown_chars": 768,
+    "input_markdown_chars": 766,
     "output_extraction_chars": 747,
     "range_units": "unicode_codepoints",
     "openapi_spec": "https://api.ade.landing.ai/openapi.json",

@@ -1,0 +1,89 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 3,
+  "preview_pages": [
+    1,
+    2,
+    3
+  ],
+  "fields": [
+    {
+      "path": "employer.trade_name",
+      "label": "Trade name",
+      "value": "SAMPLE TRADE LLC",
+      "page": 1,
+      "box": {
+        "xmin": 0.19011,
+        "ymin": 0.15054,
+        "xmax": 0.34756,
+        "ymax": 0.16057
+      },
+      "range": {
+        "end": 545,
+        "start": 529
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "employer-trade_name.png"
+    },
+    {
+      "path": "quarter",
+      "label": "Quarter",
+      "value": 1,
+      "page": 1,
+      "box": {
+        "xmin": 0.71772,
+        "ymin": 0.12555,
+        "xmax": 0.72862,
+        "ymax": 0.13411
+      },
+      "range": {
+        "end": 218,
+        "start": 217
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "quarter.png"
+    },
+    {
+      "path": "part_1.wages_tips_other_compensation",
+      "label": "Wages tips and other compensation (line 2)",
+      "value": 10000,
+      "page": 1,
+      "box": {
+        "xmin": 0.84886,
+        "ymin": 0.37559,
+        "xmax": 0.89278,
+        "ymax": 0.38739
+      },
+      "range": {
+        "end": 1057,
+        "start": 1051
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "part_1-wages_tips_other_compensation.png"
+    },
+    {
+      "path": "part_1.total_taxes_after_adjustments",
+      "label": "Total taxes after adjustments (line 10)",
+      "value": 10840,
+      "page": 1,
+      "box": {
+        "xmin": 0.84899,
+        "ymin": 0.80774,
+        "xmax": 0.89231,
+        "ymax": 0.81971
+      },
+      "range": {
+        "end": 2766,
+        "start": 2760
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "part_1-total_taxes_after_adjustments.png"
+    }
+  ]
+}

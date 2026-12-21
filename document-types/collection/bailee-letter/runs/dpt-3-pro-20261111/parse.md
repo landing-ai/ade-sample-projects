@@ -1,4 +1,4 @@
-BAILEE LETTER
+# BAILEE LETTER
 
 - **Loan No.**: 123456789
 
@@ -6,9 +6,7 @@ BAILEE LETTER
 
 - **Date**: 12/12/2024
 
-- **Investor Name**: Fake Home Mortgage
-- **Investor Address**: 123 FakeTower Road
-- **Investor City, State, Zip**: Fake City, NY 11111
+- **Investor Name**: Fake Home Mortgage<br>- **Investor Address**: 123 FakeTower Road<br>- **Investor City, State, Zip**: Fake City, NY 11111
 
 - **Borrower**: John Sample, 123 Fake Street, Any town NY 12345<br>- **Loan No.**: 123456789
 
@@ -36,7 +34,11 @@ Fake City NY 12345
 
 Sample Inc.
 
-[signature]
+**Signature** [signature]
+
+**Printed Name:** Jack Sample
+
+**Title:** Custodian
 
 **Signature** [signature]
 
@@ -48,16 +50,14 @@ hereby acknowledges receipt of the foregoing notice it is bailee for **First Fak
 
 <!-- PAGE BREAK -->
 
-# SCHEDULE A
+**SCHEDULE A**
 
 This Schedule A relates to the Mortgage Loan delivered under the Bailee Letter. Only limited identifying information is listed below for reference purposes.
 
-- **Borrower**: John Sample<br>
-- **Loan Number**: 123456789<br>
-- **Loan Amount**: $50,000.00
+- **Borrower**: John Sample<br>Loan Number: 123456789<br>Loan Amount: $50,000.00
 
 The Mortgage Note and related documents have been conditionally tendered to the Bailee. The Bailee shall hold the collateral solely for the purpose of facilitating the transaction and must return the documents if funding does not occur within the required period.
 
 No additional details are included in this schedule, and this document serves only as a brief reference to the collateral associated with the Bailee Letter.
 
-<!-- doc_id=parse-01m7rt9hzaqzsnzznjmyyv8wfa -->
+<!-- doc_id=parse-01mad4gy74hp4jffy6w84evw4r -->

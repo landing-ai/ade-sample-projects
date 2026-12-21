@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 6,
+  "preview_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "fields": [
+    {
+      "path": "inspection_date",
+      "label": "Inspection date",
+      "value": "2026-07-29",
+      "page": 1,
+      "box": {
+        "xmin": 0.07551,
+        "ymin": 0.07383,
+        "xmax": 0.26882,
+        "ymax": 0.08693
+      },
+      "range": {
+        "end": 190,
+        "start": 163
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "inspection_date.png"
+    },
+    {
+      "path": "year_of_home",
+      "label": "Year of home",
+      "value": 1999,
+      "page": 1,
+      "box": {
+        "xmin": 0.19013,
+        "ymin": 0.273,
+        "xmax": 0.22036,
+        "ymax": 0.28203
+      },
+      "range": {
+        "end": 638,
+        "start": 634
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "year_of_home.png"
+    },
+    {
+      "path": "form_revision",
+      "label": "Form revision",
+      "value": "OIR-B1-1802 (Rev. 04/26)",
+      "page": 1,
+      "box": {
+        "xmin": 0.05854,
+        "ymin": 0.9612,
+        "xmax": 0.24029,
+        "ymax": 0.97336
+      },
+      "range": {
+        "end": 4103,
+        "start": 4079
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "form_revision.png"
+    },
+    {
+      "path": "wind_region",
+      "label": "Wind region",
+      "value": "Region 1",
+      "page": 1,
+      "box": {
+        "xmin": 0.14512,
+        "ymin": 0.56785,
+        "xmax": 0.20306,
+        "ymax": 0.58
+      },
+      "range": {
+        "end": 2549,
+        "start": 2541
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "wind_region.png"
+    },
+    {
+      "path": "roof_coverings[0].permit_application_date",
+      "label": "Roof permit application date",
+      "value": "2019-04-04",
+      "page": 1,
+      "box": {
+        "xmin": 0.28733,
+        "ymin": 0.73758,
+        "xmax": 0.357,
+        "ymax": 0.74758
+      },
+      "range": {
+        "end": 3363,
+        "start": 3353
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "roof_coverings-0-permit_application_date.png"
+    }
+  ]
+}

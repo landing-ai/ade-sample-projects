@@ -1,0 +1,71 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 20,
+  "page_count": 43,
+  "preview_pages": [
+    1,
+    15,
+    20,
+    28
+  ],
+  "fields": [
+    {
+      "path": "fee_income.non_interest_income_to_operating_revenue_ratio",
+      "label": "Non-interest income ratio",
+      "value": "21.5%",
+      "page": 20,
+      "box": {
+        "xmin": 0.5362,
+        "ymin": 0.19405,
+        "xmax": 0.94471,
+        "ymax": 0.55114
+      },
+      "range": {
+        "end": 35843,
+        "start": 35838
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "bullet-ratio.png"
+    },
+    {
+      "path": "fee_income.income_sources[0].source",
+      "label": "Largest income source",
+      "value": "Fiduciary Activities",
+      "page": 20,
+      "box": {
+        "xmin": 0.53714,
+        "ymin": 0.5555,
+        "xmax": 0.94452,
+        "ymax": 0.94042
+      },
+      "range": {
+        "end": 35991,
+        "start": 35971
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "pie-largest-source.png"
+    },
+    {
+      "path": "fee_income.aum_basis_footnote",
+      "label": "AUM footnote",
+      "value": "Market value of assets under management.",
+      "page": 20,
+      "box": {
+        "xmin": 0.0543,
+        "ymin": 0.8396,
+        "xmax": 0.26895,
+        "ymax": 0.85509
+      },
+      "range": {
+        "end": 34950,
+        "start": 34910
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "fee_income-aum_basis_footnote.png"
+    }
+  ]
+}

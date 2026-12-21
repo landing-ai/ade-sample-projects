@@ -1,7 +1,7 @@
 {
   "parse_model": "dpt-3-pro-20261111",
   "extract_model": "extract-20261111",
-  "feature_page": 1,
+  "feature_page": 5,
   "page_count": 10,
   "preview_pages": [
     1,
@@ -11,99 +11,99 @@
   ],
   "fields": [
     {
-      "path": "account_holder",
-      "label": "Account holder",
-      "value": "JOHN Q SAMPLE",
-      "page": 1,
+      "path": "holdings[5].description",
+      "label": "Description",
+      "value": "ISHARES TR IBONDS 2027 TERM",
+      "page": 5,
       "box": {
-        "xmin": 0.48605,
-        "ymin": 0.3822,
-        "xmax": 0.57824,
-        "ymax": 0.39691
+        "xmin": 0.04545,
+        "ymin": 0.63686,
+        "xmax": 0.17226,
+        "ymax": 0.64912
       },
       "range": {
-        "end": 867,
-        "start": 854
+        "end": 13646,
+        "start": 13619
       },
       "occurrence": 0,
       "matched": true,
-      "image": "account_holder.png"
+      "image": "holdings-5-description.png"
     },
     {
-      "path": "account_number",
-      "label": "Account number",
-      "value": "B19-187999",
-      "page": 1,
+      "path": "holdings[5].symbol",
+      "label": "Symbol",
+      "value": "IBHG",
+      "page": 5,
       "box": {
-        "xmin": 0.57699,
-        "ymin": 0.40219,
-        "xmax": 0.63684,
-        "ymax": 0.41641
+        "xmin": 0.26667,
+        "ymin": 0.63714,
+        "xmax": 0.28565,
+        "ymax": 0.64939
       },
       "range": {
-        "end": 925,
-        "start": 915
+        "end": 13736,
+        "start": 13732
       },
       "occurrence": 0,
       "matched": true,
-      "image": "account_number.png"
+      "image": "holdings-5-symbol.png"
     },
     {
-      "path": "account_type",
-      "label": "Account type",
-      "value": "Premiere Select Rollover IRA",
-      "page": 1,
+      "path": "holdings[5].quantity",
+      "label": "Quantity",
+      "value": 115.0,
+      "page": 5,
       "box": {
-        "xmin": 0.60917,
-        "ymin": 0.3822,
-        "xmax": 0.75693,
-        "ymax": 0.39691
+        "xmin": 0.38302,
+        "ymin": 0.63714,
+        "xmax": 0.39597,
+        "ymax": 0.64939
       },
       "range": {
-        "end": 898,
-        "start": 870
+        "end": 13756,
+        "start": 13753
       },
       "occurrence": 0,
       "matched": true,
-      "image": "account_type.png"
+      "image": "holdings-5-quantity.png"
     },
     {
-      "path": "ending_value",
-      "label": "Account value",
-      "value": 164145.49,
-      "page": 1,
+      "path": "holdings[5].price",
+      "label": "Price on 09/30/25",
+      "value": 22.49,
+      "page": 5,
       "box": {
-        "xmin": 0.48605,
-        "ymin": 0.49323,
-        "xmax": 0.93136,
-        "ymax": 0.53816
+        "xmin": 0.46149,
+        "ymin": 0.63714,
+        "xmax": 0.48524,
+        "ymax": 0.64939
       },
       "range": {
-        "end": 1031,
-        "start": 927
-      },
-      "occurrence": 1,
-      "matched": true,
-      "image": "ending_value.png"
-    },
-    {
-      "path": "broker_dealer",
-      "label": "Provider",
-      "value": "Commonwealth Financial Network",
-      "page": 1,
-      "box": {
-        "xmin": 0.06237,
-        "ymin": 0.09498,
-        "xmax": 0.24911,
-        "ymax": 0.10724
-      },
-      "range": {
-        "end": 58,
-        "start": 28
+        "end": 13771,
+        "start": 13766
       },
       "occurrence": 0,
       "matched": true,
-      "image": "broker_dealer.png"
+      "image": "holdings-5-price.png"
+    },
+    {
+      "path": "holdings[5].market_value",
+      "label": "Current market value",
+      "value": 2586.35,
+      "page": 5,
+      "box": {
+        "xmin": 0.56029,
+        "ymin": 0.63714,
+        "xmax": 0.59484,
+        "ymax": 0.64939
+      },
+      "range": {
+        "end": 13789,
+        "start": 13780
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "holdings-5-market_value.png"
     }
   ]
 }

@@ -1,5 +1,5 @@
 - **66.04**: MME Assessment<br>* 30-day average
-- **8 Dr / 5 Rx**: Multiple Provider Episodes<br>* Last 6 months
+- **8 Dr<br>5 Rx**: Multiple Provider Episodes<br>* Last 6 months
 - **4**: Overlapping Prescriptions<br>* Last 45 Days
 - **5**: Risk Score<br>Max Score=7
 
@@ -19,4 +19,4 @@
 <tr><td>Potter, Sherman MD<br>9911 Splint Circle, Village, CA 90210<br>AP 44488891</td><td>City Pharmacy<br>7312 Wounded Road, Village, CA 90210<br>AC 45454545</td><td>3/9/2022</td><td>3/9/2022</td><td>3/10/2022</td><td>550987</td><td>Methylphenidate</td><td>10 MG</td><td>90</td><td>30</td><td>0</td></tr>
 </table>
 
-<!-- doc_id=parse-01m7rycdggp8n60ywq32t9t1p9 -->
+<!-- doc_id=parse-01mad65zjgvpd8setsanrexm35 -->

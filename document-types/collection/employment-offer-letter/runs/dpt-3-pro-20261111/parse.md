@@ -9,11 +9,11 @@
 - **Name**: Jonny Doe
 - **Address**: C/O Sample Relative, H.No-000, Example Colony,<br>Sample Nagar, Jalandhar, Punjab-000000
 
-Dear Jonny ,
+**Dear Jonny ,**
 
-Congratulations!!
+**Congratulations!!**
 
-Aerial Telecom Solutions Pvt. Ltd. is pleased to bring you on board.
+**Aerial Telecom Solutions Pvt. Ltd. is pleased to bring you on board.**
 
 We are pleased to appoint you as **Technical Manager** in our Organization.This offer cum
 
@@ -30,22 +30,21 @@ Your Date of Joining will be **07-Apr-2025.**
 
 The terms and conditions of your employment will be as under:
 
-**__Emoluments/ Remuneration__**:
+**<u>Emoluments/ Remuneration</u>**:
 
 Your compensation on a cost to company basis will be **Rs. 565008/- (Rupees Five Lakh Sixty Five Thousand Eight Only/-)** per annum.
 
 **Secrecy:**
 You shall not, either during or after your employment with us, either by word of mouth or otherwise, divulge particulars or details of our processes, technical know-how, security arrangements, administrative and/or organizational matters of confidential or secret nature which it may be your personal privilege to know by virtue of your employment with us and you shall both during and after your employment take all reasonable precautions to keep all such information secret.
 
-# AERIAL TELECOM SOLUTIONS PRIVATE LIMITED
+AERIAL TELECOM SOLUTIONS PRIVATE LIMITED
 
-**Address**
-E93, Industrial Area, Phase-VIII,
-Mohali, Punjab-160071
+- **Address**: E93, Industrial Area, Phase-VIII,<br>Mohali, Punjab-160071
 
 - **Contact Number**: 0172 - 4001361
 
 Website
+
 www.aerialtelecom.in
 
 CIN Number
@@ -56,14 +55,13 @@ U74900PB2010PTC047536
 [logo: ATS]
 
 **Misconduct:**
-
 a) If at any time in our opinion which is final in this matter, you are involved or found guilty of dis honesty, disobedience, disorderly behavior, negligence or indiscipline or of any other conduct considered by us as detrimental to our interests, or of violation of one or more terms of this letter, your services are liable to be terminated without notice on such disciplinary action as we may deem fit.
 
 b) "Any inappropriate communication to our client will be treated as a breach of code of conduct of the company and will make the employee liable for punitive / legal action apart from termination of services".
 
 c) "Any indiscipline which leads to maligning of our company image or our Client's image will be treated under Code of Conduct of the company & stringent action including but not limited to termination of services will be taken by the Organization".
 
-**__Probation:__**
+**Probation:**
 
 * You will be on probation period for Six months starting from your date of joining.
 * After successful completion of probation period, you will be confirmed employee which will be intimated to you by HR. Even if no intimation is received from HR, it will be deemed as confirmed after 6 months of probation period.
@@ -79,7 +77,7 @@ Your services are liable to be transferred to any existing or future department,
 **Retirement:**
 You will retire from the services of the Company on completion of Fifty-eight years of age. The actual date of retirement shallbe the last working day of the calendar month in which your 58<sup>th</sup> birthday falls.
 
-**__Duties and Responsibilities__**:
+**<u>Duties and Responsibilities</u>**:
 
 a) You will perform, observe, and conform to such duties, directions and Instructions assigned or communicated to youby the management and those in authority over you.
 
@@ -106,7 +104,7 @@ c) You will not enter into any commitments or dealings on behalf of the Manageme
 
 d) You will be responsible for the safekeeping and return in good condition and order of all company's property, which may be in your use, custody, or change.
 
-**__Termination of Service:__**
+**<u>Termination of Service:</u>**
 
 a) The management may terminate your appointment by giving a 60 days' notice or payment in lieu thereof.
 
@@ -124,7 +122,7 @@ f) Aerial Telecom Solutions Pvt. Ltd. in its sole discretion can decide to waive
 
 * You would lose your lien on the post and the same shall automatically come to an end without any notice.
 
-* If at any time in our opinion which is final in this matter, you are involved or found guilty of dis honesty, disobedience, disorderly behavior, negligence or indiscipline or of any other conduct considered by us as detrimental to our interests, or of violation of one or more terms of this letter, your services are liable to be terminated without notice on such disciplinary action as we may deem fit.
+* If at any time in our opinion which is final in this matter, you are involved or found guilty of dis honesty, disobedience, disorderly behavior, negligence or indiscipline or of any other conduct considered by us as detrimental to our interests, or of violation of one or more terms of this letter, your services are liable to be terminated without notice on such disciplinary action as we deem fit.
 
 * Any indiscipline which leads to maligning of our company image or our Client's image and/or leakage/pilferage of company information will be treated under Code of Conduct of the company & stringent action including but not limited to termination of services will be taken by the Organization without any notice
 
@@ -149,8 +147,7 @@ U74900PB2010PTC047536
 
 [logo: ATS]
 
-**<u>Dispute Resolution</u>**
-Any disputes/ differences arising during the course of your employment with the company would be referred to the Sole Arbitration of the Director or Manager ATS, who would act as an arbitrator, or appoint any of his nominees for the purpose. It is clearly understood that no party (employee & employer) will have any objection to the appointment of any of the above-mentioned person as an arbitrator.
+<u>**Dispute Resolution**</u> Any disputes/ differences arising during the course of your employment with the company would be referred to the Sole Arbitration of the Director or Manager ATS, who would act as an arbitrator, or appoint any of his nominees for the purpose. It is clearly understood that no party (employee & employer) will have any objection to the appointment of any of the above-mentioned person as an arbitrator.
 
 The arbitration shall take place in Mohali /Chandigarh in accordance with the provision of the Arbitration and Conciliation Act, 1996 as amended up to date. The award of the arbitrator shall be final and binding on both the parties.
 
@@ -165,15 +162,18 @@ For and on behalf of
 
 I have gone through the aforesaid terms and conditions/terms of appointment and have fully understood the same. I hereby accept the above appointment on the terms and conditions stated herein above.
 
-- **Date**: [blank]
+**Date:**
 
 - **Name of candidate**: [blank]
 
-AERIAL TELECOM SOLUTIONS PRIVATE LIMITED
+# AERIAL TELECOM SOLUTIONS PRIVATE LIMITED
 
-- **Address**: E93, Industrial Area, Phase-VIII,<br>Mohali, Punjab-160071
+**Address**
+E93, Industrial Area, Phase-VIII,
+Mohali, Punjab-160071
 
-- **Contact Number**: 0172 - 4001361
+**Contact Number**
+0172 - 4001361
 
 Website
 www.aerialtelecom.in
@@ -185,7 +185,7 @@ U74900PB2010PTC047536
 
 [logo: ATS]
 
-# <u>Annexure I</u>
+<u>**Annexure I**</u>
 
 <table>
 <tr><td colspan="3">**Name:** **Jonny Doe**</td></tr>
@@ -226,4 +226,4 @@ U74900PB2010PTC047536
 
 - **CIN Number**: U74900PB2010PTC047536
 
-<!-- doc_id=parse-01m7rvwwrbn8qmp2avkgm4fv9p -->
+<!-- doc_id=parse-01mad555j0n01pc09pwxv1vkwd -->

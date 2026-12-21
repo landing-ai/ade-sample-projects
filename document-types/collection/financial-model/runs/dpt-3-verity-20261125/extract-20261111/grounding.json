@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 6,
+  "page_count": 16,
+  "preview_pages": [
+    1,
+    6,
+    8,
+    10
+  ],
+  "fields": [
+    {
+      "path": "cash_flow_scenarios[0].total_costs",
+      "label": "Total costs",
+      "value": 64299010,
+      "page": 6,
+      "box": {
+        "xmin": 0.27497,
+        "ymin": 0.20623,
+        "xmax": 0.31132,
+        "ymax": 0.21489
+      },
+      "range": {
+        "end": 23731,
+        "start": 23720
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "cash_flow_scenarios-0-total_costs.png"
+    },
+    {
+      "path": "cash_flow_scenarios[0].permanent_loan_beginning_balance",
+      "label": "Permanent loan beginning balance",
+      "value": -50971154,
+      "page": 6,
+      "box": {
+        "xmin": 0.45293,
+        "ymin": 0.44523,
+        "xmax": 0.49289,
+        "ymax": 0.45427
+      },
+      "range": {
+        "end": 26786,
+        "start": 26773
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "cash_flow_scenarios-0-permanent_loan_beginning_balance.png"
+    },
+    {
+      "path": "cash_flow_scenarios[0].first_year_dscr",
+      "label": "First-year DSCR",
+      "value": 1.25,
+      "page": 6,
+      "box": {
+        "xmin": 0.47813,
+        "ymin": 0.66379,
+        "xmax": 0.4909,
+        "ymax": 0.67103
+      },
+      "range": {
+        "end": 31437,
+        "start": 31433
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "cash_flow_scenarios-0-first_year_dscr.png"
+    },
+    {
+      "path": "cash_flow_scenarios[0].residual_value",
+      "label": "Residual value",
+      "value": 83029620,
+      "page": 6,
+      "box": {
+        "xmin": 0.27504,
+        "ymin": 0.59046,
+        "xmax": 0.31126,
+        "ymax": 0.59905
+      },
+      "range": {
+        "end": 29859,
+        "start": 29848
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "cash_flow_scenarios-0-residual_value.png"
+    },
+    {
+      "path": "cash_flow_scenarios[0].aloha_irr",
+      "label": "Owner IRR",
+      "value": "14.25%",
+      "page": 6,
+      "box": {
+        "xmin": 0.2912,
+        "ymin": 0.78844,
+        "xmax": 0.31331,
+        "ymax": 0.79573
+      },
+      "range": {
+        "end": 33325,
+        "start": 33319
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "cash_flow_scenarios-0-aloha_irr.png"
+    }
+  ]
+}

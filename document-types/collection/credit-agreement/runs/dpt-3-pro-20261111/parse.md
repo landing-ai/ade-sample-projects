@@ -1,6 +1,6 @@
 **Execution Copy**
 
-**REVOLVING CREDIT AGREEMENT**
+# **REVOLVING CREDIT AGREEMENT**
 
 **by and among**
 
@@ -20,12 +20,12 @@
 
 <table>
 <tr><td colspan="3">TABLE OF CONTENTS</td></tr>
-<tr><td colspan="2">**ARTICLE I DEFINITION OF TERMS**...</td><td>.. 2</td></tr>
+<tr><td colspan="2">**ARTICLE I DEFINITION OF TERMS...**</td><td>..2</td></tr>
 <tr><td>Section 1.02</td><td>Titles and Headings...</td><td>12</td></tr>
 <tr><td>Section 1.03</td><td>Accounting Matters</td><td>12</td></tr>
 <tr><td>Section 1.04</td><td>Use of Phrases...</td><td>13</td></tr>
 <tr><td>Section 1.05</td><td>Computation of Time Periods...</td><td>13</td></tr>
-<tr><td colspan="2">**ARTICLE II SPECIAL CONDITIONS PRECEDENT TO EFFECTIVENESS;**<br>**LENDER ACKNOWLEDGEMENT** ...</td><td>13</td></tr>
+<tr><td colspan="2">**ARTICLE II SPECIAL CONDITIONS PRECEDENT TO EFFECTIVENESS;** **LENDER ACKNOWLEDGEMENT** ...</td><td>13</td></tr>
 <tr><td>Section 2.01</td><td>Conditions Precedent ...</td><td>13</td></tr>
 <tr><td>Section 2.02</td><td>Continuing Obligations under Prior Credit Agreement ...</td><td>13</td></tr>
 <tr><td>Section 2.03</td><td>Special Termination Date ...</td><td>13</td></tr>
@@ -42,21 +42,23 @@
 <tr><td>Section 3.09</td><td>Accuracy and Completeness of Information...</td><td>16</td></tr>
 <tr><td>Section 3.10</td><td>Lien in Favor of the Lender ...</td><td>16</td></tr>
 <tr><td>Section 3.11</td><td>No Sovereign Immunity...</td><td>16</td></tr>
-<tr><td>Section 3.12</td><td>Incorporation by Reference of Representation and Warranties of Note Documents ...</td><td>16</td></tr>
+<tr><td>Section 3.12</td><td>Incorporation by Reference of Representation and Warranties<br>of Note Documents ...</td><td>16</td></tr>
 <tr><td colspan="2">**ARTICLE IV THE NOTES**...</td><td>16</td></tr>
 <tr><td>Section 4.01</td><td>Issuance of the Notes ...</td><td>16</td></tr>
 <tr><td>Section 4.02</td><td>Registration and Exchange of Notes...</td><td>17</td></tr>
 <tr><td>Section 4.03</td><td>Notes Mutilated, Destroyed, Stolen or Lost...</td><td>17</td></tr>
-<tr><td>Section 4.04</td><td>Payment of Principal and Interest...</td><td>17</td></tr>
+<tr><td>Section 4.04</td><td>Payment of Principal and Interest ...</td><td>17</td></tr>
 <tr><td>Section 4.05</td><td>Pledge...</td><td>17</td></tr>
-<tr><td>Section 4.06</td><td>Subordinated Revenue Fund, Debt Service Account; Project Account....</td><td>18</td></tr>
+<tr><td>Section 4.06</td><td>Subordinated Revenue Fund, Debt Service Account; Project Account...</td><td>18</td></tr>
 </table>
 
 i
 
 <!-- PAGE BREAK -->
 
-- **Section 4.07**: Investment of Funds ... 19<br>- **Section 4.08**: Limited Liability of Officers of the Issuer ... 19<br>- **Section 4.09**: Tax Representations, Warranties and Covenants of the Issuer ... 20
+- **Section 4.07**: Investment of Funds ... 19
+- **Section 4.08**: Limited Liability of Officers of the Issuer ... 19
+- **Section 4.09**: Tax Representations, Warranties and Covenants of the Issuer ... 20
 
 **ARTICLE V FUNDING THE LOAN**.......................................................................................... 23
 
@@ -69,35 +71,34 @@ i
 <tr><td>Section 5.06</td><td>Right of Prepayment ...</td><td>27</td></tr>
 <tr><td>Section 5.07</td><td>Computation of Interest and Fees; Application of Payments. ...</td><td>27</td></tr>
 <tr><td>Section 5.08</td><td>Unused Commitment Fees...</td><td>27</td></tr>
-<tr><td>Section 5.09</td><td>Inability to Determine Interest Rates ...</td><td>28</td></tr>
+<tr><td>Section 5.09</td><td>Inability to Determine Interest Rates...</td><td>28</td></tr>
 </table>
 
-**ARTICLE VI CONDITIONS OF LENDING** ...................................................................... 29
+**ARTICLE VI CONDITIONS OF LENDING** ........................................................................ 29
 
-- **Section 6.01**: Conditions Precedent to Making the Initial Advance ... 29
-- **Section 6.02**: Additional Conditions Precedent ... 30
+- **Section 6.01**: Conditions Precedent to Making the Initial Advance ... 29<br>- **Section 6.02**: Additional Conditions Precedent ... 30
 
 <table>
 <tr><td colspan="2">**ARTICLE VII AFFIRMATIVE COVENANTS OF THE ISSUER** ...</td><td>30</td></tr>
-<tr><td>Section 7.01</td><td>Compliance with Note Documents ...</td><td>30</td></tr>
-<tr><td>Section 7.02</td><td>Compliance with Applicable Laws ...</td><td>30</td></tr>
-<tr><td>Section 7.03</td><td>Accounting and Reports...</td><td>30</td></tr>
-<tr><td>Section 7.04</td><td>Maintenance of Books and Records ...</td><td>31</td></tr>
-<tr><td>Section 7.05</td><td>Notice of Defaults...</td><td>31</td></tr>
-<tr><td>Section 7.06</td><td>Visits and Inspections ...</td><td>31</td></tr>
-<tr><td>Section 7.07</td><td>Compliance with Other Covenants ...</td><td>31</td></tr>
-<tr><td>Section 7.08</td><td>Preservation of Lien...</td><td>32</td></tr>
-<tr><td>Section 7.09</td><td>Further Assurances...</td><td>32</td></tr>
+<tr><td>Section 7.01</td><td>Compliance with Note Documents ...........................................</td><td>30</td></tr>
+<tr><td>Section 7.02</td><td>Compliance with Applicable Laws ...........................................</td><td>30</td></tr>
+<tr><td>Section 7.03</td><td>Accounting and Reports...........................................</td><td>30</td></tr>
+<tr><td>Section 7.04</td><td>Maintenance of Books and Records ...........................................</td><td>31</td></tr>
+<tr><td>Section 7.05</td><td>Notice of Defaults</td><td>31</td></tr>
+<tr><td>Section 7.06</td><td>Visits and Inspections</td><td>31</td></tr>
+<tr><td>Section 7.07</td><td>Compliance with Other Covenants</td><td>31</td></tr>
+<tr><td>Section 7.08</td><td>Preservation of Lien</td><td>32</td></tr>
+<tr><td>Section 7.09</td><td>Further Assurances</td><td>32</td></tr>
 </table>
 
 <table>
 <tr><td colspan="2">**ARTICLE VIII NEGATIVE COVENANTS OF THE ISSUER** ... 32</td></tr>
-<tr><td>Section 8.01</td><td>Amendments to Related Documents...32</td></tr>
-<tr><td>Section 8.02</td><td>Liens...33</td></tr>
-<tr><td>Section 8.03</td><td>Liquidation...33</td></tr>
-<tr><td>Section 8.04</td><td>Merger...33</td></tr>
-<tr><td>Section 8.05</td><td>Exempt Status ...33</td></tr>
-<tr><td>Section 8.06</td><td>No Acceleration Right Granted to Others...34</td></tr>
+<tr><td>Section 8.01</td><td>Amendments to Related Documents ... 32</td></tr>
+<tr><td>Section 8.02</td><td>Liens ... 33</td></tr>
+<tr><td>Section 8.03</td><td>Liquidation ... 33</td></tr>
+<tr><td>Section 8.04</td><td>Merger ... 33</td></tr>
+<tr><td>Section 8.05</td><td>Exempt Status ... 33</td></tr>
+<tr><td>Section 8.06</td><td>No Acceleration Right Granted to Others ... 34</td></tr>
 </table>
 
 ii
@@ -105,12 +106,12 @@ ii
 <!-- PAGE BREAK -->
 
 <table>
-<tr><td colspan="2">**ARTICLE IX FURTHER AFFIRMATIVE COVENANTS OF THE ISSUER**...</td><td>34</td></tr>
-<tr><td>Section 9.01</td><td>Rate Covenant...</td><td>34</td></tr>
-<tr><td>Section 9.02</td><td>Covenants with Respect to Trust Agreements...</td><td>35</td></tr>
-<tr><td>Section 9.03</td><td>Covenant to Perform Undertakings ...</td><td>35</td></tr>
-<tr><td>Section 9.04</td><td>Covenant to Perform Further Acts...</td><td>36</td></tr>
-<tr><td>Section 9.05</td><td>Other Senior and Parity Indebtedness...</td><td>36</td></tr>
+<tr><td colspan="2">**ARTICLE IX FURTHER AFFIRMATIVE COVENANTS OF THE ISSUER** ...</td><td>34</td></tr>
+<tr><td>Section 9.01</td><td>Rate Covenant...................................................................</td><td>34</td></tr>
+<tr><td>Section 9.02</td><td>Covenants with Respect to Trust Agreements. ...................................</td><td>35</td></tr>
+<tr><td>Section 9.03</td><td>Covenant to Perform Undertakings ...............................................</td><td>35</td></tr>
+<tr><td>Section 9.04</td><td>Covenant to Perform Further Acts...................................................</td><td>36</td></tr>
+<tr><td>Section 9.05</td><td>Other Senior and Parity Indebtedness....................................</td><td>36</td></tr>
 <tr><td colspan="2">**ARTICLE X EVENTS OF DEFAULT** ...</td><td>36</td></tr>
 <tr><td>Section 10.01</td><td>General...</td><td>36</td></tr>
 <tr><td>Section 10.02</td><td>Effect of Event of Default...</td><td>37</td></tr>
@@ -125,13 +126,13 @@ ii
 <tr><td>Section 11.08</td><td>Satisfaction Requirement ...</td><td>40</td></tr>
 <tr><td>Section 11.09</td><td>Applicable Law; Venue ...</td><td>40</td></tr>
 <tr><td>Section 11.10</td><td>Counterparts ...</td><td>40</td></tr>
-<tr><td>Section 11.11</td><td>Severability ...</td><td>41</td></tr>
-<tr><td>Section 11.12</td><td>Business Days ...</td><td>41</td></tr>
-<tr><td>Section 11.13</td><td>Headings ...</td><td>41</td></tr>
-<tr><td>Section 11.14</td><td>Satisfaction Requirement ...</td><td>41</td></tr>
-<tr><td>Section 11.15</td><td>Term of Agreement ...</td><td>41</td></tr>
-<tr><td>Section 11.16</td><td>No Third Party Beneficiaries ...</td><td>41</td></tr>
-<tr><td>Section 11.17</td><td>Trust Agreement Flow of Funds Controls ...</td><td>41</td></tr>
+<tr><td>Section 11.11</td><td>Severability</td><td>41</td></tr>
+<tr><td>Section 11.12</td><td>Business Days</td><td>41</td></tr>
+<tr><td>Section 11.13</td><td>Headings</td><td>41</td></tr>
+<tr><td>Section 11.14</td><td>Satisfaction Requirement</td><td>41</td></tr>
+<tr><td>Section 11.15</td><td>Term of Agreement</td><td>41</td></tr>
+<tr><td>Section 11.16</td><td>No Third Party Beneficiaries</td><td>41</td></tr>
+<tr><td>Section 11.17</td><td>Trust Agreement Flow of Funds Controls</td><td>41</td></tr>
 <tr><td>Section 11.18</td><td>Entire Agreement ...</td><td>41</td></tr>
 <tr><td>Section 11.19</td><td>Waiver of Jury Trial ...</td><td>41</td></tr>
 <tr><td>Section 11.20</td><td>Non-Discrimination ...</td><td>42</td></tr>
@@ -145,12 +146,12 @@ iii
 <!-- PAGE BREAK -->
 
 **<u>LIST OF EXHIBITS:</u>**
-Exhibit A-1 – Form of Series 2020A Tax-Exempt Note
-Exhibit A-2 – Form of Series 2020B Taxable Note
-Exhibit B-1 – Form of Notice of Revolving Borrowing under Series 2020A Tax-Exempt Note
-Exhibit B-2 – Form of Notice of Revolving Borrowing under Series 2020B Taxable Note
-Exhibit C – Amendments to the Trust Agreement
-Exhibit D – Form of Authorizing Resolution
+Exhibit A-1 - Form of Series 2020A Tax-Exempt Note
+Exhibit A-2 - Form of Series 2020B Taxable Note
+Exhibit B-1 - Form of Notice of Revolving Borrowing under Series 2020A Tax-Exempt Note
+Exhibit B-2 - Form of Notice of Revolving Borrowing under Series 2020B Taxable Note
+Exhibit C - Amendments to the Trust Agreement
+Exhibit D - Form of Authorizing Resolution
 
 iv
 
@@ -158,13 +159,13 @@ iv
 
 # <u>**REVOLVING CREDIT AGREEMENT**</u>
 
-This **REVOLVING CREDIT AGREEMENT** (the “*<u>Agreement</u>*”) is made and entered into as of April 20, 2020, by and among **Hillsborough County Aviation Authority**, an independent special district (the “*<u>Issuer</u>*”), **Truist Bank** and its successors and permitted assigns (the “*<u>Bank</u>*”), **STI Institutional & Government, Inc.**, and its successors and permitted assigns (“*<u>STI</u>*,” together with the Bank, the “*<u>Lender</u>*”) and **Truist Bank**, as agent (the “*<u>Agent</u>*”).
+This **REVOLVING CREDIT AGREEMENT** (the "*<u>Agreement</u>*") is made and entered into as of April 20, 2020, by and among **Hillsborough County Aviation Authority**, an independent special district (the "*<u>Issuer</u>*"), **Truist Bank** and its successors and permitted assigns (the "*<u>Bank</u>*"), **STI Institutional & Government, Inc.**, and its successors and permitted assigns ("*<u>STI</u>*," together with the Bank, the "*<u>Lender</u>*") and **Truist Bank**, as agent (the "*<u>Agent</u>*").
 
 Subject to the satisfaction of the special conditions precedent set forth in Article II below, the parties hereto, intending to be legally bound hereby and in consideration of the mutual covenants hereinafter contained, DO HEREBY AGREE as follows:
 
 **W I T N E S S E T H:**
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**WHEREAS**, the Issuer is an independent special district governed by Chapter 2012-234, Laws of Florida (2012) (which, together with acts amendatory thereof and supplemental thereto is collectively referred to herein as the "*Act*"), for the purpose of operating its airport system; and
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**WHEREAS**, the Issuer is an independent special district governed by Chapter 2012-234, Laws of Florida (2012) (which, together with acts amendatory thereof and supplemental thereto is collectively referred to herein as the "*Act*"), for the purpose of operating its airport system; and
 
 **WHEREAS**, pursuant to the Act, the Issuer is authorized to construct and acquire various extensions, improvements and betterments to its airport system and pursuant to the Trust Agreement and the Subordinated Trust Agreement (each as defined below), the Issuer is authorized to issue subordinated indebtedness to pay the cost thereof; and
 
@@ -176,48 +177,50 @@ Subject to the satisfaction of the special conditions precedent set forth in Art
 
 <!-- PAGE BREAK -->
 
-## ARTICLE I
-## DEFINITION OF TERMS
+**ARTICLE I**
+**DEFINITION OF TERMS**
 
 Section 1.01 <u>Definitions</u>. The words and terms used in capitalized form in this Agreement shall have the meanings as set forth in the recitals above and the following words and terms as used in this Agreement shall have the following meanings:
 
-“<u>*Act*</u>” means, Chapter 2012-234, Laws of Florida (2012), as amended and other applicable provisions of law to the extent not inconsistent with the foregoing and the provisions hereof, including, without limitation, Part VII, Chapter 159, Florida Statutes.
+"<u>*Act*</u>" means, Chapter 2012-234, Laws of Florida (2012), as amended and other applicable provisions of law to the extent not inconsistent with the foregoing and the provisions hereof, including, without limitation, Part VII, Chapter 159, Florida Statutes.
 
 "_**Additional Bonds**_" shall have the meaning ascribed to that term under the Trust Agreement and the Subordinated Trust Agreement, respectively.
 
-“<u>*Advance*</u>” means a lending of money by the Lender to the Issuer under the Revolving Commitment in accordance with Section 5.05 hereof.
+"*<u>Advance</u>*" means a lending of money by the Lender to the Issuer under the Revolving Commitment in accordance with Section 5.05 hereof.
 
-“<u>*Affiliate*</u>” means, with respect to any Person, another Person that directly, or indirectly through one or more intermediaries, Controls or is Controlled by or is under common Control with the Person specified.
+"<u>*Affiliate*</u>" means, with respect to any Person, another Person that directly, or indirectly through one or more intermediaries, Controls or is Controlled by or is under common Control with the Person specified.
 
-“<u>*Agreement*</u>” means this Revolving Credit Agreement and any and all modifications, alterations, amendments and supplements hereto made in accordance with the provisions hereof.
+"<u>*Agreement*</u>" means this Revolving Credit Agreement and any and all modifications, alterations, amendments and supplements hereto made in accordance with the provisions hereof.
 
-“<u>*Airport*</u>” or “<u>*Airport System*</u>” shall mean the Tampa International Airport, Peter O. Knight Airport, Plant City Airport and Tampa Executive Airport and shall also include any additions, extensions and improvements thereto hereafter constructed or acquired from the proceeds of additional bonds issued pursuant to the terms of the Trust Agreement or the Subordinated Trust Agreement, or from any other sources.
+"_**Airport**_" or "_**Airport System**_" shall mean the Tampa International Airport, Peter O. Knight Airport, Plant City Airport and Tampa Executive Airport and shall also include any additions, extensions and improvements thereto hereafter constructed or acquired from the proceeds of additional bonds issued pursuant to the terms of the Trust Agreement or the Subordinated Trust Agreement, or from any other sources.
 
 "<u>*Applicable Law*</u>" means all applicable provisions of all constitutions, statutes (including the Act), rules, regulations and orders of all State or federal governmental bodies, all Governmental Approvals and all orders, judgments and decrees of all courts and arbitrators.
 
-“<u>*Applicable Margin*</u>” means 46 basis points (0.46%).
+"<u>*Applicable Margin*</u>" means 46 basis points (0.46%).
 
-“*<u>Authorizing Resolution</u>*” means the Resolution of the Issuer authorizing the execution and delivery of this Agreement and the Notes as adopted by the Governing Body on or before June 30, 2020.
+"*<u>Authorizing Resolution</u>*" means the Resolution of the Issuer authorizing the execution and delivery of this Agreement and the Notes as adopted by the Governing Body on or before June 30, 2020.
 
-“<u>*Availability Period*</u>” means the period from the date the Conditions Precedent set forth in Article II have been satisfied to but not including the Commitment Termination Date.
+"<u>**Available Commitment Amount**</u>" shall mean the difference between the Maximum Commitment Amount and the Loan Amount.
 
-"__*Bond Counsel*__" means Counsel retained by the Issuer that is of nationally recognized experience in matters relating to the validity of, and the exclusion from gross income for federal income tax purposes of interest on, obligations of states and their political subdivisions.
+"<u>*Availability Period*</u>" means the period from the date the Conditions Precedent set forth in Article II have been satisfied to but not including the Commitment Termination Date.
+
+"<u>*Bond Counsel*</u>" means Counsel retained by the Issuer that is of nationally recognized experience in matters relating to the validity of, and the exclusion from gross income for federal income tax purposes of interest on, obligations of states and their political subdivisions.
 
 2
 
 <!-- PAGE BREAK -->
 
-“<u>*Bonds*</u>” shall have the meaning ascribed to that term under the Trust Agreement and the Subordinated Trust Agreement, respectively.
+"_Bonds_" shall have the meaning ascribed to that term under the Trust Agreement and the Subordinated Trust Agreement, respectively.
 
-"<u>*Business Day*</u>" means any day other than (i) a Saturday or Sunday, (ii) any day on which banks in the City of New York or the City of Tampa, Florida are authorized or required by law or other governmental action to close and (iii) any day on which the New York Stock Exchange is closed.
+"<u>Business Day</u>" means any day other than (i) a Saturday or Sunday, (ii) any day on which banks in the City of New York or the City of Tampa, Florida are authorized or required by law or other governmental action to close and (iii) any day on which the New York Stock Exchange is closed.
 
-"<u>*Code*</u>" means the Internal Revenue Code of 1986, as amended, and any applicable corresponding provisions of any future laws of the United States of America relating to federal income taxation, and except as otherwise provided herein or required by the context thereof, includes interpretations thereof contained or set forth in the applicable regulations of the Department of the Treasury (including applicable final regulations and temporary regulations), the applicable rulings of the Internal Revenue Service (including published Revenue Rulings and private letter rulings) and applicable court decisions.
+"<u>**Code**</u>" means the Internal Revenue Code of 1986, as amended, and any applicable corresponding provisions of any future laws of the United States of America relating to federal income taxation, and except as otherwise provided herein or required by the context thereof, includes interpretations thereof contained or set forth in the applicable regulations of the Department of the Treasury (including applicable final regulations and temporary regulations), the applicable rulings of the Internal Revenue Service (including published Revenue Rulings and private letter rulings) and applicable court decisions.
 
-"<u>*Commitment Termination Date*</u>" shall mean date of the fifth (5<sup>th</sup>) anniversary of the Governing Board's approval of the Authorizing Resolution, unless extended by mutual written consent of the Agent and the Issuer.
+"*<u>Commitment Termination Date</u>*" shall mean date of the fifth (5<sup>th</sup>) anniversary of the Governing Board's approval of the Authorizing Resolution, unless extended by mutual written consent of the Agent and the Issuer.
 
-“<u>*Control*</u>” means the possession, directly or indirectly, of the power to direct or cause the direction of the management or policies of a Person, whether through the ability to exercise voting power, by contract or otherwise. “<u>*Controlling*</u>” and “<u>*Controlled*</u>” have meanings correlative thereto. Without limiting the generality of the foregoing, a Person shall be deemed to be Controlled by another Person if such other Person possesses, directly or indirectly, power to vote five percent or more of the securities having ordinary voting power for the election of directors, managing general partners or the equivalent.
+"*<u>Control</u>*" means the possession, directly or indirectly, of the power to direct or cause the direction of the management or policies of a Person, whether through the ability to exercise voting power, by contract or otherwise. "*<u>Controlling</u>*" and "*<u>Controlled</u>*" have meanings correlative thereto. Without limiting the generality of the foregoing, a Person shall be deemed to be Controlled by another Person if such other Person possesses, directly or indirectly, power to vote five percent or more of the securities having ordinary voting power for the election of directors, managing general partners or the equivalent.
 
-“<em>Cost</em>” or “<em>Cost of the Project</em>” shall include, without limiting the items of cost permitted under the Act, the following items to the extent they relate to the Projects: (i) all direct costs of the Project items described in the plans and specifications for the Project; (ii) all costs of planning, designing, acquiring, constructing, financing and startup costs of the Project; (iii) all costs of issuance of the Notes and Other Parity Indebtedness, including fees and expenses of bond counsel, underwriters (or dealers) and underwriters' (or dealers') counsel, trustee's counsel, special tax counsel, financial advisors, consultants, printing costs, rating agency fees, initial acceptance fees of paying agents, trustees, depositaries and all fees, costs and expenses of financial institutions providing credit or liquidity facilities with respect to the Notes and Other Parity Indebtedness; (iv) the cost of acquisition, by purchase or condemnation, of any lands, structures, improvements, rights of way, franchises, easements or interests therein and all of the properties tangible or intangible, deemed necessary or convenient for the maintenance and operation of the Project; (v) all architectural, engineering, legal and financial costs and expenses; (vi) all expenses for estimates of costs and of revenues; (vii) costs of obtaining governmental and regulatory permits, licenses and approvals; (viii) all fees of special advisors and consultants associated with one or more aspects of the Project; (ix) the payment in full of, or the acquisition of, the Issuer's Tampa International Airport Tax-Exempt Subordinated Revenue Note, Series 2013A and its Taxable Subordinated Revenue Note, Series 2013B issued under the Prior Credit Agreement, and the payment of all other amounts due under the Prior Credit Agreement, and all other costs associated therewith, (x) the payment in full of all principal and interest when due, of
+"*Cost*" or "*Cost of the Project*" shall include, without limiting the items of cost permitted under the Act, the following items to the extent they relate to the Projects: (i) all direct costs of the Project items described in the plans and specifications for the Project; (ii) all costs of planning, designing, acquiring, constructing, financing and startup costs of the Project; (iii) all costs of issuance of the Notes and Other Parity Indebtedness, including fees and expenses of bond counsel, underwriters (or dealers) and underwriters' (or dealers') counsel, trustee's counsel, special tax counsel, financial advisors, consultants, printing costs, rating agency fees, initial acceptance fees of paying agents, trustees, depositaries and all fees, costs and expenses of financial institutions providing credit or liquidity facilities with respect to the Notes and Other Parity Indebtedness; (iv) the cost of acquisition, by purchase or condemnation, of any lands, structures, improvements, rights of way, franchises, easements or interests therein and all of the properties tangible or intangible, deemed necessary or convenient for the maintenance and operation of the Project; (v) all architectural, engineering, legal and financial costs and expenses; (vi) all expenses for estimates of costs and of revenues; (vii) costs of obtaining governmental and regulatory permits, licenses and approvals; (viii) all fees of special advisors and consultants associated with one or more aspects of the Project; (ix) the payment in full of, or the acquisition of, the Issuer's Tampa International Airport Tax-Exempt Subordinated Revenue Note, Series 2013A and its Taxable Subordinated Revenue Note, Series 2013B issued under the Prior Credit Agreement, and the payment of all other amounts due under the Prior Credit Agreement, and all other costs associated therewith, (x) the payment in full of all principal and interest when due, of
 
 3
 
@@ -225,15 +228,17 @@ Section 1.01 <u>Definitions</u>. The words and terms used in capitalized form in
 
 the Notes, Other Parity Indebtedness or other evidences of indebtedness issued to finance a portion of the Cost of such Project, whether at the maturity thereof or at the due date of interest or otherwise; (xi) interest on the Notes or Other Parity Indebtedness, prior to and during acquisition or construction of a Project for which such Notes or Other Parity Indebtedness were issued, and for such additional periods as the Issuer may reasonably determine to be necessary for the placing of such Project in operation; (xii) the reimbursement to the Issuer of all such Costs of such Project that have been advanced by the Issuer from its available funds before the delivery of the Notes issued to finance such costs; (xiii) all amounts required to be rebated to the United States of America in order to preserve the exclusion from gross income for federal income tax purposes of interest on the Series 2020A Tax-Exempt Note (and, if issued with the intent that interest on such obligations be so excluded, Other Parity Indebtedness); (xiv) cost of refinancing a Project (including the cost of refinancing Bonds issued under the Trust Agreement or Subordinated Bonds issued under the Subordinated Trust Agreement); (xv) costs of issuance of an Advance; and (xvi) such other costs and expenses which shall be necessary or incidental to the financing herein authorized and the construction, acquisition or undertaking of the Project and the placing of same in operation.
 
-“*__Debt Service Account__*” means the Subordinated Revenue Note, Series 2020 Debt Service Account established by the Authorizing Resolution from which the Issuer shall make payments of the principal of and interest with respect to the Loan and other amounts due hereunder or under the Notes.
+"*<u>Counsel</u>*" means an attorney at law or firm of attorneys at law (who may be of counsel to, including an employee of, the Issuer).
+
+"*__Debt Service Account__*" means the Subordinated Revenue Note, Series 2020 Debt Service Account established by the Authorizing Resolution from which the Issuer shall make payments of the principal of and interest with respect to the Loan and other amounts due hereunder or under the Notes.
 
 "_**Default**_" means any of the events specified in Section 10.01 hereof which with the passage of time or giving of notice or both would constitute an Event of Default.
 
-"<u>*Default Rate*</u>" means the interest rate that would be applicable in the absence of an Event of Default plus 4% per annum, not to exceed the Maximum Lawful Rate.
+"*<u>Default Rate</u>*" means the interest rate that would be applicable in the absence of an Event of Default plus 4% per annum, not to exceed the Maximum Lawful Rate.
 
 "<u>*Determination of Taxability*</u>" means the occurrence after the date hereof of a final decree or judgment of any Federal court or a final action of the Internal Revenue Service determining that, solely as a result of actions or inactions of the Issuer, interest paid or payable on the Series 2020A Tax-Exempt Note is or was includable in the gross income of STI for Federal income tax purposes(a "<u>*Taxable Event*</u>"); provided, however, that no such decree, judgment, or action will be considered final for this purpose unless the Issuer has been given written notice and, if it is so desired and is legally allowed, the Issuer has been afforded the opportunity to contest the same, either directly or in the name of STI, the Lender or the holder of the Series 2020A Tax-Exempt Note, and until the conclusion of all appellate reviews, if sought. For avoidance of doubt and without limiting the foregoing, a Taxable Event does not include, and is not triggered by, a change in law, rule or regulation that causes the interest on the 2020A Tax-Exempt Note to be included in STI's gross income for federal income tax purposes.
 
-"*<u>Event of Default</u>*" means an Event of Default specified in Section 10.01 of this Agreement.
+"_Event of Default_" means an Event of Default specified in Section 10.01 of this Agreement.
 
 4
 
@@ -241,17 +246,17 @@ the Notes, Other Parity Indebtedness or other evidences of indebtedness issued t
 
 "<u>*Federal Funds Rate*</u>" means, for any day, the rate *per annum* (rounded upwards, if necessary, to the next 1/100 of 1%) equal to the weighted average of the rates on overnight Federal funds transactions with member banks of the Federal Reserve System, as published by the Federal Reserve Bank of New York on the next succeeding Business Day or, if such rate is not so published for any Business Day, the Federal Funds Rate for such day shall be the average (rounded upwards, if necessary, to the next 1/100 of 1%) of the quotations for such day on such transactions received by the Agent from three Federal funds brokers of recognized standing selected by the Agent.
 
-“<u>*Fiscal Year*</u>” means the period commencing on October 1 of each year and ending on the succeeding September 30, or such other period of twelve consecutive months as may hereafter be designated as the fiscal year of the Issuer by general law.
+"<u>*Fiscal Year*</u>" means the period commencing on October 1 of each year and ending on the succeeding September 30, or such other period of twelve consecutive months as may hereafter be designated as the fiscal year of the Issuer by general law.
 
-"*GAAP*" means generally accepted accounting and financial reporting principles applied in the United States on a consistent basis to government units as established by the Governmental Accounting Standards Board, and which are consistently applied for all applicable periods so as to present fairly the financial condition, results of operations and cash flow of the Issuer.
+"*__GAAP__*" means generally accepted accounting and financial reporting principles applied in the United States on a consistent basis to government units as established by the Governmental Accounting Standards Board, and which are consistently applied for all applicable periods so as to present fairly the financial condition, results of operations and cash flow of the Issuer.
 
-“*<u>Governing Body</u>*” means the Hillsborough County Aviation Authority Board of Directors, the governing body of the Issuer.
+"<u>*Governing Body*</u>" means the Hillsborough County Aviation Authority Board of Directors, the governing body of the Issuer.
 
-“<u>*Governmental Approval*</u>” means an authorization, permit, consent, approval, license or exemption from, registration or filing with, or report to, any governmental or regulatory unit.
+"<u>*Governmental Approval*</u>" means an authorization, permit, consent, approval, license or exemption from, registration or filing with, or report to, any governmental or regulatory unit.
 
 "<u>*Governmental Authority*</u>" shall mean the government of the United States of America, or any political subdivision thereof, whether state or local, and any agency, authority, instrumentality, regulatory body, court, central bank or other entity exercising executive, legislative, judicial, taxing, regulatory or administrative powers or functions of or pertaining to government.
 
-“<u>*Hedging Agreements*</u>” means interest rate swap, cap or collar agreements, interest rate future or option contracts, currency swap agreements, currency future or option contracts, commodity agreements and other similar agreements or arrangements designed to protect against fluctuations in interest rates, currency values or commodity values, in each case to which the Issuer is a party.
+"<u>*Hedging Agreements*</u>" means interest rate swap, cap or collar agreements, interest rate future or option contracts, currency swap agreements, currency future or option contracts, commodity agreements and other similar agreements or arrangements designed to protect against fluctuations in interest rates, currency values or commodity values, in each case to which the Issuer is a party.
 
 "*__Indebtedness__*" as of any date of determination means (i) all indebtedness for borrowed money or for the deferred purchase price of property or services and (ii) all direct or indirect guaranties to assure the credit of another against loss, including without limitation agreements (x) to pay or purchase debts of another or to advance or supply funds for the payment or purchase of such debts, or (y) to purchase, sell or lease (as lessee or lessor) property, or to purchase or sell services, primarily for the purpose of enabling another to make payment of such debts, or (z) to supply funds to or in any other manner invest in another (including any agreement to pay for property whether or not such property is received or such services are rendered); provided, however, that the term "Indebtedness" shall not include (A) vehicle and equipment leases and other indebtedness or guaranties owing to trade creditors in the ordinary course of business, (B) obligations of the Issuer under the Office Tower Lease, or (C) any debt or other
 
@@ -261,17 +266,17 @@ the Notes, Other Parity Indebtedness or other evidences of indebtedness issued t
 
 obligation that, by the terms of an indenture of trust or other written agreement governing such debt or obligation, (i) is not required to be paid from any revenues, fees or income derived from any source other than revenues, fees or income derived solely from the operation of property, plant or equipment specifically identified in such indenture or written agreement, or (ii) is expressly without recourse to the Issuer and for which the Issuer has no personal pecuniary liability, or (iii) is payable solely from a revenue source other than Revenues, Subordinated Revenues or Subordinated PFC Revenues.
 
-“<u>*Interest Payment Date*</u>” shall mean (x) (i) the first Business Day of each calendar month beginning with the first month after the month in which the first Advance is made hereunder, and (ii) on the date of final payment or pre-payment in full of the Loan Amount, but in no event later than the Commitment Termination Date and, (y) upon satisfying the requirements of Section 5.04(i), such dates as set forth in a supplement to this Agreement.
+"*<u>Interest Payment Date</u>*" shall mean (x) (i) the first Business Day of each calendar month beginning with the first month after the month in which the first Advance is made hereunder, and (ii) on the date of final payment or pre-payment in full of the Loan Amount, but in no event later than the Commitment Termination Date and, (y) upon satisfying the requirements of Section 5.04(i), such dates as set forth in a supplement to this Agreement.
 
-“*<u>Interest Period</u>*” means a period of one (1) month; provided, that (i) the initial Interest Period may be less than one month, depending on the initial funding date and (ii) no Interest Period shall extend beyond the maturity date of the Note.
+"_**Interest Period**_" means a period of one (1) month; provided, that (i) the initial Interest Period may be less than one month, depending on the initial funding date and (ii) no Interest Period shall extend beyond the maturity date of the Note.
 
-“<u>*__Interest Rate Determination Date__*</u>” shall have the meaning set forth in Section 5.04(a) hereof.
+"<u>***Interest Rate Determination Date***</u>" shall have the meaning set forth in Section 5.04(a) hereof.
 
-"*__Junior Lien Debt__*" means all obligations for borrowed money issued by the Issuer that are secured by a lien on or pledge of Subordinated Revenues or Subordinated PFC Revenues with a right of payment that is junior and fully subordinated to the Notes, the Lender Obligations and Other Parity Indebtedness.
+"_Junior Lien Debt_" means all obligations for borrowed money issued by the Issuer that are secured by a lien on or pledge of Subordinated Revenues or Subordinated PFC Revenues with a right of payment that is junior and fully subordinated to the Notes, the Lender Obligations and Other Parity Indebtedness.
 
-“*<u>Lender Obligations</u>*” means all amounts payable to the Lender by the Issuer under the terms of this Agreement and the Notes and any Hedging Agreement related to the interest rate of the Notes with the Lender as a counterparty, other than principal and interest on the Notes.
+"*<u>Lender Obligations</u>*" means all amounts payable to the Lender by the Issuer under the terms of this Agreement and the Notes and any Hedging Agreement related to the interest rate of the Notes with the Lender as a counterparty, other than principal and interest on the Notes.
 
-“<u>**_LIBOR Rate_**</u>” means, on each Interest Rate Determination Date, the quotient of (i) the rate per annum equal to the offered rate for deposits in U.S. dollars for a one (1) month period, which rate appears on that page of Reuters reporting service, or such similar service as determined by the Agent, that displays ICE Benchmark Administration (“ICE”) (or any successor thereto if ICE is no longer making a London Interbank Offered Rate available) interest settlement rates for deposits in U.S. Dollars, as of 11:00 a.m., London, England time, two (2) London Banking Days prior to the Interest Rate Determination Date; provided, that if no such offered rate appears on such page, the rate used for such period will be the per annum rate of interest determined by the Agent to be the rate at which U.S. dollar deposits for the applicable period, are offered to the Agent in the London Inter-Bank Market as of 11:00 a.m., London, England time, on the day which is two (2) London Banking Days prior to the Interest Rate Determination Date, divided by (ii) a percentage equal to 1.00 minus the maximum reserve percentages (including any emergency, supplemental, special or other marginal reserves) expressed as a decimal (rounded upward to the next 1/100th of 1%) in effect on any day pursuant to regulations issued by the Board of Governors of the Federal Reserve System with respect to eurocurrency funding (currently referred to as “<u>_eurocurrency liabilities_</u>” under Regulation D). This percentage will be adjusted automatically on and as of the effective date of any change in any reserve percentage. In the event that the LIBOR Rate is less than zero on any Interest Rate
+"<u>***LIBOR Rate***</u>" means, on each Interest Rate Determination Date, the quotient of (i) the rate per annum equal to the offered rate for deposits in U.S. dollars for a one (1) month period, which rate appears on that page of Reuters reporting service, or such similar service as determined by the Agent, that displays ICE Benchmark Administration ("<u>*ICE*</u>") (or any successor thereto if ICE is no longer making a London Interbank Offered Rate available) interest settlement rates for deposits in U.S. Dollars, as of 11:00 a.m., London, England time, two (2) London Banking Days prior to the Interest Rate Determination Date; provided, that if no such offered rate appears on such page, the rate used for such period will be the per annum rate of interest determined by the Agent to be the rate at which U.S. dollar deposits for the applicable period, are offered to the Agent in the London Inter-Bank Market as of 11:00 a.m., London, England time, on the day which is two (2) London Banking Days prior to the Interest Rate Determination Date, divided by (ii) a percentage equal to 1.00 minus the maximum reserve percentages (including any emergency, supplemental, special or other marginal reserves) expressed as a decimal (rounded upward to the next 1/100th of 1%) in effect on any day pursuant to regulations issued by the Board of Governors of the Federal Reserve System with respect to eurocurrency funding (currently referred to as "<u>*eurocurrency liabilities*</u>" under Regulation D). This percentage will be adjusted automatically on and as of the effective date of any change in any reserve percentage. In the event that the LIBOR Rate is less than zero on any Interest Rate
 
 6
 
@@ -279,31 +284,31 @@ obligation that, by the terms of an indenture of trust or other written agreemen
 
 Determination Date, the LIBOR Rate shall be deemed to be zero on such Interest Rate Determination Date.
 
-“<u>*Lien*</u>” as applied to the Property of any Person, means (in each case, whether the same is consensual or nonconsensual or arises by contract, operation of law, legal process or otherwise): (a) any mortgage, lien, pledge, attachment, charge, conditional sale or other title retention agreement, or other security interest or encumbrance of any kind in respect of any Property of such Person, or upon the income or profits therefrom; and (b) any arrangement, express or implied, under which any Property of such Person is transferred, sequestered or otherwise identified for the purpose of Indebtedness or performance of any other obligation in priority to the payment of the general, unsecured creditors of such Person.
+"<u>*Lien*</u>" as applied to the Property of any Person, means (in each case, whether the same is consensual or nonconsensual or arises by contract, operation of law, legal process or otherwise): (a) any mortgage, lien, pledge, attachment, charge, conditional sale or other title retention agreement, or other security interest or encumbrance of any kind in respect of any Property of such Person, or upon the income or profits therefrom; and (b) any arrangement, express or implied, under which any Property of such Person is transferred, sequestered or otherwise identified for the purpose of Indebtedness or performance of any other obligation in priority to the payment of the general, unsecured creditors of such Person.
 
-"<u>*Loan*</u>" means the revolving loan by the Lender to the Issuer contemplated hereby.
+"<u>Loan</u>" means the revolving loan by the Lender to the Issuer contemplated hereby.
 
-"_**__Loan Amount__**_" means the then current outstanding aggregate principal amount of the Notes issued hereunder; provided, that the aggregate principal amount outstanding under the Notes shall not in the aggregate at any one time exceed the Maximum Commitment Amount.
+"<u>*Loan Amount*</u>" means the then current outstanding aggregate principal amount of the Notes issued hereunder; provided, that the aggregate principal amount outstanding under the Notes shall not in the aggregate at any one time exceed the Maximum Commitment Amount.
 
-“<u>***Material Adverse Effect***</u>” means, (a)(i) with respect to any Person, a material adverse effect upon such Person’s business, assets, liabilities, financial condition, results of operations or business prospects and (ii) with respect to a group of Persons as a whole, a material adverse effect upon such Persons’ businesses, assets, liabilities, financial conditions, results of operations or business prospects taken as a whole and (b) with respect to any agreement or obligation, a material adverse effect upon the binding nature, validity or enforceability of such agreement or obligation.
+"<u>***Material Adverse Effect***</u>" means, (a)(i) with respect to any Person, a material adverse effect upon such Person's business, assets, liabilities, financial condition, results of operations or business prospects and (ii) with respect to a group of Persons as a whole, a material adverse effect upon such Persons' businesses, assets, liabilities, financial conditions, results of operations or business prospects taken as a whole and (b) with respect to any agreement or obligation, a material adverse effect upon the binding nature, validity or enforceability of such agreement or obligation.
 
 "<u>*Maximum Commitment Amount*</u>" shall mean initially $100,000,000, as such amount may be reduced or increased as provided herein. The Maximum Commitment Amount set forth above reflects the aggregate commitment of the Lender with respect to Advances to be made hereunder; it being understood that, under the revolving nature of this Agreement, repayments of the principal component of Advances will replenish amounts that can be drawn and redrawn hereunder, up to the Maximum Commitment Amount, in any combination of Advances under the Series 2020A Tax-Exempt Note and Series 2020B Taxable Note.
 
-"_**Maximum Federal Corporate Tax Rate**_" shall mean the maximum rate of income taxation imposed on corporations pursuant to Section 11(b) of the Code, determined without regard to tax rate or tax benefit make-up provisions such as the last two sentences of Section 11(b)(1) of the Code, as in effect from time to time (or, if as a result of a change in the Code the rate of income taxation imposed on corporations shall not be applicable to STI, the maximum statutory rate of federal income taxation which could apply to STI). The Maximum Federal Corporate Tax Rate on the date of execution of this Agreement is 21%.
+"<u>***Maximum Federal Corporate Tax Rate***</u>" shall mean the maximum rate of income taxation imposed on corporations pursuant to Section 11(b) of the Code, determined without regard to tax rate or tax benefit make-up provisions such as the last two sentences of Section 11(b)(1) of the Code, as in effect from time to time (or, if as a result of a change in the Code the rate of income taxation imposed on corporations shall not be applicable to STI, the maximum statutory rate of federal income taxation which could apply to STI). The Maximum Federal Corporate Tax Rate on the date of execution of this Agreement is 21%.
 
-“<u>*Maximum Lawful Rate*</u>” means the lesser of (i) 12% or (ii) the maximum legal rate of interest under Applicable Law and applicable to the Issuer's obligations to pay interest to the Lender with respect to amounts due to the Lender hereunder.
+"<u>*Maximum Lawful Rate*</u>" means the lesser of (i) 12% or (ii) the maximum legal rate of interest under Applicable Law and applicable to the Issuer's obligations to pay interest to the Lender with respect to amounts due to the Lender hereunder.
 
-"<u>Notes</u>" means, collectively, the Issuer's Series 2020A Tax-Exempt Note and the Series 2020B Taxable Note. The term "<u>Note</u>" shall refer to either the Series 2020A Tax-Exempt Note or the Series 2020B Taxable Note (or both) as the context may require.
+"_**Notes**_" means, collectively, the Issuer's Series 2020A Tax-Exempt Note and the Series 2020B Taxable Note. The term "_**Note**_" shall refer to either the Series 2020A Tax-Exempt Note or the Series 2020B Taxable Note (or both) as the context may require.
 
 7
 
 <!-- PAGE BREAK -->
 
-"_<u>Note Documents</u>_" means, at any time, each of the following as in effect or as outstanding, as the case may be, at such time: (i) the Note, (ii) this Agreement, and (iii) the Authorizing Resolution.
+"<u>*Note Documents*</u>" means, at any time, each of the following as in effect or as outstanding, as the case may be, at such time: (i) the Note, (ii) this Agreement, and (iii) the Authorizing Resolution.
 
 "_Noteholders_" or "_holders_" of the Notes shall mean, collectively, the Lender or such other registered owner or owners to which the Notes may be assigned pursuant to Section 11.06 hereof.
 
-"*Notice Address*" means,
+"*<u>Notice Address</u>*" means,
 
 - **As to the Issuer**: Hillsborough County Aviation Authority<br>Post Office Box 22287<br>Tampa, Florida 33622<br>Attn: Executive Vice President of Finance and Procurement<br>Fax: (813) 870-6670<br>Telephone: (813) 870-8700
 
@@ -313,21 +318,21 @@ Determination Date, the LIBOR Rate shall be deemed to be zero on such Interest R
 
 or to such other address (or e-mail address for electronic communications) as either party may have specified in writing to the other using the procedures specified in Section 11.05 hereof.
 
-“<u>*Notice of Revolving Borrowing*</u>” shall have the meaning set forth in Section 5.05 hereof.
+"<u>***Notice of Revolving Borrowing***</u>" shall have the meaning set forth in Section 5.05 hereof.
 
-“<u>*Office Tower Lease*</u>” means the Ground Lease Agreement between Jo TIA Office 270, LLC and the Issuer, dated April 4, 2019, relating to the construction and operation of a 270,000 square foot Class A office building and parking garage connected by a skybridge to the Authority’s Automated People Mover and Consolidated Rental Car Facility.
+"<u>***Office Tower Lease***</u>" means the Ground Lease Agreement between Jo TIA Office 270, LLC and the Issuer, dated April 4, 2019, relating to the construction and operation of a 270,000 square foot Class A office building and parking garage connected by a skybridge to the Authority's Automated People Mover and Consolidated Rental Car Facility.
 
 8
 
 <!-- PAGE BREAK -->
 
-“<u>**_Original Purchaser_**</u>” means, with respect to the Series 2020A Tax Exempt-Note, STI Institutional & Government, Inc., and with respect to the Series 2020B Taxable Note, Truist Bank.
+"<u>*Original Purchaser*</u>" means, with respect to the Series 2020A Tax Exempt-Note, STI Institutional & Government, Inc., and with respect to the Series 2020B Taxable Note, Truist Bank.
 
-“<u>**_Other Parity Indebtedness_**</u>” means the Issuer's obligations under and with respect to any Subordinated Indebtedness other than the Notes and the Lender Obligations secured by or payable from Subordinated Revenues or Subordinated PFC Revenues, or both, on a parity with the Notes and the Lender Obligations, now or hereafter incurred pursuant to Section 9.05(a) hereof, and indebtedness incurred by the Issuer in the refinancing of any such indebtedness.
+"<u>*Other Parity Indebtedness*</u>" means the Issuer's obligations under and with respect to any Subordinated Indebtedness other than the Notes and the Lender Obligations secured by or payable from Subordinated Revenues or Subordinated PFC Revenues, or both, on a parity with the Notes and the Lender Obligations, now or hereafter incurred pursuant to Section 9.05(a) hereof, and indebtedness incurred by the Issuer in the refinancing of any such indebtedness.
 
 "*<u>Person</u>*" means an individual, corporation, partnership, trust or unincorporated organization, or a government or any agency or political subdivision thereof.
 
-“*PFCs*” or “*Passenger Facility Charges*” means the passenger facility charges authorized to be charged by the Issuer pursuant to Section 9110 of the Aviation Safety and Capacity Expansion Act of 1990, as amended (now codified in Section 40117 of the United States Code), Section 158.5 of the Federal Aviation Regulations (Title 14, Code of Federal Regulations, Part 158), the imposition and use of which has been approved by the Federal Aviation Administration.
+"*PFCs*" or "*Passenger Facility Charges*" means the passenger facility charges authorized to be charged by the Issuer pursuant to Section 9110 of the Aviation Safety and Capacity Expansion Act of 1990, as amended (now codified in Section 40117 of the United States Code), Section 158.5 of the Federal Aviation Regulations (Title 14, Code of Federal Regulations, Part 158), the imposition and use of which has been approved by the Federal Aviation Administration.
 
 "*__Pledged Funds__*" means the Subordinated Revenues, Subordinated PFC Revenues and all income received from the investment of moneys deposited in the funds and accounts created hereunder and under the Authorizing Resolution, including, but not limited, to the Debt Service Account or the Project Account, excluding, however, amounts necessary to pay the Rebate Amount, if any, to the extent provided herein.
 
@@ -335,11 +340,11 @@ or to such other address (or e-mail address for electronic communications) as ei
 
 "_Prior Credit Agreement_" means that certain Amended and Restated Revolving Credit Agreement between the Issuer, SunTrust Bank and STI, as lenders, and SunTrust Bank, as Agent, dated as of October 18, 2013, as amended.
 
-“<u>***Project***</u>” means, collectively, the Series 2020A Project, the Series 2020B Project and the payment from time to time of the Costs of extensions, improvements, betterments, renewals, replacements, repairs, maintenance or reconstruction of any of the properties or facilities of the Airport System as designated by the Board of the Issuer from time to time, and may also include (i) the repayment of amounts due under the Prior Credit Agreement and the notes issued thereunder and (ii) the repayment of Bonds issued under the Trust Agreement and Subordinated Bonds issued under the Subordinated Trust Agreement (including all costs associated therewith).
+"*__Project__*" means, collectively, the Series 2020A Project, the Series 2020B Project and the payment from time to time of the Costs of extensions, improvements, betterments, renewals, replacements, repairs, maintenance or reconstruction of any of the properties or facilities of the Airport System as designated by the Board of the Issuer from time to time, and may also include (i) the repayment of amounts due under the Prior Credit Agreement and the notes issued thereunder and (ii) the repayment of Bonds issued under the Trust Agreement and Subordinated Bonds issued under the Subordinated Trust Agreement (including all costs associated therewith).
 
-“<u>*Property*</u>” means any interest in any kind of property or assets, whether real, personal or mixed, or tangible or intangible.
+"<u>*Property*</u>" means any interest in any kind of property or assets, whether real, personal or mixed, or tangible or intangible.
 
-“<u>**_Qualified Project Costs_**</u>” when used with respect to the Series 2020A Tax-Exempt Note, means costs paid or incurred with respect to components of the Series 2020A Project (a) that (i) are directly related and essential to servicing aircraft, or enabling aircraft to take off and land, or transferring passengers or cargo to or from aircraft, or (ii) are functionally related and subordinate to such operations; (b) that will or may be charged, either with a proper election by
+"<u>**Qualified Project Costs**</u>" when used with respect to the Series 2020A Tax-Exempt Note, means costs paid or incurred with respect to components of the Series 2020A Project (a) that (i) are directly related and essential to servicing aircraft, or enabling aircraft to take off and land, or transferring passengers or cargo to or from aircraft, or (ii) are functionally related and subordinate to such operations; (b) that will or may be charged, either with a proper election by
 
 9
 
@@ -347,21 +352,21 @@ or to such other address (or e-mail address for electronic communications) as ei
 
 the Issuer or, but for a proper election by the Issuer, to the capital account of a component of the Series 2020A Project for federal income tax purposes; and (c) that, if originally paid with funds other than proceeds of the Series 2020A Tax-Exempt Note or proceeds of any prior interim indebtedness of the Issuer to be directly or indirectly refunded with proceeds of the Series 2020A Tax-Exempt Note, were originally paid no earlier than August 4, 2019 (unless such expenditures are described by Section 1.150-2(f) of the Income Tax Regulations).
 
-"_**Rebate Amount**_" means the excess of the future value, as of a computation date, of all receipts on nonpurpose investments (as defined in Section 1.148-1(b) of the Income Tax Regulations) over the future value, as of that date, of all payments on nonpurpose investments, all as provided by regulations under the Code implementing Section 148 thereof.
+"__Rebate Amount__" means the excess of the future value, as of a computation date, of all receipts on nonpurpose investments (as defined in Section 1.148-1(b) of the Income Tax Regulations) over the future value, as of that date, of all payments on nonpurpose investments, all as provided by regulations under the Code implementing Section 148 thereof.
 
-“<u>**_Required Lenders_**</u>” has the meaning set forth in Section 11.01.
+"<u>**_Required Lenders_**</u>" has the meaning set forth in Section 11.01.
 
-“<u>*Revenues*</u>” shall have the meaning ascribed to that term under the Trust Agreement; provided, however, that unless expressly pledged to the payment of the Issuer’s obligations hereunder by an express amendment to this Agreement, the term “<u>*Revenues*</u>” for purposes of this Agreement shall not include any Passenger Facility Charges.
+"<u>*Revenues*</u>" shall have the meaning ascribed to that term under the Trust Agreement; provided, however, that unless expressly pledged to the payment of the Issuer's obligations hereunder by an express amendment to this Agreement, the term "<u>*Revenues*</u>" for purposes of this Agreement shall not include any Passenger Facility Charges.
 
-“<u>*Revolving Commitment*</u>” means the obligation of the Lender to make Advances to the Issuer in an aggregate principal amount at any time outstanding of not exceeding the Maximum Commitment Amount.
+"<u>*Revolving Commitment*</u>" means the obligation of the Lender to make Advances to the Issuer in an aggregate principal amount at any time outstanding of not exceeding the Maximum Commitment Amount.
 
-“<u>**_Senior Bonds_**</u>” means the bonds issued under and pursuant to the Trust Agreement.
+"<u>*Senior Bonds*</u>" means the bonds issued under and pursuant to the Trust Agreement.
 
-“<u>*Series 2020A Issuance Costs*</u>” means all costs that are treated as costs of issuing or carrying the Series 2020A Tax-Exempt Note under existing Treasury Department regulations and rulings, including, but not limited to, (a) counsel fees (including Bond Counsel and Lender's counsel), as well as any other specialized counsel fees incurred in connection with the issuance of the Series 2020A Tax-Exempt Note; (b) financial advisory fees incurred in connection with the issuance of the Series 2020A Tax-Exempt Note; (c) rating agency fees; (d) any escrow or trustee fees incurred in connection with the issuance of the Series 2020A Tax-Exempt Note; (e) paying agent and certifying and authenticating agent fees related to issuance of the Series 2020A Tax-Exempt Note; (f) accountant fees related to the issuance of the Series 2020A Tax-Exempt Note; (g) printing or similar costs relating to the Series 2020A Tax-Exempt Note; (h) publication costs associated with the financing proceedings; and (i) costs of engineering and feasibility studies necessary to the issuance of the Series 2020A Tax-Exempt Note.
+"_**Series 2020A Issuance Costs**_" means all costs that are treated as costs of issuing or carrying the Series 2020A Tax-Exempt Note under existing Treasury Department regulations and rulings, including, but not limited to, (a) counsel fees (including Bond Counsel and Lender's counsel), as well as any other specialized counsel fees incurred in connection with the issuance of the Series 2020A Tax-Exempt Note; (b) financial advisory fees incurred in connection with the issuance of the Series 2020A Tax-Exempt Note; (c) rating agency fees; (d) any escrow or trustee fees incurred in connection with the issuance of the Series 2020A Tax-Exempt Note; (e) paying agent and certifying and authenticating agent fees related to issuance of the Series 2020A Tax-Exempt Note; (f) accountant fees related to the issuance of the Series 2020A Tax-Exempt Note; (g) printing or similar costs relating to the Series 2020A Tax-Exempt Note; (h) publication costs associated with the financing proceedings; and (i) costs of engineering and feasibility studies necessary to the issuance of the Series 2020A Tax-Exempt Note.
 
-"<u>*Series 2020A Noteholder*</u>" shall mean STI or such other registered owner to which the Series 2020A Tax-Exempt Note may be assigned pursuant to Section 11.06 hereof.
+"<u>**_Series 2020A Noteholder_**</u>" shall mean STI or such other registered owner to which the Series 2020A Tax-Exempt Note may be assigned pursuant to Section 11.06 hereof.
 
-“<u>*Series 2020A Project*</u>” means those portions of the Project with respect to which the Issuer receives an opinion of Bond Counsel to the effect that financing such portion of the Project with proceeds of the Series 2020A Tax-Exempt Note will not adversely affect the exclusion from gross income for federal income tax purposes of interest on the Series 2020A Tax-Exempt Note.
+"*__Series 2020A Project__*" means those portions of the Project with respect to which the Issuer receives an opinion of Bond Counsel to the effect that financing such portion of the Project with proceeds of the Series 2020A Tax-Exempt Note will not adversely affect the exclusion from gross income for federal income tax purposes of interest on the Series 2020A Tax-Exempt Note.
 
 10
 
@@ -369,21 +374,21 @@ the Issuer or, but for a proper election by the Issuer, to the capital account o
 
 "<u>*Series 2020B Project*</u>" means those portions of the Project with respect to which the Issuer does not receive an opinion of Bond Counsel to the effect that the financing of such portion of the Project with proceeds of the Series 2020A Tax-Exempt Note will not adversely affect the exclusion from gross income for federal income tax purposes of interest on the Series 2020A Tax-Exempt Note.
 
-"_**Series 2020A Tax-Exempt Note**_" means the Tampa International Airport Tax-Exempt Subordinated Revenue Note, Series 2020A.
+"<u>*Series 2020A Tax-Exempt Note*</u>" means the Tampa International Airport Tax-Exempt Subordinated Revenue Note, Series 2020A.
 
-“<u>*Series 2020B Noteholder*</u>” shall mean the Bank or such other registered owner to which the Series 2020B Taxable Note may be assigned pursuant to Section 11.06 hereof.
+"<u>*Series 2020B Noteholder*</u>" shall mean the Bank or such other registered owner to which the Series 2020B Taxable Note may be assigned pursuant to Section 11.06 hereof.
 
-"<u>*Series 2020B Taxable Note*</u>" means the Tampa International Airport Taxable Subordinated Revenue Note, Series 2020B.
+"_<u>Series 2020B Taxable Note</u>_" means the Tampa International Airport Taxable Subordinated Revenue Note, Series 2020B.
 
-“<u>*Screen Rate*</u>” means the rate specified in clause (i) of the definition of <u>*LIBOR Rate*</u>.
+"*Screen Rate*" means the rate specified in clause (i) of the definition of *LIBOR Rate*.
 
-“<u>*State*</u>” means the State of Florida.
+"*State*" means the State of Florida.
 
-“<u>*Subordinated Bonds*</u>” means bonds issued and outstanding from time to time under and pursuant to the Subordinated Trust Agreement.
+"*<u>Subordinated Bonds</u>*" means bonds issued and outstanding from time to time under and pursuant to the Subordinated Trust Agreement.
 
-“<u>*Subordinated Indebtedness*</u>” means Indebtedness of the Issuer, other than Bonds, including without limitation the Notes, Other Parity Indebtedness and Lender Obligations, that is secured by an equal lien on and pledge of Subordinated Revenues and/or Subordinated PFC Revenues, as the case may be.
+"<u>*Subordinated Indebtedness*</u>" means Indebtedness of the Issuer, other than Bonds, including without limitation the Notes, Other Parity Indebtedness and Lender Obligations, that is secured by an equal lien on and pledge of Subordinated Revenues and/or Subordinated PFC Revenues, as the case may be.
 
-"__*Subordinated PFC Revenues*__" means the Available PFC Revenues (as defined in the Trust Agreement) of the Issuer, if any, available for payment of subordinated PFC indebtedness pursuant to paragraph (C) of Section 5.03 of the Trust Agreement, after making all distributions required under the Subordinated Trust Agreement to be paid from such Available PFC Revenues, but only to the extent that debt service on the Notes, or either of them, is eligible to be paid from Available PFC Revenues. Notwithstanding anything herein to the contrary, Subordinated PFC Revenues shall not become part of the Pledged Funds (i) until proceeds of the Notes, or either of them, have been used to pay the cost of Projects that qualify to be paid from Available PFC Revenues, and (ii) the Board of the Issuer has by resolution specifically pledged Available PFC Revenues to the payment of such Note or Notes. Until such a pledge has become effective, the Issuer's covenants herein with respect to Subordinated PFC Revenues shall not be applicable.
+"<u>*Subordinated PFC Revenues*</u>" means the Available PFC Revenues (as defined in the Trust Agreement) of the Issuer, if any, available for payment of subordinated PFC indebtedness pursuant to paragraph (C) of Section 5.03 of the Trust Agreement, after making all distributions required under the Subordinated Trust Agreement to be paid from such Available PFC Revenues, but only to the extent that debt service on the Notes, or either of them, is eligible to be paid from Available PFC Revenues. Notwithstanding anything herein to the contrary, Subordinated PFC Revenues shall not become part of the Pledged Funds (i) until proceeds of the Notes, or either of them, have been used to pay the cost of Projects that qualify to be paid from Available PFC Revenues, and (ii) the Board of the Issuer has by resolution specifically pledged Available PFC Revenues to the payment of such Note or Notes. Until such a pledge has become effective, the Issuer's covenants herein with respect to Subordinated PFC Revenues shall not be applicable.
 
 "<u>*Subordinated Revenue Fund*</u>" means the Subordinated Revenue Fund established by the Authorizing Resolution for the benefit of the Lender and the holders of Other Parity Indebtedness, as more particularly described in Section 4.06.
 
@@ -393,23 +398,23 @@ the Issuer or, but for a proper election by the Issuer, to the capital account o
 
 <!-- PAGE BREAK -->
 
-"<u>*Subordinated Trust Agreement*</u>" means the Subordinated Trust Agreement dated as of October 1, 2013, between the Issuer and The Bank of New York Mellon, as supplemented and amended from time to time in accordance with the terms thereof.
+"*<u>Subordinated Trust Agreement</u>*" means the Subordinated Trust Agreement dated as of October 1, 2013, between the Issuer and The Bank of New York Mellon, as supplemented and amended from time to time in accordance with the terms thereof.
 
 "*__Tax-Exempt Applicable Rate__*" shall mean with respect to the Series 2020A Tax-Exempt Note any one, or any one or more if the rate on the Notes is split between fixed and variable pursuant to Section 4.04(h)(1), of the following, as the case may be and to the extent applicable on the date of calculation: (i) the Tax-Exempt Loan Rate, (ii) upon a Determination of Taxability, the Taxable Loan Rate, or (iii) upon satisfying the requirements of Section 4.04(h), the fixed rate of interest determined by the Lender and the Issuer and as set forth in a supplement to this Agreement.
 
-“<u>*Taxable Applicable Rate*</u>” shall mean with respect to the Series 2020B Taxable Note any one, or any one or more if the rate on the Notes is split between fixed and variable pursuant to Section 4.04(i)(1), of the following, as the case may be and to the extent applicable on the date of calculation: (i) the Taxable Loan Rate, or (ii) upon satisfying the requirements of Section 4.04(i), the fixed rate of interest determined by the Lender and the Issuer and as set forth in a supplement to this Agreement.
+"*__Taxable Applicable Rate__*" shall mean with respect to the Series 2020B Taxable Note any one, or any one or more if the rate on the Notes is split between fixed and variable pursuant to Section 4.04(i)(1), of the following, as the case may be and to the extent applicable on the date of calculation: (i) the Taxable Loan Rate, or (ii) upon satisfying the requirements of Section 4.04(i), the fixed rate of interest determined by the Lender and the Issuer and as set forth in a supplement to this Agreement.
 
-“<u>Taxable Loan Rate</u>” shall mean the sum of LIBOR Rate plus the Applicable Margin.
+"<u>__Taxable Loan Rate__</u>" shall mean the sum of LIBOR Rate plus the Applicable Margin.
 
-“<u>**_Tax-Exempt Loan Rate_**</u>” shall mean 79% of the sum of LIBOR Rate plus the Applicable Margin.
+"<u>**_Tax-Exempt Loan Rate_**</u>" shall mean 79% of the sum of LIBOR Rate plus the Applicable Margin.
 
-“*<u>Termination Payment</u>*” shall mean any non-regularly scheduled payments under a Hedging Agreement (for example any termination fee, indemnification obligations or other fees payable to the counterparty).
+"*<u>Termination Payment</u>*" shall mean any non-regularly scheduled payments under a Hedging Agreement (for example any termination fee, indemnification obligations or other fees payable to the counterparty).
 
-“*__Trust Agreement__*” means the Codified and Restated Trust Agreement, effective on and after November 7, 2018, by and between the Issuer and The Bank of New York Mellon, as supplemented and amended from time to time in accordance with the terms thereof.
+"*__Trust Agreement__*" means the Codified and Restated Trust Agreement, effective on and after November 7, 2018, by and between the Issuer and The Bank of New York Mellon, as supplemented and amended from time to time in accordance with the terms thereof.
 
-"_<u>2020A Project Account</u>_" means the 2020A Tax-Exempt Subordinated Revenue Note Project Account created by the Authorizing Resolution.
+"<u>*2020A Project Account*</u>" means the 2020A Tax-Exempt Subordinated Revenue Note Project Account created by the Authorizing Resolution.
 
-“<u>*2020B Project Account*</u>” means the 2020B Taxable Subordinated Revenue Note Project Account created by the Authorizing Resolution.
+"<u>*2020B Project Account*</u>" means the 2020B Taxable Subordinated Revenue Note Project Account created by the Authorizing Resolution.
 
 Section 1.02 <u>Titles and Headings</u>. The titles and headings of the articles and sections of this Agreement have been inserted for convenience of reference only and are not to be considered a part hereof, shall not in any way modify or restrict any of the terms and provisions hereof, and shall not be considered or given any effect in construing this Agreement or any provision hereof or in ascertaining intent, if any question of intent should arise.
 
@@ -419,7 +424,7 @@ Section 1.03 <u>Accounting Matters</u>. Unless otherwise defined herein or in th
 
 <!-- PAGE BREAK -->
 
-Section 1.04 <u>Use of Phrases</u>. “Herein,” “hereby,” “hereunder,” “hereof,” “hereinbefore,” “hereinafter” and other equivalent words refer to this Agreement as an entirety and not solely to the particular portion thereof in which any such word is used. The definitions set forth in Section 1.01 hereof include both singular and plural. Whenever used herein, any pronoun shall be deemed to include both singular and plural and to cover all genders.
+Section 1.04 <u>Use of Phrases</u>. "Herein," "hereby," "hereunder," "hereof," "hereinbefore," "hereinafter" and other equivalent words refer to this Agreement as an entirety and not solely to the particular portion thereof in which any such word is used. The definitions set forth in Section 1.01 hereof include both singular and plural. Whenever used herein, any pronoun shall be deemed to include both singular and plural and to cover all genders.
 
 Section 1.05 <u>Computation of Time Periods</u>. In this Agreement, except as otherwise expressly provided herein, in the computation of a period of time from a specified date to a later specified date, the word "from" means "from and including" and the words "to" and "until" each means "to but excluding."
 
@@ -446,9 +451,8 @@ shall become null and void ab initio, and neither party shall be liable in any r
 
 Section 2.04 <u>Acknowledgement of Change in Condition</u>. The Lender is aware of, and has investigated, the effect COVID-19 has had and will continue to have on the Authority and its operations and has been provided with operational and financial information it has deemed necessary to fully understand its financial impact on the Authority.
 
-# **ARTICLE III**
-
-## **REPRESENTATIONS OF ISSUER**
+**ARTICLE III**
+**REPRESENTATIONS OF ISSUER**
 
 To induce the Lender to enter into this Agreement and make the Loan hereunder, the Issuer hereby represents and warrants to the Lender that:
 
@@ -470,7 +474,7 @@ Section 3.05 <u>Compliance with Applicable Law</u>. The Issuer is in compliance 
 
 Section 3.06 <u>Financial Statements</u>. The Issuer has furnished to the Lender copies of audited financial statements of the Issuer for the most recent Fiscal Year. Such financial statements present fairly, in accordance with GAAP, the financial position of the Issuer at their respective dates and their respective revenues and expenses and changes in fund balances for the periods covered thereby. Except as disclosed or reflected in such statements, as at the date of the Issuer's most recent audited balance sheet, the Issuer had no liabilities, contingent or otherwise, and there were no unrealized or anticipated losses of the Issuer, that individually or in the aggregate have had or may have a Material Adverse Effect on the Issuer or its ability to perform its obligations pursuant to this Agreement and the Note Documents to which it is a party. Except with respect to the adverse effect COVID-19 has had and will continue to have for an unknown period on the Authority's operations and financial condition, since the date of such financial statements, no change in the financial condition of the Issuer has occurred that might, in the reasonable judgment of the Issuer, have a Material Adverse Effect on the Issuer's ability to perform its obligations to the Lender pursuant to this Agreement or any of the Note Documents to which it is a party.
 
-Section 3.07 __Absence of Litigation__. There is no action, suit, proceeding, inquiry or investigation, at law or in equity, before or by any court, arbitrator, governmental or other board, body or official, pending or, to the best knowledge of the Issuer, threatened against or affecting the Issuer, or questioning the validity of any proceeding taken or to be taken by the Issuer in connection with the execution, delivery and performance by the Issuer of the Note Documents to which it is a party, or this Agreement or seeking to prohibit, restrain or enjoin the execution, delivery or performance by the Issuer of any of the foregoing, nor, to the best knowledge of the Issuer, is there any basis therefor, wherein an unfavorable decision, ruling or finding (i) would adversely affect the validity or enforceability of, or the authority or ability of the Issuer to perform its obligations under, the Note Documents to which it is a party or this Agreement, (ii) would have a Material Adverse Effect on the Issuer's financial condition or fund reserves or (iii) would adversely affect the validity of the Act or any provision thereof material to the transactions contemplated by this Agreement or any of the Note Documents.
+Section 3.07 <u>Absence of Litigation</u>. There is no action, suit, proceeding, inquiry or investigation, at law or in equity, before or by any court, arbitrator, governmental or other board, body or official, pending or, to the best knowledge of the Issuer, threatened against or affecting the Issuer, or questioning the validity of any proceeding taken or to be taken by the Issuer in connection with the execution, delivery and performance by the Issuer of the Note Documents to which it is a party, or this Agreement or seeking to prohibit, restrain or enjoin the execution, delivery or performance by the Issuer of any of the foregoing, nor, to the best knowledge of the Issuer, is there any basis therefor, wherein an unfavorable decision, ruling or finding (i) would adversely affect the validity or enforceability of, or the authority or ability of the Issuer to perform its obligations under, the Note Documents to which it is a party or this Agreement, (ii) would have a Material Adverse Effect on the Issuer's financial condition or fund reserves or (iii) would adversely affect the validity of the Act or any provision thereof material to the transactions contemplated by this Agreement or any of the Note Documents.
 
 Section 3.08 <u>Absence of Defaults</u>. The Issuer is not in default in the performance, observance or fulfillment of any of the obligations, covenants or conditions contained in any
 
@@ -482,7 +486,7 @@ agreement or instrument to which the Issuer is a party or any judgments, decrees
 
 Section 3.09 <u>Accuracy and Completeness of Information</u>. All copies of agreements furnished to the Lender by or on behalf of the Issuer in connection with the negotiation, preparation or execution of this Agreement or the Note Documents are true, correct and complete and include, in each instance, all amendments, supplements and modifications thereto, and all written statements made to the Lender by or on behalf of the Issuer in connection with the approval by the Lender of the extension of credit contemplated hereby are true and correct in all material respects.
 
-Section 3.10 __Lien in Favor of the Lender__. The obligations of the Issuer to the Lender hereunder and under the Notes are secured by a valid lien on the Pledged Funds in favor of the Lender. The lien on the Pledged Funds in favor of the Lender shall be for the equal and proportionate benefit and security of the Notes, the Lender Obligations and Other Parity Indebtedness permitted hereunder, all of which shall be of equal rank without preference, priority or distinction, as to lien or otherwise. No filing of any financing statement or other recordation is required under Applicable Law to create, preserve and protect such lien against other creditors of the Issuer.
+Section 3.10 <u>Lien in Favor of the Lender</u>. The obligations of the Issuer to the Lender hereunder and under the Notes are secured by a valid lien on the Pledged Funds in favor of the Lender. The lien on the Pledged Funds in favor of the Lender shall be for the equal and proportionate benefit and security of the Notes, the Lender Obligations and Other Parity Indebtedness permitted hereunder, all of which shall be of equal rank without preference, priority or distinction, as to lien or otherwise. No filing of any financing statement or other recordation is required under Applicable Law to create, preserve and protect such lien against other creditors of the Issuer.
 
 Section 3.11 <u>No Sovereign Immunity</u>. The defense of sovereign immunity is not available to the Issuer in any proceeding by the Lender to enforce any of the obligations of the Issuer under this Agreement or any Note Document, and, in that regard, the Issuer agrees, to the extent permitted by law, not to assert the defense of sovereign immunity in any such proceeding, except to the extent that any such proceeding seeks enforcement based on a tort or similar claim and in such case such defense is available only to the extent set forth under Florida Statutes, Section 768.28(1).
 
@@ -503,7 +507,7 @@ Section 4.03 <u>Notes Mutilated, Destroyed, Stolen or Lost</u>. In case a Notes 
 
 Section 4.04 <u>Payment of Principal and Interest</u>. The Issuer promises that it will promptly pay the principal of and interest on the Notes, at the place, on the dates and in the manner provided therein according to the true intent and meaning hereof and of the Notes, provided that the Issuer may be compelled to pay the principal of and interest on with respect to the Notes solely from the Pledged Funds, and nothing in the Notes, this Agreement or the Authorizing Resolution shall be construed as pledging any other funds or assets of the Issuer to such payment or as authorizing such payment to be made from any other source. The Issuer agrees to execute an instrument authorizing the Agent to debit a deposit account maintained by the Issuer for all amounts due under the Loan.
 
-Section 4.05 Pledge. This Agreement creates and shall be and constitute a continuing, irrevocable lien and claim upon, pledge of and grant of a security interest in, the Pledged Funds of the Issuer, to the extent provided in this Agreement, to secure the full and final payment of the principal of and the interest on the Notes and payment of the Lender Obligations. The lien on and pledge of the Subordinated Revenues and Subordinated PFC Revenues provided herein for the benefit of the Lender shall be junior and subordinate in all respects to the Bonds, as to the lien on, source of and security for payment from, Revenues as provided in the Trust Agreement and the Subordinated Bonds as to lien on, and source of and security for payment from Revenues as provided in the Subordinated Trust Agreement, and shall be on a parity with the lien on and pledge of Subordinated Revenues and/or Subordinated PFC Revenues in favor of the Other Parity Indebtedness. This Agreement shall not create, be or constitute a general obligation or general indebtedness of the Issuer or a debt, liability or obligation of the State of Florida or any political subdivision thereof or a pledge of the faith and credit of the Issuer, the State of Florida or any political subdivision thereof. Neither the Issuer, the State of Florida, nor any political subdivision thereof shall be directly, indirectly or contingently obligated to levy or pledge any
+Section 4.05 **Pledge**. This Agreement creates and shall be and constitute a continuing, irrevocable lien and claim upon, pledge of and grant of a security interest in, the Pledged Funds of the Issuer, to the extent provided in this Agreement, to secure the full and final payment of the principal of and the interest on the Notes and payment of the Lender Obligations. The lien on and pledge of the Subordinated Revenues and Subordinated PFC Revenues provided herein for the benefit of the Lender shall be junior and subordinate in all respects to the Bonds, as to the lien on, source of and security for payment from, Revenues as provided in the Trust Agreement and the Subordinated Bonds as to lien on, and source of and security for payment from Revenues as provided in the Subordinated Trust Agreement, and shall be on a parity with the lien on and pledge of Subordinated Revenues and/or Subordinated PFC Revenues in favor of the Other Parity Indebtedness. This Agreement shall not create, be or constitute a general obligation or general indebtedness of the Issuer or a debt, liability or obligation of the State of Florida or any political subdivision thereof or a pledge of the faith and credit of the Issuer, the State of Florida or any political subdivision thereof. Neither the Issuer, the State of Florida, nor any political subdivision thereof shall be directly, indirectly or contingently obligated to levy or pledge any
 
 17
 
@@ -513,7 +517,7 @@ form of taxation whatsoever for the payment of any obligations hereunder or to m
 
 Section 4.06 <u>Subordinated Revenue Fund, Debt Service Account; Project Account.</u>
 
-(a) Pursuant to the Authorizing Resolution, the Issuer created a Subordinated Revenue Fund (which is hereby designated as the "<u>*Subordinated Revenue Note, Series 2020 Subordinated Revenue Fund*</u>") which will be held for the benefit of the Lender, the holder from time to time of the Notes, and the holders of Other Parity Indebtedness, subject to the provisions set forth below. Within the Subordinated Revenue Fund, the Issuer has created a separate Trust Account known as the Debt Service Account (which is hereby designated as the "<u>*Subordinated Revenue Notes, Series 2020 Debt Service Account*</u>"). The Issuer covenants to deposit into the Subordinated Revenue Fund all Subordinated Revenues available for the payment of subordinated indebtedness pursuant to Section 5.02(F) of the Trust Agreement, and (to the extent hereafter pledged) all qualifying Subordinated PFC Revenues available for the payment of subordinated PFC indebtedness pursuant to Section 5.03(C) of the Trust Agreement, in each case after making all distributions required under the Subordinated Trust Agreement, to be held for the benefit of the Lender and the Noteholders, and may from time to time create other debt service accounts for the benefit of the holders of Other Parity Indebtedness (the "<u>*Other Debt Service Accounts*</u>"), until the amounts on deposit therein, based on good faith estimates from time to time, are sufficient to make the deposit requirements with respect to the Notes and amounts due to the Lender hereunder on the next succeeding Interest Payment Date, and the amounts then due to the holders of Other Parity Indebtedness (the "<u>*Required Deposit Amounts*</u>"). Any amounts above the Required Deposit Amounts not needed to make the deposit requirements with respect to the Notes and amounts due to the Lender hereunder, and to the Other Parity Indebtedness, shall remain in the Revenue Fund under the Trust Agreement and shall be used and applied in accordance with the terms thereof.
+(a) Pursuant to the Authorizing Resolution, the Issuer created a Subordinated Revenue Fund (which is hereby designated as the "<em><u>Subordinated Revenue Note, Series 2020 Subordinated Revenue Fund</u></em>") which will be held for the benefit of the Lender, the holder from time to time of the Notes, and the holders of Other Parity Indebtedness, subject to the provisions set forth below. Within the Subordinated Revenue Fund, the Issuer has created a separate Trust Account known as the Debt Service Account (which is hereby designated as the "<em><u>Subordinated Revenue Notes, Series 2020 Debt Service Account</u></em>"). The Issuer covenants to deposit into the Subordinated Revenue Fund all Subordinated Revenues available for the payment of subordinated indebtedness pursuant to Section 5.02(F) of the Trust Agreement, and (to the extent hereafter pledged) all qualifying Subordinated PFC Revenues available for the payment of subordinated PFC indebtedness pursuant to Section 5.03(C) of the Trust Agreement, in each case after making all distributions required under the Subordinated Trust Agreement, to be held for the benefit of the Lender and the Noteholders, and may from time to time create other debt service accounts for the benefit of the holders of Other Parity Indebtedness (the "<em><u>Other Debt Service Accounts</u></em>"), until the amounts on deposit therein, based on good faith estimates from time to time, are sufficient to make the deposit requirements with respect to the Notes and amounts due to the Lender hereunder on the next succeeding Interest Payment Date, and the amounts then due to the holders of Other Parity Indebtedness (the "<em><u>Required Deposit Amounts</u></em>"). Any amounts above the Required Deposit Amounts not needed to make the deposit requirements with respect to the Notes and amounts due to the Lender hereunder, and to the Other Parity Indebtedness, shall remain in the Revenue Fund under the Trust Agreement and shall be used and applied in accordance with the terms thereof.
 
 (b) On or before each respective Interest Payment Date, the Issuer shall withdraw the Subordinated Revenues and, to the extent pledged, qualifying Subordinated PFC Revenues, from the Subordinated Revenue Fund, and shall immediately deposit into the Debt Service Account and, if applicable, the Other Debt Service Accounts therein, on a pro-rata basis, an amount equal to (i) the actual amounts due or becoming due on the Notes on such Interest Payment Date, together with any Lender Obligations due on such Interest Payment Date and (ii) the actual amounts required to be deposited into the Other Debt Service Accounts for such Other Parity Indebtedness, in each case, after taking into account the funds on deposit in the Debt Service Account and Other Debt Service Accounts available and theretofore set aside for such respective purposes. Any funds remaining in the Subordinated Revenue Fund on such Interest Payment Date not required to satisfy such deposit requirements on any Interest Payment Date, and not otherwise required to satisfy any Lender Obligations then due and owing, shall be redeposited into the Revenue Fund under the Trust Agreement and used in accordance with the terms of the Trust Agreement and the Subordinated Trust Agreement.
 
@@ -557,7 +561,7 @@ Specifically, without intending to limit in any way the generality of the forego
 
 (e) to refrain from taking any action that would cause the Series 2020A Tax-Exempt Note to become an arbitrage bond under Section 148 of the Code; and
 
-(f)     to refrain from taking any action that would cause the Series 2020A Tax-Exempt Note not to be classified as a "qualified bond" under Section 141(e) of the Code.
+(f) to refrain from taking any action that would cause the Series 2020A Tax-Exempt Note not to be classified as a "qualified bond" under Section 141(e) of the Code.
 
 In addition, the Issuer hereby covenants for the benefit and security of the holder of the Series 2020A Tax-Exempt Note as follows:
 
@@ -614,9 +618,9 @@ At any time that the Loan Amount exceeds the Maximum Commitment Amount, due to a
 
 Section 5.03 <u>Termination of Commitment</u>. Unless previously terminated or extended by mutual agreement of the Lender and the Issuer, the Revolving Commitment shall terminate on the Commitment Termination Date.
 
-Section 5.04 Interest Rate; Conversion to Fixed Interest Rate.
+Section 5.04 <u>Interest Rate; Conversion to Fixed Interest Rate.</u>
 
-(a) Except as otherwise adjusted as described below, the Series 2020A Tax-Exempt Note shall bear interest at the Tax-Exempt Applicable Rate and the Series 2020B Taxable Note shall bear interest at the Taxable Applicable Rate, which on the date of the original delivery of the Notes to the Lender shall be the Tax-Exempt Loan Rate with respect to the Series 2020A Tax-Exempt Note and the Taxable Loan Rate with respect to the Series 2020B Taxable Note. The Tax-Exempt Applicable Rate and the Taxable Applicable Rate will each be set by the Lender on (i) the date of issuance of each such Note for the period beginning on the date of issuance of the such Note and ending on the day immediately preceding the first Business Day of the immediately succeeding calendar month, and (ii) on the first Business Day of each month thereafter for the period beginning on such first Business Day and ending on the day immediately preceding the first Business Day of the immediately succeeding calendar month (each an "<u><em>Interest Rate Determination Date</em></u>"). The Lender shall provide the Issuer with written notice of the Tax-Exempt Applicable Rate and the Taxable Applicable Rate, as applicable, not less than ten (10) days prior to the applicable Interest Payment Date; provided, however, that the failure of the Lender to provide such notice shall in no way be deemed to modify the Issuer's obligation to make payments under the Notes and Lender Obligations or its other obligations hereunder. The determination of the Tax-Exempt Applicable Rate and the Taxable Applicable Rate (absent manifest error) shall be conclusive and binding upon the Issuer. If for any reason the Lender shall fail to establish the Tax-Exempt Loan Rate or the Taxable Loan Rate, the Notes shall bear interest at the Tax-Exempt Applicable Rate or the Taxable Applicable Rate, as applicable, last in effect for such Note.
+(a) Except as otherwise adjusted as described below, the Series 2020A Tax-Exempt Note shall bear interest at the Tax-Exempt Applicable Rate and the Series 2020B Taxable Note shall bear interest at the Taxable Applicable Rate, which on the date of the original delivery of the Notes to the Lender shall be the Tax-Exempt Loan Rate with respect to the Series 2020A Tax-Exempt Note and the Taxable Loan Rate with respect to the Series 2020B Taxable Note. The Tax-Exempt Applicable Rate and the Taxable Applicable Rate will each be set by the Lender on (i) the date of issuance of each such Note for the period beginning on the date of issuance of the such Note and ending on the day immediately preceding the first Business Day of the immediately succeeding calendar month, and (ii) on the first Business Day of each month thereafter for the period beginning on such first Business Day and ending on the day immediately preceding the first Business Day of the immediately succeeding calendar month (each an "<u>**Interest Rate Determination Date**</u>"). The Lender shall provide the Issuer with written notice of the Tax-Exempt Applicable Rate and the Taxable Applicable Rate, as applicable, not less than ten (10) days prior to the applicable Interest Payment Date; provided, however, that the failure of the Lender to provide such notice shall in no way be deemed to modify the Issuer's obligation to make payments under the Notes and Lender Obligations or its other obligations hereunder. The determination of the Tax-Exempt Applicable Rate and the Taxable Applicable Rate (absent manifest error) shall be conclusive and binding upon the Issuer. If for any reason the Lender shall fail to establish the Tax-Exempt Loan Rate or the Taxable Loan Rate, the Notes shall bear interest at the Tax-Exempt Applicable Rate or the Taxable Applicable Rate, as applicable, last in effect for such Note.
 
 (b) Except during the period that the interest rate borne by the 2020A Tax-Exempt Note is the Taxable Loan Rate, if the Maximum Federal Corporate Tax Rate decreases or increases, the interest rate otherwise borne by the 2020A Tax-Exempt Note shall be adjusted (increased or decreased) to the product (the "<u>*Margin Rate Factor*</u>") obtained by multiplying the respective interest rates otherwise borne by such Note by a fraction, (i) the numerator of which is equal to one (1) minus the Maximum Federal Corporate Tax Rate in effect as of the date of adjustment and (ii) the denominator of which is equal to 0.79. The Margin Rate Factor shall be 0.79/0.79 or 1.0 so long as the Maximum Federal Corporate Tax Rate shall be 21%, and thereafter shall increase or decrease from time to time effective as of the effective date of any increase or decrease in the Maximum Federal Corporate Tax Rate.
 
@@ -634,7 +638,7 @@ on the earlier of the date the Series 2020A Tax-Exempt Note ceased to be outstan
 
 (f) The Issuer agrees to pay to the Lender interest on any and all amounts required to be paid under this Agreement (excluding interest on interest) from and after the due date thereof until payment in full at the Default Rate.
 
-(g) Notwithstanding any other provision of this Agreement to the contrary, if the rate of interest payable on the Notes or any Lender Obligation hereunder shall exceed the Maximum Lawful Rate for any period for which interest is payable, then interest only at the Maximum Lawful Rate shall be due and payable with respect to such interest period (interest at the rate equal to the difference between (A) the rate of interest otherwise payable in accordance with the terms hereof but for the limitation provided for in this Section 5.04(g), and (B) the Maximum Lawful Rate being referred to herein as the "<u>*Excess Interest*</u>"), and notwithstanding any subsequent reduction in the interest rate that otherwise would be applicable but for the limitation provided for in this Section 5.04(g), the Obligations shall continue to bear interest, from and after the date on which any Excess Interest is accrued, at the Maximum Lawful Rate until Excess Interest is fully paid to the applicable Lender or Lenders.
+(g) Notwithstanding any other provision of this Agreement to the contrary, if the rate of interest payable on the Notes or any Lender Obligation hereunder shall exceed the Maximum Lawful Rate for any period for which interest is payable, then interest only at the Maximum Lawful Rate shall be due and payable with respect to such interest period (interest at the rate equal to the difference between (A) the rate of interest otherwise payable in accordance with the terms hereof but for the limitation provided for in this Section 5.04(g), and (B) the Maximum Lawful Rate being referred to herein as the "<u>**Excess Interest**</u>"), and notwithstanding any subsequent reduction in the interest rate that otherwise would be applicable but for the limitation provided for in this Section 5.04(g), the Obligations shall continue to bear interest, from and after the date on which any Excess Interest is accrued, at the Maximum Lawful Rate until Excess Interest is fully paid to the applicable Lender or Lenders.
 
 (h) At the request of the Issuer at any time after the original issuance of the Notes, but only upon the written consent of the Lender, the interest rate on all or a portion of the Loan Amount represented by the Notes or either of them may be converted from a floating rate to a fixed rate of interest agreed to by the Issuer and the Lender; provided, that before such conversion shall become effective, the parties shall exchange the following documents, each of which shall be satisfactory in form and substance to both parties:
 
@@ -654,7 +658,7 @@ on the earlier of the date the Series 2020A Tax-Exempt Note ceased to be outstan
 
 Section 5.05 <u>Requisitions for Advances; Other Conditions.</u>
 
-(a) The Issuer shall give the Lender written notice (or telephonic notice promptly confirmed in writing) of each Advance substantially in the form of Exhibit "B-1" for an Advance with respect to the Series 2020A Tax-Exempt Note and substantially in the form of Exhibit "B-2" for an Advance with respect to the Series 2020B Taxable Note (each such written notice a "*<u>Notice of Revolving Borrowing</u>*") prior to 4:00 P.M. on the requested date of each Advance and each Notice of Revolving Borrowing shall be irrevocable and shall specify: (i) the principal amount of the Advance, and (ii) the proposed date of such Advance (which shall be a Business Day and shall be no earlier than two Business Days following the date that the request for such Advance shall be deemed received by the Lender hereunder and whether such Advance shall be made under the Series 2020A Tax-Exempt Note or Series 2020B Taxable Note). For any Advance to be applied to the Series 2020A Tax-Exempt Note, on or before such Advance specified in the Notice of Revolving Borrowing, the Issuer, at its expense, shall deliver to the Lender an opinion of Bond Counsel to the effect that the Advance and the proposed use of the
+(a) The Issuer shall give the Lender written notice (or telephonic notice promptly confirmed in writing) of each Advance substantially in the form of Exhibit "B-1" for an Advance with respect to the Series 2020A Tax-Exempt Note and substantially in the form of Exhibit "B-2" for an Advance with respect to the Series 2020B Taxable Note (each such written notice a "<u>*Notice of Revolving Borrowing*</u>") prior to 4:00 P.M. on the requested date of each Advance and each Notice of Revolving Borrowing shall be irrevocable and shall specify: (i) the principal amount of the Advance, and (ii) the proposed date of such Advance (which shall be a Business Day and shall be no earlier than two Business Days following the date that the request for such Advance shall be deemed received by the Lender hereunder and whether such Advance shall be made under the Series 2020A Tax-Exempt Note or Series 2020B Taxable Note). For any Advance to be applied to the Series 2020A Tax-Exempt Note, on or before such Advance specified in the Notice of Revolving Borrowing, the Issuer, at its expense, shall deliver to the Lender an opinion of Bond Counsel to the effect that the Advance and the proposed use of the
 
 26
 
@@ -705,7 +709,7 @@ Section 6.01 <u>Conditions Precedent to Making the Initial Advance</u>. The Lend
 
 (a) a fully executed counterpart original of this Agreement, duly executed by the Issuer;
 
-(b) the original Notes;
+(b)     the original Notes;
 
 (c) certified copies of the Authorizing Resolution, and certified copies of all other documents evidencing any other official action of the Issuer taken with respect thereto as each is then in full force and effect;
 
@@ -729,7 +733,7 @@ Section 6.02 <u>Additional Conditions Precedent</u>. The Lender's obligation to 
 
 (a) the representations and warranties of the Issuer set forth herein and the other Note Documents are true and correct in all material respects on and as of the date of delivery of the Notes as though made on and as of the date of delivery of the Notes (unless given as of a specific date); and
 
-(b) as of the date of delivery of the Notes, no Default or Event of Default has occurred and is continuing, or would result directly or indirectly from the Lender's making of the Loan.
+(b)   as of the date of delivery of the Notes, no Default or Event of Default has occurred and is continuing, or would result directly or indirectly from the Lender's making of the Loan.
 
 **ARTICLE VII**
 **AFFIRMATIVE COVENANTS OF THE ISSUER**
@@ -791,7 +795,7 @@ Section 8.02 <u>Liens</u>. The Issuer will not hereafter create, assume, incur o
 
 Section 8.03 <u>Liquidation</u>. The Issuer will not terminate, wind up, liquidate or dissolve its affairs.
 
-Section 8.04 __Merger__. The Issuer will not consolidate or merge with or into any other Person, unless:
+Section 8.04 <u>Merger</u>. The Issuer will not consolidate or merge with or into any other Person, unless:
 
 (A) required by law, or
 
@@ -809,8 +813,8 @@ Section 8.05 <u>Exempt Status</u>. The Issuer will not take any action or omit t
 
 Section 8.06 <u>No Acceleration Right Granted to Others</u>. The Authority will not grant to any holder of Bonds, Subordinated Bonds or other debt issued under the Trust Agreement or under the Subordinated Trust Agreement or to any other bondholder, lender or credit support provider that is secured by a pledge of any element of Revenues from the Airport System which secure the Notes, the right to accelerate the payment of the principal of or interest on such debt, or the right to cause the mandatory redemption of such debt prior to its stated maturity, in any such case due to an event of default under the Trust Agreement, the Subordinated Trust Agreement or the respective debt or credit instrument, as the case may be. This provision shall not apply to optional or mandatory tenders of bonds or to rights given to credit support providers under liquidity or credit support facilities issued in connection with such debt secured by a pledge of Revenues, including customary term-out provisions for bank-owned bonds.
 
-# ARTICLE IX
-# FURTHER AFFIRMATIVE COVENANTS OF THE ISSUER
+**ARTICLE IX**
+**FURTHER AFFIRMATIVE COVENANTS OF THE ISSUER**
 
 Section 9.01 <u>Rate Covenant</u>.
 
@@ -856,8 +860,8 @@ Section 9.05 <u>Other Senior and Parity Indebtedness.</u>
 
 (b) When authorized pursuant to the preceding Section 9.05(a), such Other Parity Indebtedness shall be on a parity and rank equally with the Notes and all Other Parity Indebtedness herein authorized as to lien on and source and security for payment from the Subordinated Revenues and, to the extent applicable, from the Subordinated PFC Revenues, in the same manner, and shall be entitled to the same rights and subject to the same terms and conditions to which the Notes and Other Parity Indebtedness are entitled and subject.
 
-# ARTICLE X
-# EVENTS OF DEFAULT
+**ARTICLE X**
+**EVENTS OF DEFAULT**
 
 Section 10.01 <u>General</u>. An "*<u>Event of Default</u>*" shall be deemed to have occurred under this Agreement if:
 
@@ -865,7 +869,7 @@ Section 10.01 <u>General</u>. An "*<u>Event of Default</u>*" shall be deemed to 
 
 (b) The Issuer shall fail to make any payment of the principal of or interest due on the Notes; or
 
-(c) The failure by the Issuer to pay, within twenty (20) Business Days after written notice from the Lender, any other amount then due under this Agreement; or
+(c)      The failure by the Issuer to pay, within twenty (20) Business Days after written notice from the Lender, any other amount then due under this Agreement; or
 
 36
 
@@ -887,8 +891,8 @@ All payments made on the Notes, after an Event of Default, shall be first applie
 
 the Note Documents and the balance thereof shall apply to the principal sum due. From and after any Event of Default hereunder and so long as such Event of Default remains uncured, interest shall accrue on principal then outstanding under the Notes at the Default Rate. Upon an Event of Default, and so long as such Event of Default remains uncured, the Lender may, upon written notice to the Issuer, reduce the Maximum Commitment Amount to the Loan Amount.
 
-# **ARTICLE XI**
-# **MISCELLANEOUS**
+# ARTICLE XI
+# MISCELLANEOUS
 
 Section 11.01 <u>Waivers, Amendments</u>. Any provision of this Agreement or the Notes may be amended or waived if, but only if, such amendment or waiver is in writing and is signed by the Issuer and the Lender. If, pursuant to the terms of Section 11.06, there is more than one Lender, amendments and waivers will require approval of both Lenders (the "Required Lenders"), except that the consent of all Lenders or affected Lenders shall be required to (i) extend or increase the Maximum Commitment Amount, or (ii) extend the date scheduled for payment of any principal (excluding any mandatory prepayment), interest or fees, or (iii) reduce the principal amount of the Loan, the rate of interest thereunder or fees payable in respect thereof, or (iv) reduce the percentage required for "Required Lenders." No course of dealing between the Issuer and the Lender, nor any delay in exercising any rights hereunder, shall operate as a waiver of any rights of the Lender hereunder. Unless otherwise specified in such waiver or consent, a waiver or consent given hereunder shall be effective only in the specific instance and for the specific purpose for which given.
 
@@ -966,7 +970,7 @@ Section 11.20 <u>Non-Discrimination</u>. During the performance of this Agreemen
 
 (i) Title VI of the Civil Rights Act of 1964 (42 U.S.C. § 2000d et seq., 78 stat. 252), (prohibits discrimination on the basis of race, color, national origin);
 
-(ii) 49 CFR part 21 (Non-discrimination In Federally-Assisted Programs of The Department of Transportation—Effectuation of Title VI of The Civil Rights Act of 1964);
+(ii) 49 CFR part 21 (Non-discrimination In Federally-Assisted Programs of The Department of Transportation-Effectuation of Title VI of The Civil Rights Act of 1964);
 
 (iii) The Uniform Relocation Assistance and Real Property Acquisition Policies Act of 1970, (42 U.S.C. § 4601), (prohibits unfair treatment of persons displaced or whose property has been acquired because of Federal or Federal-aid programs and projects);
 
@@ -982,7 +986,7 @@ Section 11.20 <u>Non-Discrimination</u>. During the performance of this Agreemen
 
 (vii) The Civil Rights Restoration Act of 1987, (PL 100-209), (Broadened the scope, coverage and applicability of Title VI of the Civil Rights Act of 1964, The Age Discrimination Act of 1975 and Section 504 of the Rehabilitation Act of 1973, by expanding the definition of the terms "programs or activities" to include all of the programs or activities of the Federal-aid recipients, sub-recipients and contractors, whether such programs or activities are Federally funded or not);
 
-(viii) Titles II and III of the Americans with Disabilities Act of 1990, which prohibit discrimination on the basis of disability in the operation of public entities, public and private transportation systems, places of public accommodation, and certain testing entities (42 U.S.C. §§ 12131 – 12189) as implemented by Department of Transportation regulations at 49 CFR parts 37 and 38;
+(viii) Titles II and III of the Americans with Disabilities Act of 1990, which prohibit discrimination on the basis of disability in the operation of public entities, public and private transportation systems, places of public accommodation, and certain testing entities (42 U.S.C. §§ 12131 - 12189) as implemented by Department of Transportation regulations at 49 CFR parts 37 and 38;
 
 (ix) The Federal Aviation Administration's Non-discrimination statute (49 U.S.C. § 47123) (prohibits discrimination on the basis of race, color, national origin, and sex);
 
@@ -1041,14 +1045,17 @@ IN WITNESS WHEREOF, the parties have executed this Agreement to be effective bet
 HILLSBOROUGH COUNTY AVIATION
 AUTHORITY
 
-By:
-[signature]
+By: [signature]
 Chairman
 
 Attested and Countersigned:
+
 [signature]
+
 Joseph W. Lopano, Chief Executive Officer
+
 [signature]
+
 Damian L. Brooke, Executive Vice President of
 Finance and Procurement
 
@@ -1062,29 +1069,36 @@ Title: Senior Vice President
 
 STI INSTITUTIONAL & GOVERNMENT, INC.
 
-By: [signature]
+By:
 
-Adam T. Hoge
+[signature]
+
+Adam E. Hoge
 Authorized Agent
 
 [seal: HILLSBOROUGH COUNTY AVIATION AUTHORITY HCAA CORPORATE SEAL FLORIDA]
 
-[signature]
+TRUIST BANK, as Agent
+
+By: [signature]
+
+Adam L. Hetzel
+Senior Vice President
 
 *[Signature Page to Revolving Credit Agreement]*
 
 <!-- PAGE BREAK -->
 
-EXHIBIT “A-1”
+EXHIBIT "A-1"
 
-<u>**FORM OF SERIES 2020A NOTE**</u>
+<u>FORM OF SERIES 2020A NOTE</u>
 
 THIS NOTE IS SUBJECT TO TRANSFER RESTRICTIONS, MORE FULLY DESCRIBED IN THE LOAN AGREEMENT REFERRED TO HEREIN, AND MAY NOT BE TRANSFERRED EXCEPT TO AN ACCREDITED INVESTOR WITHIN THE MEANING OF REGULATION D PROMULGATED UNDER THE SECURITIES ACT OF 1933.
 
 **HILLSBOROUGH COUNTY AVIATION AUTHORITY**
 **TAMPA INTERNATIONAL AIRPORT**
 
-# **TAX-EXEMPT SUBORDINATED REVENUE NOTE, SERIES 2020A**
+**TAX-EXEMPT SUBORDINATED REVENUE NOTE, SERIES 2020A**
 
 HILLSBOROUGH COUNTY AVIATION AUTHORITY (the "<u>Issuer</u>"), an independent special district created and existing pursuant to the laws of the State of Florida, for value received, promises to pay, but solely from the sources described below to the extent provided herein and in the hereinafter described Loan Agreement, to the order of STI Institutional & Government, Inc., a Delaware general business corporation (together with any other registered owner of this Note, hereinafter, "<u>Lender</u>"), at its Principal Office or any other office or at such place Lender may in writing designate, on the Commitment Termination Date, as defined in the Revolving Credit Agreement dated as of April 20, 2020, between the Issuer and Lender (as such agreement may be amended, supplemented or otherwise modified from time to time, collectively the "<u>Loan Agreement</u>"), the lesser of the principal sum of $[blank] and the aggregate unpaid principal amount of all revolving loans made by the Lender to the Issuer pursuant to the Loan Agreement and represented by this Note (and excluding all Advances under its Tampa International Airport Taxable Subordinated Revenue Note, Series 2020B (the "<u>Series 2020B Taxable Note</u>")) and not theretofore repaid, and any modifications, renewals, extensions or replacements thereof, without offset in lawful money of the United States of America in immediately available funds, and to pay interest from the date hereof on the principal amount thereof from time to time outstanding, in like funds, at said office, at the rate or rates per annum and payable on such dates as provided in the Loan Agreement. In the event of a conflict between any term or condition contained in this Note and in the Loan Agreement, such term or condition of the Loan Agreement shall control.
 
@@ -1121,9 +1135,7 @@ The Issuer to the extent permitted by law hereby waives presentment, demand, pro
 
 All terms, conditions and provisions of the Loan Agreement are by this reference thereto incorporated herein as a part of this Note.
 
-This Note may be exchanged or transferred but only as provided in the Loan Agreement.
-
-THE ISSUER AND THE LENDER HEREBY KNOWINGLY, VOLUNTARILY, INTENTIONALLY, AND IRREVOCABLY WAIVE, TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, THE RIGHT EITHER OF THEM MAY HAVE TO A TRIAL BY JURY IN RESPECT TO ANY LITIGATION, WHETHER IN CONTRACT OR TORT, AT LAW OR IN EQUITY, BASED HEREON OR ARISING OUT OF, UNDER OR IN CONNECTION WITH THIS NOTE AND ANY OTHER DOCUMENT OR INSTRUMENT CONTEMPLATED TO BE EXECUTED IN CONJUNCTION WITH THIS NOTE, OR ANY COURSE OF CONDUCT, COURSE OF DEALING, STATEMENTS (WHETHER VERBAL OR WRITTEN) OR ACTIONS OF ANY PARTY HERETO. THIS PROVISION IS A MATERIAL INDUCEMENT FOR THE LENDER TO ENTER INTO OR ACCEPT THIS NOTE. FURTHER, THE ISSUER HEREBY CERTIFIES THAT NO REPRESENTATIVE OR AGENT OF THE LENDER, NOR THE LENDER'S COUNSEL, HAS REPRESENTED, EXPRESSLY OR OTHERWISE, THAT THE LENDER WOULD NOT, IN THE EVENT OF SUCH LITIGATION, SEEK TO ENFORCE THIS WAIVER OF RIGHT TO JURY TRIAL PROVISION.
+This Note may be exchanged or transferred but only as provided in the Loan Agreement. THE ISSUER AND THE LENDER HEREBY KNOWINGLY, VOLUNTARILY, INTENTIONALLY, AND IRREVOCABLY WAIVE, TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, THE RIGHT EITHER OF THEM MAY HAVE TO A TRIAL BY JURY IN RESPECT TO ANY LITIGATION, WHETHER IN CONTRACT OR TORT, AT LAW OR IN EQUITY, BASED HEREON OR ARISING OUT OF, UNDER OR IN CONNECTION WITH THIS NOTE AND ANY OTHER DOCUMENT OR INSTRUMENT CONTEMPLATED TO BE EXECUTED IN CONJUNCTION WITH THIS NOTE, OR ANY COURSE OF CONDUCT, COURSE OF DEALING, STATEMENTS (WHETHER VERBAL OR WRITTEN) OR ACTIONS OF ANY PARTY HERETO. THIS PROVISION IS A MATERIAL INDUCEMENT FOR THE LENDER TO ENTER INTO OR ACCEPT THIS NOTE. FURTHER, THE ISSUER HEREBY CERTIFIES THAT NO REPRESENTATIVE OR AGENT OF THE LENDER, NOR THE LENDER'S COUNSEL, HAS REPRESENTED, EXPRESSLY OR OTHERWISE, THAT THE LENDER WOULD NOT, IN THE EVENT OF SUCH LITIGATION, SEEK TO ENFORCE THIS WAIVER OF RIGHT TO JURY TRIAL PROVISION.
 
 The Lender hereby notifies Issuer that pursuant to the requirements of the USA PATRIOT Act (Title III of Pub. L. 107-56 signed into law October 26, 2001), the Lender may be required to obtain, verify and record information that identifies the Issuer, which information includes the name and address of the Issuer and other information that will allow the Lender to identify the Issuer in accordance with the Act. All amounts received by the Lender shall be applied to expenses, late fees and interest before principal or in any other order as determined by the Lender, in its sole discretion, as permitted by law. Any provision of this Note which is prohibited or unenforceable shall be ineffective to the extent of such prohibition or unenforceability without invalidating the remaining provisions of this Note. No amendment, modification, termination or waiver of any provision of this Note, nor consent to any departure by the Issuer from any term of this Note, shall in any event be effective unless it complies fully with the requirements of such amendment, modification, termination or waiver as set forth in the Loan Agreement, and then such waiver or consent shall be effective only in the specific instance and for the specific purpose for which given.
 
@@ -1136,21 +1148,20 @@ It is hereby certified, recited and declared that all acts, conditions and prere
 
 IN WITNESS WHEREOF, the Issuer has caused this Note to be executed in its name as of the date hereinafter set forth.
 
-The date of this Note is [blank], 2020.
+The date of this Note is ___, 2020.
 
 HILLSBOROUGH COUNTY AVIATION AUTHORITY
 
-By: ______________________________
-
+By: ___
 Chairman
 
 Attested and Countersigned
 
+___
 Joseph W. Lopano, Chief Executive Officer
 
-______________________________
-Damian L. Brooke, Executive Vice President of Finance
-and Procurement
+___
+Damian L. Brooke, Executive Vice President of Finance and Procurement
 
 Exhibit A-1
 Page 4
@@ -1160,7 +1171,7 @@ Page 4
 **ADVANCES AND PAYMENTS**
 
 <table>
-<tr><td>Date</td><td>Amount<br>of Advance</td><td>Payments of<br>Principal</td><td>Unpaid Principal Balance of <u>Note</u></td><td>Name of Person Making <u>Notation</u></td></tr>
+<tr><td>Date</td><td>Amount of Advance</td><td>Payments of Principal</td><td>Unpaid Principal Balance of <u>Note</u></td><td>Name of Person Making <u>Notation</u></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
@@ -1194,9 +1205,9 @@ THIS NOTE IS SUBJECT TO TRANSFER RESTRICTIONS, MORE FULLY DESCRIBED IN THE LOAN 
 
 **TAXABLE SUBORDINATED REVENUE NOTE, SERIES 2020B**
 
-HILLSBOROUGH COUNTY AVIATION AUTHORITY (the “<u>Issuer</u>”), an independent special district created and existing pursuant to the laws of the State of Florida, for value received, promises to pay, but solely from the sources described below to the extent provided herein and in the hereinafter described Loan Agreement, to the order of Truist Bank, a North Carolina banking corporation or its registered assigns (together with any other registered owner of this Note, hereinafter, the “<u>Bank</u>”), at its Principal Office or any other office or at such place as the Lender may in writing designate, on the Commitment Termination Date, as defined in the Revolving Credit Agreement dated as of April 20, 2020, among the Issuer and the Lender (as such agreement may be amended, supplemented or otherwise modified from time to time, collectively the “<u>Loan Agreement</u>”), the lesser of the principal sum of $[blank] and the aggregate unpaid principal amount of all revolving loans made by the Lender to the Issuer pursuant to the Loan Agreement and represented by this Note (and excluding all Advances under its Tampa International Airport Tax-Exempt Subordinated Revenue Note, Series 2020A (the “<u>Series 2020A Tax-Exempt Note</u>”)) and not theretofore repaid, and any modifications, renewals, extensions or replacements thereof, without offset in lawful money of the United States of America in immediately available funds, and to pay interest from the date hereof on the principal amount thereof from time to time outstanding, in like funds, at said office, at the rate or rates per annum and payable on such dates as provided in the Loan Agreement. In the event of a conflict between any term or condition contained in this Note and in the Loan Agreement, such term or condition of the Loan Agreement shall control.
+HILLSBOROUGH COUNTY AVIATION AUTHORITY (the "<u>Issuer</u>"), an independent special district created and existing pursuant to the laws of the State of Florida, for value received, promises to pay, but solely from the sources described below to the extent provided herein and in the hereinafter described Loan Agreement, to the order of Truist Bank, a North Carolina banking corporation or its registered assigns (together with any other registered owner of this Note, hereinafter, the "<u>Bank</u>"), at its Principal Office or any other office or at such place as the Lender may in writing designate, on the Commitment Termination Date, as defined in the Revolving Credit Agreement dated as of April 20, 2020, among the Issuer and the Lender (as such agreement may be amended, supplemented or otherwise modified from time to time, collectively the "<u>Loan Agreement</u>"), the lesser of the principal sum of $___ and the aggregate unpaid principal amount of all revolving loans made by the Lender to the Issuer pursuant to the Loan Agreement and represented by this Note (and excluding all Advances under its Tampa International Airport Tax-Exempt Subordinated Revenue Note, Series 2020A (the "<u>Series 2020A Tax-Exempt Note</u>")) and not theretofore repaid, and any modifications, renewals, extensions or replacements thereof, without offset in lawful money of the United States of America in immediately available funds, and to pay interest from the date hereof on the principal amount thereof from time to time outstanding, in like funds, at said office, at the rate or rates per annum and payable on such dates as provided in the Loan Agreement. In the event of a conflict between any term or condition contained in this Note and in the Loan Agreement, such term or condition of the Loan Agreement shall control.
 
-All computations of interest and fees hereunder shall be made on the basis of a year of 365 days or 366 days in a leap year for the actual number of days (including the first day but excluding the last day) occurring in the period for which such interest or fees are payable (to the extent computed on the basis of days elapsed). This Note is issued pursuant to Resolution No. [blank]-[blank] of the Issuer adopted on [blank], 2020 (collectively, the "<u>Resolution</u>") and in
+All computations of interest and fees hereunder shall be made on the basis of a year of 365 days or 366 days in a leap year for the actual number of days (including the first day but excluding the last day) occurring in the period for which such interest or fees are payable (to the extent computed on the basis of days elapsed). This Note is issued pursuant to Resolution No. ___-___ of the Issuer adopted on ___________, 2020 (collectively, the "<u>Resolution</u>") and in
 
 Exhibit A-2
 
@@ -1227,9 +1238,7 @@ The Issuer to the extent permitted by law hereby waives presentment, demand, pro
 
 All terms, conditions and provisions of the Loan Agreement are by this reference thereto incorporated herein as a part of this Note.
 
-This Note may be exchanged or transferred but only as provided in the Loan Agreement.
-
-THE ISSUER AND THE LENDER HEREBY KNOWINGLY, VOLUNTARILY, INTENTIONALLY, AND IRREVOCABLY WAIVE, TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, THE RIGHT EITHER OF THEM MAY HAVE TO A TRIAL BY JURY IN RESPECT TO ANY LITIGATION, WHETHER IN CONTRACT OR TORT, AT LAW OR IN EQUITY, BASED HEREON OR ARISING OUT OF, UNDER OR IN CONNECTION WITH THIS NOTE AND ANY OTHER DOCUMENT OR INSTRUMENT CONTEMPLATED TO BE EXECUTED IN CONJUNCTION WITH THIS NOTE, OR ANY COURSE OF CONDUCT, COURSE OF DEALING, STATEMENTS (WHETHER VERBAL OR WRITTEN) OR ACTIONS OF ANY PARTY HERETO. THIS PROVISION IS A MATERIAL INDUCEMENT FOR THE LENDER TO ENTER INTO OR ACCEPT THIS NOTE. FURTHER, THE ISSUER HEREBY CERTIFIES THAT NO REPRESENTATIVE OR AGENT OF THE LENDER, NOR THE LENDER'S COUNSEL, HAS REPRESENTED, EXPRESSLY OR OTHERWISE, THAT THE LENDER WOULD NOT, IN THE EVENT OF SUCH LITIGATION, SEEK TO ENFORCE THIS WAIVER OF RIGHT TO JURY TRIAL PROVISION.
+This Note may be exchanged or transferred but only as provided in the Loan Agreement. THE ISSUER AND THE LENDER HEREBY KNOWINGLY, VOLUNTARILY, INTENTIONALLY, AND IRREVOCABLY WAIVE, TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, THE RIGHT EITHER OF THEM MAY HAVE TO A TRIAL BY JURY IN RESPECT TO ANY LITIGATION, WHETHER IN CONTRACT OR TORT, AT LAW OR IN EQUITY, BASED HEREON OR ARISING OUT OF, UNDER OR IN CONNECTION WITH THIS NOTE AND ANY OTHER DOCUMENT OR INSTRUMENT CONTEMPLATED TO BE EXECUTED IN CONJUNCTION WITH THIS NOTE, OR ANY COURSE OF CONDUCT, COURSE OF DEALING, STATEMENTS (WHETHER VERBAL OR WRITTEN) OR ACTIONS OF ANY PARTY HERETO. THIS PROVISION IS A MATERIAL INDUCEMENT FOR THE LENDER TO ENTER INTO OR ACCEPT THIS NOTE. FURTHER, THE ISSUER HEREBY CERTIFIES THAT NO REPRESENTATIVE OR AGENT OF THE LENDER, NOR THE LENDER'S COUNSEL, HAS REPRESENTED, EXPRESSLY OR OTHERWISE, THAT THE LENDER WOULD NOT, IN THE EVENT OF SUCH LITIGATION, SEEK TO ENFORCE THIS WAIVER OF RIGHT TO JURY TRIAL PROVISION.
 
 The Lender hereby notifies Issuer that pursuant to the requirements of the USA PATRIOT Act (Title III of Pub. L. 107-56 signed into law October 26, 2001), the Lender may be required to obtain, verify and record information that identifies the Issuer, which information includes the name and address of the Issuer and other information that will allow the Lender to identify the Issuer in accordance with the Act. All amounts received by the Lender shall be applied to expenses, late fees and interest before principal or in any other order as determined by the Lender, in its sole discretion, as permitted by law. Any provision of this Note which is prohibited or unenforceable shall be ineffective to the extent of such prohibition or unenforceability without invalidating the remaining provisions of this Note. No amendment, modification, termination or waiver of any provision of this Note, nor consent to any departure by the Issuer from any term of this Note, shall in any event be effective unless it complies fully with the requirements of such
 
@@ -1254,25 +1263,19 @@ IN WITNESS WHEREOF, the Issuer has caused this Note to be executed in its name a
 
 The date of this Note is [blank], 2020.
 
-HILLSBOROUGH COUNTY AVIATION
-AUTHORITY
+HILLSBOROUGH COUNTY AVIATION AUTHORITY
 
 (SEAL)
 
-By: ______________________________
-
+By: ____________________________________
 Chairman
 
 Attested and Countersigned
 
-
-
-_____________________________
+___
 Joseph W. Lopano, Chief Executive Officer
 
-———————————————————————————————
-Damian L. Brooke, Executive Vice President of Finance
-and Procurement
+Damian L. Brooke, Executive Vice President of Finance and Procurement
 
 Exhibit A-2
 Page 5
@@ -1305,7 +1308,7 @@ Page 6
 
 <!-- PAGE BREAK -->
 
-EXHIBIT “B-1”
+EXHIBIT "B-1"
 
 <u>NOTICE OF REVOLVING BORROWING UNDER</u>
 
@@ -1364,28 +1367,29 @@ Dated: ___
 
 HILLSBOROUGH COUNTY AVIATION AUTHORITY
 
-By:
-Name:
-Title:
+By:_______________________________________
+Name:_______________________________________
+Title:_______________________________________
 
 Exhibit B-1
 Page 2
 
 <!-- PAGE BREAK -->
 
-EXHIBIT “B-2”
+EXHIBIT "B-2"
 
 <u>NOTICE OF REVOLVING BORROWING UNDER</u>
 
 <u>SERIES 2020B TAXABLE NOTE</u>
 
-Pursuant to the Revolving Credit Agreement dated as of April 20, 2020, as amended, supplemented, restated, replaced, or otherwise modified from time to time (the “<u>Agreement</u>”; capitalized terms used but not defined herein shall have the meanings assigned in the Agreement); this represents the undersigned’s request for an Advance under the Agreement as follows:
+Pursuant to the Revolving Credit Agreement dated as of April 20, 2020, as amended, supplemented, restated, replaced, or otherwise modified from time to time (the "<u>Agreement</u>"; capitalized terms used but not defined herein shall have the meanings assigned in the Agreement); this represents the undersigned's request for an Advance under the Agreement as follows:
 
 - **Proposed Date of Advance**: [blank]
 
 - **$**: [blank] Aggregate Amount of Advance to be Drawn Down under Series 2020B Taxable Note
 
 The proceeds of the Advance are to be wired to the following account:
+
 ___
 
 The proceeds of the Advance are to be used for the following project or group of projects:
@@ -1419,22 +1423,22 @@ Dated: ___
 
 HILLSBOROUGH COUNTY AVIATION AUTHORITY
 
-By: ____________________________________________
-Name: ____________________________________________
-Title: ____________________________________________
+By:____________________________________
+Name:__________________________________
+Title:_________________________________
 
 Exhibit B-2
 Page 2
 
 <!-- PAGE BREAK -->
 
-EXHIBIT C
+# EXHIBIT C
 
 <u>AMENDMENTS TO THE TRUST AGREEMENT</u>
 
 The Lenders hereby consent to the Trust Agreement effective as of November 7, 2018, including the amendments thereto for which their consent is required to become effective as footnoted therein, and further consent to the amendments as outlined below:
 
-1.    The definition of “Qualified Hedge Agreement” is hereby amended in its entirety to read as follows (this amendment will become effective upon the consent of a majority of the holders of the Bonds outstanding; however, the Authority has elected to defer its effectiveness until a majority of the holders of the Subordinated Bonds have also consented to it):
+1. The definition of "Qualified Hedge Agreement" is hereby amended in its entirety to read as follows (this amendment will become effective upon the consent of a majority of the holders of the Bonds outstanding; however, the Authority has elected to defer its effectiveness until a majority of the holders of the Subordinated Bonds have also consented to it):
 
 "Qualified Hedge Agreement" shall mean any agreement evidenced by any form of master agreement published by the International Swaps and Derivatives Association, Inc., including any schedule thereto, any credit support annex thereto, and any confirmation(s), entered into by the Authority as a debt management tool with respect to the Bonds or a portion thereof issued hereunder such as an interest rate swap, collar, cap, or other functionally similar agreement, between the Authority and a counterparty meeting the Authority's criteria set forth in the Authority's then existing Derivatives Policy, whose long-term unsecured debt at the time of entering into such agreement is rated, or whose obligations are guaranteed by an entity whose long-term unsecured debt at the time of entering into such agreement is rated in one of the three (3) highest rating categories (without regard to gradations) by at least one (1) nationally recognized securities rating agency; provided that the Qualified Hedge Receipts to be paid by the counterparty to the Authority thereunder have been pledged to the payment of the Bonds.
 
@@ -1481,7 +1485,7 @@ Page 3
 
 <!-- PAGE BREAK -->
 
-5.        Section 12.01 of the Trust Agreement hereby amended in its entirety to read as follows (this amendment will become effective upon the consent of a majority of the holders of the Bonds outstanding):
+5. Section 12.01 of the Trust Agreement hereby amended in its entirety to read as follows (this amendment will become effective upon the consent of a majority of the holders of the Bonds outstanding):
 
 Section 12.01 <u>Defeasance</u>. If, when the Bonds, or any Series, maturity or portion thereof secured hereby shall have become due and payable in accordance with their terms or otherwise as provided in this Trust Agreement or shall have been duly called for redemption or irrevocable instructions to call such Bonds for redemption shall have been given by the Authority to the Trustee, the whole amount of the principal and the interest and the premium, if any, so due and payable upon such Bonds shall be paid, or sufficient moneys shall be held in trust or in escrow by the Trustee or the Paying Agents and irrevocably set aside for the payment or redemption of such Bonds which, when invested in direct obligations of the United States of America or other securities so designated by Supplemental Trust Agreement for such Bonds, maturing not later than the maturity or designated redemption dates of such principal, interest and redemption premiums, if any, will, together with the income realized on such investments, be sufficient to pay all such principal, interest and redemption premiums, if any, on such Bonds at their scheduled due dates, maturity dates and optional or mandatory redemption dates, then such Bonds shall be deemed paid and no longer be deemed Outstanding for purposes of this Trust Agreement, all liabilities of the Authority to the holders of such Bonds shall cease, terminate and be completely discharged and extinguished, and such Holders shall be entitled to payment of such Bonds solely from moneys and securities so deposited.
 
@@ -1489,7 +1493,7 @@ If all Bonds Outstanding hereunder shall be deemed paid pursuant to the foregoin
 
 6. The Purchaser and the holders of the 2020 Bonds, by acceptance of such Bonds, shall further be deemed to have consented to and approved the following amendment which will not become effective until the holders of all Bonds Outstanding have consented to and approved this amendment:
 
-“Reserve Requirement” shall mean:
+"Reserve Requirement" shall mean:
 
 (a) with respect to Bonds to be secured by the common Reserve Account in the Reserve Fund, an amount equal to the least of (i) the Maximum Annual Principal and Interest Requirement, calculated with respect to all Series of Bonds Outstanding hereunder that are secured by the common Reserve Account, (ii) 125% of the average Annual Principal and Interest Requirement, calculated with respect to all Series of Bonds
 
@@ -1507,13 +1511,13 @@ The calculation of the Reserve Requirement as to Bonds secured by the common Res
 
 (1) The term "Annual Interest and Principal Requirement" for a given Bond Year shall mean the sum of:
 
-   (i) The amount required to pay the interest coming due on Bonds during that Bond Year;
+(i) The amount required to pay the interest coming due on Bonds during that Bond Year;
 
-   (ii) The amount required to pay the principal of Serial Bonds in that Bond Year, and the principal of Term Bonds maturing in that Bond Year that are not included in the Sinking Fund Installments for such Term Bonds; and
+(ii) The amount required to pay the principal of Serial Bonds in that Bond Year, and the principal of Term Bonds maturing in that Bond Year that are not included in the Sinking Fund Installments for such Term Bonds; and
 
-   (iii) The Sinking Fund Installments for all series of Term Bonds for that Bond Year.
+(iii) The Sinking Fund Installments for all series of Term Bonds for that Bond Year.
 
-(2) The term “Maximum Annual Interest and Principal Requirement” shall mean, as of any particular date of calculation, the largest Annual Interest and Principal Requirement for any remaining Bond Year, except that with respect to any Bonds for which Sinking Fund Installments have been established, the amount of principal coming due on the final maturity date with respect to such Bonds shall be reduced by the aggregate principal amount of such Bonds that are to be redeemed from Sinking Fund Installments to be made in prior Bond Years.
+(2) The term "Maximum Annual Interest and Principal Requirement" shall mean, as of any particular date of calculation, the largest Annual Interest and Principal Requirement for any remaining Bond Year, except that with respect to any Bonds for which Sinking Fund Installments have been established, the amount of principal coming due on the final maturity date with respect to such Bonds shall be reduced by the aggregate principal amount of such Bonds that are to be redeemed from Sinking Fund Installments to be made in prior Bond Years.
 
 Exhibit C
 Page 5
@@ -1534,7 +1538,7 @@ During the performance of the Trust Agreement, Purchaser, for itself, as Agent a
 
 (i) Title VI of the Civil Rights Act of 1964 (42 U.S.C. § 2000d et seq., 78 stat. 252), (prohibits discrimination on the basis of race, color, national origin);
 
-(ii) 49 CFR part 21 (Non-discrimination In Federally-Assisted Programs of The Department of Transportation—Effectuation of Title VI of The Civil Rights Act of 1964);
+(ii) 49 CFR part 21 (Non-discrimination In Federally-Assisted Programs of The Department of Transportation-Effectuation of Title VI of The Civil Rights Act of 1964);
 
 (iii) The Uniform Relocation Assistance and Real Property Acquisition Policies Act of 1970, (42 U.S.C. § 4601), (prohibits unfair treatment of persons displaced or whose property has been acquired because of Federal or Federal-aid programs and projects);
 
@@ -1551,7 +1555,7 @@ Page 6
 
 (vii) The Civil Rights Restoration Act of 1987, (PL 100-209), (Broadened the scope, coverage and applicability of Title VI of the Civil Rights Act of 1964, The Age Discrimination Act of 1975 and Section 504 of the Rehabilitation Act of 1973, by expanding the definition of the terms "programs or activities" to include all of the programs or activities of the Federal-aid recipients, sub-recipients and contractors, whether such programs or activities are Federally funded or not);
 
-(viii) Titles II and III of the Americans with Disabilities Act of 1990, which prohibit discrimination on the basis of disability in the operation of public entities, public and private transportation systems, places of public accommodation, and certain testing entities (42 U.S.C. §§ 12131 – 12189) as implemented by Department of Transportation regulations at 49 CFR parts 37 and 38;
+(viii) Titles II and III of the Americans with Disabilities Act of 1990, which prohibit discrimination on the basis of disability in the operation of public entities, public and private transportation systems, places of public accommodation, and certain testing entities (42 U.S.C. §§ 12131 - 12189) as implemented by Department of Transportation regulations at 49 CFR parts 37 and 38;
 
 (ix) The Federal Aviation Administration's Non-discrimination statute (49 U.S.C. § 47123) (prohibits discrimination on the basis of race, color, national origin, and sex);
 
@@ -1583,7 +1587,8 @@ Section 14.09 <u>Compliance with Chapter 119, Florida Statutes Public Records La
 
 IF PURCHASER OR AGENT HAS QUESTIONS REGARDING THE APPLICATION OF CHAPTER 119, FLORIDA STATUTES, TO THE PURCHASER'S OR AGENT'S DUTY TO PROVIDE PUBLIC RECORDS RELATING TO THIS SUPPLEMENTAL TRUST AGREEMENT, CONTACT THE CUSTODIAN OF PUBLIC RECORDS AT (813) 870-8721,
 
-**[ADMCENTRALRECORDS@TAMPAAIRPORT.COM](mailto:ADMCENTRALRECORDS@TAMPAAIRPORT.COM)**, HILLSBOROUGH COUNTY AVIATION AUTHORITY, P.O. BOX 22287, TAMPA FL 33622.
+**[ADMCENTRALRECORDS@TAMPAAIRPORT.COM](mailto:ADMCENTRALRECORDS@TAMPAAIRPORT.COM)**,
+HILLSBOROUGH COUNTY AVIATION AUTHORITY, P.O. BOX 22287, TAMPA FL 33622.
 
 Exhibit C
 Page 8
@@ -1615,4 +1620,4 @@ EXHIBIT D
 
 #73156961_v8
 
-<!-- doc_id=parse-01m7rvdkft16re8y7dk9ec98ex -->
+<!-- doc_id=parse-01mad4w0c9544pqhck5zprcn18 -->

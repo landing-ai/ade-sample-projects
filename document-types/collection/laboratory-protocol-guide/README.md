@@ -22,9 +22,9 @@ time queued. Costs are the credits billed (`metadata.billing.total_credits`).
 
 | | DPT-3 Verity | DPT-3 Pro |
 |---|---|---|
-| Snapshot | `dpt-3-verity-20261111` | `dpt-3-pro-20261111` |
-| Output | [`runs/dpt-3-verity-20261111/`](runs/dpt-3-verity-20261111/) | [`runs/dpt-3-pro-20261111/`](runs/dpt-3-pro-20261111/) |
-| Processed (UTC) | 2026-11-19 03:14 | 2026-11-19 03:28 |
+| Snapshot | `dpt-3-verity-20261125` | `dpt-3-pro-20261111` |
+| Output | [`runs/dpt-3-verity-20261125/`](runs/dpt-3-verity-20261125/) | [`runs/dpt-3-pro-20261111/`](runs/dpt-3-pro-20261111/) |
+| Processed (UTC) | 2026-12-21 21:28 | 2026-12-21 20:48 |
 | Region | US | US |
 
 ### Parse accuracy
@@ -33,10 +33,10 @@ Word confidence is the `confidence` DPT-3 Verity reports on each word box.
 
 | | DPT-3 Verity | DPT-3 Pro |
 |---|---|---|
-| Characters returned | 53,863 | 52,595 |
-| Words under 0.95 confidence | 103 | n/a |
-| Words under 0.80 confidence | 57 | n/a |
-| Words under 0.50 confidence | 25 | n/a |
+| Characters returned | 28,290 | 42,097 |
+| Words under 0.95 confidence | 15 | n/a |
+| Words under 0.80 confidence | 6 | n/a |
+| Words under 0.50 confidence | 0 | n/a |
 | Accuracy | To come | To come |
 
 ### Parse speed
@@ -46,15 +46,15 @@ server load, so treat small differences between models as noise.
 
 | | DPT-3 Verity | DPT-3 Pro |
 |---|---|---|
-| Total | 19.2 s | 23.3 s |
-| Per page | 1.2 s | 1.5 s |
+| Total | 11.9 s | 17.4 s |
+| Per page | 0.7 s | 1.1 s |
 
 ### Parse cost
 
 | | DPT-3 Verity | DPT-3 Pro |
 |---|---|---|
-| Total | 7.8 credits | 21.2 credits |
-| Per page | 0.49 credits | 1.32 credits |
+| Total | 5.3 credits | 18.6 credits |
+| Per page | 0.33 credits | 1.16 credits |
 
 ## Extract performance
 
@@ -65,8 +65,8 @@ six.
 | | Verity markdown | Pro markdown |
 |---|---|---|
 | Snapshot | `extract-20261111` | `extract-20261111` |
-| Output | [`runs/dpt-3-verity-20261111/extract-20261111/`](runs/dpt-3-verity-20261111/extract-20261111/) | [`runs/dpt-3-pro-20261111/extract-20261111/`](runs/dpt-3-pro-20261111/extract-20261111/) |
-| Processed (UTC) | 2026-11-19 03:15 | 2026-11-19 03:28 |
+| Output | [`runs/dpt-3-verity-20261125/extract-20261111/`](runs/dpt-3-verity-20261125/extract-20261111/) | [`runs/dpt-3-pro-20261111/extract-20261111/`](runs/dpt-3-pro-20261111/extract-20261111/) |
+| Processed (UTC) | 2026-12-21 21:28 | 2026-12-21 20:49 |
 | Region | US | US |
 
 ### Extract accuracy
@@ -74,7 +74,7 @@ six.
 | | Verity markdown | Pro markdown |
 |---|---|---|
 | Fields requested | 19 | 19 |
-| Non-null fields returned | 19 | 19 |
+| Non-null fields returned | 13 | 19 |
 | Accuracy | To come | To come |
 
 ### Extract speed
@@ -84,17 +84,17 @@ server load, so treat small differences between models as noise.
 
 | | Verity markdown | Pro markdown |
 |---|---|---|
-| Total | 241.4 s | 141.4 s |
-| Per schema field (19) | 12.71 s | 7.44 s |
-| Per value returned | 2.30 s | 1.33 s |
+| Total | 111.5 s | 86.5 s |
+| Per schema field (19) | 5.87 s | 4.55 s |
+| Per value returned | 1.28 s | 0.82 s |
 
 ### Extract cost
 
 | | Verity markdown | Pro markdown |
 |---|---|---|
-| Total | 17.8 credits | 17.7 credits |
-| Per schema field (19) | 0.937 credits | 0.932 credits |
-| Per value returned | 0.170 credits | 0.167 credits |
+| Total | 12.2 credits | 15.5 credits |
+| Per schema field (19) | 0.642 credits | 0.816 credits |
+| Per value returned | 0.140 credits | 0.146 credits |
 
 ## Origin
 

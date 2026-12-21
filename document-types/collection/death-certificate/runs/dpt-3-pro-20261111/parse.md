@@ -17,7 +17,7 @@
 
 - **EVER IN ARMED FORCES**: NO
 
-**RESIDENCE ADDRESS:**
+- **RESIDENCE ADDRESS**: [blank]
 
 - **SURVIVING SPOUSE**: [blank]
 - **(IF WIFE, MAIDEN NAME)**: JYMIE J BRADLEY
@@ -37,9 +37,8 @@ Craig B. Ward
 
 State Registrar of Vital Statistics
 
-[seal: The Department of Health & Senior Services of Missouri]
+[seal: THE DEPARTMENT OF HEALTH & SENIOR SERVICES OF MISSOURI]
 
-THE REPRODUCTION OF THIS DOCUMENT IS PROHIBITED BY LAW.
-ANY ALTERATION OR ERASURE VOIDS THIS CERTIFICATION.
+THE REPRODUCTION OF THIS DOCUMENT IS PROHIBITED BY LAW. ANY ALTERATION OR ERASURE VOIDS THIS CERTIFICATION.
 
-<!-- doc_id=parse-01m7rvnpe1ttkh6ecyv5tqxxr5 -->
+<!-- doc_id=parse-01mad513nyegfwxrwrqdeks4db -->

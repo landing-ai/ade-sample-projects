@@ -2,10 +2,10 @@
   "extraction": {
     "borough_comments": "OK TO RENEW TCO FOR 90 DAYS FOR CELLAR, THRU FIFTH FLOORS TO INCLUE 5TH FLOOR TERRACE. POST ONE FIREGUARDS UNTIL FIRE ALARM IS SIGNED OFF",
     "building": {
-      "construction_classification": "2-A",
+      "construction_classification": "2-A (2014/2008 Code)",
       "dwelling_units": 0,
-      "height_feet": 75,
-      "occupancy_group": "E",
+      "height_feet": 75.0,
+      "occupancy_group": "E (2014/2008 Code)",
       "stories": 5
     },
     "certificate_type": "Temporary",
@@ -268,8 +268,8 @@
     "borough_comments": {
       "ranges": [
         {
-          "end": 2160,
-          "start": 2023
+          "end": 1832,
+          "start": 1695
         }
       ],
       "value": "OK TO RENEW TCO FOR 90 DAYS FOR CELLAR, THRU FIFTH FLOORS TO INCLUE 5TH FLOOR TERRACE. POST ONE FIREGUARDS UNTIL FIRE ALARM IS SIGNED OFF"
@@ -278,17 +278,17 @@
       "construction_classification": {
         "ranges": [
           {
-            "end": 1144,
-            "start": 1141
+            "end": 990,
+            "start": 970
           }
         ],
-        "value": "2-A"
+        "value": "2-A (2014/2008 Code)"
       },
       "dwelling_units": {
         "ranges": [
           {
-            "end": 1464,
-            "start": 1463
+            "end": 1186,
+            "start": 1185
           }
         ],
         "value": 0
@@ -296,26 +296,26 @@
       "height_feet": {
         "ranges": [
           {
-            "end": 1431,
-            "start": 1429
+            "end": 1155,
+            "start": 1131
           }
         ],
-        "value": 75
+        "value": 75.0
       },
       "occupancy_group": {
         "ranges": [
           {
-            "end": 1247,
-            "start": 1246
+            "end": 1056,
+            "start": 1038
           }
         ],
-        "value": "E"
+        "value": "E (2014/2008 Code)"
       },
       "stories": {
         "ranges": [
           {
-            "end": 1404,
-            "start": 1403
+            "end": 1130,
+            "start": 1129
           }
         ],
         "value": 5
@@ -324,8 +324,8 @@
     "certificate_type": {
       "ranges": [
         {
-          "end": 610,
-          "start": 601
+          "end": 764,
+          "start": 755
         }
       ],
       "value": "Temporary"
@@ -333,16 +333,8 @@
     "co_number": {
       "ranges": [
         {
-          "end": 2386,
-          "start": 2373
-        },
-        {
-          "end": 4514,
-          "start": 4484
-        },
-        {
-          "end": 6584,
-          "start": 6554
+          "end": 98,
+          "start": 85
         }
       ],
       "value": "220152652T005"
@@ -350,8 +342,8 @@
     "effective_date": {
       "ranges": [
         {
-          "end": 719,
-          "start": 693
+          "end": 797,
+          "start": 765
         }
       ],
       "value": "2019-04-16"
@@ -359,8 +351,8 @@
     "expiration_date": {
       "ranges": [
         {
-          "end": 867,
-          "start": 840
+          "end": 831,
+          "start": 798
         }
       ],
       "value": "2019-07-15"
@@ -369,8 +361,8 @@
       {
         "ranges": [
           {
-            "end": 1541,
-            "start": 1524
+            "end": 1238,
+            "start": 1221
           }
         ],
         "value": "Fire alarm system"
@@ -378,8 +370,8 @@
       {
         "ranges": [
           {
-            "end": 1559,
-            "start": 1543
+            "end": 1256,
+            "start": 1240
           }
         ],
         "value": "Sprinkler system"
@@ -390,18 +382,6 @@
         {
           "end": 20,
           "start": 7
-        },
-        {
-          "end": 2309,
-          "start": 2288
-        },
-        {
-          "end": 4437,
-          "start": 4416
-        },
-        {
-          "end": 6509,
-          "start": 6488
         }
       ],
       "value": "NYC Buildings"
@@ -409,8 +389,8 @@
     "legal_limitations": {
       "ranges": [
         {
-          "end": 1811,
-          "start": 1807
+          "end": 1406,
+          "start": 1402
         }
       ],
       "value": "None"
@@ -418,8 +398,8 @@
     "outstanding_requirements": {
       "ranges": [
         {
-          "end": 1929,
-          "start": 1927
+          "end": 1534,
+          "start": 1532
         }
       ],
       "value": 18
@@ -429,8 +409,8 @@
         "description": {
           "ranges": [
             {
-              "end": 2921,
-              "start": 2861
+              "end": 2612,
+              "start": 2552
             }
           ],
           "value": "MECHANCIAL ROOM, ELECTRIC ROOM, GAS/WATER ROOM, UTILITY ROOM"
@@ -438,8 +418,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 2800,
-              "start": 2797
+              "end": 2491,
+              "start": 2488
             }
           ],
           "value": "CEL"
@@ -451,8 +431,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 2821,
-              "start": 2819
+              "end": 2512,
+              "start": 2510
             }
           ],
           "value": "OG"
@@ -460,8 +440,8 @@
         "max_persons": {
           "ranges": [
             {
-              "end": 2810,
-              "start": 2809
+              "end": 2501,
+              "start": 2500
             }
           ],
           "value": 3
@@ -469,8 +449,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 2833,
-              "start": 2830
+              "end": 2524,
+              "start": 2521
             }
           ],
           "value": "F-2"
@@ -478,8 +458,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 2852,
-              "start": 2851
+              "end": 2543,
+              "start": 2542
             }
           ],
           "value": "3"
@@ -489,8 +469,8 @@
         "description": {
           "ranges": [
             {
-              "end": 3002,
-              "start": 2999
+              "end": 2693,
+              "start": 2690
             }
           ],
           "value": "N/A"
@@ -498,8 +478,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 2943,
-              "start": 2940
+              "end": 2634,
+              "start": 2631
             }
           ],
           "value": "CEL"
@@ -511,8 +491,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 2963,
-              "start": 2961
+              "end": 2654,
+              "start": 2652
             }
           ],
           "value": "OG"
@@ -534,8 +514,8 @@
         "description": {
           "ranges": [
             {
-              "end": 3116,
-              "start": 3089
+              "end": 2807,
+              "start": 2780
             }
           ],
           "value": "BICYCLE STORAGE FOR 9 BIKES"
@@ -543,8 +523,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 3024,
-              "start": 3021
+              "end": 2715,
+              "start": 2712
             }
           ],
           "value": "001"
@@ -552,8 +532,8 @@
         "floor_to": {
           "ranges": [
             {
-              "end": 3024,
-              "start": 3021
+              "end": 2715,
+              "start": 2712
             }
           ],
           "value": "001"
@@ -561,8 +541,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 3049,
-              "start": 3046
+              "end": 2740,
+              "start": 2737
             }
           ],
           "value": "120"
@@ -574,8 +554,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 3061,
-              "start": 3058
+              "end": 2752,
+              "start": 2749
             }
           ],
           "value": "S-2"
@@ -583,8 +563,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 3080,
-              "start": 3079
+              "end": 2771,
+              "start": 2770
             }
           ],
           "value": "3"
@@ -594,8 +574,8 @@
         "description": {
           "ranges": [
             {
-              "end": 3214,
-              "start": 3204
+              "end": 2905,
+              "start": 2895
             }
           ],
           "value": "CLASSROOMS"
@@ -603,8 +583,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 3138,
-              "start": 3135
+              "end": 2829,
+              "start": 2826
             }
           ],
           "value": "001"
@@ -612,8 +592,8 @@
         "floor_to": {
           "ranges": [
             {
-              "end": 3138,
-              "start": 3135
+              "end": 2829,
+              "start": 2826
             }
           ],
           "value": "001"
@@ -621,8 +601,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 3166,
-              "start": 3163
+              "end": 2857,
+              "start": 2854
             }
           ],
           "value": "120"
@@ -630,8 +610,8 @@
         "max_persons": {
           "ranges": [
             {
-              "end": 3154,
-              "start": 3151
+              "end": 2845,
+              "start": 2842
             }
           ],
           "value": 234
@@ -639,8 +619,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 3176,
-              "start": 3175
+              "end": 2867,
+              "start": 2866
             }
           ],
           "value": "E"
@@ -648,8 +628,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 3195,
-              "start": 3194
+              "end": 2886,
+              "start": 2885
             }
           ],
           "value": "3"
@@ -659,8 +639,8 @@
         "description": {
           "ranges": [
             {
-              "end": 3361,
-              "start": 3302
+              "end": 3052,
+              "start": 2993
             }
           ],
           "value": "KINDERGARTEN AND PRE-KINDERGARTEN (BATHROOMS IN CLASSROOMS)"
@@ -668,8 +648,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 3236,
-              "start": 3233
+              "end": 2927,
+              "start": 2924
             }
           ],
           "value": "001"
@@ -677,8 +657,8 @@
         "floor_to": {
           "ranges": [
             {
-              "end": 3236,
-              "start": 3233
+              "end": 2927,
+              "start": 2924
             }
           ],
           "value": "001"
@@ -686,8 +666,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 3264,
-              "start": 3261
+              "end": 2955,
+              "start": 2952
             }
           ],
           "value": "120"
@@ -695,8 +675,8 @@
         "max_persons": {
           "ranges": [
             {
-              "end": 3252,
-              "start": 3249
+              "end": 2943,
+              "start": 2940
             }
           ],
           "value": 203
@@ -704,8 +684,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 3274,
-              "start": 3273
+              "end": 2965,
+              "start": 2964
             }
           ],
           "value": "E"
@@ -713,8 +693,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 3293,
-              "start": 3292
+              "end": 2984,
+              "start": 2983
             }
           ],
           "value": "3"
@@ -724,8 +704,8 @@
         "description": {
           "ranges": [
             {
-              "end": 3454,
-              "start": 3447
+              "end": 3145,
+              "start": 3138
             }
           ],
           "value": "KITCHEN"
@@ -733,8 +713,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 3383,
-              "start": 3380
+              "end": 3074,
+              "start": 3071
             }
           ],
           "value": "001"
@@ -742,8 +722,8 @@
         "floor_to": {
           "ranges": [
             {
-              "end": 3383,
-              "start": 3380
+              "end": 3074,
+              "start": 3071
             }
           ],
           "value": "001"
@@ -751,8 +731,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 3409,
-              "start": 3406
+              "end": 3100,
+              "start": 3097
             }
           ],
           "value": "120"
@@ -760,8 +740,8 @@
         "max_persons": {
           "ranges": [
             {
-              "end": 3397,
-              "start": 3396
+              "end": 3088,
+              "start": 3087
             }
           ],
           "value": 3
@@ -769,8 +749,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 3419,
-              "start": 3418
+              "end": 3110,
+              "start": 3109
             }
           ],
           "value": "E"
@@ -778,8 +758,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 3438,
-              "start": 3437
+              "end": 3129,
+              "start": 3128
             }
           ],
           "value": "3"
@@ -789,8 +769,8 @@
         "description": {
           "ranges": [
             {
-              "end": 3571,
-              "start": 3541
+              "end": 3262,
+              "start": 3232
             }
           ],
           "value": "STAFF OFFICES, CONFERENCE ROOM"
@@ -798,8 +778,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 3476,
-              "start": 3473
+              "end": 3167,
+              "start": 3164
             }
           ],
           "value": "001"
@@ -807,8 +787,8 @@
         "floor_to": {
           "ranges": [
             {
-              "end": 3476,
-              "start": 3473
+              "end": 3167,
+              "start": 3164
             }
           ],
           "value": "001"
@@ -816,8 +796,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 3503,
-              "start": 3500
+              "end": 3194,
+              "start": 3191
             }
           ],
           "value": "120"
@@ -825,8 +805,8 @@
         "max_persons": {
           "ranges": [
             {
-              "end": 3491,
-              "start": 3489
+              "end": 3182,
+              "start": 3180
             }
           ],
           "value": 18
@@ -834,8 +814,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 3513,
-              "start": 3512
+              "end": 3204,
+              "start": 3203
             }
           ],
           "value": "E"
@@ -843,8 +823,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 3532,
-              "start": 3531
+              "end": 3223,
+              "start": 3222
             }
           ],
           "value": "3"
@@ -854,8 +834,8 @@
         "description": {
           "ranges": [
             {
-              "end": 3714,
-              "start": 3661
+              "end": 3405,
+              "start": 3352
             }
           ],
           "value": "MULTI-PURPOSE ROOM (UNCONCENTRATED TABLES AND CHAIRS)"
@@ -863,8 +843,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 3593,
-              "start": 3590
+              "end": 3284,
+              "start": 3281
             }
           ],
           "value": "001"
@@ -872,8 +852,8 @@
         "floor_to": {
           "ranges": [
             {
-              "end": 3593,
-              "start": 3590
+              "end": 3284,
+              "start": 3281
             }
           ],
           "value": "001"
@@ -881,8 +861,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 3621,
-              "start": 3618
+              "end": 3312,
+              "start": 3309
             }
           ],
           "value": "120"
@@ -890,8 +870,8 @@
         "max_persons": {
           "ranges": [
             {
-              "end": 3609,
-              "start": 3606
+              "end": 3300,
+              "start": 3297
             }
           ],
           "value": 253
@@ -899,8 +879,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 3633,
-              "start": 3630
+              "end": 3324,
+              "start": 3321
             }
           ],
           "value": "A-3"
@@ -908,8 +888,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 3652,
-              "start": 3651
+              "end": 3343,
+              "start": 3342
             }
           ],
           "value": "3"
@@ -919,8 +899,8 @@
         "description": {
           "ranges": [
             {
-              "end": 3812,
-              "start": 3803
+              "end": 3503,
+              "start": 3494
             }
           ],
           "value": "CAFETERIA"
@@ -928,8 +908,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 3736,
-              "start": 3733
+              "end": 3427,
+              "start": 3424
             }
           ],
           "value": "001"
@@ -937,8 +917,8 @@
         "floor_to": {
           "ranges": [
             {
-              "end": 3736,
-              "start": 3733
+              "end": 3427,
+              "start": 3424
             }
           ],
           "value": "001"
@@ -946,8 +926,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 3763,
-              "start": 3760
+              "end": 3454,
+              "start": 3451
             }
           ],
           "value": "120"
@@ -955,8 +935,8 @@
         "max_persons": {
           "ranges": [
             {
-              "end": 3751,
-              "start": 3749
+              "end": 3442,
+              "start": 3440
             }
           ],
           "value": 84
@@ -964,8 +944,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 3775,
-              "start": 3772
+              "end": 3466,
+              "start": 3463
             }
           ],
           "value": "A-3"
@@ -973,8 +953,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 3794,
-              "start": 3793
+              "end": 3485,
+              "start": 3484
             }
           ],
           "value": "3"
@@ -984,8 +964,8 @@
         "description": {
           "ranges": [
             {
-              "end": 3910,
-              "start": 3898
+              "end": 3601,
+              "start": 3589
             }
           ],
           "value": "STAFF LOUNGE"
@@ -993,8 +973,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 3834,
-              "start": 3831
+              "end": 3525,
+              "start": 3522
             }
           ],
           "value": "001"
@@ -1002,8 +982,8 @@
         "floor_to": {
           "ranges": [
             {
-              "end": 3834,
-              "start": 3831
+              "end": 3525,
+              "start": 3522
             }
           ],
           "value": "001"
@@ -1011,8 +991,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 3860,
-              "start": 3857
+              "end": 3551,
+              "start": 3548
             }
           ],
           "value": "120"
@@ -1020,8 +1000,8 @@
         "max_persons": {
           "ranges": [
             {
-              "end": 3848,
-              "start": 3847
+              "end": 3539,
+              "start": 3538
             }
           ],
           "value": 4
@@ -1029,8 +1009,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 3870,
-              "start": 3869
+              "end": 3561,
+              "start": 3560
             }
           ],
           "value": "E"
@@ -1038,8 +1018,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 3889,
-              "start": 3888
+              "end": 3580,
+              "start": 3579
             }
           ],
           "value": "3"
@@ -1049,8 +1029,8 @@
         "description": {
           "ranges": [
             {
-              "end": 4075,
-              "start": 3998
+              "end": 3766,
+              "start": 3689
             }
           ],
           "value": "STORAGE CLOSETS, GARBAGE ROOM, WALK-IN BOX, WALK-IN FREEZER, JANITOR'S CLOSET"
@@ -1058,8 +1038,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 3932,
-              "start": 3929
+              "end": 3623,
+              "start": 3620
             }
           ],
           "value": "001"
@@ -1067,8 +1047,8 @@
         "floor_to": {
           "ranges": [
             {
-              "end": 3932,
-              "start": 3929
+              "end": 3623,
+              "start": 3620
             }
           ],
           "value": "001"
@@ -1076,8 +1056,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 3958,
-              "start": 3955
+              "end": 3649,
+              "start": 3646
             }
           ],
           "value": "120"
@@ -1085,8 +1065,8 @@
         "max_persons": {
           "ranges": [
             {
-              "end": 3946,
-              "start": 3945
+              "end": 3637,
+              "start": 3636
             }
           ],
           "value": 3
@@ -1094,8 +1074,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 3970,
-              "start": 3967
+              "end": 3661,
+              "start": 3658
             }
           ],
           "value": "S-2"
@@ -1103,8 +1083,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 3989,
-              "start": 3988
+              "end": 3680,
+              "start": 3679
             }
           ],
           "value": "3"
@@ -1114,8 +1094,8 @@
         "description": {
           "ranges": [
             {
-              "end": 4173,
-              "start": 4163
+              "end": 3864,
+              "start": 3854
             }
           ],
           "value": "CLASSROOMS"
@@ -1123,8 +1103,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 4097,
-              "start": 4094
+              "end": 3788,
+              "start": 3785
             }
           ],
           "value": "002"
@@ -1132,8 +1112,8 @@
         "floor_to": {
           "ranges": [
             {
-              "end": 4097,
-              "start": 4094
+              "end": 3788,
+              "start": 3785
             }
           ],
           "value": "002"
@@ -1141,8 +1121,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 4125,
-              "start": 4122
+              "end": 3816,
+              "start": 3813
             }
           ],
           "value": "100"
@@ -1150,8 +1130,8 @@
         "max_persons": {
           "ranges": [
             {
-              "end": 4113,
-              "start": 4110
+              "end": 3804,
+              "start": 3801
             }
           ],
           "value": 565
@@ -1159,8 +1139,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 4135,
-              "start": 4134
+              "end": 3826,
+              "start": 3825
             }
           ],
           "value": "E"
@@ -1168,8 +1148,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 4154,
-              "start": 4153
+              "end": 3845,
+              "start": 3844
             }
           ],
           "value": "3"
@@ -1179,8 +1159,8 @@
         "description": {
           "ranges": [
             {
-              "end": 4267,
-              "start": 4260
+              "end": 3958,
+              "start": 3951
             }
           ],
           "value": "LIBRARY"
@@ -1188,8 +1168,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 4195,
-              "start": 4192
+              "end": 3886,
+              "start": 3883
             }
           ],
           "value": "002"
@@ -1197,8 +1177,8 @@
         "floor_to": {
           "ranges": [
             {
-              "end": 4195,
-              "start": 4192
+              "end": 3886,
+              "start": 3883
             }
           ],
           "value": "002"
@@ -1206,8 +1186,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 4222,
-              "start": 4219
+              "end": 3913,
+              "start": 3910
             }
           ],
           "value": "100"
@@ -1215,8 +1195,8 @@
         "max_persons": {
           "ranges": [
             {
-              "end": 4210,
-              "start": 4208
+              "end": 3901,
+              "start": 3899
             }
           ],
           "value": 17
@@ -1224,8 +1204,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 4232,
-              "start": 4231
+              "end": 3923,
+              "start": 3922
             }
           ],
           "value": "E"
@@ -1233,8 +1213,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 4251,
-              "start": 4250
+              "end": 3942,
+              "start": 3941
             }
           ],
           "value": "3"
@@ -1244,8 +1224,8 @@
         "description": {
           "ranges": [
             {
-              "end": 5052,
-              "start": 4995
+              "end": 4713,
+              "start": 4656
             }
           ],
           "value": "STORAGE CLOSET, JANITORS CLOSET, IT ROOM. MECHANICAL ROOM"
@@ -1253,8 +1233,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 4929,
-              "start": 4926
+              "end": 4590,
+              "start": 4587
             }
           ],
           "value": "002"
@@ -1262,8 +1242,8 @@
         "floor_to": {
           "ranges": [
             {
-              "end": 4929,
-              "start": 4926
+              "end": 4590,
+              "start": 4587
             }
           ],
           "value": "002"
@@ -1271,8 +1251,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 4955,
-              "start": 4952
+              "end": 4616,
+              "start": 4613
             }
           ],
           "value": "100"
@@ -1280,8 +1260,8 @@
         "max_persons": {
           "ranges": [
             {
-              "end": 4943,
-              "start": 4942
+              "end": 4604,
+              "start": 4603
             }
           ],
           "value": 4
@@ -1289,8 +1269,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 4967,
-              "start": 4964
+              "end": 4628,
+              "start": 4625
             }
           ],
           "value": "S-2"
@@ -1298,8 +1278,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 4986,
-              "start": 4985
+              "end": 4647,
+              "start": 4646
             }
           ],
           "value": "3"
@@ -1309,8 +1289,8 @@
         "description": {
           "ranges": [
             {
-              "end": 5151,
-              "start": 5142
+              "end": 4812,
+              "start": 4803
             }
           ],
           "value": "GYMNASIUM"
@@ -1318,8 +1298,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 5074,
-              "start": 5071
+              "end": 4735,
+              "start": 4732
             }
           ],
           "value": "002"
@@ -1327,8 +1307,8 @@
         "floor_to": {
           "ranges": [
             {
-              "end": 5074,
-              "start": 5071
+              "end": 4735,
+              "start": 4732
             }
           ],
           "value": "002"
@@ -1336,8 +1316,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 5102,
-              "start": 5099
+              "end": 4763,
+              "start": 4760
             }
           ],
           "value": "100"
@@ -1345,8 +1325,8 @@
         "max_persons": {
           "ranges": [
             {
-              "end": 5090,
-              "start": 5087
+              "end": 4751,
+              "start": 4748
             }
           ],
           "value": 245
@@ -1354,8 +1334,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 5114,
-              "start": 5111
+              "end": 4775,
+              "start": 4772
             }
           ],
           "value": "A-3"
@@ -1363,8 +1343,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 5133,
-              "start": 5132
+              "end": 4794,
+              "start": 4793
             }
           ],
           "value": "3"
@@ -1374,8 +1354,8 @@
         "description": {
           "ranges": [
             {
-              "end": 5288,
-              "start": 5239
+              "end": 4949,
+              "start": 4900
             }
           ],
           "value": "STORAGE CLOSET, JANITOR'S CLOSET, MECHANICAL ROOM"
@@ -1383,8 +1363,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 5173,
-              "start": 5170
+              "end": 4834,
+              "start": 4831
             }
           ],
           "value": "003"
@@ -1392,8 +1372,8 @@
         "floor_to": {
           "ranges": [
             {
-              "end": 5173,
-              "start": 5170
+              "end": 4834,
+              "start": 4831
             }
           ],
           "value": "003"
@@ -1401,8 +1381,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 5199,
-              "start": 5196
+              "end": 4860,
+              "start": 4857
             }
           ],
           "value": "100"
@@ -1410,8 +1390,8 @@
         "max_persons": {
           "ranges": [
             {
-              "end": 5187,
-              "start": 5186
+              "end": 4848,
+              "start": 4847
             }
           ],
           "value": 1
@@ -1419,8 +1399,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 5211,
-              "start": 5208
+              "end": 4872,
+              "start": 4869
             }
           ],
           "value": "S-2"
@@ -1428,8 +1408,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 5230,
-              "start": 5229
+              "end": 4891,
+              "start": 4890
             }
           ],
           "value": "3"
@@ -1439,8 +1419,8 @@
         "description": {
           "ranges": [
             {
-              "end": 5396,
-              "start": 5378
+              "end": 5057,
+              "start": 5039
             }
           ],
           "value": "MULTI-PURPOSE ROOM"
@@ -1448,8 +1428,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 5310,
-              "start": 5307
+              "end": 4971,
+              "start": 4968
             }
           ],
           "value": "003"
@@ -1457,8 +1437,8 @@
         "floor_to": {
           "ranges": [
             {
-              "end": 5310,
-              "start": 5307
+              "end": 4971,
+              "start": 4968
             }
           ],
           "value": "003"
@@ -1466,8 +1446,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 5338,
-              "start": 5335
+              "end": 4999,
+              "start": 4996
             }
           ],
           "value": "100"
@@ -1475,8 +1455,8 @@
         "max_persons": {
           "ranges": [
             {
-              "end": 5326,
-              "start": 5323
+              "end": 4987,
+              "start": 4984
             }
           ],
           "value": 427
@@ -1484,8 +1464,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 5350,
-              "start": 5347
+              "end": 5011,
+              "start": 5008
             }
           ],
           "value": "A-3"
@@ -1493,8 +1473,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 5369,
-              "start": 5368
+              "end": 5030,
+              "start": 5029
             }
           ],
           "value": "3"
@@ -1504,8 +1484,8 @@
         "description": {
           "ranges": [
             {
-              "end": 5494,
-              "start": 5484
+              "end": 5155,
+              "start": 5145
             }
           ],
           "value": "CLASSROOMS"
@@ -1513,8 +1493,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 5418,
-              "start": 5415
+              "end": 5079,
+              "start": 5076
             }
           ],
           "value": "003"
@@ -1522,8 +1502,8 @@
         "floor_to": {
           "ranges": [
             {
-              "end": 5418,
-              "start": 5415
+              "end": 5079,
+              "start": 5076
             }
           ],
           "value": "003"
@@ -1531,8 +1511,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 5446,
-              "start": 5443
+              "end": 5107,
+              "start": 5104
             }
           ],
           "value": "100"
@@ -1540,8 +1520,8 @@
         "max_persons": {
           "ranges": [
             {
-              "end": 5434,
-              "start": 5431
+              "end": 5095,
+              "start": 5092
             }
           ],
           "value": 153
@@ -1549,8 +1529,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 5456,
-              "start": 5455
+              "end": 5117,
+              "start": 5116
             }
           ],
           "value": "E"
@@ -1558,8 +1538,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 5475,
-              "start": 5474
+              "end": 5136,
+              "start": 5135
             }
           ],
           "value": "3"
@@ -1569,8 +1549,8 @@
         "description": {
           "ranges": [
             {
-              "end": 5615,
-              "start": 5580
+              "end": 5276,
+              "start": 5241
             }
           ],
           "value": "STAFF OFFICES & CONFERENCE ROOM"
@@ -1578,8 +1558,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 5516,
-              "start": 5513
+              "end": 5177,
+              "start": 5174
             }
           ],
           "value": "003"
@@ -1587,8 +1567,8 @@
         "floor_to": {
           "ranges": [
             {
-              "end": 5516,
-              "start": 5513
+              "end": 5177,
+              "start": 5174
             }
           ],
           "value": "003"
@@ -1596,8 +1576,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 5542,
-              "start": 5539
+              "end": 5203,
+              "start": 5200
             }
           ],
           "value": "100"
@@ -1605,8 +1585,8 @@
         "max_persons": {
           "ranges": [
             {
-              "end": 5530,
-              "start": 5529
+              "end": 5191,
+              "start": 5190
             }
           ],
           "value": 5
@@ -1614,8 +1594,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 5552,
-              "start": 5551
+              "end": 5213,
+              "start": 5212
             }
           ],
           "value": "E"
@@ -1623,8 +1603,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 5571,
-              "start": 5570
+              "end": 5232,
+              "start": 5231
             }
           ],
           "value": "3"
@@ -1634,8 +1614,8 @@
         "description": {
           "ranges": [
             {
-              "end": 5713,
-              "start": 5703
+              "end": 5374,
+              "start": 5364
             }
           ],
           "value": "CLASSROOMS"
@@ -1643,8 +1623,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 5637,
-              "start": 5634
+              "end": 5298,
+              "start": 5295
             }
           ],
           "value": "004"
@@ -1652,8 +1632,8 @@
         "floor_to": {
           "ranges": [
             {
-              "end": 5637,
-              "start": 5634
+              "end": 5298,
+              "start": 5295
             }
           ],
           "value": "004"
@@ -1661,8 +1641,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 5665,
-              "start": 5662
+              "end": 5326,
+              "start": 5323
             }
           ],
           "value": "100"
@@ -1670,8 +1650,8 @@
         "max_persons": {
           "ranges": [
             {
-              "end": 5653,
-              "start": 5650
+              "end": 5314,
+              "start": 5311
             }
           ],
           "value": 303
@@ -1679,8 +1659,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 5675,
-              "start": 5674
+              "end": 5336,
+              "start": 5335
             }
           ],
           "value": "E"
@@ -1688,8 +1668,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 5694,
-              "start": 5693
+              "end": 5355,
+              "start": 5354
             }
           ],
           "value": "3"
@@ -1699,8 +1679,8 @@
         "description": {
           "ranges": [
             {
-              "end": 5807,
-              "start": 5800
+              "end": 5468,
+              "start": 5461
             }
           ],
           "value": "LIBRARY"
@@ -1708,8 +1688,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 5735,
-              "start": 5732
+              "end": 5396,
+              "start": 5393
             }
           ],
           "value": "004"
@@ -1717,8 +1697,8 @@
         "floor_to": {
           "ranges": [
             {
-              "end": 5735,
-              "start": 5732
+              "end": 5396,
+              "start": 5393
             }
           ],
           "value": "004"
@@ -1726,8 +1706,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 5762,
-              "start": 5759
+              "end": 5423,
+              "start": 5420
             }
           ],
           "value": "100"
@@ -1735,8 +1715,8 @@
         "max_persons": {
           "ranges": [
             {
-              "end": 5750,
-              "start": 5748
+              "end": 5411,
+              "start": 5409
             }
           ],
           "value": 15
@@ -1744,8 +1724,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 5772,
-              "start": 5771
+              "end": 5433,
+              "start": 5432
             }
           ],
           "value": "E"
@@ -1753,8 +1733,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 5791,
-              "start": 5790
+              "end": 5452,
+              "start": 5451
             }
           ],
           "value": "3"
@@ -1764,8 +1744,8 @@
         "description": {
           "ranges": [
             {
-              "end": 5933,
-              "start": 5895
+              "end": 5594,
+              "start": 5556
             }
           ],
           "value": "JANITOR'S CLOSET & MECHANICAL ROOM"
@@ -1773,8 +1753,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 5829,
-              "start": 5826
+              "end": 5490,
+              "start": 5487
             }
           ],
           "value": "004"
@@ -1782,8 +1762,8 @@
         "floor_to": {
           "ranges": [
             {
-              "end": 5829,
-              "start": 5826
+              "end": 5490,
+              "start": 5487
             }
           ],
           "value": "004"
@@ -1791,8 +1771,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 5855,
-              "start": 5852
+              "end": 5516,
+              "start": 5513
             }
           ],
           "value": "100"
@@ -1800,8 +1780,8 @@
         "max_persons": {
           "ranges": [
             {
-              "end": 5843,
-              "start": 5842
+              "end": 5504,
+              "start": 5503
             }
           ],
           "value": 1
@@ -1809,8 +1789,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 5867,
-              "start": 5864
+              "end": 5528,
+              "start": 5525
             }
           ],
           "value": "S-2"
@@ -1818,8 +1798,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 5886,
-              "start": 5885
+              "end": 5547,
+              "start": 5546
             }
           ],
           "value": "3"
@@ -1829,8 +1809,8 @@
         "description": {
           "ranges": [
             {
-              "end": 6037,
-              "start": 6020
+              "end": 5698,
+              "start": 5681
             }
           ],
           "value": "ACCESSORY TERRACE"
@@ -1838,8 +1818,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 5955,
-              "start": 5952
+              "end": 5616,
+              "start": 5613
             }
           ],
           "value": "005"
@@ -1847,8 +1827,8 @@
         "floor_to": {
           "ranges": [
             {
-              "end": 5955,
-              "start": 5952
+              "end": 5616,
+              "start": 5613
             }
           ],
           "value": "005"
@@ -1856,8 +1836,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 5982,
-              "start": 5979
+              "end": 5643,
+              "start": 5640
             }
           ],
           "value": "100"
@@ -1865,8 +1845,8 @@
         "max_persons": {
           "ranges": [
             {
-              "end": 5970,
-              "start": 5968
+              "end": 5631,
+              "start": 5629
             }
           ],
           "value": 72
@@ -1874,8 +1854,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 5992,
-              "start": 5991
+              "end": 5653,
+              "start": 5652
             }
           ],
           "value": "E"
@@ -1883,8 +1863,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 6011,
-              "start": 6010
+              "end": 5672,
+              "start": 5671
             }
           ],
           "value": "3"
@@ -1894,8 +1874,8 @@
         "description": {
           "ranges": [
             {
-              "end": 6135,
-              "start": 6125
+              "end": 5796,
+              "start": 5786
             }
           ],
           "value": "CLASSROOMS"
@@ -1903,8 +1883,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 6059,
-              "start": 6056
+              "end": 5720,
+              "start": 5717
             }
           ],
           "value": "005"
@@ -1912,8 +1892,8 @@
         "floor_to": {
           "ranges": [
             {
-              "end": 6059,
-              "start": 6056
+              "end": 5720,
+              "start": 5717
             }
           ],
           "value": "005"
@@ -1921,8 +1901,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 6087,
-              "start": 6084
+              "end": 5748,
+              "start": 5745
             }
           ],
           "value": "100"
@@ -1930,8 +1910,8 @@
         "max_persons": {
           "ranges": [
             {
-              "end": 6075,
-              "start": 6072
+              "end": 5736,
+              "start": 5733
             }
           ],
           "value": 261
@@ -1939,8 +1919,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 6097,
-              "start": 6096
+              "end": 5758,
+              "start": 5757
             }
           ],
           "value": "E"
@@ -1948,8 +1928,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 6116,
-              "start": 6115
+              "end": 5777,
+              "start": 5776
             }
           ],
           "value": "3"
@@ -1959,8 +1939,8 @@
         "description": {
           "ranges": [
             {
-              "end": 6239,
-              "start": 6223
+              "end": 5900,
+              "start": 5884
             }
           ],
           "value": "JANITOR'S CLOSET"
@@ -1968,8 +1948,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 6157,
-              "start": 6154
+              "end": 5818,
+              "start": 5815
             }
           ],
           "value": "005"
@@ -1977,8 +1957,8 @@
         "floor_to": {
           "ranges": [
             {
-              "end": 6157,
-              "start": 6154
+              "end": 5818,
+              "start": 5815
             }
           ],
           "value": "005"
@@ -1986,8 +1966,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 6183,
-              "start": 6180
+              "end": 5844,
+              "start": 5841
             }
           ],
           "value": "100"
@@ -1995,8 +1975,8 @@
         "max_persons": {
           "ranges": [
             {
-              "end": 6171,
-              "start": 6170
+              "end": 5832,
+              "start": 5831
             }
           ],
           "value": 1
@@ -2004,8 +1984,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 6195,
-              "start": 6192
+              "end": 5856,
+              "start": 5853
             }
           ],
           "value": "S-2"
@@ -2013,8 +1993,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 6214,
-              "start": 6213
+              "end": 5875,
+              "start": 5874
             }
           ],
           "value": "3"
@@ -2024,8 +2004,8 @@
         "description": {
           "ranges": [
             {
-              "end": 6364,
-              "start": 6322
+              "end": 6025,
+              "start": 5983
             }
           ],
           "value": "ELEVATOR MACHINE ROOM AND MECHANICAL UNITS"
@@ -2033,8 +2013,8 @@
         "floor_from": {
           "ranges": [
             {
-              "end": 6261,
-              "start": 6258
+              "end": 5922,
+              "start": 5919
             }
           ],
           "value": "ROF"
@@ -2046,8 +2026,8 @@
         "live_load_psf": {
           "ranges": [
             {
-              "end": 6282,
-              "start": 6279
+              "end": 5943,
+              "start": 5940
             }
           ],
           "value": "100"
@@ -2059,8 +2039,8 @@
         "occupancy_group": {
           "ranges": [
             {
-              "end": 6294,
-              "start": 6291
+              "end": 5955,
+              "start": 5952
             }
           ],
           "value": "S-1"
@@ -2068,8 +2048,8 @@
         "zoning_use_group": {
           "ranges": [
             {
-              "end": 6313,
-              "start": 6312
+              "end": 5974,
+              "start": 5973
             }
           ],
           "value": "3"
@@ -2080,8 +2060,8 @@
       "address": {
         "ranges": [
           {
-            "end": 659,
-            "start": 638
+            "end": 583,
+            "start": 562
           }
         ],
         "value": "192 EAST 151ST STREET"
@@ -2089,8 +2069,8 @@
       "bin": {
         "ranges": [
           {
-            "end": 783,
-            "start": 776
+            "end": 635,
+            "start": 628
           }
         ],
         "value": "2001065"
@@ -2098,8 +2078,8 @@
       "block": {
         "ranges": [
           {
-            "end": 574,
-            "start": 569
+            "end": 661,
+            "start": 656
           }
         ],
         "value": "02348"
@@ -2116,8 +2096,8 @@
       "building_type": {
         "ranges": [
           {
-            "end": 831,
-            "start": 807
+            "end": 730,
+            "start": 706
           }
         ],
         "value": "Altered to comply as new"
@@ -2133,22 +2113,22 @@
       }
     }
   },
-  "markdown": "[logo: NYC Buildings]\n\nPage 1 of 4\n\n*Certificate of Occupancy*\n\n- **CO Number**: 2220152652T005\n\nThis certifies that the premises described herein conforms substantially to the approved plans and specifications and to the requirements of all applicable laws, rules and regulations for the uses and occupancies specified. No change of use or occupancy shall be made unless a new Certificate of Occupancy is issued. *This document or a copy shall be available for inspection at the building at all reasonable times.*\n\n<table>\n<tr><td>Borough: Bronx</td><td>Block Number: 02348</td><td>Certificate Type: Temporary</td></tr>\n<tr><td>Address: 192 EAST 151ST STREET</td><td>Lot Number(s): 5</td><td>Effective Date: 04/16/2019</td></tr>\n<tr><td>Building Identification Number (BIN): 2001065</td><td>Building Type: Altered to comply as new</td><td>Expiration Date: 07/15/2019</td></tr>\n</table>\n\n<table>\n<tr><td></td><td colspan=\"3\">This building is subject to this Building Code:</td></tr>\n<tr><td></td><td colspan=\"2\">For zoning lot metes &amp; bounds, please see BISWeb.</td><td></td></tr>\n<tr><td>B.</td><td>Construction classification:</td><td>2-A</td><td>(2014/2008 Code)</td></tr>\n<tr><td></td><td>Building Occupancy Group classification:</td><td>E</td><td>(2014/2008 Code)</td></tr>\n<tr><td></td><td>Multiple Dwelling Law Classification:</td><td>None</td><td></td></tr>\n<tr><td></td><td>No. of stories: 5</td><td>Height in feet: 75</td><td>No. of dwelling units: 0</td></tr>\n<tr><td>C.</td><td>Fire Protection Equipment:<br>Fire alarm system, Sprinkler system</td><td></td><td></td></tr>\n<tr><td>D.</td><td>Type and number of open spaces:<br>None associated with this filing.</td><td></td><td></td></tr>\n<tr><td>E.</td><td colspan=\"2\">**This Certificate is issued with the following legal limitations:**<br>None</td><td></td></tr>\n</table>\n\n**Outstanding requirements for obtaining Final Certificate of Occupancy:**\n\nThere are 18 outstanding requirements. Please refer to BISWeb for further detail.\n\n**Borough Comments:**\n\nOK TO RENEW TCO FOR 90 DAYS FOR CELLAR, THRU FIFTH FLOORS TO INCLUE 5TH FLOOR TERRACE. POST ONE FIREGUARDS UNTIL FIRE ALARM IS SIGNED OFF\n\n[signature]\n\nBorough Commissioner\n\n[signature]\n\nActing\n\nCommissioner\n\n*DOCUMENT CONTINUES ON NEXT PAGE*\n\n<!-- PAGE BREAK -->\n\n[logo: NYC Buildings]\n\n***Certificate of Occupancy***\n\nPage 2 of 4\n\n- **CO Number**: 220152652T005\n\n<table>\n<tr><td colspan=\"7\">Permissible Use and Occupancy</td></tr>\n<tr><td colspan=\"7\">All Building Code occupancy group designations below are 2008 designations.</td></tr>\n<tr><td>Floor<br>From To</td><td>Maximum persons permitted</td><td>Live load lbs per sq. ft.</td><td>Building Code occupancy group</td><td>Dwelling or Rooming Units</td><td>Zoning use group</td><td>Description of use</td></tr>\n<tr><td>CEL</td><td>3</td><td>OG</td><td>F-2</td><td></td><td>3</td><td>MECHANCIAL ROOM, ELECTRIC ROOM, GAS/WATER ROOM, UTILITY ROOM</td></tr>\n<tr><td>CEL</td><td></td><td>OG</td><td></td><td></td><td></td><td>N/A</td></tr>\n<tr><td>001 001</td><td></td><td>120</td><td>S-2</td><td></td><td>3</td><td>BICYCLE STORAGE FOR 9 BIKES</td></tr>\n<tr><td>001 001</td><td>234</td><td>120</td><td>E</td><td></td><td>3</td><td>CLASSROOMS</td></tr>\n<tr><td>001 001</td><td>203</td><td>120</td><td>E</td><td></td><td>3</td><td>KINDERGARTEN AND PRE-KINDERGARTEN (BATHROOMS IN CLASSROOMS)</td></tr>\n<tr><td>001 001</td><td>3</td><td>120</td><td>E</td><td></td><td>3</td><td>KITCHEN</td></tr>\n<tr><td>001 001</td><td>18</td><td>120</td><td>E</td><td></td><td>3</td><td>STAFF OFFICES, CONFERENCE ROOM</td></tr>\n<tr><td>001 001</td><td>253</td><td>120</td><td>A-3</td><td></td><td>3</td><td>MULTI-PURPOSE ROOM (UNCONCENTRATED TABLES AND CHAIRS)</td></tr>\n<tr><td>001 001</td><td>84</td><td>120</td><td>A-3</td><td></td><td>3</td><td>CAFETERIA</td></tr>\n<tr><td>001 001</td><td>4</td><td>120</td><td>E</td><td></td><td>3</td><td>STAFF LOUNGE</td></tr>\n<tr><td>001 001</td><td>3</td><td>120</td><td>S-2</td><td></td><td>3</td><td>STORAGE CLOSETS, GARBAGE ROOM, WALK-IN BOX, WALK-IN FREEZER, JANITOR'S CLOSET</td></tr>\n<tr><td>002 002</td><td>565</td><td>100</td><td>E</td><td></td><td>3</td><td>CLASSROOMS</td></tr>\n<tr><td>002 002</td><td>17</td><td>100</td><td>E</td><td></td><td>3</td><td>LIBRARY</td></tr>\n</table>\n\n[signature]\n\nBorough Commissioner\n\n[signature]\n**Acting**\nCommissioner\n\n*DOCUMENT CONTINUES ON NEXT PAGE*\n\n<!-- PAGE BREAK -->\n\n[logo: NYC Buildings]\n\nPage 3 of 4\n\n***Certificate of Occupancy***\n\n- **CO Number**: 220152652T005\n\n<table>\n<tr><td colspan=\"7\">**Permissible Use and Occupancy**</td></tr>\n<tr><td colspan=\"7\">All Building Code occupancy group designations below are 2008 designations.</td></tr>\n<tr><td>Floor From To</td><td>Maximum persons permitted</td><td>Live load lbs per sq. ft.</td><td>Building Code occupancy group</td><td>Dwelling or Rooming Units</td><td>Zoning use group</td><td>Description of use</td></tr>\n<tr><td>002 002</td><td>4</td><td>100</td><td>S-2</td><td></td><td>3</td><td>STORAGE CLOSET, JANITORS CLOSET, IT ROOM. MECHANICAL ROOM</td></tr>\n<tr><td>002 002</td><td>245</td><td>100</td><td>A-3</td><td></td><td>3</td><td>GYMNASIUM</td></tr>\n<tr><td>003 003</td><td>1</td><td>100</td><td>S-2</td><td></td><td>3</td><td>STORAGE CLOSET, JANITOR'S CLOSET, MECHANICAL ROOM</td></tr>\n<tr><td>003 003</td><td>427</td><td>100</td><td>A-3</td><td></td><td>3</td><td>MULTI-PURPOSE ROOM</td></tr>\n<tr><td>003 003</td><td>153</td><td>100</td><td>E</td><td></td><td>3</td><td>CLASSROOMS</td></tr>\n<tr><td>003 003</td><td>5</td><td>100</td><td>E</td><td></td><td>3</td><td>STAFF OFFICES &amp; CONFERENCE ROOM</td></tr>\n<tr><td>004 004</td><td>303</td><td>100</td><td>E</td><td></td><td>3</td><td>CLASSROOMS</td></tr>\n<tr><td>004 004</td><td>15</td><td>100</td><td>E</td><td></td><td>3</td><td>LIBRARY</td></tr>\n<tr><td>004 004</td><td>1</td><td>100</td><td>S-2</td><td></td><td>3</td><td>JANITOR'S CLOSET &amp; MECHANICAL ROOM</td></tr>\n<tr><td>005 005</td><td>72</td><td>100</td><td>E</td><td></td><td>3</td><td>ACCESSORY TERRACE</td></tr>\n<tr><td>005 005</td><td>261</td><td>100</td><td>E</td><td></td><td>3</td><td>CLASSROOMS</td></tr>\n<tr><td>005 005</td><td>1</td><td>100</td><td>S-2</td><td></td><td>3</td><td>JANITOR'S CLOSET</td></tr>\n<tr><td>ROF</td><td></td><td>100</td><td>S-1</td><td></td><td>3</td><td>ELEVATOR MACHINE ROOM AND MECHANICAL UNITS</td></tr>\n</table>\n\n[signature]\nBorough Commissioner\n\n[signature]\n\n*DOCUMENT CONTINUES ON NEXT PAGE*\n\n<!-- PAGE BREAK -->\n\n[logo: NYC Buildings]\n\nPage 4 of 4\n\n# *Certificate of Occupancy*\n\n- **CO Number**: 220152652T005\n\nEND OF SECTION\n\n[signature]\n\nBorough Commissioner\n\n[signature]\n\n**Acting**\n\nCommissioner\n\n*END OF DOCUMENT*\n\n220152652/005  4/16/2019 2:40:15 PM\n\n<!-- doc_id=parse-01m7rtrk5swpfwgfdt20ynz2z8 -->",
+  "markdown": "[logo: NYC Buildings]\n\nPage 1 of 4\n\n***Certificate of Occupancy***\n\n- **CO Number**: 220152652T005\n\nThis certifies that the premises described herein conforms substantially to the approved plans and specifications and to the requirements of all applicable laws, rules and regulations for the uses and occupancies specified. No change of use or occupancy shall be made unless a new Certificate of Occupancy is issued. *This document or a copy shall be available for inspection at the building at all reasonable times.*\n\n**A.** - **Borough**: Bronx\n- **Address**: 192 EAST 151ST STREET\n- **Building Identification Number (BIN)**: 2001065\n- **Block Number**: 02348\n- **Lot Number(s)**: 5\n- **Building Type**: Altered to comply as new\n- **Certificate Type**: Temporary\n- **Effective Date**: 04/16/2019\n- **Expiration Date**: 07/15/2019\n\nThis building is subject to this Building Code:\n\n*For zoning lot metes & bounds, please see BISWeb.*\n\n- **Construction classification**: 2-A (2014/2008 Code)\n- **Building Occupancy Group classification**: E (2014/2008 Code)\n- **Multiple Dwelling Law Classification**: None\n\n- **No. of stories**: 5\n- **Height in feet**: 75\n- **No. of dwelling units**: 0\n\n- **Fire Protection Equipment**: Fire alarm system, Sprinkler system\n\n- **Type and number of open spaces**: None associated with this filing.\n\n- **This Certificate is issued with the following legal limitations**: None\n\n<table>\n<tr><td>Outstanding requirements for obtaining Final Certificate of Occupancy:</td><td></td></tr>\n<tr><td>There are 18 outstanding requirements. Please refer to BISWeb for further detail.</td><td></td></tr>\n<tr><td colspan=\"2\">**Borough Comments:**</td></tr>\n<tr><td colspan=\"2\">OK TO RENEW TCO FOR 90 DAYS FOR CELLAR, THRU FIFTH FLOORS TO INCLUE 5TH FLOOR TERRACE. POST ONE FIREGUARDS UNTIL FIRE ALARM IS SIGNED OFF</td></tr>\n</table>\n\n[signature]\n\nBorough Commissioner\n\n[signature]\n**Acting**\nCommissioner\n\n*DOCUMENT CONTINUES ON NEXT PAGE*\n\n<!-- PAGE BREAK -->\n\n[logo: NYC Buildings]\n\n# *Certificate of Occupancy*\n\nPage 2 of 4\n\n- **CO Number**: 220152652T005\n\n<table>\n<tr><td colspan=\"7\">Permissible Use and Occupancy</td></tr>\n<tr><td colspan=\"7\">All Building Code occupancy group designations below are 2008 designations.</td></tr>\n<tr><td>Floor<br>From To</td><td>Maximum persons permitted</td><td>Live load lbs per sq. ft.</td><td>Building Code occupancy group</td><td>Dwelling or Rooming Units</td><td>Zoning use group</td><td>Description of use</td></tr>\n<tr><td>CEL</td><td>3</td><td>OG</td><td>F-2</td><td></td><td>3</td><td>MECHANCIAL ROOM, ELECTRIC ROOM, GAS/WATER ROOM, UTILITY ROOM</td></tr>\n<tr><td>CEL</td><td></td><td>OG</td><td></td><td></td><td></td><td>N/A</td></tr>\n<tr><td>001 001</td><td></td><td>120</td><td>S-2</td><td></td><td>3</td><td>BICYCLE STORAGE FOR 9 BIKES</td></tr>\n<tr><td>001 001</td><td>234</td><td>120</td><td>E</td><td></td><td>3</td><td>CLASSROOMS</td></tr>\n<tr><td>001 001</td><td>203</td><td>120</td><td>E</td><td></td><td>3</td><td>KINDERGARTEN AND PRE-KINDERGARTEN (BATHROOMS IN CLASSROOMS)</td></tr>\n<tr><td>001 001</td><td>3</td><td>120</td><td>E</td><td></td><td>3</td><td>KITCHEN</td></tr>\n<tr><td>001 001</td><td>18</td><td>120</td><td>E</td><td></td><td>3</td><td>STAFF OFFICES, CONFERENCE ROOM</td></tr>\n<tr><td>001 001</td><td>253</td><td>120</td><td>A-3</td><td></td><td>3</td><td>MULTI-PURPOSE ROOM (UNCONCENTRATED TABLES AND CHAIRS)</td></tr>\n<tr><td>001 001</td><td>84</td><td>120</td><td>A-3</td><td></td><td>3</td><td>CAFETERIA</td></tr>\n<tr><td>001 001</td><td>4</td><td>120</td><td>E</td><td></td><td>3</td><td>STAFF LOUNGE</td></tr>\n<tr><td>001 001</td><td>3</td><td>120</td><td>S-2</td><td></td><td>3</td><td>STORAGE CLOSETS, GARBAGE ROOM, WALK-IN BOX, WALK-IN FREEZER, JANITOR'S CLOSET</td></tr>\n<tr><td>002 002</td><td>565</td><td>100</td><td>E</td><td></td><td>3</td><td>CLASSROOMS</td></tr>\n<tr><td>002 002</td><td>17</td><td>100</td><td>E</td><td></td><td>3</td><td>LIBRARY</td></tr>\n</table>\n\n[signature]\n\n[signature]\nActing\nCommissioner\n\n*DOCUMENT CONTINUES ON NEXT PAGE*\n\n<!-- PAGE BREAK -->\n\n[logo: NYC Buildings]\n\nPage 3 of 4\n\n***Certificate of Occupancy***\n\n- **CO Number**: 220152652T005\n\n<table>\n<tr><td colspan=\"7\">Permissible Use and Occupancy</td></tr>\n<tr><td colspan=\"7\">All Building Code occupancy group designations below are 2008 designations.</td></tr>\n<tr><td>Floor From To</td><td>Maximum persons permitted</td><td>Live load lbs per sq. ft.</td><td>Building Code occupancy group</td><td>Dwelling or Rooming Units</td><td>Zoning use group</td><td>Description of use</td></tr>\n<tr><td>002 002</td><td>4</td><td>100</td><td>S-2</td><td></td><td>3</td><td>STORAGE CLOSET, JANITORS CLOSET, IT ROOM. MECHANICAL ROOM</td></tr>\n<tr><td>002 002</td><td>245</td><td>100</td><td>A-3</td><td></td><td>3</td><td>GYMNASIUM</td></tr>\n<tr><td>003 003</td><td>1</td><td>100</td><td>S-2</td><td></td><td>3</td><td>STORAGE CLOSET, JANITOR'S CLOSET, MECHANICAL ROOM</td></tr>\n<tr><td>003 003</td><td>427</td><td>100</td><td>A-3</td><td></td><td>3</td><td>MULTI-PURPOSE ROOM</td></tr>\n<tr><td>003 003</td><td>153</td><td>100</td><td>E</td><td></td><td>3</td><td>CLASSROOMS</td></tr>\n<tr><td>003 003</td><td>5</td><td>100</td><td>E</td><td></td><td>3</td><td>STAFF OFFICES &amp; CONFERENCE ROOM</td></tr>\n<tr><td>004 004</td><td>303</td><td>100</td><td>E</td><td></td><td>3</td><td>CLASSROOMS</td></tr>\n<tr><td>004 004</td><td>15</td><td>100</td><td>E</td><td></td><td>3</td><td>LIBRARY</td></tr>\n<tr><td>004 004</td><td>1</td><td>100</td><td>S-2</td><td></td><td>3</td><td>JANITOR'S CLOSET &amp; MECHANICAL ROOM</td></tr>\n<tr><td>005 005</td><td>72</td><td>100</td><td>E</td><td></td><td>3</td><td>ACCESSORY TERRACE</td></tr>\n<tr><td>005 005</td><td>261</td><td>100</td><td>E</td><td></td><td>3</td><td>CLASSROOMS</td></tr>\n<tr><td>005 005</td><td>1</td><td>100</td><td>S-2</td><td></td><td>3</td><td>JANITOR'S CLOSET</td></tr>\n<tr><td>ROF</td><td></td><td>100</td><td>S-1</td><td></td><td>3</td><td>ELEVATOR MACHINE ROOM AND MECHANICAL UNITS</td></tr>\n</table>\n\n[signature]\n\nBorough Commissioner\n\n[signature]\n**Acting**\nCommissioner\n\n*DOCUMENT CONTINUES ON NEXT PAGE*\n\n<!-- PAGE BREAK -->\n\n[logo: NYC Buildings]\n\nPage 4 of 4\n\n***Certificate of Occupancy***\n\n- **CO Number**: 220152652T005\n\nEND OF SECTION\n\n[signature]\n\nBorough Commissioner\n\n[signature]\n**Acting**\nCommissioner\n\n*END OF DOCUMENT*\n\n220152652/005  4/16/2019 2:40:15 PM\n\n<!-- doc_id=parse-01mad4nac0d5jggbg2hecznbgs -->",
   "metadata": {
-    "job_id": "extract-01m7rts28pvtd33n5at4s6yd2s",
+    "job_id": "extract-01mad4nrp3s7k9edpt8znwwp69",
     "version": null,
     "model_version": "extract-20261111",
-    "duration_ms": 435092,
-    "doc_id": "parse-01m7rtrk5swpfwgfdt20ynz2z8",
+    "duration_ms": 58685,
+    "doc_id": "parse-01mad4nac0d5jggbg2hecznbgs",
     "credit_usage": 0.0,
     "billing": {
       "service_tier": "standard",
-      "total_credits": 6.5,
+      "total_credits": 6.4,
       "input_markdown_chars": null,
       "output_extraction_chars": null
     },
-    "input_markdown_chars": 6780,
-    "output_extraction_chars": 5047,
+    "input_markdown_chars": 6466,
+    "output_extraction_chars": 5083,
     "range_units": "unicode_codepoints",
     "openapi_spec": "https://api.ade.landing.ai/openapi.json",
     "filename": "inline_markdown.md",

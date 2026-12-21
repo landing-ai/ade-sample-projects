@@ -1,4 +1,4 @@
-# 2023 NIRO EX TOURING
+**2023 NIRO EX TOURING**
 - **MODEL/OPT.CODE**: G4252 / 017
 - **EXTERIOR COLOR**: CITYSCAPE GREEN
 - **INTERIOR COLOR**: MEDIUM GRAY
@@ -18,7 +18,7 @@ Electronic Parking Brake w/ Auto Hold
 Forward Collision-Avoidance Assist - Cyclist/Jct Turning
 Blind-Spot Collision Warning
 Rear Cross-Traffic Collision-Avoidance Assist
-Lane Follow Assist
+Lane Following Assist
 Safe Exit Warning
 Smart Cruise Control w/Stop & Go
 Parking Distance Warning - Reverse
@@ -32,7 +32,7 @@ Electronic Stability Control
 **INTERIOR, COMFORT & CONVENIENCE**
 10.25" Touchscreen w/Navi, Android Auto & Apple CarPlay
 Kia Connect w/ Free 12-Mo. Trial.* Where Available**
-SIRIUSXM<sup>®</sup> w/Free 3-Mo. Subscription*
+SIRIUSXM® w/Free 3-Mo. Subscription*
 Rear View Camera with Dynamic Guidelines
 Smart Key w/ Push Button & Remote Start
 Wireless Phone Charger
@@ -80,7 +80,7 @@ Tire Mobility Kit (Spare Tire Not Included)
 <tr><td>Cargo Tray for 2-Level</td><td>$115.00</td></tr>
 <tr><td>MSRP INCLUDING OPTIONS</td><td>$ 31,970.00</td></tr>
 <tr><td>INLAND FREIGHT AND HANDLING</td><td>$ 1,325.00</td></tr>
-<tr><td>TOTAL MANUFACTURER'S SUGGESTED RETAIL PRICE</td><td>$ 33,295.00</td></tr>
+<tr><td>TOTAL MANUFACTURER'S SUGGESTED RETAIL PRICE ▶</td><td>$ 33,295.00</td></tr>
 </table>
 
 *Additional terms and conditions apply.
@@ -90,36 +90,40 @@ Tire Mobility Kit (Spare Tire Not Included)
 NOTE: When you purchase this vehicle, Kia America, Inc. collects personal information you provide to the dealership. For information on our collection and use of personal information and your rights, please see our Privacy Policy on www.kia.com.
 
 TOTAL ADDITIONAL WEIGHT: 13.1
-
 [barcode]
 
-<figure type="ILLUSTRATION"><description>A black, stylized wordmark logo reading "KIA" in bold angular sans-serif letterforms on a plain white background. The letters are formed from sharp, slanted, interlocking strokes with a flat, blocky geometric construction, centered horizontally in the image.</description></figure>
+[logo: KIA]
 
-**EPA DOT** **Fuel Economy and Environment** Gasoline Vehicle
+**EPA DOT** **Fuel Economy and Environment** **Gasoline Vehicle**
 
 - **Fuel Economy**: 49 MPG combined city/hwy
 - **MPG**: SMALL STATION WAGONS range from 16 to 120 MPG. The best vehicle rates 132 MPGe.
-- **City**: 53
-- **Highway**: 45
-- **2.0 gallons per 100 miles**
+- 53 city
+- 45 highway
+- 2.0 gallons per 100 miles
 - **You save**: $3,500 in fuel costs over 5 years compared to the average new vehicle.
 
 - **Annual fuel cost**: $900
 
-- **Fuel Economy & Greenhouse Gas Rating** (tailpipe only): 8 (1 to 10, Best)
+**Fuel Economy & Greenhouse Gas Rating** (tailpipe only)
 
-- **Smog Rating** (tailpipe only): 7 (1 to 10, Best)
+- 1 ... 8 ... 10 Best
+
+**Smog Rating** (tailpipe only)
+
+- 1 ... 7 ... 10 Best
 
 This vehicle emits 181 grams CO<sub>2</sub> per mile. The best emits 0 grams per mile (tailpipe only). Producing and distributing fuel also create emissions; learn more at fueleconomy.gov.
 
+<figure type="DIAGRAM">
 Actual results will vary for many reasons, including driving conditions and how you drive and maintain your vehicle. The average new vehicle gets 28 MPG and costs $8,000 to fuel over 5 years. Cost estimates are based on 15,000 miles per year at $ 2.95 per gallon. MPGe is miles per gasoline gallon equivalent. Vehicle emissions are a significant cause of climate change and smog.
-**fueleconomy.gov**
+
+fueleconomy.gov
 Calculate personalized estimates and compare vehicles
-[logo: United States Environmental Protection Agency]
-[logo: U.S. Department of Transportation]
-[logo: Department of Energy]
-[qr code]
 Smartphone QR Code
+
+<description>Fuel economy label strip. Three round government seals sit at the lower right, and a QR code is at the far right with "Smartphone QR Code" running vertically beside it.</description>
+</figure>
 
 # GOVERNMENT 5-STAR SAFETY RATINGS
 
@@ -127,25 +131,17 @@ Smartphone QR Code
 
 Based on the combined rating of frontal, side and rollover. Should ONLY be compared to other vehicles of similar size and weight.
 
----
-
-**Frontal Crash** | Driver | Not Rated
-
-**Frontal Crash** | Passenger | Not Rated
+- **Frontal Crash**: Driver - Not Rated
+- **Frontal Crash**: Passenger - Not Rated
 
 Based on the risk of injury in a frontal impact. Should ONLY be compared to other vehicles of similar size and weight.
 
----
-
-**Side Crash** | Front seat | Not Rated
-
-**Side Crash** | Rear seat | Not Rated
+- **Side Crash**: Front seat - Not Rated
+- **Side Crash**: Rear seat - Not Rated
 
 Star ratings based on the risk of [illegible] side impact.
 
----
-
-**Rollover** | Not Rated
+- **Rollover**: Not Rated
 
 Star ratings based on the risk of rollover in a single-vehicle crash.
 
@@ -159,15 +155,14 @@ Manufacturer's suggested retail price includes Manufacturer's recommended pre-de
 
 FOR VEHICLES IN THIS CAR LINE U.S./CANADIAN PARTS CONTENT: 1 %
 
-MAJOR SOURCES OF FOREIGN PARTS: KOREA: 90%
+- **MAJOR SOURCES OF FOREIGN PARTS**: KOREA: 90%
 
 NOTE: PARTS CONTENT DOES NOT INCLUDE FINAL ASSEMBLY, DISTRIBUTION, OR OTHER NON-PARTS COSTS.
 
-FOR THIS VEHICLE FINAL ASSEMBLY POINT: HWASUNG, KOREA
+- **FOR THIS VEHICLE FINAL ASSEMBLY POINT**: HWASUNG, KOREA
 
-COUNTRY OF ORIGIN
-
+- **COUNTRY OF ORIGIN**
 - **ENGINE**: KOREA
 - **TRANSMISSION**: KOREA
 
-<!-- doc_id=parse-01m7rzbqwvv0fgxy8revrqay8z -->
+<!-- doc_id=parse-01mad6r7tgaep5zm030py49e4y -->

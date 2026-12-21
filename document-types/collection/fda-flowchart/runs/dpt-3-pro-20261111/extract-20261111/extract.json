@@ -49,34 +49,16 @@
             "question": "Is it a change from a device labeled for single use only to a device labeled as reusable?"
           },
           {
+            "if_no": "A3",
+            "if_yes": "New 510(k) (If only adding a contraindication, submit CBE 510(k))",
+            "node_id": "A2",
+            "question": "Does the change add or delete a contraindication?"
+          },
+          {
             "if_no": "A1.3",
             "if_yes": "New 510(k)",
             "node_id": "A1.2",
             "question": "Is it a change from Rx to over the counter OTC use?"
-          },
-          {
-            "if_no": "A1.4",
-            "if_yes": "Documentation",
-            "node_id": "A1.3",
-            "question": "Is it a change to the device name or to solely improve readability or clarity?"
-          },
-          {
-            "if_no": "A1.5",
-            "if_yes": "New 510(k)",
-            "node_id": "A1.4",
-            "question": "Does the change describe a new disease, condition, or pt pop that the device is intended in diagnosing, treating, preventing, curing or mitigating?"
-          },
-          {
-            "if_no": "Documentation",
-            "if_yes": "New 510(k)",
-            "node_id": "A1.5",
-            "question": "Does a risk-based assessment identify any new risks or significantly modified existing risks"
-          },
-          {
-            "if_no": "A3",
-            "if_yes": "New 510(k)",
-            "node_id": "A2",
-            "question": "Does the change add or delete a contraindication?"
           },
           {
             "if_no": "A4",
@@ -89,6 +71,24 @@
             "if_yes": "A1",
             "node_id": "A4",
             "question": "Could it affect the directions for use?"
+          },
+          {
+            "if_no": "A1.4",
+            "if_yes": "Documentation",
+            "node_id": "A1.3",
+            "question": "Is it a change to the device name or to solely improve readability or clarity?"
+          },
+          {
+            "if_no": "A1.5",
+            "if_yes": "New 510(k) (If only adding a contraindication, submit CBE 510(k))",
+            "node_id": "A1.4",
+            "question": "Does the change describe a new disease, condition, or pt pop that the device is intended in diagnosing, treating, preventing, curing or mitigating?"
+          },
+          {
+            "if_no": "Documentation",
+            "if_yes": "New 510(k) (If only adding a contraindication, submit CBE 510(k))",
+            "node_id": "A1.5",
+            "question": "Does a risk-based assessment identify any new risks or significantly modified existing risks"
           }
         ],
         "entry_point": "From Main Chart",
@@ -117,7 +117,7 @@
           },
           {
             "if_no": "B3.2",
-            "if_yes": "New 510(k)",
+            "if_yes": null,
             "node_id": "B3.1",
             "question": "Is it a change to a Cat. B or novel method, does it lower the SAL, or is it a change to how the device is provided?"
           },
@@ -186,7 +186,7 @@
             "if_no": "Documentation",
             "if_yes": "C3",
             "node_id": "C2",
-            "question": "Change in material type, formulation, chemical composition, or the material's processing?"
+            "question": "Change in material type, formulation, chemical composition, or the material’s processing?"
           },
           {
             "if_no": "C5",
@@ -201,16 +201,16 @@
             "question": "Does a risk assessment identify any new or increased biocompatibility concerns?"
           },
           {
-            "if_no": "New 510(k)",
-            "if_yes": "C5",
-            "node_id": "C4.1",
-            "question": "Has the manufacturer used the same material in a similar legally marketed device (including formulation, processing, type and duration of contact, etc.)?"
-          },
-          {
             "if_no": "Documentation",
             "if_yes": "Go to B5",
             "node_id": "C5",
             "question": "Could the change affect performance specifications?"
+          },
+          {
+            "if_no": "New 510(k)",
+            "if_yes": "C5",
+            "node_id": "C4.1",
+            "question": "Has the manufacturer used the same material in a similar legally marketed device (including formulation, processing, type and duration of contact, etc.)?"
           }
         ],
         "entry_point": "From Main Chart",
@@ -218,14 +218,14 @@
       }
     ],
     "issue_date": "2017-10-25",
-    "issuing_agency": "U.S. Department of Health and Human Services, Food and Drug Administration"
+    "issuing_agency": "Food and Drug Administration"
   },
   "extraction_metadata": {
     "document_title": {
       "ranges": [
         {
-          "end": 112,
-          "start": 45
+          "end": 114,
+          "start": 47
         }
       ],
       "value": "Deciding When to Submit a 510(k) for a Change to an Existing Device"
@@ -241,8 +241,8 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 2277,
-                  "start": 2261
+                  "end": 1711,
+                  "start": 1695
                 }
               ],
               "value": "Labeling change?"
@@ -250,8 +250,8 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 2215,
-                  "start": 2205
+                  "end": 1688,
+                  "start": 1678
                 }
               ],
               "value": "New 510(k)"
@@ -263,8 +263,8 @@
             "question": {
               "ranges": [
                 {
-                  "end": 2147,
-                  "start": 2057
+                  "end": 1671,
+                  "start": 1581
                 }
               ],
               "value": "Change made with intent to significantly improve the safety or effectiveness of the device"
@@ -274,8 +274,8 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 2439,
-                  "start": 2392
+                  "end": 1787,
+                  "start": 1740
                 }
               ],
               "value": "Technology, engineering, or performance change?"
@@ -283,8 +283,8 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 2346,
-                  "start": 2333
+                  "end": 1732,
+                  "start": 1719
                 }
               ],
               "value": "Go to Chart A"
@@ -296,8 +296,8 @@
             "question": {
               "ranges": [
                 {
-                  "end": 2277,
-                  "start": 2261
+                  "end": 1711,
+                  "start": 1695
                 }
               ],
               "value": "Labeling change?"
@@ -307,8 +307,8 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 2590,
-                  "start": 2573
+                  "end": 1855,
+                  "start": 1838
                 }
               ],
               "value": "Materials change?"
@@ -316,8 +316,8 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 2527,
-                  "start": 2495
+                  "end": 1833,
+                  "start": 1790
                 }
               ],
               "value": "Go to Chart B, or Chart D if IVD"
@@ -329,8 +329,8 @@
             "question": {
               "ranges": [
                 {
-                  "end": 2439,
-                  "start": 2392
+                  "end": 1787,
+                  "start": 1740
                 }
               ],
               "value": "Technology, engineering, or performance change?"
@@ -340,8 +340,8 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 2744,
-                  "start": 2731
+                  "end": 1919,
+                  "start": 1906
                 }
               ],
               "value": "Documentation"
@@ -349,8 +349,8 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 2678,
-                  "start": 2646
+                  "end": 1901,
+                  "start": 1858
                 }
               ],
               "value": "Go to Chart C, or Chart D if IVD"
@@ -362,8 +362,8 @@
             "question": {
               "ranges": [
                 {
-                  "end": 2590,
-                  "start": 2573
+                  "end": 1855,
+                  "start": 1838
                 }
               ],
               "value": "Materials change?"
@@ -377,8 +377,8 @@
         "figure_caption": {
           "ranges": [
             {
-              "end": 1955,
-              "start": 1930
+              "end": 1543,
+              "start": 1518
             }
           ],
           "value": "Figure 1 - Main Flowchart"
@@ -388,8 +388,8 @@
         "chart_letter": {
           "ranges": [
             {
-              "end": 3566,
-              "start": 3565
+              "end": 2431,
+              "start": 2430
             }
           ],
           "value": "A"
@@ -399,12 +399,8 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 4651,
-                  "start": 4649
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
+                  "end": 2684,
+                  "start": 2682
                 }
               ],
               "value": "A2"
@@ -412,12 +408,8 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 4101,
-                  "start": 4097
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
+                  "end": 2582,
+                  "start": 2578
                 }
               ],
               "value": "A1.1"
@@ -425,12 +417,8 @@
             "node_id": {
               "ranges": [
                 {
-                  "end": 3725,
-                  "start": 3723
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
+                  "end": 2515,
+                  "start": 2513
                 }
               ],
               "value": "A1"
@@ -438,12 +426,8 @@
             "question": {
               "ranges": [
                 {
-                  "end": 3791,
-                  "start": 3739
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
+                  "end": 2571,
+                  "start": 2519
                 }
               ],
               "value": "Is it a change in the indications for use statement?"
@@ -453,12 +437,8 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 4209,
-                  "start": 4205
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
+                  "end": 2748,
+                  "start": 2744
                 }
               ],
               "value": "A1.2"
@@ -466,12 +446,8 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 4868,
-                  "start": 4858
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
+                  "end": 2931,
+                  "start": 2921
                 }
               ],
               "value": "New 510(k)"
@@ -479,12 +455,8 @@
             "node_id": {
               "ranges": [
                 {
-                  "end": 4101,
-                  "start": 4097
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
+                  "end": 2582,
+                  "start": 2578
                 }
               ],
               "value": "A1.1"
@@ -492,12 +464,8 @@
             "question": {
               "ranges": [
                 {
-                  "end": 4201,
-                  "start": 4112
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
+                  "end": 2675,
+                  "start": 2586
                 }
               ],
               "value": "Is it a change from a device labeled for single use only to a device labeled as reusable?"
@@ -507,228 +475,8 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 4279,
-                  "start": 4275
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
-                }
-              ],
-              "value": "A1.3"
-            },
-            "if_yes": {
-              "ranges": [
-                {
-                  "end": 4868,
-                  "start": 4858
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
-                }
-              ],
-              "value": "New 510(k)"
-            },
-            "node_id": {
-              "ranges": [
-                {
-                  "end": 4209,
-                  "start": 4205
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
-                }
-              ],
-              "value": "A1.2"
-            },
-            "question": {
-              "ranges": [
-                {
-                  "end": 4271,
-                  "start": 4220
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
-                }
-              ],
-              "value": "Is it a change from Rx to over the counter OTC use?"
-            }
-          },
-          {
-            "if_no": {
-              "ranges": [
-                {
-                  "end": 4376,
-                  "start": 4372
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
-                }
-              ],
-              "value": "A1.4"
-            },
-            "if_yes": {
-              "ranges": [
-                {
-                  "end": 4988,
-                  "start": 4975
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
-                }
-              ],
-              "value": "Documentation"
-            },
-            "node_id": {
-              "ranges": [
-                {
-                  "end": 4279,
-                  "start": 4275
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
-                }
-              ],
-              "value": "A1.3"
-            },
-            "question": {
-              "ranges": [
-                {
-                  "end": 4368,
-                  "start": 4290
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
-                }
-              ],
-              "value": "Is it a change to the device name or to solely improve readability or clarity?"
-            }
-          },
-          {
-            "if_no": {
-              "ranges": [
-                {
-                  "end": 4542,
-                  "start": 4538
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
-                }
-              ],
-              "value": "A1.5"
-            },
-            "if_yes": {
-              "ranges": [
-                {
-                  "end": 4868,
-                  "start": 4858
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
-                }
-              ],
-              "value": "New 510(k)"
-            },
-            "node_id": {
-              "ranges": [
-                {
-                  "end": 4376,
-                  "start": 4372
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
-                }
-              ],
-              "value": "A1.4"
-            },
-            "question": {
-              "ranges": [
-                {
-                  "end": 4534,
-                  "start": 4387
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
-                }
-              ],
-              "value": "Does the change describe a new disease, condition, or pt pop that the device is intended in diagnosing, treating, preventing, curing or mitigating?"
-            }
-          },
-          {
-            "if_no": {
-              "ranges": [
-                {
-                  "end": 4988,
-                  "start": 4975
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
-                }
-              ],
-              "value": "Documentation"
-            },
-            "if_yes": {
-              "ranges": [
-                {
-                  "end": 4868,
-                  "start": 4858
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
-                }
-              ],
-              "value": "New 510(k)"
-            },
-            "node_id": {
-              "ranges": [
-                {
-                  "end": 4542,
-                  "start": 4538
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
-                }
-              ],
-              "value": "A1.5"
-            },
-            "question": {
-              "ranges": [
-                {
-                  "end": 4645,
-                  "start": 4553
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
-                }
-              ],
-              "value": "Does a risk-based assessment identify any new risks or significantly modified existing risks"
-            }
-          },
-          {
-            "if_no": {
-              "ranges": [
-                {
-                  "end": 4717,
-                  "start": 4715
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
+                  "end": 2812,
+                  "start": 2810
                 }
               ],
               "value": "A3"
@@ -736,25 +484,17 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 4868,
-                  "start": 4858
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
+                  "end": 3389,
+                  "start": 3324
                 }
               ],
-              "value": "New 510(k)"
+              "value": "New 510(k) (If only adding a contraindication, submit CBE 510(k))"
             },
             "node_id": {
               "ranges": [
                 {
-                  "end": 4651,
-                  "start": 4649
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
+                  "end": 2684,
+                  "start": 2682
                 }
               ],
               "value": "A2"
@@ -762,12 +502,8 @@
             "question": {
               "ranges": [
                 {
-                  "end": 4711,
-                  "start": 4662
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
+                  "end": 2737,
+                  "start": 2688
                 }
               ],
               "value": "Does the change add or delete a contraindication?"
@@ -777,12 +513,46 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 4780,
-                  "start": 4778
-                },
+                  "end": 2963,
+                  "start": 2959
+                }
+              ],
+              "value": "A1.3"
+            },
+            "if_yes": {
+              "ranges": [
                 {
-                  "end": 5645,
-                  "start": 5008
+                  "end": 2931,
+                  "start": 2921
+                }
+              ],
+              "value": "New 510(k)"
+            },
+            "node_id": {
+              "ranges": [
+                {
+                  "end": 2748,
+                  "start": 2744
+                }
+              ],
+              "value": "A1.2"
+            },
+            "question": {
+              "ranges": [
+                {
+                  "end": 2803,
+                  "start": 2752
+                }
+              ],
+              "value": "Is it a change from Rx to over the counter OTC use?"
+            }
+          },
+          {
+            "if_no": {
+              "ranges": [
+                {
+                  "end": 2871,
+                  "start": 2869
                 }
               ],
               "value": "A4"
@@ -790,12 +560,8 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 3725,
-                  "start": 3723
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
+                  "end": 2515,
+                  "start": 2513
                 }
               ],
               "value": "A1"
@@ -803,12 +569,8 @@
             "node_id": {
               "ranges": [
                 {
-                  "end": 4717,
-                  "start": 4715
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
+                  "end": 2812,
+                  "start": 2810
                 }
               ],
               "value": "A3"
@@ -816,12 +578,8 @@
             "question": {
               "ranges": [
                 {
-                  "end": 4774,
-                  "start": 4728
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
+                  "end": 2862,
+                  "start": 2816
                 }
               ],
               "value": "Is it a change in the warnings or precautions?"
@@ -831,12 +589,8 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 4988,
-                  "start": 4975
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
+                  "end": 2951,
+                  "start": 2938
                 }
               ],
               "value": "Documentation"
@@ -844,12 +598,8 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 3725,
-                  "start": 3723
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
+                  "end": 2515,
+                  "start": 2513
                 }
               ],
               "value": "A1"
@@ -857,12 +607,8 @@
             "node_id": {
               "ranges": [
                 {
-                  "end": 4780,
-                  "start": 4778
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
+                  "end": 2871,
+                  "start": 2869
                 }
               ],
               "value": "A4"
@@ -870,27 +616,133 @@
             "question": {
               "ranges": [
                 {
-                  "end": 4830,
-                  "start": 4791
-                },
-                {
-                  "end": 5645,
-                  "start": 5008
+                  "end": 2914,
+                  "start": 2875
                 }
               ],
               "value": "Could it affect the directions for use?"
+            }
+          },
+          {
+            "if_no": {
+              "ranges": [
+                {
+                  "end": 3057,
+                  "start": 3053
+                }
+              ],
+              "value": "A1.4"
+            },
+            "if_yes": {
+              "ranges": [
+                {
+                  "end": 2951,
+                  "start": 2938
+                }
+              ],
+              "value": "Documentation"
+            },
+            "node_id": {
+              "ranges": [
+                {
+                  "end": 2963,
+                  "start": 2959
+                }
+              ],
+              "value": "A1.3"
+            },
+            "question": {
+              "ranges": [
+                {
+                  "end": 3045,
+                  "start": 2967
+                }
+              ],
+              "value": "Is it a change to the device name or to solely improve readability or clarity?"
+            }
+          },
+          {
+            "if_no": {
+              "ranges": [
+                {
+                  "end": 3220,
+                  "start": 3216
+                }
+              ],
+              "value": "A1.5"
+            },
+            "if_yes": {
+              "ranges": [
+                {
+                  "end": 3389,
+                  "start": 3324
+                }
+              ],
+              "value": "New 510(k) (If only adding a contraindication, submit CBE 510(k))"
+            },
+            "node_id": {
+              "ranges": [
+                {
+                  "end": 3057,
+                  "start": 3053
+                }
+              ],
+              "value": "A1.4"
+            },
+            "question": {
+              "ranges": [
+                {
+                  "end": 3208,
+                  "start": 3061
+                }
+              ],
+              "value": "Does the change describe a new disease, condition, or pt pop that the device is intended in diagnosing, treating, preventing, curing or mitigating?"
+            }
+          },
+          {
+            "if_no": {
+              "ranges": [
+                {
+                  "end": 2951,
+                  "start": 2938
+                }
+              ],
+              "value": "Documentation"
+            },
+            "if_yes": {
+              "ranges": [
+                {
+                  "end": 3389,
+                  "start": 3324
+                }
+              ],
+              "value": "New 510(k) (If only adding a contraindication, submit CBE 510(k))"
+            },
+            "node_id": {
+              "ranges": [
+                {
+                  "end": 3220,
+                  "start": 3216
+                }
+              ],
+              "value": "A1.5"
+            },
+            "question": {
+              "ranges": [
+                {
+                  "end": 3316,
+                  "start": 3224
+                }
+              ],
+              "value": "Does a risk-based assessment identify any new risks or significantly modified existing risks"
             }
           }
         ],
         "entry_point": {
           "ranges": [
             {
-              "end": 3686,
-              "start": 3671
-            },
-            {
-              "end": 5645,
-              "start": 5008
+              "end": 2506,
+              "start": 2491
             }
           ],
           "value": "From Main Chart"
@@ -898,8 +750,8 @@
         "figure_caption": {
           "ranges": [
             {
-              "end": 3588,
-              "start": 3548
+              "end": 2453,
+              "start": 2413
             }
           ],
           "value": "Figure 2 - Flowchart A: Labeling Changes"
@@ -909,8 +761,8 @@
         "chart_letter": {
           "ranges": [
             {
-              "end": 7773,
-              "start": 7772
+              "end": 6310,
+              "start": 6309
             }
           ],
           "value": "B"
@@ -920,8 +772,8 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 5917,
-                  "start": 5915
+                  "end": 4413,
+                  "start": 4411
                 }
               ],
               "value": "B2"
@@ -929,8 +781,8 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 5895,
-                  "start": 5882
+                  "end": 4404,
+                  "start": 4391
                 }
               ],
               "value": "Go to Chart D"
@@ -938,8 +790,8 @@
             "node_id": {
               "ranges": [
                 {
-                  "end": 5836,
-                  "start": 5834
+                  "end": 4359,
+                  "start": 4357
                 }
               ],
               "value": "B1"
@@ -947,8 +799,8 @@
             "question": {
               "ranges": [
                 {
-                  "end": 5858,
-                  "start": 5837
+                  "end": 4384,
+                  "start": 4363
                 }
               ],
               "value": "Is the device an IVD?"
@@ -958,8 +810,8 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 6034,
-                  "start": 6032
+                  "end": 4513,
+                  "start": 4511
                 }
               ],
               "value": "B3"
@@ -967,8 +819,8 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 6012,
-                  "start": 6002
+                  "end": 4504,
+                  "start": 4494
                 }
               ],
               "value": "New 510(k)"
@@ -976,8 +828,8 @@
             "node_id": {
               "ranges": [
                 {
-                  "end": 5917,
-                  "start": 5915
+                  "end": 4413,
+                  "start": 4411
                 }
               ],
               "value": "B2"
@@ -985,8 +837,8 @@
             "question": {
               "ranges": [
                 {
-                  "end": 5988,
-                  "start": 5918
+                  "end": 4487,
+                  "start": 4417
                 }
               ],
               "value": "Is it a control mechanism, operating principle, or energy type change?"
@@ -996,8 +848,8 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 6243,
-                  "start": 6241
+                  "end": 4797,
+                  "start": 4795
                 }
               ],
               "value": "B4"
@@ -1005,8 +857,8 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 6112,
-                  "start": 6108
+                  "end": 4587,
+                  "start": 4583
                 }
               ],
               "value": "B3.1"
@@ -1014,8 +866,8 @@
             "node_id": {
               "ranges": [
                 {
-                  "end": 6034,
-                  "start": 6032
+                  "end": 4513,
+                  "start": 4511
                 }
               ],
               "value": "B3"
@@ -1023,8 +875,8 @@
             "question": {
               "ranges": [
                 {
-                  "end": 6094,
-                  "start": 6035
+                  "end": 4576,
+                  "start": 4517
                 }
               ],
               "value": "Is it a change in sterilization, cleaning, or disinfection?"
@@ -1034,26 +886,21 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 6341,
-                  "start": 6337
+                  "end": 4717,
+                  "start": 4713
                 }
               ],
               "value": "B3.2"
             },
             "if_yes": {
-              "ranges": [
-                {
-                  "end": 6012,
-                  "start": 6002
-                }
-              ],
-              "value": "New 510(k)"
+              "ranges": null,
+              "value": null
             },
             "node_id": {
               "ranges": [
                 {
-                  "end": 6112,
-                  "start": 6108
+                  "end": 4587,
+                  "start": 4583
                 }
               ],
               "value": "B3.1"
@@ -1061,8 +908,8 @@
             "question": {
               "ranges": [
                 {
-                  "end": 6228,
-                  "start": 6113
+                  "end": 4706,
+                  "start": 4591
                 }
               ],
               "value": "Is it a change to a Cat. B or novel method, does it lower the SAL, or is it a change to how the device is provided?"
@@ -1072,8 +919,8 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 6463,
-                  "start": 6450
+                  "end": 4975,
+                  "start": 4962
                 }
               ],
               "value": "Documentation"
@@ -1081,8 +928,8 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 6012,
-                  "start": 6002
+                  "end": 4504,
+                  "start": 4494
                 }
               ],
               "value": "New 510(k)"
@@ -1090,8 +937,8 @@
             "node_id": {
               "ranges": [
                 {
-                  "end": 6341,
-                  "start": 6337
+                  "end": 4717,
+                  "start": 4713
                 }
               ],
               "value": "B3.2"
@@ -1099,8 +946,8 @@
             "question": {
               "ranges": [
                 {
-                  "end": 6409,
-                  "start": 6342
+                  "end": 4788,
+                  "start": 4721
                 }
               ],
               "value": "Could the change significantly affect performance/biocompatibility?"
@@ -1110,8 +957,8 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 6589,
-                  "start": 6587
+                  "end": 4985,
+                  "start": 4983
                 }
               ],
               "value": "B5"
@@ -1119,8 +966,8 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 6488,
-                  "start": 6484
+                  "end": 4865,
+                  "start": 4861
                 }
               ],
               "value": "B4.1"
@@ -1128,8 +975,8 @@
             "node_id": {
               "ranges": [
                 {
-                  "end": 6243,
-                  "start": 6241
+                  "end": 4797,
+                  "start": 4795
                 }
               ],
               "value": "B4"
@@ -1137,8 +984,8 @@
             "question": {
               "ranges": [
                 {
-                  "end": 6296,
-                  "start": 6244
+                  "end": 4853,
+                  "start": 4801
                 }
               ],
               "value": "Is there a change in packaging or expiration dating?"
@@ -1148,8 +995,8 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 6012,
-                  "start": 6002
+                  "end": 4504,
+                  "start": 4494
                 }
               ],
               "value": "New 510(k)"
@@ -1157,8 +1004,8 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 6463,
-                  "start": 6450
+                  "end": 4975,
+                  "start": 4962
                 }
               ],
               "value": "Documentation"
@@ -1166,8 +1013,8 @@
             "node_id": {
               "ranges": [
                 {
-                  "end": 6488,
-                  "start": 6484
+                  "end": 4865,
+                  "start": 4861
                 }
               ],
               "value": "B4.1"
@@ -1175,8 +1022,8 @@
             "question": {
               "ranges": [
                 {
-                  "end": 6574,
-                  "start": 6489
+                  "end": 4954,
+                  "start": 4869
                 }
               ],
               "value": "Is the same method or protocol, described in previous 510(k), used to support change?"
@@ -1186,8 +1033,8 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 6463,
-                  "start": 6450
+                  "end": 5241,
+                  "start": 5228
                 }
               ],
               "value": "Documentation"
@@ -1195,8 +1042,8 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 6818,
-                  "start": 6814
+                  "end": 5157,
+                  "start": 5153
                 }
               ],
               "value": "B5.1"
@@ -1204,8 +1051,8 @@
             "node_id": {
               "ranges": [
                 {
-                  "end": 6589,
-                  "start": 6587
+                  "end": 4985,
+                  "start": 4983
                 }
               ],
               "value": "B5"
@@ -1213,8 +1060,8 @@
             "question": {
               "ranges": [
                 {
-                  "end": 6746,
-                  "start": 6590
+                  "end": 5145,
+                  "start": 4989
                 }
               ],
               "value": "Is it any other change in design (e.g., dimensions, performance specifications, wireless communications, components or accessories, patient/user interface)?"
@@ -1224,8 +1071,8 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 6949,
-                  "start": 6945
+                  "end": 5253,
+                  "start": 5249
                 }
               ],
               "value": "B5.2"
@@ -1233,8 +1080,8 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 6012,
-                  "start": 6002
+                  "end": 4504,
+                  "start": 4494
                 }
               ],
               "value": "New 510(k)"
@@ -1242,8 +1089,8 @@
             "node_id": {
               "ranges": [
                 {
-                  "end": 6818,
-                  "start": 6814
+                  "end": 5157,
+                  "start": 5153
                 }
               ],
               "value": "B5.1"
@@ -1251,8 +1098,8 @@
             "question": {
               "ranges": [
                 {
-                  "end": 6878,
-                  "start": 6819
+                  "end": 5220,
+                  "start": 5161
                 }
               ],
               "value": "Does the change significantly affect the use of the device?"
@@ -1262,8 +1109,8 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 7067,
-                  "start": 7063
+                  "end": 5341,
+                  "start": 5337
                 }
               ],
               "value": "B5.3"
@@ -1271,8 +1118,8 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 6012,
-                  "start": 6002
+                  "end": 4504,
+                  "start": 4494
                 }
               ],
               "value": "New 510(k)"
@@ -1280,8 +1127,8 @@
             "node_id": {
               "ranges": [
                 {
-                  "end": 6949,
-                  "start": 6945
+                  "end": 5253,
+                  "start": 5249
                 }
               ],
               "value": "B5.2"
@@ -1289,8 +1136,8 @@
             "question": {
               "ranges": [
                 {
-                  "end": 7022,
-                  "start": 6950
+                  "end": 5329,
+                  "start": 5257
                 }
               ],
               "value": "Does a risk assessment identify any new or significantly modified risks?"
@@ -1300,8 +1147,8 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 7140,
-                  "start": 7136
+                  "end": 5384,
+                  "start": 5380
                 }
               ],
               "value": "B5.4"
@@ -1309,8 +1156,8 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 6012,
-                  "start": 6002
+                  "end": 4504,
+                  "start": 4494
                 }
               ],
               "value": "New 510(k)"
@@ -1318,8 +1165,8 @@
             "node_id": {
               "ranges": [
                 {
-                  "end": 7067,
-                  "start": 7063
+                  "end": 5341,
+                  "start": 5337
                 }
               ],
               "value": "B5.3"
@@ -1327,8 +1174,8 @@
             "question": {
               "ranges": [
                 {
-                  "end": 7095,
-                  "start": 7068
+                  "end": 5372,
+                  "start": 5345
                 }
               ],
               "value": "Is clinical data necessary?"
@@ -1338,8 +1185,8 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 6463,
-                  "start": 6450
+                  "end": 5241,
+                  "start": 5228
                 }
               ],
               "value": "Documentation"
@@ -1347,8 +1194,8 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 6012,
-                  "start": 6002
+                  "end": 4504,
+                  "start": 4494
                 }
               ],
               "value": "New 510(k)"
@@ -1356,8 +1203,8 @@
             "node_id": {
               "ranges": [
                 {
-                  "end": 7140,
-                  "start": 7136
+                  "end": 5384,
+                  "start": 5380
                 }
               ],
               "value": "B5.4"
@@ -1365,8 +1212,8 @@
             "question": {
               "ranges": [
                 {
-                  "end": 7183,
-                  "start": 7141
+                  "end": 5430,
+                  "start": 5388
                 }
               ],
               "value": "Any unexpected issues from V&V activities?"
@@ -1376,8 +1223,8 @@
         "entry_point": {
           "ranges": [
             {
-              "end": 5815,
-              "start": 5800
+              "end": 4350,
+              "start": 4335
             }
           ],
           "value": "From Main Chart"
@@ -1385,8 +1232,8 @@
         "figure_caption": {
           "ranges": [
             {
-              "end": 7823,
-              "start": 7751
+              "end": 6360,
+              "start": 6288
             }
           ],
           "value": "Figure 3 - Flowchart B: Technology, Engineering, and Performance Changes"
@@ -1396,8 +1243,8 @@
         "chart_letter": {
           "ranges": [
             {
-              "end": 9581,
-              "start": 9580
+              "end": 7779,
+              "start": 7778
             }
           ],
           "value": "C"
@@ -1407,8 +1254,8 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 9313,
-                  "start": 9311
+                  "end": 6572,
+                  "start": 6570
                 }
               ],
               "value": "C2"
@@ -1416,12 +1263,8 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 8141,
-                  "start": 8128
-                },
-                {
-                  "end": 9298,
-                  "start": 9272
+                  "end": 6563,
+                  "start": 6550
                 }
               ],
               "value": "Go to Chart D"
@@ -1429,8 +1272,8 @@
             "node_id": {
               "ranges": [
                 {
-                  "end": 8044,
-                  "start": 8042
+                  "end": 6518,
+                  "start": 6516
                 }
               ],
               "value": "C1"
@@ -1438,8 +1281,8 @@
             "question": {
               "ranges": [
                 {
-                  "end": 8093,
-                  "start": 8072
+                  "end": 6543,
+                  "start": 6522
                 }
               ],
               "value": "Is the device an IVD?"
@@ -1449,12 +1292,8 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 8309,
-                  "start": 8296
-                },
-                {
-                  "end": 9365,
-                  "start": 9342
+                  "end": 6778,
+                  "start": 6765
                 }
               ],
               "value": "Documentation"
@@ -1462,8 +1301,8 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 9334,
-                  "start": 9332
+                  "end": 6674,
+                  "start": 6672
                 }
               ],
               "value": "C3"
@@ -1471,8 +1310,8 @@
             "node_id": {
               "ranges": [
                 {
-                  "end": 8146,
-                  "start": 8144
+                  "end": 6572,
+                  "start": 6570
                 }
               ],
               "value": "C2"
@@ -1480,19 +1319,19 @@
             "question": {
               "ranges": [
                 {
-                  "end": 8263,
-                  "start": 8174
+                  "end": 6665,
+                  "start": 6576
                 }
               ],
-              "value": "Change in material type, formulation, chemical composition, or the material's processing?"
+              "value": "Change in material type, formulation, chemical composition, or the material’s processing?"
             }
           },
           {
             "if_no": {
               "ranges": [
                 {
-                  "end": 9402,
-                  "start": 9400
+                  "end": 6879,
+                  "start": 6877
                 }
               ],
               "value": "C5"
@@ -1500,8 +1339,8 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 9380,
-                  "start": 9378
+                  "end": 6787,
+                  "start": 6785
                 }
               ],
               "value": "C4"
@@ -1509,8 +1348,8 @@
             "node_id": {
               "ranges": [
                 {
-                  "end": 8314,
-                  "start": 8312
+                  "end": 6674,
+                  "start": 6672
                 }
               ],
               "value": "C3"
@@ -1518,8 +1357,8 @@
             "question": {
               "ranges": [
                 {
-                  "end": 8422,
-                  "start": 8342
+                  "end": 6758,
+                  "start": 6678
                 }
               ],
               "value": "Will the changed material directly or indirectly contact body tissues or fluids?"
@@ -1529,8 +1368,8 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 9447,
-                  "start": 9445
+                  "end": 6879,
+                  "start": 6877
                 }
               ],
               "value": "C5"
@@ -1538,8 +1377,8 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 9425,
-                  "start": 9421
+                  "end": 7230,
+                  "start": 7226
                 }
               ],
               "value": "C4.1"
@@ -1547,8 +1386,8 @@
             "node_id": {
               "ranges": [
                 {
-                  "end": 8427,
-                  "start": 8425
+                  "end": 6787,
+                  "start": 6785
                 }
               ],
               "value": "C4"
@@ -1556,8 +1395,8 @@
             "question": {
               "ranges": [
                 {
-                  "end": 8534,
-                  "start": 8455
+                  "end": 6870,
+                  "start": 6791
                 }
               ],
               "value": "Does a risk assessment identify any new or increased biocompatibility concerns?"
@@ -1567,54 +1406,8 @@
             "if_no": {
               "ranges": [
                 {
-                  "end": 9506,
-                  "start": 9478
-                },
-                {
-                  "end": 8771,
-                  "start": 8726
-                }
-              ],
-              "value": "New 510(k)"
-            },
-            "if_yes": {
-              "ranges": [
-                {
-                  "end": 9470,
-                  "start": 9468
-                }
-              ],
-              "value": "C5"
-            },
-            "node_id": {
-              "ranges": [
-                {
-                  "end": 8541,
-                  "start": 8537
-                }
-              ],
-              "value": "C4.1"
-            },
-            "question": {
-              "ranges": [
-                {
-                  "end": 8724,
-                  "start": 8571
-                }
-              ],
-              "value": "Has the manufacturer used the same material in a similar legally marketed device (including formulation, processing, type and duration of contact, etc.)?"
-            }
-          },
-          {
-            "if_no": {
-              "ranges": [
-                {
-                  "end": 8309,
-                  "start": 8296
-                },
-                {
-                  "end": 9561,
-                  "start": 9529
+                  "end": 6778,
+                  "start": 6765
                 }
               ],
               "value": "Documentation"
@@ -1622,12 +1415,8 @@
             "if_yes": {
               "ranges": [
                 {
-                  "end": 8892,
-                  "start": 8884
-                },
-                {
-                  "end": 9528,
-                  "start": 9507
+                  "end": 6949,
+                  "start": 6941
                 }
               ],
               "value": "Go to B5"
@@ -1635,8 +1424,8 @@
             "node_id": {
               "ranges": [
                 {
-                  "end": 8775,
-                  "start": 8773
+                  "end": 6879,
+                  "start": 6877
                 }
               ],
               "value": "C5"
@@ -1644,19 +1433,57 @@
             "question": {
               "ranges": [
                 {
-                  "end": 8854,
-                  "start": 8803
+                  "end": 6934,
+                  "start": 6883
                 }
               ],
               "value": "Could the change affect performance specifications?"
+            }
+          },
+          {
+            "if_no": {
+              "ranges": [
+                {
+                  "end": 7405,
+                  "start": 7395
+                }
+              ],
+              "value": "New 510(k)"
+            },
+            "if_yes": {
+              "ranges": [
+                {
+                  "end": 6879,
+                  "start": 6877
+                }
+              ],
+              "value": "C5"
+            },
+            "node_id": {
+              "ranges": [
+                {
+                  "end": 7230,
+                  "start": 7226
+                }
+              ],
+              "value": "C4.1"
+            },
+            "question": {
+              "ranges": [
+                {
+                  "end": 7387,
+                  "start": 7234
+                }
+              ],
+              "value": "Has the manufacturer used the same material in a similar legally marketed device (including formulation, processing, type and duration of contact, etc.)?"
             }
           }
         ],
         "entry_point": {
           "ranges": [
             {
-              "end": 8039,
-              "start": 8024
+              "end": 6509,
+              "start": 6494
             }
           ],
           "value": "From Main Chart"
@@ -1664,8 +1491,8 @@
         "figure_caption": {
           "ranges": [
             {
-              "end": 9606,
-              "start": 9565
+              "end": 7804,
+              "start": 7763
             }
           ],
           "value": "Figure 4 - Flowchart C: Materials Changes"
@@ -1673,45 +1500,51 @@
       }
     ],
     "issue_date": {
-      "ranges": null,
+      "ranges": [
+        {
+          "end": 222,
+          "start": 182
+        }
+      ],
       "value": "2017-10-25"
     },
     "issuing_agency": {
       "ranges": [
         {
-          "end": 744,
-          "start": 696
-        },
-        {
-          "end": 777,
-          "start": 745
+          "end": 775,
+          "start": 747
         }
       ],
-      "value": "U.S. Department of Health and Human Services, Food and Drug Administration"
+      "value": "Food and Drug Administration"
     }
   },
-  "markdown": "***Contains Nonbinding Recommendations***\n\n# Deciding When to Submit a 510(k) for a Change to an Existing Device\n\n# **Guidance for Industry and Food and Drug Administration Staff**\n\n**Document issued on October 25, 2017.**\n\n**The draft of this document was issued on August 8, 2016.**\n\n**This document supersedes *Deciding When to Submit a 510(k) for a Change to an Existing Device*, dated January 10, 1997.**\n\nFor questions about this document regarding CDRH-regulated devices, contact the 510(k) Staff at 301-796-5640.\n\nFor questions about this document regarding CBER-regulated devices, contact the Office of Communication, Outreach, and Development (OCOD) at 1-800-835-4709 or 240-402-8010.\n\n**U.S. Department of Health and Human Services**\n**Food and Drug Administration**\n\n<figure type=\"ILLUSTRATION\">U.S. FOOD & DRUG ADMINISTRATION\n\n\n<description>Logo of the U.S. Food and Drug Administration. A solid black square on the left contains white uppercase letters \"FDA\" in bold sans-serif. To its right, the text \"U.S. FOOD & DRUG\" appears in large bold black uppercase sans-serif, with \"ADMINISTRATION\" below it in smaller black uppercase letters with wide letter spacing, left-aligned on a white background.</description></figure>\n\n**Center for Devices and Radiological Health**\n**Center for Biologics Evaluation and Research**\n\n1\n\n<!-- PAGE BREAK -->\n\n**Contains Nonbinding Recommendations**\n\nNote that the first question is whether the change is being made with the intent to significantly improve the safety or effectiveness of the device, for example, to significantly improve clinical outcomes, to mitigate a known risk, in response to adverse events, etc. (Figure 1 – Main Flowchart). If so, the change likely could significantly affect safety or effectiveness and submission of a new 510(k) is likely required. If not, you should continue to follow the logic scheme shown in Figure 1, below.\n\n<figure type=\"FLOWCHART\">Figure 1 - Main Flowchart\n\n\n<description>Main decision flowchart with text in reading order. Top-left: diamond decision block \"Change made with intent to significantly improve the safety or effectiveness of the device\". Arrow labeled \"Yes\" points right to an oval end block \"New 510(k)\". Arrow labeled \"No\" points down to diamond \"Labeling change?\". From it, arrow labeled \"Yes\" points right to circle \"Go to Chart A\"; arrow labeled \"No\" points down to diamond \"Technology, engineering, or performance change?\". From it, arrow labeled \"Yes\" points right to circle \"Go to Chart B, or Chart D if IVD\"; arrow labeled \"No\" points down to diamond \"Materials change?\". From it, arrow labeled \"Yes\" points right to circle \"Go to Chart C, or Chart D if IVD\"; arrow labeled \"No\" points down to oval end block \"Documentation\". Top-right: rectangular note \"Reminder: Flowcharts are provided as a visual aid, but do not capture all necessary considerations. Refer to accompanying text when using this flowchart.\" Bottom-right: circle note \"Refer to Section E as directed by the text for additional recommendations on use of risk assessment.\" Connections: Decision1 -Yes-> New 510(k); Decision1 -No-> Labeling change?; Labeling change? -Yes-> Go to Chart A; Labeling change? -No-> Technology, engineering, or performance change?; Technology... -Yes-> Go to Chart B or Chart D if IVD; Technology... -No-> Materials change?; Materials change? -Yes-> Go to Chart C or Chart D if IVD; Materials change? -No-> Documentation.</description></figure>\n\n12\n\n<!-- PAGE BREAK -->\n\n<figure type=\"FLOWCHART\">Contains Nonbinding Recommendations\n\nFigure 2 - Flowchart A: Labeling Changes\n\n\n\n<description>Flowchart A: Labeling Changes. Blocks: [START] rounded rectangle 'From Main Chart' at top center, with arrow down to [A1] diamond 'A1 Is it a change in the indications for use statement?'. Note box at top left: 'Reminder: Flowcharts are provided as a visual aid, but do not capture all necessary considerations. Refer to accompanying text when using this flowchart.' Circle at top right: 'Refer to Section E as directed by the text for additional recommendations on use of risk assessment.' [A1.1] diamond 'Is it a change from a device labeled for single use only to a device labeled as reusable?'. [A1.2] diamond 'Is it a change from Rx to over the counter OTC use?'. [A1.3] diamond 'Is it a change to the device name or to solely improve readability or clarity?'. [A1.4] diamond 'Does the change describe a new disease, condition, or pt pop that the device is intended in diagnosing, treating, preventing, curing or mitigating?'. [A1.5] diamond 'Does a risk-based assessment identify any new risks or significantly modified existing risks'. [A2] diamond 'Does the change add or delete a contraindication?'. [A3] diamond 'Is it a change in the warnings or precautions?'. [A4] diamond 'Could it affect the directions for use?'. Terminal rounded boxes: 'New 510(k)' (right, middle), 'New 510(k) (If only adding a contraindication, submit CBE 510(k))' (bottom left), and 'Documentation' (center bottom).\n\nConnections: From Main Chart --> A1. A1 --Yes--> A1.1. A1 --No--> A2. A1.1 --Yes--> A1.2 is not directly; A1.1 --Yes--> New 510(k). A1.1 --No--> A1.2. A1.2 --Yes--> New 510(k)? Arrow from A1.2 Yes points left to A1.1 Yes line leading to New 510(k). A1.2 --No--> A1.3. A1.3 --Yes--> Documentation. A1.3 --No--> A1.4. A1.4 --Yes--> New 510(k) (bottom left). A1.4 --No--> A1.5. A1.5 --Yes--> New 510(k) (bottom left). A1.5 --No--> Documentation. A2 --Yes--> New 510(k) (bottom left). A2 --No--> A3. A3 --Yes--> A1 (loop back up to A1.1 input line). A3 --No--> A4. A4 --Yes--> A1 (loop back). A4 --No--> Documentation.</description></figure>\n\n16\n\n<!-- PAGE BREAK -->\n\n***Contains Nonbinding Recommendations***\n\n<figure type=\"FLOWCHART\">Flowchart: 510(k) change decision logic (Chart B). Blocks: [From Main Chart] (oval start) -> [B1 Is the device an IVD?] (diamond). B1 Yes -> [Go to Chart D] (oval); B1 No -> [B2 Is it a control mechanism, operating principle, or energy type change?]. B2 Yes -> [New 510(k)] (oval); B2 No -> [B3 Is it a change in sterilization, cleaning, or disinfection?]. B3 Yes -> [B3.1 Is it a change to a Cat. B or novel method, does it lower the SAL, or is it a change to how the device is provided?]; B3 No -> [B4 Is there a change in packaging or expiration dating?]. B3.1 Yes -> [New 510(k)]; B3.1 No -> [B3.2 Could the change significantly affect performance/biocompatibility?]. B3.2 Yes -> [New 510(k)]; B3.2 No -> [Documentation] (oval). B4 Yes -> [B4.1 Is the same method or protocol, described in previous 510(k), used to support change?]; B4 No -> [B5 Is it any other change in design (e.g., dimensions, performance specifications, wireless communications, components or accessories, patient/user interface)?]. B4.1 Yes -> [Documentation]; B4.1 No -> [New 510(k)]. B5 Yes -> [B5.1 Does the change significantly affect the use of the device?]; B5 No -> [Documentation]. B5.1 Yes -> [New 510(k)]; B5.1 No -> [B5.2 Does a risk assessment identify any new or significantly modified risks?]. B5.2 Yes -> [New 510(k)]; B5.2 No -> [B5.3 Is clinical data necessary?]. B5.3 Yes -> [New 510(k)]; B5.3 No -> [B5.4 Any unexpected issues from V&V activities?]. B5.4 Yes -> [New 510(k)]; B5.4 No -> [Documentation]. Connections: From Main Chart -> B1; B1 -Yes-> Go to Chart D; B1 -No-> B2; B2 -No-> B3; B3 -No-> B4; B4 -No-> B5; all other arrows as listed above. Text box (rectangle, not a flow block): 'Reminder: Flowcharts are provided as a visual aid, but do not capture all necessary considerations. Refer to accompanying text when using this flowchart.' Circle note: 'Refer to Section E as directed by the text for additional recommendations on use of risk assessment.' Labels: Yes/No on each decision branch.</figure>\n\n**Figure 3 - Flowchart B: Technology, Engineering, and Performance Changes**\n\n24\n\n<!-- PAGE BREAK -->\n\n***Contains Nonbinding Recommendations***\n\n<figure type=\"FLOWCHART\">Flowchart: Material change decision logic\n1. Directory of Nodes (Blocks)\n[START] (Rounded terminator): \"From Main Chart\"\n[C1] (Diamond / Decision): \"C1 Is the device an IVD?\"\n[CHART_D] (Rounded terminator): \"Go to Chart D\"\n[C2] (Diamond / Decision): \"C2 Change in material type, formulation, chemical composition, or the material's processing?\"\n[DOC_1] (Rounded terminator): \"Documentation\"\n[C3] (Diamond / Decision): \"C3 Will the changed material directly or indirectly contact body tissues or fluids?\"\n[C4] (Diamond / Decision): \"C4 Does a risk assessment identify any new or increased biocompatibility concerns?\"\n[C4.1] (Diamond / Decision): \"C4.1 Has the manufacturer used the same material in a similar legally marketed device (including formulation, processing, type and duration of contact, etc.)?\"\n[NEW_510k] (Rounded terminator): \"New 510(k)\"\n[C5] (Diamond / Decision): \"C5 Could the change affect performance specifications?\"\n[B5] (Rounded terminator): \"Go to B5\"\n[NOTE] (Rectangle / Annotation): \"Reminder: Flowcharts are provided as a visual aid, but do not capture all necessary considerations. Refer to accompanying text when using this flowchart.\"\n[SECTION_E] (Circle / Annotation): \"Refer to Section E as directed by the text for additional recommendations on use of risk assessment.\"\n2. Connections (In & Out Flows)\n[START] ----> [C1]\n[C1] ----> [CHART_D] (Yes)\n[C1] ----> [C2] (No)\n[C2] ----> [C3] (Yes)\n[C2] ----> [DOC_1] (No)\n[C3] ----> [C4] (Yes)\n[C3] ----> [C5] (No)\n[C4] ----> [C4.1] (Yes)\n[C4] ----> [C5] (No)\n[C4.1] ----> [C5] (Yes)\n[C4.1] ----> [NEW_510k] (No)\n[C5] ----> [B5] (Yes)\n[C5] ----> [DOC_1] (No)</figure>\n\n**Figure 4 - Flowchart C: Materials Changes**\n\n33\n\n<!-- doc_id=parse-01m7rw2nvb1y34t303ydgprrg7 -->",
+  "markdown": "***Contains Nonbinding Recommendations***\n\n# **Deciding When to Submit a 510(k) for a Change to an Existing Device**\n\n# Guidance for Industry and Food and Drug Administration Staff\n\n**Document issued on October 25, 2017.**\n\n**The draft of this document was issued on August 8, 2016.**\n\n**This document supersedes *Deciding When to Submit a 510(k) for a Change to an Existing Device*, dated January 10, 1997.**\n\nFor questions about this document regarding CDRH-regulated devices, contact the 510(k) Staff at 301-796-5640.\n\nFor questions about this document regarding CBER-regulated devices, contact the Office of Communication, Outreach, and Development (OCOD) at 1-800-835-4709 or 240-402-8010.\n\n**U.S. Department of Health and Human Services**\n**Food and Drug Administration**\n\n[logo: FDA U.S. FOOD & DRUG ADMINISTRATION]\n\n**Center for Devices and Radiological Health**\n**Center for Biologics Evaluation and Research**\n\n1\n\n<!-- PAGE BREAK -->\n\n**Contains Nonbinding Recommendations**\n\nNote that the first question is whether the change is being made with the intent to significantly improve the safety or effectiveness of the device, for example, to significantly improve clinical outcomes, to mitigate a known risk, in response to adverse events, etc. (Figure 1 - Main Flowchart). If so, the change likely could significantly affect safety or effectiveness and submission of a new 510(k) is likely required. If not, you should continue to follow the logic scheme shown in Figure 1, below.\n\n<figure type=\"FLOWCHART\">\nFigure 1 - Main Flowchart\n\n```diagram/mermaid\nflowchart TD\nn1{\"Change made with intent to significantly improve the safety or effectiveness of the device\"}\nn2[\"New 510(k)\"]\nn3{\"Labeling change?\"}\nn4((\"Go to Chart A\"))\nn5{\"Technology, engineering, or performance change?\"}\nn6((\"Go to Chart B,<br>or Chart D if IVD\"))\nn7{\"Materials change?\"}\nn8((\"Go to Chart C,<br>or Chart D if IVD\"))\nn9[\"Documentation\"]\nn10((\"Refer to Section E as directed by the text for additional recommendations on use of risk assessment.\"))\nn11[\"Reminder: Flowcharts are provided as a visual aid, but do not capture all necessary considerations. Refer to accompanying text when using this flowchart.\"]\nn1 -->|Yes| n2\nn1 -->|No| n3\nn3 -->|Yes| n4\nn3 -->|No| n5\nn5 -->|Yes| n6\nn5 -->|No| n7\nn7 -->|Yes| n8\nn7 -->|No| n9\n```\n\n<description>Flowchart.</description></figure>\n\n12\n\n<!-- PAGE BREAK -->\n\n<figure type=\"FLOWCHART\">\nFigure 2 - Flowchart A: Labeling Changes\n\n```diagram/mermaid\nflowchart TD\nn1[\"From Main Chart\"]\nn2[\"A1<br>Is it a change in the indications for use statement?\"]\nn3[\"A1.1<br>Is it a change from a device labeled for single use only to a device labeled as reusable?\"]\nn4[\"A2<br>Does the change add or delete a contraindication?\"]\nn5[\"A1.2<br>Is it a change from Rx to over the counter OTC use?\"]\nn6[\"A3<br>Is it a change in the warnings or precautions?\"]\nn7[\"A4<br>Could it affect the directions for use?\"]\nn8[\"New 510(k)\"]\nn9[\"Documentation\"]\nn10[\"A1.3<br>Is it a change to the device name or to solely improve readability or clarity?\"]\nn11[\"A1.4<br>Does the change describe a new disease, condition, or pt pop that the device is intended in diagnosing, treating, preventing, curing or mitigating?\"]\nn12[\"A1.5<br>Does a risk-based assessment identify any new risks or significantly modified existing risks\"]\nn13[\"New 510(k) (If only adding a contraindication, submit CBE 510(k))\"]\nn1 --> n2\nn2 -->|Yes| n3\nn2 -->|No| n4\nn3 -->|Yes| n8\nn3 -->|No| n5\nn5 -->|Yes| n8\nn5 -->|No| n10\nn4 -->|Yes| n13\nn4 -->|No| n6\nn6 -->|Yes| n2\nn6 -->|No| n7\nn7 -->|Yes| n2\nn7 -->|No| n9\nn10 -->|Yes| n9\nn10 -->|No| n11\nn11 -->|Yes| n13\nn11 -->|No| n12\nn12 -->|Yes| n13\nn12 -->|No| n9\n```\n\nContains Nonbinding Recommendations\n\nReminder: Flowcharts are provided as a visual aid, but do not capture all necessary considerations. Refer to accompanying text when using this flowchart.\n\nRefer to Section E as directed by the text for additional recommendations on use of risk assessment.\n\n<description>Process flowchart with a reminder box and a standalone note circle; it has no connections. The flow runs top to bottom with decision diamonds for A1 through A1.5 and several terminal outcomes.</description></figure>\n\n16\n\n<!-- PAGE BREAK -->\n\n***Contains Nonbinding Recommendations***\n\n<figure type=\"FLOWCHART\">\n\n```diagram/mermaid\nflowchart TD\nn1[\"From Main Chart\"]\nn2[\"B1<br>Is the device an IVD?\"]\nn3[\"Go to Chart D\"]\nn4[\"B2<br>Is it a control mechanism, operating principle, or energy type change?\"]\nn5[\"New 510(k)\"]\nn6[\"B3<br>Is it a change in sterilization, cleaning, or disinfection?\"]\nn7[\"B3.1<br>Is it a change to a Cat. B or novel method, does it lower the SAL, or is it a change to how the device is provided?\"]\nn8[\"B3.2<br>Could the change significantly affect performance/biocompatibility?\"]\nn9[\"B4<br>Is there a change in packaging or expiration dating?\"]\nn10[\"B4.1<br>Is the same method or protocol, described in previous 510(k), used to support change?\"]\nn11[\"Documentation\"]\nn12[\"B5<br>Is it any other change in design (e.g., dimensions, performance specifications, wireless communications, components or accessories, patient/user interface)?\"]\nn13[\"B5.1<br>Does the change significantly affect the use of the device?\"]\nn14[\"Documentation\"]\nn15[\"B5.2<br>Does a risk assessment identify any new or significantly modified risks?\"]\nn16[\"B5.3<br>Is clinical data necessary?\"]\nn17[\"B5.4<br>Any unexpected issues from V&V activities?\"]\nn1 --> n2\nn2 -->|Yes| n3\nn2 -->|No| n4\nn4 -->|Yes| n5\nn4 -->|Yes| n7\nn4 -->|No| n6\nn6 -->|Yes| n7\nn6 -->|No| n9\nn7 -->|No| n8\nn8 -->|Yes| n5\nn8 -->|No| n11\nn9 -->|Yes| n10\nn9 -->|No| n12\nn10 -->|No| n5\nn10 -->|Yes| n11\nn12 -->|Yes| n13\nn12 -->|No| n14\nn13 -->|Yes| n5\nn13 -->|No| n15\nn15 -->|Yes| n5\nn15 -->|No| n16\nn16 -->|Yes| n5\nn16 -->|No| n17\nn17 -->|Yes| n5\nn17 -->|No| n14\n```\n\nReminder: Flowcharts are provided as a visual aid, but do not capture all necessary considerations. Refer to accompanying text when using this flowchart.\n\nRefer to Section E as directed by the text for additional recommendations on use of risk assessment.\n\nProcess flowchart of IVD and design-change decision steps (B1 to B5.4), with no printed title; the flow runs top to bottom with a Yes/No branch at each decision.\n\n<description>Flowchart.</description></figure>\n\n**Figure 3 - Flowchart B: Technology, Engineering, and Performance Changes**\n\n24\n\n<!-- PAGE BREAK -->\n\n***Contains Nonbinding Recommendations***\n\n<figure type=\"FLOWCHART\">\n```diagram/mermaid\nflowchart TD\nn1[\"From Main Chart\"]\nn2[\"C1<br>Is the device an IVD?\"]\nn3[\"Go to Chart D\"]\nn4[\"C2<br>Change in material type, formulation, chemical composition, or the material’s processing?\"]\nn5[\"C3<br>Will the changed material directly or indirectly contact body tissues or fluids?\"]\nn6[\"Documentation\"]\nn7[\"C4<br>Does a risk assessment identify any new or increased biocompatibility concerns?\"]\nn8[\"C5<br>Could the change affect performance specifications?\"]\nn9[\"Go to B5\"]\nn10[\"Reminder: Flowcharts are provided as a visual aid, but do not capture all necessary considerations. Refer to accompanying text when using this flowchart.\"]\nn11[\"Refer to Section E as directed by the text for additional recommendations on use of risk assessment.\"]\nn12[\"C4.1<br>Has the manufacturer used the same material in a similar legally marketed device (including formulation, processing, type and duration of contact, etc.)?\"]\nn13[\"New 510(k)\"]\nn1 --> n2\nn2 -->|Yes| n3\nn2 -->|No| n4\nn4 -->|Yes| n5\nn4 -->|No| n6\nn5 -->|Yes| n7\nn5 -->|No| n8\nn7 -->|Yes| n12\nn7 -->|No| n8\nn12 -->|No| n13\nn12 -->|Yes| n8\nn8 -->|No| n6\nn8 -->|Yes| n9\n```\n\n<description>Process flowchart with no printed title. Two boxed notes (Reminder and Refer to Section E) are not connected to any node.</description>\n</figure>\n\n**Figure 4 - Flowchart C: Materials Changes**\n\n33\n\n<!-- doc_id=parse-01mad5771zr6h96ppbvtpaagy7 -->",
   "metadata": {
-    "job_id": "extract-01m7rw3bsfdtdw6326yjrtq63r",
+    "job_id": "extract-01mad57ncxdvpavm2arktc03c3",
     "version": null,
     "model_version": "extract-20261111",
-    "duration_ms": 400648,
-    "doc_id": "parse-01m7rw2nvb1y34t303ydgprrg7",
+    "duration_ms": 144927,
+    "doc_id": "parse-01mad5771zr6h96ppbvtpaagy7",
     "credit_usage": 0.0,
     "billing": {
       "service_tier": "standard",
-      "total_credits": 7.1,
+      "total_credits": 6.8,
       "input_markdown_chars": null,
       "output_extraction_chars": null
     },
-    "input_markdown_chars": 9662,
-    "output_extraction_chars": 5101,
+    "input_markdown_chars": 7860,
+    "output_extraction_chars": 5212,
     "range_units": "unicode_codepoints",
     "openapi_spec": "https://api.ade.landing.ai/openapi.json",
     "filename": "inline_markdown.md",
     "org_id": "u3z0u1hn4acl"
   },
   "output_ref": null,
-  "schema_violation_error": null,
-  "warnings": []
+  "schema_violation_error": "The value at 'flowcharts[2].decisions[3].if_yes' was not found in the document, so null was returned. Since the schema requires a non-null value, verify that the document indeed doesn't contain this data, and if so, update the schema to allow null by adding 'null' to the field's type (e.g., type: ['string', 'null']) or by setting nullable: true.",
+  "warnings": [
+    {
+      "code": "nonconformant_output",
+      "msg": "The value at 'flowcharts[2].decisions[3].if_yes' was not found in the document, so null was returned. Since the schema requires a non-null value, verify that the document indeed doesn't contain this data, and if so, update the schema to allow null by adding 'null' to the field's type (e.g., type: ['string', 'null']) or by setting nullable: true."
+    }
+  ]
 }

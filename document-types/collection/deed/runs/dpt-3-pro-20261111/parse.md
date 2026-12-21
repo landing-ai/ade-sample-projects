@@ -17,18 +17,17 @@ Attn: David Carlin
 
 DEPARTMENT OF GENERAL SERVICES
 Asset Management Division
-**APN: 4412-028-906**
+**APN**: 4412-028-906
 
-**THE CITY OF LOS ANGELES**, a municipal corporation, in consideration of **ONE MILLION ONE HUNDRED THOUSAND DOLLARS (\$1,100,000.00)** paid, the receipt of which is hereby acknowledged, does hereby **GRANT TO**
+**THE CITY OF LOS ANGELES**, a municipal corporation, in consideration of **ONE MILLION ONE HUNDRED THOUSAND DOLLARS ($1,100,000.00)** paid, the receipt of which is hereby acknowledged, does hereby **GRANT TO**
 
 **WHITE PICKET FENCE, INC.**, a California Corporation
 
 The real property in the City of Los Angeles, County of Los Angeles, State of California, described as:
 
-**<u>LEGAL DESCRIPTION:</u>** See attached EXHIBIT "A"
+**<u>LEGAL DESCRIPTION:</u>**  See attached EXHIBIT "A"
 
-commonly known as: 15241 DE PAUW STREET,
-PACIFIC PALISADES, CALIFORNIA 90272
+commonly known as: 15241 DE PAUW STREET, PACIFIC PALISADES, CALIFORNIA 90272
 
 **EXCEPTING AND RESERVING** unto the City of Los Angeles, all oil, gas, water, and mineral rights now vested in the City of Los Angeles without, however, the right to use the surface of said land or any portion thereof to a depth of 500 feet below the surface, for the extraction of such oil, gas, water and minerals.
 
@@ -66,6 +65,8 @@ a California Corporation
 
 **GRANT DEED**
 
+---
+
 Executed in Accordance with
 
 Ordinance No.<u>181613</u>
@@ -74,24 +75,26 @@ Ordinance No.<u>181613</u>
 
 - **CADASTRAL MAP**: 126B125
 
-Approved as to Authority Date: August 25, 2011
+Approved as to Authority Date: [signature]
 
 **Department of General Services**
 
 By: [signature]
 TONY M. ROYSTER, General Manager
 
-Approved as to Description Date: AUG.3, 2011
+Approved as to Description Date: AUG. 3, 2011
 
 **Department of General Services**
 
 By: [signature]
 
-Approved as to Form & Legality Date: ........................
+Approved as to Form & Legality Date:
 
 CARMEN A. TRUTANICH, City Attorney
 
-By: [signature] 8-22-11, Deputy City Attorney
+By: [signature]
+
+8-22-11, Deputy City Attorney
 
 Council File No. <u>10-2450</u>
 
@@ -115,11 +118,11 @@ By [signature]
 STATE OF CALIFORNIA} SS
 COUNTY OF LOS ANGELES }
 
-On _September 23, 2011_ before me, _Mandy Morales_ _Antonio R. Villeraigosa_ personally appeared, __
+On _September 23, 2011_ before me, _Mandy Morales_ personally appeared, _Antonio R. Villeraigosa_
 
-who proved to me on the basis of satisfactory evidence to be the person(s) whose name(s) is/~~are~~ subscribed to the within instrument and acknowledged to me that he/~~she~~/they executed the same in his/~~her~~/their authorized capacity(~~ies~~), and that by his/her/their signature(s) on the instrument the person(~~s~~), or the entity upon behalf of which the person(~~s~~) acted, executed the instrument.
+who proved to me on the basis of satisfactory evidence to be the person(s) whose name(s) ~~is/are~~ is subscribed to the within instrument and acknowledged to me that ~~he/she/they~~ executed the same in his/~~her/their~~ authorized capacity(~~ies~~), and that by his/her/their signature(s) on the instrument the person(~~s~~), or the entity upon behalf of which the person(~~s~~) acted, executed the instrument.
 
-**I certify under PENALTY OF PERJURY** under the laws of the State of California that the foregoing paragraph is true and correct.
+I certify under **PENALTY OF PERJURY** under the laws of the State of California that the foregoing paragraph is true and correct.
 
 **WITNESS** my hand and official seal.
 
@@ -135,4 +138,4 @@ My Comm. Expires Aug 4, 2015]
 
 **THIS AREA FOR OFFICIAL NOTARIAL SEAL**
 
-<!-- doc_id=parse-01m7rsv8xfkrhpqf2hjka619cs -->
+<!-- doc_id=parse-01mad51vzm5kxey94zajky4yxt -->

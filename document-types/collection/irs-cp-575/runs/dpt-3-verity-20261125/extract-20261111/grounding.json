@@ -1,0 +1,108 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 3,
+  "preview_pages": [
+    1,
+    2,
+    3
+  ],
+  "fields": [
+    {
+      "path": "ein",
+      "label": "Employer Identification Number",
+      "value": "88-8888888",
+      "page": 1,
+      "box": {
+        "xmin": 0.62034,
+        "ymin": 0.1579,
+        "xmax": 0.71292,
+        "ymax": 0.16768
+      },
+      "range": {
+        "end": 192,
+        "start": 182
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "ein.png"
+    },
+    {
+      "path": "entity.legal_name",
+      "label": "Legal name",
+      "value": "ABC Behavioral LCSW PC",
+      "page": 1,
+      "box": {
+        "xmin": 0.17869,
+        "ymin": 0.22038,
+        "xmax": 0.37997,
+        "ymax": 0.22967
+      },
+      "range": {
+        "end": 416,
+        "start": 394
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "entity-legal_name.png"
+    },
+    {
+      "path": "notice.notice_number",
+      "label": "Notice number",
+      "value": "CP 575 A",
+      "page": 1,
+      "box": {
+        "xmin": 0.83963,
+        "ymin": 0.20942,
+        "xmax": 0.91345,
+        "ymax": 0.21902
+      },
+      "range": {
+        "end": 236,
+        "start": 228
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "notice-notice_number.png"
+    },
+    {
+      "path": "notice.form",
+      "label": "Application form",
+      "value": "SS-4",
+      "page": 1,
+      "box": {
+        "xmin": 0.68218,
+        "ymin": 0.18407,
+        "xmax": 0.71963,
+        "ymax": 0.19333
+      },
+      "range": {
+        "end": 204,
+        "start": 200
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "notice-form.png"
+    },
+    {
+      "path": "required_filings[0].form",
+      "label": "Required filing",
+      "value": "Form 1120",
+      "page": 1,
+      "box": {
+        "xmin": 0.30577,
+        "ymin": 0.66253,
+        "xmax": 0.38747,
+        "ymax": 0.67194
+      },
+      "range": {
+        "end": 1665,
+        "start": 1656
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "required_filings-0-form.png"
+    }
+  ]
+}

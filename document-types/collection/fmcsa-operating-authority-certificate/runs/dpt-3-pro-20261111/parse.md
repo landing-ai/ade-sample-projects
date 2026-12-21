@@ -81,6 +81,7 @@ This Certificate is evidence of the carrier's authority to engage in transportat
 This authority will be effective as long as the carrier maintains compliance with the requirements pertaining to insurance coverage for the protection of the public (49 CFR 387) and the designation of agents upon whom process may be served (49 CFR 366). The carrier shall also render reasonably continuous and adequate service to the public. Failure to maintain compliance will constitute sufficient grounds for revocation of this authority.
 
 [signature]
+
 Jeffrey L. Secrist, Division Chief
 Office of Registration
 
@@ -111,7 +112,6 @@ This Certificate is evidence of the carrier's authority to engage in transportat
 This authority will be effective as long as the carrier maintains compliance with the requirements pertaining to insurance coverage for the protection of the public (49 CFR 387) and the designation of agents upon whom process may be served (49 CFR 366). The carrier shall also render reasonably continuous and adequate service to the public. Failure to maintain compliance will constitute sufficient grounds for revocation of this authority.
 
 [signature]
-
 Jeffrey L. Secrist, Division Chief
 Office of Registration
 
@@ -142,6 +142,8 @@ This Certificate is evidence of the carrier's authority to engage in transportat
 This authority will be effective as long as the carrier maintains compliance with the requirements pertaining to insurance coverage for the protection of the public (49 CFR 387);  the designation of agents upon whom process may be served (49 CFR 366); tariffs or schedules (49 CFR 1312); and arbitration of loss and damage disputes (49 U.S.C. § 14708). The carrier shall also render reasonably continuous and adequate service to the public. Failure to maintain compliance will constitute sufficient grounds for revocation of this authority.
 
 [signature]
+Jeffrey L. Secrist, Division Chief
+Office of Registration
 
 **NOTE:** Willful and persistent noncompliance with applicable safety fitness regulations as evidenced by a DOT safety fitness rating of "Unsatisfactory" or by other indicators, could result in a proceeding requiring the holder of this certificate or permit to show cause why this authority should not be suspended or revoked.
 
@@ -170,6 +172,7 @@ This Certificate is evidence of the carrier's authority to engage in transportat
 This authority will be effective as long as the carrier maintains compliance with the requirements pertaining to insurance coverage for the protection of the public (49 CFR 387) and the designation of agents upon whom process may be served (49 CFR 366). The carrier shall also render reasonably continuous and adequate service to the public. Failure to maintain compliance will constitute sufficient grounds for revocation of this authority.
 
 [signature]
+
 Jeffrey L. Secrist, Division Chief
 Office of Registration
 
@@ -200,7 +203,6 @@ This Certificate is evidence of the carrier's authority to engage in transportat
 This authority will be effective as long as the carrier maintains compliance with the requirements pertaining to insurance coverage for the protection of the public (49 CFR 387) and the designation of agents upon whom process may be served (49 CFR 366). The carrier shall also render reasonably continuous and adequate service to the public. Failure to maintain compliance will constitute sufficient grounds for revocation of this authority.
 
 [signature]
-
 Jeffrey L. Secrist, Division Chief
 Office of Registration
 
@@ -325,6 +327,7 @@ This Certificate is evidence of the carrier's authority to engage in transportat
 This authority will be effective as long as the carrier maintains compliance with the requirements pertaining to insurance coverage for the protection of the public (49 CFR 387) and the designation of agents upon whom process may be served (49 CFR 366). The carrier shall also render reasonably continuous and adequate service to the public. Failure to maintain compliance will constitute sufficient grounds for revocation of this authority.
 
 [signature]
+
 Jeffrey L. Secrist, Division Chief
 Office of Registration
 
@@ -355,6 +358,8 @@ This Certificate is evidence of the carrier's authority to engage in transportat
 This authority will be effective as long as the carrier maintains compliance with the requirements pertaining to insurance coverage for the protection of the public (49 CFR 387) and the designation of agents upon whom process may be served (49 CFR 366). The carrier shall also render reasonably continuous and adequate service to the public. Failure to maintain compliance will constitute sufficient grounds for revocation of this authority.
 
 [signature]
+Jeffrey L. Secrist, Division Chief
+Office of Registration
 
 **NOTE:** Willful and persistent noncompliance with applicable safety fitness regulations as evidenced by a DOT safety fitness rating of "Unsatisfactory" or by other indicators, could result in a proceeding requiring the holder of this certificate or permit to show cause why this authority should not be suspended or revoked.
 
@@ -416,7 +421,6 @@ This Certificate is evidence of the carrier's authority to engage in transportat
 This authority will be effective as long as the carrier maintains compliance with the requirements pertaining to insurance coverage for the protection of the public (49 CFR 387) and the designation of agents upon whom process may be served (49 CFR 366). The carrier shall also render reasonably continuous and adequate service to the public. Failure to maintain compliance will constitute sufficient grounds for revocation of this authority.
 
 [signature]
-
 Jeffrey L. Secrist, Division Chief
 Office of Registration
 
@@ -447,6 +451,7 @@ This Certificate is evidence of the carrier's authority to engage in transportat
 This authority will be effective as long as the carrier maintains compliance with the requirements pertaining to insurance coverage for the protection of the public (49 CFR 387) and the designation of agents upon whom process may be served (49 CFR 366). The carrier shall also render reasonably continuous and adequate service to the public. Failure to maintain compliance will constitute sufficient grounds for revocation of this authority.
 
 [signature]
+
 Jeffrey L. Secrist, Division Chief
 Office of Registration
 
@@ -477,7 +482,6 @@ This Certificate is evidence of the carrier's authority to engage in transportat
 This authority will be effective as long as the carrier maintains compliance with the requirements pertaining to insurance coverage for the protection of the public (49 CFR 387) and the designation of agents upon whom process may be served (49 CFR 366). The carrier shall also render reasonably continuous and adequate service to the public. Failure to maintain compliance will constitute sufficient grounds for revocation of this authority.
 
 [signature]
-
 Jeffrey L. Secrist, Division Chief
 Office of Registration
 
@@ -509,6 +513,9 @@ This authority will be effective as long as the carrier maintains compliance wit
 
 [signature]
 
+Jeffrey L. Secrist, Division Chief
+Office of Registration
+
 **NOTE:** Willful and persistent noncompliance with applicable safety fitness regulations as evidenced by a DOT safety fitness rating of "Unsatisfactory" or by other indicators, could result in a proceeding requiring the holder of this certificate or permit to show cause why this authority should not be suspended or revoked.
 
 CMO
@@ -537,7 +544,6 @@ This Certificate is evidence of the carrier's authority to engage in transportat
 This authority will be effective as long as the carrier maintains compliance with the requirements pertaining to insurance coverage for the protection of the public (49 CFR 387) and the designation of agents upon whom process may be served (49 CFR 366). The carrier shall also render reasonably continuous and adequate service to the public. Failure to maintain compliance will constitute sufficient grounds for revocation of this authority.
 
 [signature]
-
 Jeffrey L. Secrist, Division Chief
 Office of Registration
 
@@ -568,7 +574,6 @@ This Certificate is evidence of the carrier's authority to engage in transportat
 This authority will be effective as long as the carrier maintains compliance with the requirements pertaining to insurance coverage for the protection of the public (49 CFR 387) and the designation of agents upon whom process may be served (49 CFR 366). The carrier shall also render reasonably continuous and adequate service to the public. Failure to maintain compliance will constitute sufficient grounds for revocation of this authority.
 
 [signature]
-
 Jeffrey L. Secrist, Division Chief
 Office of Registration
 
@@ -599,7 +604,6 @@ This Certificate is evidence of the carrier's authority to engage in transportat
 This authority will be effective as long as the carrier maintains compliance with the requirements pertaining to insurance coverage for the protection of the public (49 CFR 387) and the designation of agents upon whom process may be served (49 CFR 366). The carrier shall also render reasonably continuous and adequate service to the public. Failure to maintain compliance will constitute sufficient grounds for revocation of this authority.
 
 [signature]
-
 Jeffrey L. Secrist, Division Chief
 Office of Registration
 
@@ -607,4 +611,4 @@ Office of Registration
 
 CMO
 
-<!-- doc_id=parse-01m7rw6wvg37xrc4s03cvrf13v -->
+<!-- doc_id=parse-01mad59kgt3e73n4mx7y39zvcx -->

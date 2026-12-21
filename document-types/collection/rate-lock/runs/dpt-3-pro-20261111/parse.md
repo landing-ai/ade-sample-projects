@@ -6,9 +6,9 @@
 
 **Borrower**: John S Correspondent
 
-**Reference #**: **800203**
+- **Reference #**: 800203
 
-Rate Lock
+## Rate Lock
 
 <table>
 <tr><td>Loan Program</td><td>Payment Type</td><td>Loan Amount</td><td>Rate</td><td>Point</td><td>Lock Date</td><td>Lock Period</td><td>Expire Date</td></tr>
@@ -23,7 +23,6 @@ Rate Lock
 </table>
 
 # **Loan Officer Information**
-
 - **Contact**: **Marty Maloney**
 - **Broker Name**: **WHEDA**
 - **Email Address**: **marty.maloney@wheda.com**
@@ -32,19 +31,17 @@ Rate Lock
 
 ## Borrower Information
 
-<table>
-<tr><td>Borrower</td><td>John S Correspondent</td></tr>
-<tr><td>Spouse</td><td></td></tr>
-<tr><td>Spouse is Primary Wage Earner</td><td></td></tr>
-<tr><td>Primary Wage Earner Middle Score</td><td>715 *</td></tr>
-<tr><td>Lowest Middle Score</td><td>715 *</td></tr>
-<tr><td>First Time Home Buyer</td><td>No</td></tr>
-<tr><td>Has Housing History</td><td>Yes</td></tr>
-<tr><td>Self Employed</td><td>No</td></tr>
-<tr><td>Total Income</td><td>$7,000.00</td></tr>
-<tr><td>Present Housing Expense</td><td>$0.00</td></tr>
-<tr><td>Total Non-mortgage Debt Payment</td><td>$0.00</td></tr>
-</table>
+- **Borrower**: John S Correspondent
+- **Spouse**: [blank]
+- **Spouse is Primary Wage Earner**: [blank]
+- **Primary Wage Earner Middle Score**: 715 *
+- **Lowest Middle Score**: 715 *
+- **First Time Home Buyer**: No
+- **Has Housing History**: Yes
+- **Self Employed**: No
+- **Total Income**: $7,000.00
+- **Present Housing Expense**: $0.00
+- **Total Non-mortgage Debt Payment**: $0.00
 
 * Has been modified by user.
 
@@ -53,52 +50,45 @@ Rate Lock
 
 **Subject Property Information**
 
-<table>
-<tr><td>Property State</td><td>WI</td></tr>
-<tr><td>Property Type</td><td>SFR</td></tr>
-<tr><td>Structure Type</td><td>Detached</td></tr>
-<tr><td>Is in Rural Area</td><td>No</td></tr>
-<tr><td>Is Condotel</td><td>No</td></tr>
-<tr><td>Is Non-Warrantable Proj</td><td>No</td></tr>
-<tr><td>Property Purpose</td><td>Primary Residence</td></tr>
-<tr><td>Occupancy Rate</td><td>100.000%</td></tr>
-<tr><td>Gross Rent</td><td>$0.00</td></tr>
-<tr><td>Proposed Property Tax</td><td>$0.00</td></tr>
-<tr><td>Other Proposed Housing Expense</td><td>$0.00</td></tr>
-<tr><td colspan="2">Property Address</td></tr>
-<tr><td>123 Main Street</td><td></td></tr>
-<tr><td>Waukesha, WI 53186</td><td></td></tr>
-<tr><td>County: Waukesha</td><td></td></tr>
-</table>
+- **Property State**: WI
+- **Property Type**: SFR
+- **Structure Type**: Detached
+- **Is in Rural Area**: No
+- **Is Condotel**: No
+- **Is Non-Warrantable Proj**: No
+- **Property Purpose**: Primary Residence
+- **Occupancy Rate**: 100.000%
+- **Gross Rent**: $0.00
+- **Proposed Property Tax**: $0.00
+- **Other Proposed Housing Expense**: $0.00
+- **Property Address**: 123 Main Street<br>Waukesha, WI 53186<br>County: Waukesha
 
-## Loan Information
+**Loan Information**
 
-<table>
-<tr><td>Loan Purpose</td><td>Purchase</td></tr>
-<tr><td>Amort Type</td><td>Fixed</td></tr>
-<tr><td>Term / Due</td><td>360 / 360</td></tr>
-<tr><td>Lien Position</td><td>First Lien</td></tr>
-<tr><td>Sales Price</td><td>$100,000.00</td></tr>
-<tr><td>Appraised Value</td><td>$0.00</td></tr>
-<tr><td>Cashout Amount</td><td>$0.00</td></tr>
-<tr><td>LTV / CLTV</td><td>95.000% / 95.000%</td></tr>
-<tr><td>Total Loan Amount</td><td>$95,000.00</td></tr>
-<tr><td>Impound</td><td>Yes</td></tr>
-<tr><td>Doc Type</td><td>Full Document</td></tr>
-<tr><td>Prepayment Penalty</td><td>No Prepay</td></tr>
-<tr><td>Reserves Available</td><td>N/A</td></tr>
-</table>
+- **Loan Purpose**: Purchase
+- **Amort Type**: Fixed
+- **Term / Due**: 360 / 360
+- **Lien Position**: First Lien
+- **Sales Price**: $100,000.00
+- **Appraised Value**: $0.00
+- **Cashout Amount**: $0.00
+- **LTV / CLTV**: 95.000% / 95.000%
+- **Total Loan Amount**: $95,000.00
+- **Impound**: Yes
+- **Doc Type**: Full Document
+- **Prepayment Penalty**: No Prepay
+- **Reserves Available**: N/A
 
 **AUS Processing**
 
-<table>
-<tr><td colspan="2">AU Response None/Not Submitted</td></tr>
-<tr><td>Mortgage Insurance</td><td></td></tr>
-<tr><td>Mortgage Insurance</td><td>N/A</td></tr>
-<tr><td>Is Upfront MIP Financed?</td><td>No</td></tr>
-<tr><td>Upfront MIP Fee Financed</td><td>$0.00</td></tr>
-</table>
+- **AU Response**: None/Not Submitted
+
+**Mortgage Insurance**
+
+- **Mortgage Insurance**: N/A
+- **Is Upfront MIP Financed?**: No
+- **Upfront MIP Fee Financed**: $0.00
 
 Page 1 / 1
 
-<!-- doc_id=parse-01m7ryqw310nxy7vhfcmap6mjq -->
+<!-- doc_id=parse-01mad6bfae49jcbdvpg2yq455f -->

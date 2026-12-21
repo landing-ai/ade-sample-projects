@@ -2,46 +2,53 @@
 
 Page 1 of 4
 
-*Certificate of Occupancy*
+***Certificate of Occupancy***
 
-- **CO Number**: 2220152652T005
+- **CO Number**: 220152652T005
 
 This certifies that the premises described herein conforms substantially to the approved plans and specifications and to the requirements of all applicable laws, rules and regulations for the uses and occupancies specified. No change of use or occupancy shall be made unless a new Certificate of Occupancy is issued. *This document or a copy shall be available for inspection at the building at all reasonable times.*
 
-<table>
-<tr><td>Borough: Bronx</td><td>Block Number: 02348</td><td>Certificate Type: Temporary</td></tr>
-<tr><td>Address: 192 EAST 151ST STREET</td><td>Lot Number(s): 5</td><td>Effective Date: 04/16/2019</td></tr>
-<tr><td>Building Identification Number (BIN): 2001065</td><td>Building Type: Altered to comply as new</td><td>Expiration Date: 07/15/2019</td></tr>
-</table>
+**A.** - **Borough**: Bronx
+- **Address**: 192 EAST 151ST STREET
+- **Building Identification Number (BIN)**: 2001065
+- **Block Number**: 02348
+- **Lot Number(s)**: 5
+- **Building Type**: Altered to comply as new
+- **Certificate Type**: Temporary
+- **Effective Date**: 04/16/2019
+- **Expiration Date**: 07/15/2019
+
+This building is subject to this Building Code:
+
+*For zoning lot metes & bounds, please see BISWeb.*
+
+- **Construction classification**: 2-A (2014/2008 Code)
+- **Building Occupancy Group classification**: E (2014/2008 Code)
+- **Multiple Dwelling Law Classification**: None
+
+- **No. of stories**: 5
+- **Height in feet**: 75
+- **No. of dwelling units**: 0
+
+- **Fire Protection Equipment**: Fire alarm system, Sprinkler system
+
+- **Type and number of open spaces**: None associated with this filing.
+
+- **This Certificate is issued with the following legal limitations**: None
 
 <table>
-<tr><td></td><td colspan="3">This building is subject to this Building Code:</td></tr>
-<tr><td></td><td colspan="2">For zoning lot metes &amp; bounds, please see BISWeb.</td><td></td></tr>
-<tr><td>B.</td><td>Construction classification:</td><td>2-A</td><td>(2014/2008 Code)</td></tr>
-<tr><td></td><td>Building Occupancy Group classification:</td><td>E</td><td>(2014/2008 Code)</td></tr>
-<tr><td></td><td>Multiple Dwelling Law Classification:</td><td>None</td><td></td></tr>
-<tr><td></td><td>No. of stories: 5</td><td>Height in feet: 75</td><td>No. of dwelling units: 0</td></tr>
-<tr><td>C.</td><td>Fire Protection Equipment:<br>Fire alarm system, Sprinkler system</td><td></td><td></td></tr>
-<tr><td>D.</td><td>Type and number of open spaces:<br>None associated with this filing.</td><td></td><td></td></tr>
-<tr><td>E.</td><td colspan="2">**This Certificate is issued with the following legal limitations:**<br>None</td><td></td></tr>
+<tr><td>Outstanding requirements for obtaining Final Certificate of Occupancy:</td><td></td></tr>
+<tr><td>There are 18 outstanding requirements. Please refer to BISWeb for further detail.</td><td></td></tr>
+<tr><td colspan="2">**Borough Comments:**</td></tr>
+<tr><td colspan="2">OK TO RENEW TCO FOR 90 DAYS FOR CELLAR, THRU FIFTH FLOORS TO INCLUE 5TH FLOOR TERRACE. POST ONE FIREGUARDS UNTIL FIRE ALARM IS SIGNED OFF</td></tr>
 </table>
-
-**Outstanding requirements for obtaining Final Certificate of Occupancy:**
-
-There are 18 outstanding requirements. Please refer to BISWeb for further detail.
-
-**Borough Comments:**
-
-OK TO RENEW TCO FOR 90 DAYS FOR CELLAR, THRU FIFTH FLOORS TO INCLUE 5TH FLOOR TERRACE. POST ONE FIREGUARDS UNTIL FIRE ALARM IS SIGNED OFF
 
 [signature]
 
 Borough Commissioner
 
 [signature]
-
-Acting
-
+**Acting**
 Commissioner
 
 *DOCUMENT CONTINUES ON NEXT PAGE*
@@ -50,7 +57,7 @@ Commissioner
 
 [logo: NYC Buildings]
 
-***Certificate of Occupancy***
+# *Certificate of Occupancy*
 
 Page 2 of 4
 
@@ -77,10 +84,8 @@ Page 2 of 4
 
 [signature]
 
-Borough Commissioner
-
 [signature]
-**Acting**
+Acting
 Commissioner
 
 *DOCUMENT CONTINUES ON NEXT PAGE*
@@ -96,7 +101,7 @@ Page 3 of 4
 - **CO Number**: 220152652T005
 
 <table>
-<tr><td colspan="7">**Permissible Use and Occupancy**</td></tr>
+<tr><td colspan="7">Permissible Use and Occupancy</td></tr>
 <tr><td colspan="7">All Building Code occupancy group designations below are 2008 designations.</td></tr>
 <tr><td>Floor From To</td><td>Maximum persons permitted</td><td>Live load lbs per sq. ft.</td><td>Building Code occupancy group</td><td>Dwelling or Rooming Units</td><td>Zoning use group</td><td>Description of use</td></tr>
 <tr><td>002 002</td><td>4</td><td>100</td><td>S-2</td><td></td><td>3</td><td>STORAGE CLOSET, JANITORS CLOSET, IT ROOM. MECHANICAL ROOM</td></tr>
@@ -115,9 +120,12 @@ Page 3 of 4
 </table>
 
 [signature]
+
 Borough Commissioner
 
 [signature]
+**Acting**
+Commissioner
 
 *DOCUMENT CONTINUES ON NEXT PAGE*
 
@@ -127,7 +135,7 @@ Borough Commissioner
 
 Page 4 of 4
 
-# *Certificate of Occupancy*
+***Certificate of Occupancy***
 
 - **CO Number**: 220152652T005
 
@@ -138,13 +146,11 @@ END OF SECTION
 Borough Commissioner
 
 [signature]
-
 **Acting**
-
 Commissioner
 
 *END OF DOCUMENT*
 
 220152652/005  4/16/2019 2:40:15 PM
 
-<!-- doc_id=parse-01m7rtrk5swpfwgfdt20ynz2z8 -->
+<!-- doc_id=parse-01mad4nac0d5jggbg2hecznbgs -->

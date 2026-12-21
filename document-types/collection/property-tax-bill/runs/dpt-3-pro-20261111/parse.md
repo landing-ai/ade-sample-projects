@@ -2,7 +2,7 @@
 
 ## Understanding your Tax Statement
 
-**A** **2026 CLARK COUNTY PROPERTY TAX STATEMENT**
+(A) **2026 CLARK COUNTY PROPERTY TAX STATEMENT**
 **Property Account #:** 986123456
 
 [logo: CLARK COUNTY, WASHINGTON]
@@ -15,41 +15,34 @@ www.clark.wa.gov/treasurer
 
 **ACCOUNT SUMMARY**
 
-- **DUE BY APRIL 30**: [blank]
+- **DUE BY APRIL 30**
 - **2026 FIRST HALF**: $2,579.01
-- **(OR) 2026 FULL YEAR DUE**: $5,157.93
+- (**OR**) **2026 FULL YEAR DUE**: $5,157.93
 - **PAST DUE AMOUNT**: $0.00
-
-**B**
 
 **PROPERTY INFORMATION**
 
-<table>
-<tr><td>PROPERTY OWNER:</td><td>SAMPLE TAXPAYER</td></tr>
-<tr><td></td><td></td></tr>
-<tr><td>ESCROW COMPANY:</td><td>NONE</td></tr>
-<tr><td>PROPERTY TYPE:</td><td>REAL PROPERTY</td></tr>
-<tr><td>PROPERTY ADDRESS:</td><td>134 MAIN STREET<br>VANCOUVER WA 98660</td></tr>
-<tr><td></td><td></td></tr>
-<tr><td>ABBREVIATED LEGAL:</td><td>#13 TOWNSVILLE ADDITION .32A</td></tr>
-<tr><td></td><td></td></tr>
-<tr><td>TAX AREA: 119005</td><td>TAX PAID IN 2025: $5,975.77</td></tr>
-<tr><td></td><td></td></tr>
-</table>
+- **PROPERTY OWNER**: SAMPLE TAXPAYER
+- **ESCROW COMPANY**: NONE
+- **PROPERTY TYPE**: REAL PROPERTY
+- **PROPERTY ADDRESS**: 134 MAIN STREET<br>VANCOUVER WA 98660
+- **ABBREVIATED LEGAL**: #13 TOWNSVILLE ADDITION .32A
+- **TAX AREA**: 119005
+- **TAX PAID IN 2025**: $5,975.77
 
 **VALUE INFORMATION**
 
-<table>
-<tr><td>TAX YEAR</td><td>VALUE</td><td>% CHANGE VALUE</td><td>LEVY RATE</td></tr>
-<tr><td>2025</td><td>$693,399</td><td></td><td>8.2163668231</td></tr>
-<tr><td>2026</td><td>$756,979</td><td>9.17%</td><td>6.4423487853</td></tr>
-</table>
+| TAX YEAR | VALUE | % CHANGE VALUE | LEVY RATE |
+|---|---|---|---|
+| 2025 | $693,399 |  | 8.2163668231 |
+| 2026 | $756,979 | 9.17% | 6.4423487853 |
 
 **Property Value Question? 564.397.2391**
 
 **C** **MESSAGE**
 
-Make payments or sign up for paperless billing online at: **www.clark.wa.gov/treasurer.**
+Make payments or sign up for paperless billing online
+at: **www.clark.wa.gov/treasurer.**
 
 <table>
 <tr><td colspan="4">E PAST DUE DETAILS</td></tr>
@@ -59,7 +52,7 @@ Make payments or sign up for paperless billing online at: **www.clark.wa.gov/tre
 <tr><td>2023 &amp; Prior</td><td>$0.00</td><td>$0.00</td><td>$0.00</td></tr>
 </table>
 
-## F 2026 TAX & ASSESSMENT DETAIL
+2026 TAX & ASSESSMENT DETAIL
 
 <table>
 <tr><td>District</td><td>Tax Amount</td></tr>
@@ -78,7 +71,7 @@ Make payments or sign up for paperless billing online at: **www.clark.wa.gov/tre
 <tr><td colspan="2">Voter approved tax amount $345.47 or 7.08%</td></tr>
 </table>
 
-**PLEASE INCLUDE THIS COUPON WITH PAYMENT**
+[logo] **PLEASE INCLUDE THIS COUPON WITH PAYMENT**
 
 **Property Account #:   986123456**
 
@@ -102,8 +95,8 @@ CLARK COUNTYTREASURER'SOFFICE
 PO BOX 35150
 SEATTLE WA 98124-5150
 
-09860506230000186447000051579300002579010000000000000000000000000089
+098605062300001864470000515793000025790100000000000000000000000000000089
 
 1/1 140596
 
-<!-- doc_id=parse-01m7ryk9ny7gchj7adxze7t1as -->
+<!-- doc_id=parse-01mad69dyn2hm2xa15a4ryj8fa -->

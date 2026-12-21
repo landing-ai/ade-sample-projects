@@ -24,14 +24,15 @@ Commission file number: 0-23985
 Delaware
 (State or other jurisdiction of incorporation or organization)
 
-94-3177549
-(I.R.S. Employer Identification No.)
+- 94-3177549
+(I.R.S. Employer
+Identification No.)
 
 **2788 San Tomas Expressway, Santa Clara, California**
-**(Address of principal executive offices)**
+(Address of principal executive offices)
 
 **95051**
-**(Zip Code)**
+(Zip Code)
 
 **Registrant's telephone number, including area code: (408) 486-2000**
 **Securities registered pursuant to Section 12(b) of the Act:**
@@ -41,21 +42,19 @@ Common Stock, $0.001 par value per share
 
 - **Trading Symbol(s)**: NVDA
 
-- **Name of each exchange on which registered**: The Nasdaq Global Select Market
+**Name of each exchange on which registered**
+The Nasdaq Global Select Market
 
-**Securities registered pursuant to Section 12(g) of the Act:**
-None
+- **Securities registered pursuant to Section 12(g) of the Act**: None
 
-Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes [x] No [ ]
+Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act.    Yes [x] No [ ]
 
-Indicate by check mark if the registrant is not required to file reports pursuant to Section 13 or Section 15(d) of the Act. Yes [ ] No [x]
+Indicate by check mark if the registrant is not required to file reports pursuant to Section 13 or Section 15(d) of the Act.    Yes [ ] No [x]
 
 Indicate by check mark whether the registrant (1) has filed all reports required to be filed by Section 13 or 15(d) of the Securities Exchange Act of 1934 during the preceding 12 months (or for such shorter period that the registrant was required to file such reports), and (2) has been subject to such filing requirements for the past 90 days. Yes [x] No [ ]
 
-Indicate by check mark whether the registrant has submitted electronically every Interactive Data File required to be submitted pursuant to Rule 405 of Regulation S-T (§232.405 of this chapter) during the preceding 12 months (or for such shorter period that the registrant was required to submit such files).
-
-- **Yes**: [x]
-- **No**: [ ]
+Indicate by check mark whether the registrant has submitted electronically every Interactive Data File required to be submitted pursuant to Rule 405 of Regulation S-T (§232.405 of this chapter) during the preceding 12 months (or for such shorter period that the registrant was required to submit such files).   - **Yes**: - [x] Yes
+- [ ] No
 
 Indicate by check mark whether the registrant is a large accelerated filer, an accelerated filer, a non-accelerated filer, a smaller reporting company, or an emerging growth company. See the definitions of "large accelerated filer," "accelerated filer," "smaller reporting company," and "emerging growth company" in Rule 12b-2 of the Exchange Act.
 
@@ -65,17 +64,16 @@ Indicate by check mark whether the registrant is a large accelerated filer, an a
 - [ ] Smaller reporting company
 - [ ] Emerging growth company
 
-If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. - [ ]
+If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided
+pursuant to Section 13(a) of the Exchange Act. [ ]
 
-Indicate by check mark whether the registrant has filed a report on and attestation to its management's assessment of the effectiveness of its internal control over financial reporting under Section 404(b) of the Sarbanes-Oxley Act (15 U.S.C. 7262(b)) by the registered public accounting firm that prepared or issued its audit report. ☒
+Indicate by check mark whether the registrant has filed a report on and attestation to its management's assessment of the effectiveness of its internal control over financial reporting under Section 404(b) of the Sarbanes-Oxley Act (15 U.S.C. 7262(b)) by the registered public accounting firm that prepared or issued its audit report. [x]
 
 If securities are registered pursuant to Section 12(b) of the Act, indicate by check mark whether the financial statements of the registrant included in the filing reflect the correction of an error to previously issued financial statements. [ ]
 
 Indicate by check mark whether any of those error corrections are restatements that required a recovery analysis of incentive-based compensation received by any of the registrant's executive officers during the relevant recovery period pursuant to §240.10D-1(b). □
 
-- **Indicate by check mark whether the registrant is a shell company (as defined in Rule 12b-2 of the Act)**:
-  - [ ] Yes
-  - [x] No
+Indicate by check mark whether the registrant is a shell company (as defined in Rule 12b-2 of the Act). Yes [ ] No [x]
 
 The aggregate market value of the voting stock held by non-affiliates of the registrant as of July 25, 2025 was approximately $4.0 trillion (based on the closing sales price of the registrant's common stock as reported by the Nasdaq Global Select Market on July 25, 2025). This calculation excludes 1.0 billion shares held by directors and executive officers of the registrant. This calculation does not exclude shares held by such organizations whose ownership exceeds 5% of the registrant's outstanding common stock that have represented to the registrant that they are registered investment advisers or investment companies registered under section 8 of the Investment Company Act of 1940.
 
@@ -94,7 +92,7 @@ Portions of the registrant's Proxy Statement for its 2026 Annual Meeting of Shar
 
 <table>
 <tr><td></td><td></td><td>Page</td></tr>
-<tr><td></td><td>Part I</td><td></td></tr>
+<tr><td></td><td><u><b>Part I</b></u></td><td></td></tr>
 <tr><td>Item 1.</td><td>Business</td><td>4</td></tr>
 <tr><td>Item 1A.</td><td>Risk Factors</td><td>12</td></tr>
 <tr><td>Item 1B.</td><td>Unresolved Staff Comments</td><td>32</td></tr>
@@ -102,9 +100,9 @@ Portions of the registrant's Proxy Statement for its 2026 Annual Meeting of Shar
 <tr><td>Item 2.</td><td>Properties</td><td>33</td></tr>
 <tr><td>Item 3.</td><td>Legal Proceedings</td><td>33</td></tr>
 <tr><td>Item 4.</td><td>Mine Safety Disclosures<br>Part II</td><td>33</td></tr>
-<tr><td>Item 5.</td><td>Market for Registrant’s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities</td><td>33</td></tr>
+<tr><td>Item 5.</td><td>Market for Registrant's Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities</td><td>33</td></tr>
 <tr><td>Item 6.</td><td>[Reserved]</td><td>35</td></tr>
-<tr><td>Item 7.</td><td>Management’s Discussion and Analysis of Financial Condition and Results of Operations</td><td>36</td></tr>
+<tr><td>Item 7.</td><td>Management's Discussion and Analysis of Financial Condition and Results of Operations</td><td>36</td></tr>
 <tr><td>Item 7A.</td><td>Quantitative and Qualitative Disclosures About Market Risk</td><td>44</td></tr>
 <tr><td>Item 8.</td><td>Financial Statements and Supplementary Data</td><td>45</td></tr>
 <tr><td>Item 9.</td><td>Changes in and Disagreements with Accountants on Accounting and Financial Disclosure</td><td>45</td></tr>
@@ -133,21 +131,13 @@ Portions of the registrant's Proxy Statement for its 2026 Annual Meeting of Shar
 Investors and others should note that we announce material financial information to our investors using our investor relations website, press releases, SEC filings and public conference calls and webcasts. We also use the following social media channels as a means of disclosing information about the company, our products, our planned financial and other announcements and attendance at upcoming investor and industry conferences, and other matters and for complying with our disclosure obligations under Regulation FD:
 
 NVIDIA Corporate Blog (blogs.nvidia.com/)
-
 NVIDIA Technical Blog (developer.nvidia.com/blog/)
-
 NVIDIA LinkedIn (linkedin.com/company/nvidia)
-
 NVIDIA Facebook (facebook.com/nvidia)
-
 NVIDIA Instagram (instagram.com/nvidia)
-
 NVIDIA X (x.com/nvidia)
-
 NVIDIA Threads (threads.com/@nvidia)
-
 NVIDIA Investor Relations (investor.nvidia.com)
-
 NVIDIA YouTube (YouTube.com/nvidia).
 
 The information we post through these social media channels may be deemed material. Accordingly, investors should monitor these channels, in addition to following our press releases, SEC filings and public conference calls and webcasts. This list may be updated from time to time. The information we post through these channels is not a part of this Annual Report on Form 10-K.
@@ -156,9 +146,9 @@ The information we post through these social media channels may be deemed materi
 
 *This Annual Report on Form 10-K contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, which are subject to the "safe harbor" created by those sections based on management's beliefs and assumptions and on information currently available to our management. In some cases, you can identify forward-looking statements by terms such as "may," "will," "should," "could," "goal," "would," "expect," "plan," "anticipate," "believe," "estimate," "project," "predict," "potential," and similar expressions intended to identify forward-looking statements. These statements involve known and unknown risks, uncertainties and other factors, which may cause our actual results, performance, time frames or achievements to be materially different from any future results, performance, time frames or achievements expressed or implied by the forward-looking statements. We discuss many of these risks, uncertainties, and other factors in this Annual Report on Form 10-K in greater detail under the heading "Risk Factors." Given these risks, uncertainties, and other factors, you should not place undue reliance on these forward-looking statements. Also, these forward-looking statements represent our estimates and assumptions only as of the date of this filing. You should read this Annual Report on Form 10-K completely and understand that our actual future results may be materially different from what we expect. We hereby qualify our forward-looking statements by these cautionary statements. Except as required by law, we assume no obligation to update these forward-looking statements publicly, or to update the reasons actual results could differ materially from those anticipated in these forward-looking statements, even if new information becomes available in the future.*
 
-All references to “NVIDIA,” “we,” “us,” “our,” or the “Company” mean NVIDIA Corporation and its subsidiaries.
+All references to "NVIDIA," "we," "us," "our," or the "Company" mean NVIDIA Corporation and its subsidiaries.
 
-In addition, statements that “we believe” and similar statements reflect our beliefs and opinions on the relevant subject. These statements are based upon information available to us as of the filing date of this Annual Report on Form 10-K, and while we believe such information forms a reasonable basis for such statements, such information may be limited or incomplete, and our statements should not be read to indicate that we have conducted an exhaustive inquiry into, or review of, all potentially available relevant information. These statements are inherently uncertain, and investors are cautioned not to unduly rely upon these statements.
+In addition, statements that "we believe" and similar statements reflect our beliefs and opinions on the relevant subject. These statements are based upon information available to us as of the filing date of this Annual Report on Form 10-K, and while we believe such information forms a reasonable basis for such statements, such information may be limited or incomplete, and our statements should not be read to indicate that we have conducted an exhaustive inquiry into, or review of, all potentially available relevant information. These statements are inherently uncertain, and investors are cautioned not to unduly rely upon these statements.
 
 © 2026 NVIDIA Corporation. All rights reserved.
 
@@ -173,9 +163,9 @@ In addition, statements that “we believe” and similar statements reflect our
 
 [Table of Contents](#)
 
-# Part I
+**Part I**
 
-## Item 1. Business
+**Item 1. Business**
 
 ## Our Company
 
@@ -189,7 +179,7 @@ The GPU was initially used to simulate human imagination, enabling the virtual w
 
 NVIDIA has a platform strategy, bringing together hardware, systems, software, algorithms, libraries, AI models and training data sets, and services to create unique value for the markets we serve. While the computing requirements of these end markets are diverse, we address them with a unified underlying programmable architecture allowing us to support several multi-billion-dollar end markets with the same underlying technology by using a variety of software stacks developed either internally or by third-party developers and partners. The large and growing number of developers and installed base across our platforms strengthens our ecosystem and increases the value of our platform for our customers.
 
-Innovation is at our core. We have invested over $76.7 billion in research and development since our inception, yielding inventions that are essential to modern computing. Our invention of the GPU in 1999 sparked the growth of the PC gaming market and redefined computer graphics. With our introduction of CUDA in 2006, we opened the parallel processing capabilities of our GPU to a broad range of compute-intensive applications, paving the way for the emergence of modern AI. In 2012, the AlexNet neural network, trained on NVIDIA GPUs, won the ImageNet computer image recognition competition, marking the "Big Bang" moment of AI. We introduced our first Tensor Core GPU in 2017, built from the ground-up for the new era of AI, and our first autonomous driving system-on-chips, or SoC, in 2018. Our acquisition of Mellanox in 2020 expanded our offerings to include networking, enabled our platforms to be data center scale, and led to the introduction of a new processor class – the data processing unit, or DPU. Over the past 5 years, we have built full software stacks that run on top of our GPUs and CUDA to bring AI to the world's largest industries, including NVIDIA DRIVE stack for autonomous driving, Clara for healthcare, Omniverse for physical AI applications, and NVIDIA AI Enterprise software – essentially an operating system for enterprise AI applications. In 2023, we introduced our first data center CPU, Grace, built for giant-scale AI and high-performance computing, or HPC. In 2024, we launched the NVIDIA Blackwell architecture – connecting 36 Grace CPUs and 72 Blackwell GPUs in a data center scale, liquid-cooled design – for real-time trillion-parameter inference and training. In fiscal year 2026, we launched and scaled the NVIDIA Blackwell Ultra platform, optimized for agentic, reasoning, and physical AI. Building on the architectural breakthroughs of Blackwell and leveraging Dynamo inference software, it delivers a significant increase in token throughput and reduction in cost per token compared to the Hopper generation. More recently, in support of market development, we have accelerated the release cadence of our open AI model platforms including NVIDIA Nemotron for agentic AI and Cosmos for physical AI. With a strong engineering culture, we drive fast, yet harmonized, product and technology innovations in all dimensions of computing including silicon, systems, networking, software and algorithms. More than half of our engineers work on software.
+Innovation is at our core. We have invested over $76.7 billion in research and development since our inception, yielding inventions that are essential to modern computing. Our invention of the GPU in 1999 sparked the growth of the PC gaming market and redefined computer graphics. With our introduction of CUDA in 2006, we opened the parallel processing capabilities of our GPU to a broad range of compute-intensive applications, paving the way for the emergence of modern AI. In 2012, the AlexNet neural network, trained on NVIDIA GPUs, won the ImageNet computer image recognition competition, marking the "Big Bang" moment of AI. We introduced our first Tensor Core GPU in 2017, built from the ground-up for the new era of AI, and our first autonomous driving system-on-chips, or SoC, in 2018. Our acquisition of Mellanox in 2020 expanded our offerings to include networking, enabled our platforms to be data center scale, and led to the introduction of a new processor class - the data processing unit, or DPU. Over the past 5 years, we have built full software stacks that run on top of our GPUs and CUDA to bring AI to the world's largest industries, including NVIDIA DRIVE stack for autonomous driving, Clara for healthcare, Omniverse for physical AI applications, and NVIDIA AI Enterprise software - essentially an operating system for enterprise AI applications. In 2023, we introduced our first data center CPU, Grace, built for giant-scale AI and high-performance computing, or HPC. In 2024, we launched the NVIDIA Blackwell architecture - connecting 36 Grace CPUs and 72 Blackwell GPUs in a data center scale, liquid-cooled design - for real-time trillion-parameter inference and training. In fiscal year 2026, we launched and scaled the NVIDIA Blackwell Ultra platform, optimized for agentic, reasoning, and physical AI. Building on the architectural breakthroughs of Blackwell and leveraging Dynamo inference software, it delivers a significant increase in token throughput and reduction in cost per token compared to the Hopper generation. More recently, in support of market development, we have accelerated the release cadence of our open AI model platforms including NVIDIA Nemotron for agentic AI and Cosmos for physical AI. With a strong engineering culture, we drive fast, yet harmonized, product and technology innovations in all dimensions of computing including silicon, systems, networking, software and algorithms. More than half of our engineers work on software.
 
 All major cloud service providers, or CSPs, AI model makers, and enterprises use our data center-scale infrastructure and computing platforms to accelerate the services and offerings they deliver to billions of end users and customers, including AI solutions and assistants, AI foundation models, advertising, search, recommendation systems, social
 
@@ -219,7 +209,7 @@ The Compute & Networking segment includes our Data Center accelerated computing 
 
 The Graphics segment includes GeForce GPUs for gaming and PCs, and Quadro/NVIDIA RTX GPUs for enterprise workstation graphics.
 
-**Our Markets**
+### Our Markets
 
 We specialize in markets where our computing and AI infrastructure platforms can provide tremendous acceleration for applications. These platforms incorporate processors, interconnects, software, algorithms, systems, and services to deliver unique value. Our platforms address four large markets where our expertise is critical: Data Center, Gaming, Professional Visualization, and Automotive.
 
@@ -284,9 +274,9 @@ NVIDIA's key strategies that shape our overall business approach include:
 
 **Advancing the NVIDIA accelerated computing platform.** Our accelerated computing platform can solve complex problems in significantly less time and with lower power consumption than alternative computational approaches. It can help solve problems that were previously deemed unsolvable. We work to deliver continued performance leaps that outpace Moore's Law by leveraging innovation across the architecture, chip design, system, interconnect, algorithm, and software layers. This full-stack innovation approach allows us to deliver order-of-magnitude performance advantages relative to legacy approaches in our target markets, which include Data Center, Gaming, Professional Visualization, and Automotive. While the computing requirements of these end markets are diverse, we address them with a unified underlying architecture leveraging our GPUs, CPUs, CUDA and networking technologies as the fundamental building blocks. The programmable nature of our architecture allows us to make leveraged investments in research and development: we can support several multi-billion-dollar end markets with shared underlying technology by using a variety of software stacks developed either internally or by third-party developers and partners. We utilize this platform approach in each of our target markets.
 
-**Extending our technology and platform leadership in AI.** We provide a complete, end-to-end accelerated computing platform for AI, addressing both training and inferencing. This includes full-stack data center-scale compute and networking solutions across processing units, interconnects, systems, and software. Our compute solutions include all three major processing units in AI servers – GPUs, CPUs, and DPUs. GPUs are uniquely suited to AI, and we will continue to add AI-specific features to our GPU architecture to further extend our leadership position.
+**Extending our technology and platform leadership in AI.** We provide a complete, end-to-end accelerated computing platform for AI, addressing both training and inferencing. This includes full-stack data center-scale compute and networking solutions across processing units, interconnects, systems, and software. Our compute solutions include all three major processing units in AI servers - GPUs, CPUs, and DPUs. GPUs are uniquely suited to AI, and we will continue to add AI-specific features to our GPU architecture to further extend our leadership position.
 
-In addition, we offer NVIDIA AI Enterprise—a comprehensive software suite designed to simplify the development and deployment of production-grade, end-to-end generative AI applications. NVIDIA AI Enterprise includes: NVIDIA NIM, which increases token throughput using industry-leading open and proprietary models; NVIDIA NeMo, a complete solution for curating, fine-tuning, reinforcement learning, evaluating, and safeguarding domain-adapted models; and AI Blueprints, pre-built, runnable templates that help enterprises build, optimize, and deploy AI agents while preserving privacy. These tools enable organizations to securely develop and run AI applications on NVIDIA-accelerated infrastructure anywhere.
+In addition, we offer NVIDIA AI Enterprise-a comprehensive software suite designed to simplify the development and deployment of production-grade, end-to-end generative AI applications. NVIDIA AI Enterprise includes: NVIDIA NIM, which increases token throughput using industry-leading open and proprietary models; NVIDIA NeMo, a complete solution for curating, fine-tuning, reinforcement learning, evaluating, and safeguarding domain-adapted models; and AI Blueprints, pre-built, runnable templates that help enterprises build, optimize, and deploy AI agents while preserving privacy. These tools enable organizations to securely develop and run AI applications on NVIDIA-accelerated infrastructure anywhere.
 
 Our AI technology leadership is reinforced by our large and expanding ecosystem. Our computing platforms are available from virtually every major server maker and CSP, as well as on our own AI supercomputers. There are over 7.5 million developers worldwide using CUDA and our other software tools to help deploy our technology in our target markets. We are the leader in accelerating and releasing open AI models which enterprises, sovereigns, and startups can leverage to develop and run applications on our platform. We evangelize AI through partnerships with hundreds of universities and tens of thousands of startups through our Inception program. Additionally, our Deep Learning Institute provides instruction on the latest techniques on how to design, train, and deploy neural networks in applications using our accelerated computing platform.
 
@@ -302,7 +292,7 @@ Our AI technology leadership is reinforced by our large and expanding ecosystem.
 
 **Leveraging our intellectual property, or IP.** We believe our IP is a valuable asset that can be accessed by our customers and partners through license and development agreements when they desire to build such capabilities directly into their own products or have us do so through a custom development. Such license and development arrangements can further enhance the reach of our technology.
 
-### Sales and Marketing
+**Sales and Marketing**
 
 Our worldwide sales and marketing strategy is key to achieving our objective of providing markets with our high-performance and efficient computing platforms and software. Our sales and marketing teams, located across our global markets, work closely with customers and various industry ecosystems through our partner network. Our partner network incorporates global, regional and specialized CSPs, OEMs, ODMs, ISVs, global system integrators, add-in board manufacturers, or AIBs, distributors, automotive manufacturers and tier-1 automotive suppliers, and other ecosystem participants.
 
@@ -310,7 +300,7 @@ Members of our sales team have technical expertise and product and industry know
 
 To encourage the development of applications optimized for our platforms and software, we seek to establish and maintain strong relationships in the software development community. Engineering and marketing personnel engage with key software developers to promote and discuss our platforms, as well as to ascertain individual product requirements and solve technical problems. Our developer program supports the development of AI frameworks, SDKs, and APIs for software applications and game titles that are optimized for our platforms. Our Deep Learning Institute provides in-person and online training for developers in industries and organizations around the world to build AI and accelerated computing applications that leverage our platforms.
 
-### Seasonality
+**Seasonality**
 
 Our computing platforms serve a diverse set of markets such as data centers, gaming, professional visualization, and automotive. Our desktop gaming products typically see stronger revenue in the second half of our fiscal year. Historical seasonality trends may not repeat.
 
@@ -346,7 +336,7 @@ Our current competitors include:
 
 * networking products consisting of switches, network adapters (including DPUs), and cable solutions (including optical modules) include such as AMD, Arista Networks, Broadcom, Cisco Systems, Inc., Hewlett Packard Enterprise Company, Huawei, Intel, Lumentum Holdings Inc., and Marvell Technology, Inc, as well as internal teams of system vendors and large cloud services companies.
 
-### Patents and Proprietary Rights
+**Patents and Proprietary Rights**
 
 We rely primarily on a combination of patents, trademarks, trade secrets, employee and third-party nondisclosure agreements, and licensing arrangements to protect our IP in the United States and internationally. Our currently issued patents have expiration dates from March 2026 to June 2045. We have numerous patents issued, allowed, and pending in the United States and in foreign jurisdictions. Our patents and pending patent applications primarily relate to our products and the technology used in connection with our products. We also rely on international treaties, organizations, and foreign laws to protect our IP. The laws of certain foreign countries in which our products are or may be manufactured or sold, including various countries in Asia, may not protect our products or IP rights to the same extent as the laws of the United States. This decreased protection makes the possibility of piracy of our technology and products more likely. We continuously assess whether and where to seek formal protection for innovations and technologies based on such factors as:
 
@@ -404,7 +394,7 @@ The licensing process may not be resolved before significant business opportunit
 
 Additionally, restrictions imposed by the Chinese government on the duration of gaming activities and access to games may adversely affect our Gaming revenue, and even if we are able to participate in the China data center compute market, increased oversight of digital platform companies may adversely affect our Data Center revenue. The Chinese government has encouraged customers to purchase from our China-based competitors and discouraged customers from purchasing, importing, or using our data center products, including any China-specific product designed to comply with U.S. export controls.
 
-While we work to enhance the resiliency and redundancy of our supply chain, which is currently concentrated in Asia, new and existing export controls or changes to existing export controls could limit alternative manufacturing locations and negatively impact our business. Refer to “Item 1A. Risk Factors – Risks Related to Regulatory, Legal, Our Stock, and Other Matters” for a discussion of this potential impact.
+While we work to enhance the resiliency and redundancy of our supply chain, which is currently concentrated in Asia, new and existing export controls or changes to existing export controls could limit alternative manufacturing locations and negatively impact our business. Refer to "Item 1A. Risk Factors - Risks Related to Regulatory, Legal, Our Stock, and Other Matters" for a discussion of this potential impact.
 
 Compliance with laws, rules, and regulations has not otherwise had a material effect upon our capital expenditures, results of operations, or competitive position and we do not currently anticipate material capital expenditures for environmental control facilities. Compliance with existing or future governmental regulations, including, but not limited to, those pertaining to IP ownership and infringement, taxes, import and export requirements and tariffs, anti-corruption, business acquisitions, foreign exchange controls and cash repatriation restrictions, data privacy requirements, competition and antitrust, advertising, employment, product regulations, cybersecurity, environmental, health and safety requirements, the responsible use of AI, climate change, cryptocurrency, and consumer laws, could further increase our costs, impact our competitive position, and otherwise may have a material adverse impact on our business, financial condition and results of operations in subsequent periods. Refer to "Item 1A. Risk Factors" for a discussion of these potential impacts.
 
@@ -459,11 +449,12 @@ Our annual reports on Form 10-K, quarterly reports on Form 10-Q, current reports
 
 *The following risk factors should be considered in addition to the other information in this Annual Report on Form 10-K. The following risks could harm our business, financial condition, results of operations or reputation, which could cause our stock price to decline. Additional risks, trends and uncertainties not presently known to us or that we currently believe are immaterial may also harm our business, financial condition, results of operations or reputation.*
 
-## Risk Factors Summary
+**Risk Factors Summary**
 
-### Risks Related to Our Industry and Markets
+**Risks Related to Our Industry and Markets**
 
 * Failure to meet the evolving needs of our industry and markets may adversely impact our financial results.
+
 * Competition could adversely impact our market share and financial results.
 
 **Risks Related to Demand, Supply, and Manufacturing**
@@ -504,7 +495,7 @@ Our annual reports on Form 10-K, quarterly reports on Form 10-Q, current reports
 
 * Our operating results have in the past fluctuated and may in the future fluctuate, and if our operating results are below the expectations of securities analysts or investors, our stock price could decline.
 
-### Risks Related to Regulatory, Legal, Our Stock, and Other Matters
+**Risks Related to Regulatory, Legal, Our Stock, and Other Matters**
 
 * We are subject to complex laws, rules, regulations, and political and other actions, including restrictions on the export of our products, which may adversely impact our business.
 
@@ -572,7 +563,7 @@ Our target markets remain competitive, and competition may intensify with expand
 
 foundry capacity and scarce input materials during a supply-constrained environment, which could harm our business. Some of our customers have in-house expertise and internal development capabilities similar to some of ours and can use or develop their own solutions to replace those we are providing. For example, others may offer cloud-based services that compete with our AI cloud service offerings, and we may not be able to establish market share sufficient to achieve the scale necessary to meet our business objectives. If we are unable to successfully compete in this environment, demand for our products, services and technologies could decrease, which may negatively impact our business.
 
-**Risks Related to Demand, Supply, and Manufacturing**
+### Risks Related to Demand, Supply, and Manufacturing
 
 **Long manufacturing lead times and uncertain supply and capacity availability, combined with a failure to estimate customer demand accurately, has led and could lead to mismatches between supply and demand.**
 
@@ -648,25 +639,15 @@ The use of our GPUs for new, mercurial, or trendy applications, has impacted and
 We depend on foundries to manufacture our semiconductor wafers using their fabrication equipment and techniques. We do not assemble, test, or package our products, but instead contract with independent subcontractors. These subcontractors assist with procuring components used in our systems, boards, and products. We face risks which have adversely affected or could adversely affect our ability to meet customer demand and scale our supply chain, negatively impact longer-term demand for our products and services, and adversely affect our business operations, gross margin, revenue and/or financial results, including:
 
 * lack of guaranteed supply of components and capacity;
-
 * decommitment by our suppliers;
-
 * potential higher wafer and component prices resulting from incorrectly estimating demand and failing to place orders with our suppliers with sufficient quantities or timely;
-
 * failure by our foundries or contract manufacturers to procure raw materials or provide adequate levels of manufacturing or test capacity for our products;
-
 * failure by our foundries to develop, obtain, or successfully implement high quality process technologies, including transitions to smaller geometry process technologies such as advanced process node technologies and memory designs needed to manufacture our products;
-
 * failure by our suppliers to comply with our policies and expectations and emerging regulatory requirements;
-
 * limited number and geographic concentration of global suppliers, foundries, contract manufacturers, assembly and test providers and memory manufacturers;
-
 * loss of a supplier and additional expense and/or production delays as a result of qualifying a new foundry or subcontractor and commencing volume production or testing in the event of a loss, addition or change of a supplier;
-
 * lack of direct control over product quantity, quality, and delivery schedules;
-
 * integration of new suppliers and contract manufacturers creating more complexity in managing multiple suppliers with variations in production planning, execution, and logistics;
-
 * suppliers or their suppliers failing to provide high quality products and/or making changes to their products without our qualification;
 
 17
@@ -675,15 +656,7 @@ We depend on foundries to manufacture our semiconductor wafers using their fabri
 
 [Table of Contents](#)
 
-* delays in product shipments, shortages, a decrease in product quality and/or higher expenses in the event our subcontractors or foundries prioritize our competitors' or other customers' orders over ours;
-
-* requirements to place orders that are not cancellable upon changes in demand or requirements to prepay for supply in advance;
-
-* low manufacturing yields resulting from issues in our product design or a foundry's proprietary process technology;
-
-* suppliers extending lead times and/or increasing costs during shortages; and
-
-* disruptions in manufacturing, assembly and other processes due to closures related to heat waves, earthquakes, fires, or other natural disasters, electricity conservation efforts, pandemics, and cybersecurity incidents.
+* delays in product shipments, shortages, a decrease in product quality and/or higher expenses in the event our subcontractors or foundries prioritize our competitors' or other customers' orders over ours; * requirements to place orders that are not cancellable upon changes in demand or requirements to prepay for supply in advance; * low manufacturing yields resulting from issues in our product design or a foundry's proprietary process technology; * suppliers extending lead times and/or increasing costs during shortages; and * disruptions in manufacturing, assembly and other processes due to closures related to heat waves, earthquakes, fires, or other natural disasters, electricity conservation efforts, pandemics, and cybersecurity incidents.
 
 **Defects in our products have caused and could cause us to incur significant expenses to remediate, which can damage our reputation and cause us to lose market share.**
 
@@ -727,9 +700,7 @@ Adverse developments affecting financial institutions, such as bank failures or 
 
 Additionally, we maintain a portfolio of liquid investments for cash management purposes, including various holdings, types, and maturities. These investments are subject to general credit, liquidity, market and interest rate risks, which may be exacerbated by market downturns or events that affect global financial markets, as described above. A majority of our investment portfolio comprises USG securities. A decline in global financial markets for long periods or a downgrade of the USG credit rating due to an actual or threatened default on government debt could result in higher interest rates, a decline in the value of the U.S. dollar, reduced market liquidity or other adverse conditions. These factors could cause an unrealized or realized loss position in our investments or require us to record impairment charges.
 
-**International sales and operations are a significant part of our business, which exposes us to risks that could harm our business.**
-
-We sell our products internationally, and we also have operations and conduct business internationally. Our semiconductor wafers are manufactured, assembled, tested and packaged by third parties located outside of the United States, and we generated 31% of our revenue in fiscal year 2026 from sales outside the United States. The market in China, where our offerings are limited by export controls, is highly competitive and we expect it to remain competitive going forward. The global nature of our business subjects us to a number of risks and uncertainties, which have had in the past and could in the future have a material adverse effect on our business, financial condition and results of operations. These include domestic and international economic and political conditions in countries in which we and our suppliers and manufacturers do business, government lockdowns to control case spread of global or local health issues, differing legal standards with respect to protection of IP and employment practices, different domestic and international business and cultural practices, disruptions to capital markets, counter-inflation policies, currency fluctuations, natural disasters, acts of war or other military actions, terrorism, public health issues, restrictions on international trade, such as tariffs, sanctions, and other controls on imports or exports, and catastrophic events.
+**International sales and operations are a significant part of our business, which exposes us to risks that could harm our business.** We sell our products internationally, and we also have operations and conduct business internationally. Our semiconductor wafers are manufactured, assembled, tested and packaged by third parties located outside of the United States, and we generated 31% of our revenue in fiscal year 2026 from sales outside the United States. The market in China, where our offerings are limited by export controls, is highly competitive and we expect it to remain competitive going forward. The global nature of our business subjects us to a number of risks and uncertainties, which have had in the past and could in the future have a material adverse effect on our business, financial condition and results of operations. These include domestic and international economic and political conditions in countries in which we and our suppliers and manufacturers do business, government lockdowns to control case spread of global or local health issues, differing legal standards with respect to protection of IP and employment practices, different domestic and international business and cultural practices, disruptions to capital markets, counter-inflation policies, currency fluctuations, natural disasters, acts of war or other military actions, terrorism, public health issues, restrictions on international trade, such as tariffs, sanctions, and other controls on imports or exports, and catastrophic events.
 
 **Product, system security, and data protection incidents or breaches, as well as cyber-attacks, could disrupt our operations, reduce our expected revenue, increase our expenses, and significantly harm our business and reputation.**
 
@@ -751,9 +722,7 @@ To defend against security incidents, we must continuously engineer more secure 
 
 We hold confidential, sensitive, personal and proprietary information, including information from partners and customers. Breaches of our security measures, along with reported or perceived vulnerabilities or unapproved dissemination of proprietary information or sensitive or confidential data about us or third parties, could expose us and the parties affected to a risk of loss, or misuse of this information, potentially resulting in litigation and subsequent liability, regulatory inquiries or actions, damage to our brand and reputation or other harm, including financial, to our business. For example, we hold proprietary game source code from third-party partners in our GFN service. Breaches of our GFN security measures, which have happened in the past, could expose our partners to the risk of loss or misuse of this source code, damage both us and our partners, and expose NVIDIA to potential litigation and liability. If we or a third party we rely on experience a security incident, which has occurred in the past, or are perceived to have experienced a security incident, we may experience adverse consequences, including government enforcement actions, additional reporting requirements and/or oversight, restrictions on processing data, litigation, indemnification obligations, reputational harm, diversion of funds, diversion of management attention, financial loss, loss of data, material disruptions in our systems and operations, supply chain, and ability to produce, sell and distribute our goods and services, and other similar harms. Inability to fulfill orders, delayed sales, lower margins or lost customers as a result of these disruptions could adversely affect our financial results, stock price and reputation. We are required by certain data privacy and security obligations to notify relevant stakeholders, including affected individuals, customers, regulators and investors, of security incidents, and mandatory disclosure of such incidents could lead to negative publicity. In addition to experiencing a security incident, third parties may gather, collect or infer sensitive information about us from public sources, data brokers or other means that reveals competitively sensitive details about our organization and could be used to harm our business.
 
-**Business disruptions could harm our operations, lead to a decline in revenue and increase our costs.**
-
-Factors that have caused and/or could in the future cause disruptions to our worldwide operations include: natural disasters, extreme weather conditions, power or water shortages, critical infrastructure failures, telecommunications failures, supplier disruptions, terrorist attacks, acts of violence, political and/or civil unrest, acts of war or other military
+**Business disruptions could harm our operations, lead to a decline in revenue and increase our costs.** Factors that have caused and/or could in the future cause disruptions to our worldwide operations include: natural disasters, extreme weather conditions, power or water shortages, critical infrastructure failures, telecommunications failures, supplier disruptions, terrorist attacks, acts of violence, political and/or civil unrest, acts of war or other military
 
 20
 
@@ -767,9 +736,7 @@ We are monitoring the impact of the geopolitical conflict in and around Israel o
 
 Additionally, interruptions or delays in services from CSPs, data center co-location partners, and other third parties on which we rely, including due to the events described above or other events such as the insolvency of these parties, could impair our ability to provide our products and services and harm our business. As we increase our reliance on these third-party systems and services, our exposure to damage from service interruptions, defects, disruptions, outages, shortages and other performance and quality problems may increase. Data centers depend on access to clean water and predictable energy. Power or water shortages, land or permitting constraints, or regulations that limit energy, water, or land availability, could impair the ability of our customers to expand their data center capacity and consume our products and services, which may in turn negatively impact our business.
 
-**Climate change may have a long-term impact on our business.**
-
-Climate change may have an increasingly adverse impact on our business and on our customers, partners and vendors. Water and energy availability and reliability in the regions where we conduct business is critical, and certain of our facilities may be vulnerable to the impacts of extreme weather events. Extreme heat and wind coupled with dry conditions in Northern California may lead to power safety shut offs due to wildfire risk, which can have adverse implications for our Santa Clara, California headquarter offices and data centers, including impairing the ability of our employees to work effectively. Climate change, its impact on our supply chain and critical infrastructure worldwide and its potential to increase political instability in regions where we, our customers, partners and our vendors do business, may disrupt our business and cause us to experience higher attrition, losses and costs to maintain or resume operations. Although we maintain insurance coverage for a variety of property, casualty, and other risks, the types and amounts of insurance we obtain vary depending on availability and cost. Some of our policies have large deductibles and broad exclusions, and our insurance providers may be unable or unwilling to pay a claim. Losses not covered by insurance may be large, which could harm our results of operations and financial condition.
+**Climate change may have a long-term impact on our business.** Climate change may have an increasingly adverse impact on our business and on our customers, partners and vendors. Water and energy availability and reliability in the regions where we conduct business is critical, and certain of our facilities may be vulnerable to the impacts of extreme weather events. Extreme heat and wind coupled with dry conditions in Northern California may lead to power safety shut offs due to wildfire risk, which can have adverse implications for our Santa Clara, California headquarter offices and data centers, including impairing the ability of our employees to work effectively. Climate change, its impact on our supply chain and critical infrastructure worldwide and its potential to increase political instability in regions where we, our customers, partners and our vendors do business, may disrupt our business and cause us to experience higher attrition, losses and costs to maintain or resume operations. Although we maintain insurance coverage for a variety of property, casualty, and other risks, the types and amounts of insurance we obtain vary depending on availability and cost. Some of our policies have large deductibles and broad exclusions, and our insurance providers may be unable or unwilling to pay a claim. Losses not covered by insurance may be large, which could harm our results of operations and financial condition.
 
 Our business and those of our suppliers and customers is subject to sustainability-related laws, regulations and lawsuits. New or proposed regulations relating to carbon taxes, fuel or energy taxes, pollution limits, sustainability-related disclosure and governance and supply chain governance could result in greater direct costs, including costs associated with changes to manufacturing processes or the procurement of raw materials used in manufacturing processes, increased capital expenditures to improve facilities and equipment, higher compliance and energy costs to reduce emissions, other compliance costs, and greater indirect costs resulting from our customers and/or suppliers incurring additional compliance costs that are passed on to us. These costs and restrictions could harm our business and results of operations by increasing our expenses or requiring us to alter our operations and product design activities.
 
@@ -960,7 +927,7 @@ As a result, export controls have in the past and may in the future negatively i
 
 The increasingly complex export controls impose complex and burdensome compliance obligations on our partners, suppliers, and customers. While we seek to strictly comply with all applicable export control regulators, reports of diversion of controlled products, even when unsubstantiated and untrue, may negatively impact our business, relationships with partners and customers, and our reputation. Incorrect allegations that our compliance efforts satisfy the letter but not the "spirit" of the applicable regulations, as well as incorrect allegations that legitimate and appropriate business is using supposed "loopholes" in the export controls may negatively impact our business, relationships with partners and customers, and our reputation.
 
-In addition to export controls, the USG may impose restrictions on the import and sale of products that incorporate technologies developed or manufactured in whole or in part in China. For example, the USG adopted “Connected Vehicle” restrictions on the import and sale of certain automotive products in the United States, which if adopted and interpreted broadly, could impact our ability to develop and supply solutions for our automotive customers. The USG is also considering restrictions that would limit our ability to support third-party applications and models built on open-source foundation models originating in China. Such restrictions, if implemented, would favor our foreign competitors and negatively impact our business.
+In addition to export controls, the USG may impose restrictions on the import and sale of products that incorporate technologies developed or manufactured in whole or in part in China. For example, the USG adopted "Connected Vehicle" restrictions on the import and sale of certain automotive products in the United States, which if adopted and interpreted broadly, could impact our ability to develop and supply solutions for our automotive customers. The USG is also considering restrictions that would limit our ability to support third-party applications and models built on open-source foundation models originating in China. Such restrictions, if implemented, would favor our foreign competitors and negatively impact our business.
 
 Additionally, restrictions imposed by the Chinese government on the duration of gaming activities and access to games may adversely affect our Gaming revenue, and even if we are able to participate in the China data center compute market, increased oversight of digital platform companies may adversely affect our Data Center revenue. The Chinese government has encouraged customers to purchase from our China-based competitors and discouraged customers from purchasing, importing, or using our data center products, including any China-specific product designed to comply with U.S. export controls. As another example, an agency of the Chinese government announced an Action Plan that endorses new standards regarding the compute performance per watt and per memory bandwidth of accelerators used in new and renovated data centers in China. Although we are already effectively foreclosed from the China market by U.S. export controls, if those controls changed to allow us to return to the market, the Chinese government could modify or implement the Action Plan in a way that effectively prevents us from being able to design products to meet the new standard, which may restrict the ability of customers to use some of our data center products and may have a material and adverse impact on our business, operating results and financial condition. Further restrictions on our products or the products of our suppliers could negatively impact our business and financial results.
 
@@ -1002,7 +969,7 @@ In the United States, federal, state and local authorities have enacted numerous
 
 Worldwide regulatory authorities are also considering and have approved various legislative proposals concerning data protection. The European Union adopted the General Data Protection Regulation, or GDPR, and the United Kingdom similarly adopted the U.K. GDPR, governing the strict handling of personal data of persons within the European Economic Area, or EEA, and the United Kingdom, respectively, including its use and protection and the ability of persons whose data is stored to access, correct, and delete such data about themselves. If we are found not to comply, we could be subject to penalties of up to €20 million or 4% of worldwide revenue, whichever is greater, and classes of individuals or consumer protection organizations may initiate litigation related to our processing of their personal data. Furthermore, the EU AI Act and similar legislation could impose onerous obligations that may disproportionately impact and disadvantage us and require us to change our business practices. Additionally, Europe's Network and Information Security Directive, or NIS2, regulates resilience and incident response capabilities of entities operating in a number of sectors, including the digital infrastructure sector. Non-compliance with NIS2 may lead to administrative fines of a maximum of 10 million Euros or up to 2% of the total worldwide revenue of the preceding fiscal year.
 
-In the ordinary course of business, we transfer personal data from Europe, China, and other jurisdictions to the United States or other countries. Certain jurisdictions have enacted data localization laws and cross-border personal data transfer laws. For example, the GDPR governs the transfer of personal data to countries outside of the EEA. The European Commission released a set of “Standard Contractual Clauses” designed for entities to validly transfer personal data out of the EEA to jurisdictions that the European Commission has not found to provide an adequate level of protection, including the United States. Additionally, the U.K.’s International Data Transfer Agreement / Addendum, as well as the EU-U.S. Data Privacy Framework and the U.K extension thereto (which allows for transfers to relevant U.S.-based organizations who self-certify compliance and participate in the Framework) are mechanisms that may be used to transfer personal data from the EEA and U.K. to the United States. However, these mechanisms are subject to legal challenges, and there is no assurance that we can satisfy or rely on these measures to lawfully transfer personal data to the United States. Other jurisdictions have enacted or are considering similar cross-border personal data transfer laws and local personal data residency laws, any of which would increase the cost and complexity of doing business and could result in fines from regulators. For example, China’s law imposes various requirements relating to data processing and data localization. Data broadly defined as important under China’s law, including personal data, may not be transferable outside of China without prior assessment and approval by the Cyberspace Administration of China, or CAC. Compliance with these requirements, including CAC assessments and any deemed failures of such assessments, could cause us to incur liability, prevent us from using data collected in China or impact our ability to transfer data outside of China. The inability to import personal data to the United States could significantly and negatively impact our business operations, limit our ability to collaborate with parties that are subject to European, China and other data privacy and security laws, or require us to increase our personal data processing capabilities in Europe and/or elsewhere at significant expense. Some European regulators have prevented companies from transferring personal data out of Europe for allegedly violating the GDPR’s cross-border data transfer limitations, which could negatively impact our business.
+In the ordinary course of business, we transfer personal data from Europe, China, and other jurisdictions to the United States or other countries. Certain jurisdictions have enacted data localization laws and cross-border personal data transfer laws. For example, the GDPR governs the transfer of personal data to countries outside of the EEA. The European Commission released a set of "Standard Contractual Clauses" designed for entities to validly transfer personal data out of the EEA to jurisdictions that the European Commission has not found to provide an adequate level of protection, including the United States. Additionally, the U.K.'s International Data Transfer Agreement / Addendum, as well as the EU-U.S. Data Privacy Framework and the U.K. extension thereto (which allows for transfers to relevant U.S.-based organizations who self-certify compliance and participate in the Framework) are mechanisms that may be used to transfer personal data from the EEA and U.K. to the United States. However, these mechanisms are subject to legal challenges, and there is no assurance that we can satisfy or rely on these measures to lawfully transfer personal data to the United States. Other jurisdictions have enacted or are considering similar cross-border personal data transfer laws and local personal data residency laws, any of which would increase the cost and complexity of doing business and could result in fines from regulators. For example, China's law imposes various requirements relating to data processing and data localization. Data broadly defined as important under China's law, including personal data, may not be transferable outside of China without prior assessment and approval by the Cyberspace Administration of China, or CAC. Compliance with these requirements, including CAC assessments and any deemed failures of such assessments, could cause us to incur liability, prevent us from using data collected in China or impact our ability to transfer data outside of China. The inability to import personal data to the United States could significantly and negatively impact our business operations, limit our ability to collaborate with parties that are subject to European, China and other data privacy and security laws, or require us to increase our personal data processing capabilities in Europe and/or elsewhere at significant expense. Some European regulators have prevented companies from transferring personal data out of Europe for allegedly violating the GDPR's cross-border data transfer limitations, which could negatively impact our business.
 
 30
 
@@ -1022,9 +989,7 @@ Further, changes in tax laws or their interpretation by tax authorities in the U
 
 Our future effective tax rate may also be affected by a variety of factors, including changes in our business or statutory rates, the mix of earnings in countries with differing statutory tax rates, available tax incentives, credits and deductions, the expiration of statutes of limitations, changes in accounting principles, adjustments to income taxes upon finalization of tax returns, increases in expenses not deductible for tax purposes, the estimates of our deferred tax assets and liabilities and deferred tax asset valuation allowances, changing interpretation of existing laws or regulations, the impact of accounting for business combinations, as well as changes in the domestic or international organization of our business and structure. Furthermore, the tax effects of accounting for stock-based compensation and volatility in our stock price may significantly impact our effective tax rate in the period in which they occur. A decline in our stock price may result in reduced future tax benefits from stock-based compensation, increase our effective tax rate, and adversely affect our financial results.
 
-**Our business is exposed to the burden and risks associated with litigation, investigations and regulatory proceedings.**
-
-We currently and will likely continue to face legal, administrative and regulatory proceedings, claims, demands and/or investigations involving shareholder, consumer, competition, intellectual property and/or other issues relating to our business. For example, we are defending a securities class action lawsuit from multiple shareholders asserting claims that we and certain of our officers made false and/or misleading statements related to channel inventory and the impact of cryptocurrency mining on GPU demand in 2017 and 2018. Litigation and regulatory proceedings are inherently uncertain, and adverse rulings could occur, including monetary damages or fines, or an injunction stopping us from manufacturing or selling certain products, engaging in certain business practices, or requiring other remedies, such as compulsory licensing of patents. An unfavorable outcome or settlement may result in a material adverse impact. Regardless of the outcome, litigation can be costly, time-consuming, and disruptive to our operations.
+**Our business is exposed to the burden and risks associated with litigation, investigations and regulatory proceedings.** We currently and will likely continue to face legal, administrative and regulatory proceedings, claims, demands and/or investigations involving shareholder, consumer, competition, intellectual property and/or other issues relating to our business. For example, we are defending a securities class action lawsuit from multiple shareholders asserting claims that we and certain of our officers made false and/or misleading statements related to channel inventory and the impact of cryptocurrency mining on GPU demand in 2017 and 2018. Litigation and regulatory proceedings are inherently uncertain, and adverse rulings could occur, including monetary damages or fines, or an injunction stopping us from manufacturing or selling certain products, engaging in certain business practices, or requiring other remedies, such as compulsory licensing of patents. An unfavorable outcome or settlement may result in a material adverse impact. Regardless of the outcome, litigation can be costly, time-consuming, and disruptive to our operations.
 
 31
 
@@ -1038,9 +1003,9 @@ We currently and will likely continue to face legal, administrative and regulato
 
 None.
 
-## Item 1C. Cybersecurity
+# Item 1C. Cybersecurity
 
-### Risk management and strategy
+## Risk management and strategy
 
 We have in place certain infrastructure, systems, policies, and procedures that are designed to proactively prevent or reduce the impact of, and reactively address circumstances that arise when, events such as a cybersecurity incident occur. These include processes for assessing, identifying, and managing material risks from cybersecurity threats. Our information security management programs generally follow certain processes outlined in frameworks such as the ISO 27001 international standard for information security management and we evaluate and evolve our security measures as appropriate. We consult with external parties, such as cybersecurity firms and risk management and governance experts, on risk management and strategy.
 
@@ -1048,7 +1013,7 @@ Identifying, assessing, and managing cybersecurity risk is integrated into our o
 
 We also have a vendor risk assessment process consisting of, depending on the nature and sensitivity of the supplier and data they process on our behalf, the distribution and review of supplier questionnaires designed to help us evaluate cybersecurity risks that we may encounter when working with third parties that have access to confidential and other sensitive company information. We take steps to review that such vendors have implemented data privacy and security controls that help mitigate the cybersecurity risks associated with these vendors, depending on the nature and sensitivity of the supplier and data they process on our behalf. We routinely assess our high-risk suppliers' conformance to industry standards (e.g., ISO 27001, ISO 28001, and C-TPAT), and we evaluate them for additional information, product, and physical security requirements.
 
-Refer to “Item 1A. Risk factors” in this annual report on Form 10-K for additional information about cybersecurity-related risks.
+Refer to "Item 1A. Risk factors" in this annual report on Form 10-K for additional information about cybersecurity-related risks.
 
 **Governance**
 
@@ -1068,7 +1033,7 @@ We have designated a Chief Security Officer, reporting to our Senior Vice Presid
 
 Our headquarters is in Santa Clara, California. We own and lease approximately 3 million square feet of office and building space for our corporate headquarters. In addition, we lease data center space in Santa Clara, California. We also own and lease facilities for data centers, research and development, and/or sales and administrative purposes throughout the U.S. and in various international locations, primarily in China, India, Israel, and Taiwan. We believe our existing facilities, both owned and leased, are in good condition and suitable for the conduct of our business. We do not identify or allocate assets by operating segment. For additional information regarding obligations under leases, refer to Note 17 of the Notes to the Consolidated Financial Statements in Part IV, Item 15 of this Annual Report on Form 10-K, which information is hereby incorporated by reference.
 
-## Item 3. Legal Proceedings
+### Item 3. Legal Proceedings
 
 Please see Note 12 of the Notes to the Consolidated Financial Statements in Part IV, Item 15 of this Annual Report on Form 10-K for a discussion of our legal proceedings.
 
@@ -1078,7 +1043,7 @@ Not applicable.
 
 **Part II**
 
-## Item 5. Market for Registrant's Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities
+**Item 5. Market for Registrant's Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities**
 
 Our common stock is traded on the Nasdaq Global Select Market under the symbol NVDA. Public trading of our common stock began on January 22, 1999. Prior to that, there was no public market for our common stock. As of February 20, 2026, we had approximately 1,226 registered shareholders, not including those shares held in street or nominee name.
 
@@ -1132,12 +1097,24 @@ The above securities were issued in a transaction not involving a public offerin
 
 The following graph compares the cumulative total shareholder return for our common stock, the S&P 500 Index, and the Nasdaq 100 Index for the five years ended January 25, 2026. The graph assumes that $100 was invested on January 31, 2021 in our common stock and in each of the S&P 500 Index and the Nasdaq 100 Index. Our common stock is a component of each of the presented indices. Total return assumes reinvestment of dividends in each of the indices indicated. Total return is based on historical results and is not intended to indicate future performance.
 
-<figure type="CHART">Comparison of 5 Year Cumulative Total Return*
+<figure type="CHART">
+Comparison of 5 Year Cumulative Total Return*
 Among NVIDIA Corporation, the S&P 500 Index, and the Nasdaq 100 Index
 
+<table>
+<tr><td></td><td>NVIDIA Corporation</td><td>S&P 500</td><td>Nasdaq 100</td></tr>
+<tr><td>1/31/2021</td><td>~100</td><td>~100</td><td>~100</td></tr>
+<tr><td>1/30/2022</td><td>~185</td><td>~118</td><td>~125</td></tr>
+<tr><td>1/29/2023</td><td>~165</td><td>~105</td><td>~105</td></tr>
+<tr><td>1/28/2024</td><td>~475</td><td>~145</td><td>~150</td></tr>
+<tr><td>1/26/2025</td><td>~1,105</td><td>~180</td><td>~180</td></tr>
+<tr><td>1/25/2026</td><td>~1,450</td><td>~205</td><td>~210</td></tr>
+</table>
 
-<description>Line chart with markers comparing cumulative total return from 1/31/2021 to 1/25/2026 for NVIDIA Corporation (green circles and line), S&P 500 (gray squares), and Nasdaq 100 (purple downward triangles). Y-axis ranges 0 to 1,600 in steps of 200. X-axis dates are 1/31/2021, 1/30/2022, 1/29/2023, 1/28/2024, 1/26/2025, 1/25/2026. All series start near 100. NVIDIA rises to about 185 in 2022, about 165 in 2023, about 475 in 2024, about 1,105 in 2025, and about 1,450 in 2026. S&P 500 and Nasdaq 100 stay close together, roughly 120 in 2022, 105 in 2023, 145 in 2024, 180 in 2025, and 205 to 210 in 2026.<table><thead><tr><th>Date</th><th>NVIDIA Corporation</th><th>S&amp;P 500</th><th>Nasdaq 100</th></tr></thead><tbody><tr><td>1/31/2021</td><td>100</td><td>100</td><td>100</td></tr><tr><td>1/30/2022</td><td>185</td><td>120</td><td>120</td></tr><tr><td>1/29/2023</td><td>165</td><td>105</td><td>105</td></tr><tr><td>1/28/2024</td><td>475</td><td>145</td><td>145</td></tr><tr><td>1/26/2025</td><td>1105</td><td>180</td><td>180</td></tr><tr><td>1/25/2026</td><td>1450</td><td>205</td><td>210</td></tr></tbody></table></description>
-*$100 invested on 1/31/2021 in stock and in indices, including reinvestment of dividends.</figure>
+*$100 invested on 1/31/2021 in stock and in indices, including reinvestment of dividends.
+
+<description>Line chart with markers. Green circles are NVIDIA Corporation, grey squares are S&P 500, purple downward triangles are Nasdaq 100. The NVIDIA line rises steeply after 1/29/2023, while the S&P 500 and Nasdaq 100 stay close together and rise gently. Values are approximate readings against the gridlines.</description>
+</figure>
 
 *Source: FactSet financial data and analytics.*
 
@@ -1158,9 +1135,9 @@ Among NVIDIA Corporation, the S&P 500 Index, and the Nasdaq 100 Index
 
 ## Item 7. Management's Discussion and Analysis of Financial Condition and Results of Operations
 
-The following discussion and analysis of our financial condition and results of operations should be read in conjunction with “Item 1A. Risk Factors,” our Consolidated Financial Statements and related Notes thereto, as well as other cautionary statements and risks described elsewhere in this Annual Report on Form 10-K, before deciding to purchase, hold, or sell shares of our common stock.
+The following discussion and analysis of our financial condition and results of operations should be read in conjunction with "Item 1A. Risk Factors," our Consolidated Financial Statements and related Notes thereto, as well as other cautionary statements and risks described elsewhere in this Annual Report on Form 10-K, before deciding to purchase, hold, or sell shares of our common stock.
 
-## Overview
+# Overview
 
 **Our Company and Our Businesses**
 
@@ -1170,9 +1147,7 @@ Our two operating segments are "Compute & Networking" and "Graphics." Refer to N
 
 Headquartered in Santa Clara, California, NVIDIA was incorporated in California in April 1993 and reincorporated in Delaware in April 1998.
 
-## Recent Developments, Future Objectives and Challenges
-
-Revenue growth in fiscal year 2026 was driven by data center compute and networking platforms for accelerated computing and AI solutions. Our Blackwell architectures represented the majority of our Data Center revenue.
+## Recent Developments, Future Objectives and Challenges Revenue growth in fiscal year 2026 was driven by data center compute and networking platforms for accelerated computing and AI solutions. Our Blackwell architectures represented the majority of our Data Center revenue.
 
 The availability of data centers, energy, and capital to support the buildout of NVIDIA AI infrastructure by our customers and partners is crucial, and any shortage of these or other necessary resources could impact our future revenue and financial performance. Expanding energy capacity to meet demand is a complex, multi-year process that involves significant regulatory, technical, and construction challenges. In addition, access to capital can be particularly constrained for less-capitalized companies, which may face difficulties securing financing for large-scale infrastructure projects. These limitations could delay customer and partner deployments or reduce the scale of accelerated computing and AI adoption.
 
@@ -1202,14 +1177,14 @@ We have made, and expect to continue making, investments that support our techno
 
 Macroeconomic factors, including tariffs, inflation, interest rate changes, capital market volatility, global supply chain constraints, and global economic and geopolitical developments, have direct and indirect impacts on our results of operations, particularly demand for our products. While difficult to isolate and quantify, these macroeconomic factors impact our supply chain and manufacturing costs, employee wages, costs for capital equipment, the value of our investments, revenue and competitive position. Our product and solution pricing generally does not fluctuate with short-term changes in our costs. Within our supply chain, we continuously manage product availability and costs with our vendors.
 
-Refer to “Item 1A. Risk Factors – Risks Related to Regulatory, Legal, Our Stock and Other Matters” for a further discussion of the potential impact of these factors on our business.
+Refer to "Item 1A. Risk Factors - Risks Related to Regulatory, Legal, Our Stock and Other Matters" for a further discussion of the potential impact of these factors on our business.
 
 **Fiscal Year 2026 Summary**
 
 <table>
 <tr><td></td><td colspan="3">**Year Ended**</td></tr>
 <tr><td></td><td>Jan 25, 2026</td><td>Jan 26, 2025</td><td>Change</td></tr>
-<tr><td></td><td colspan="3">*($ in millions, except per share data)*</td></tr>
+<tr><td></td><td colspan="3">($ in millions, except per share data)</td></tr>
 <tr><td>Revenue</td><td>$ 215,938</td><td>$ 130,497</td><td>Up 65%</td></tr>
 <tr><td>Gross margin</td><td>71.1 %</td><td>75.0 %</td><td>-3.9 pts</td></tr>
 <tr><td>Operating expenses</td><td>$ 23,076</td><td>$ 16,405</td><td>Up 41%</td></tr>
@@ -1220,7 +1195,7 @@ Refer to “Item 1A. Risk Factors – Risks Related to Regulatory, Legal, Our St
 
 Revenue for fiscal year 2026 was $215.9 billion, up 65% from a year ago.
 
-Data Center revenue for fiscal year 2026 was up 68% from a year ago. The strong year-on-year growth was driven by the major platform shifts – accelerated computing and AI.
+Data Center revenue for fiscal year 2026 was up 68% from a year ago. The strong year-on-year growth was driven by the major platform shifts - accelerated computing and AI.
 
 Gaming revenue for fiscal year 2026 was up 41% from a year ago, driven by strong Blackwell demand. We expect supply constraints to be a headwind to Gaming in the first quarter of fiscal 2027 and beyond.
 
@@ -1272,7 +1247,7 @@ We assess impairment quarterly based on qualitative and quantitative factors, in
 
 [Table of Contents](#)
 
-## Revenue Recognition
+**Revenue Recognition**
 
 **Revenue Allowances**
 
@@ -1299,7 +1274,7 @@ A discussion regarding our financial condition and results of operations for fis
 The following table sets forth, for the periods indicated, certain items in our Consolidated Statements of Income expressed as a percentage of revenue.
 
 <table>
-<tr><td></td><td colspan="2">**Year Ended**</td></tr>
+<tr><td></td><td colspan="2">Year Ended</td></tr>
 <tr><td></td><td>Jan 25, 2026</td><td>Jan 26, 2025</td></tr>
 <tr><td>Revenue</td><td>100.0 %</td><td>100.0 %</td></tr>
 <tr><td>Cost of revenue</td><td>28.9</td><td>25.0</td></tr>
@@ -1342,11 +1317,11 @@ The following table sets forth, for the periods indicated, certain items in our 
 <tr><td>Total</td><td>$ 139,297</td><td>$ 87,960</td><td>$ 51,337</td><td>58 %</td></tr>
 </table>
 
-*Compute & Networking revenue* – The year over year increase was driven by the major platform shifts – accelerated computing and AI. Revenue from Data Center computing grew 59% driven by demand for our Blackwell computing platform. Revenue from Data Center networking grew 142% driven by the introduction and continued ramp of NVLink compute fabric for GB200 and GB300 systems and the growth of Ethernet and InfiniBand platforms.
+*Compute & Networking revenue* - The year over year increase was driven by the major platform shifts - accelerated computing and AI. Revenue from Data Center computing grew 59% driven by demand for our Blackwell computing platform. Revenue from Data Center networking grew 142% driven by the introduction and continued ramp of NVLink compute fabric for GB200 and GB300 systems and the growth of Ethernet and InfiniBand platforms.
 
-*Graphics revenue* – The year over year increase was driven by sales of our Blackwell architecture.
+*Graphics revenue* - The year over year increase was driven by sales of our Blackwell architecture.
 
-*Reportable segment operating income* – The year over year increase in Compute & Networking segment operating income was driven by growth in revenue, partially offset by a $4.5 billion charge associated with H20 excess inventory and purchase obligations in the first quarter of fiscal year 2026. The year over year increase in Graphics segment operating income was driven by the growth in revenue.
+*Reportable segment operating income* - The year over year increase in Compute & Networking segment operating income was driven by growth in revenue, partially offset by a $4.5 billion charge associated with H20 excess inventory and purchase obligations in the first quarter of fiscal year 2026. The year over year increase in Graphics segment operating income was driven by the growth in revenue.
 
 40
 
@@ -1358,17 +1333,17 @@ The following table sets forth, for the periods indicated, certain items in our 
 
 We refer to customers who purchase products directly from NVIDIA as direct customers, such as AIBs, distributors, ODMs, OEMs, CSPs, AI model makers, and system integrators. Certain direct customers may use either internal resources or third-party system integrators to complete their build. We refer to indirect customers as those who purchase products through our direct customers; indirect customers include CSPs, Neocloud builders, AI model makers, enterprises, and public sector entities. Our revenue is concentrated among a limited number of direct and indirect customers and this trend may continue.
 
-*Direct Customers* – For fiscal year 2026, sales to one direct customer represented 22% of total revenue and sales to another direct customer represented 14% of total revenue, all of which were primarily attributable to the Compute & Networking segment.
+*Direct Customers* - For fiscal year 2026, sales to one direct customer represented 22% of total revenue and sales to another direct customer represented 14% of total revenue, all of which were primarily attributable to the Compute & Networking segment.
 
 For fiscal year 2025, sales to one direct customer represented 12% of total revenue and sales to two direct customers each represented 11% of total revenue, all of which were primarily attributable to the Compute & Networking segment.
 
 For fiscal year 2024, sales to one direct customer represented 13% of total revenue, and were primarily attributable to the Compute & Networking segment.
 
-*Indirect Customers* – Indirect customer revenue is an estimation based upon multiple factors including customer purchase order information, product specifications, internal sales data, and other sources. Indirect customers primarily purchase our products through system integrators and distributors. We generate a significant amount of our revenue from a limited number of indirect customers, some individually representing 10% or more of our revenue. Certain companies purchase cloud and related services through various direct and indirect customers. We estimate that one AI research and deployment company contributed to a meaningful amount of our revenue purchasing cloud services from our customers in fiscal year 2026.
+*Indirect Customers* - Indirect customer revenue is an estimation based upon multiple factors including customer purchase order information, product specifications, internal sales data, and other sources. Indirect customers primarily purchase our products through system integrators and distributors. We generate a significant amount of our revenue from a limited number of indirect customers, some individually representing 10% or more of our revenue. Certain companies purchase cloud and related services through various direct and indirect customers. We estimate that one AI research and deployment company contributed to a meaningful amount of our revenue purchasing cloud services from our customers in fiscal year 2026.
 
 Revenue by geographic region is designated based on the location of the headquarters of direct customers. The end customer and shipping location may be different from our customers' headquarters location. Revenue from sales to customers headquartered outside of the United States accounted for 31% and 41% of total revenue for fiscal years 2026 and 2025, respectively.
 
-## Gross Profit and Gross Margin
+**Gross Profit and Gross Margin**
 
 Gross profit consists of total net revenue less cost of revenue. Cost of revenue consists of the cost of semiconductors, including wafer fabrication, assembly, testing and packaging, board and device costs, manufacturing support costs, including labor and overhead associated with such purchases, final test yield fallout, inventory and warranty provisions, memory and component costs, tariffs, and shipping costs. Cost of revenue also includes acquisition-related intangible amortization expense, costs for license and development and service arrangements, IP-related costs, and stock-based compensation related to personnel associated with manufacturing operations.
 
@@ -1380,7 +1355,7 @@ Provisions for inventory and excess inventory purchase obligations totaled $7.2 
 
 <table>
 <tr><td></td><td colspan="4">**Year Ended**</td></tr>
-<tr><td></td><td>Jan 25, 2026</td><td>Jan 26, 2025</td><td>$<br>Change</td><td>%<br>Change</td></tr>
+<tr><td></td><td>Jan 25, 2026</td><td>Jan 26, 2025</td><td>$ Change</td><td>% Change</td></tr>
 <tr><td></td><td></td><td colspan="2">($ in millions)</td><td></td></tr>
 <tr><td>Research and development</td><td>$ 18,497</td><td>$ 12,914</td><td>$ 5,583</td><td>43 %</td></tr>
 <tr><td>Sales, general and administrative</td><td>4,579</td><td>3,491</td><td>1,088</td><td>31 %</td></tr>
@@ -1402,7 +1377,7 @@ The increases in sales, general and administrative expenses for fiscal year 2026
 <table>
 <tr><td></td><td colspan="3">Year Ended</td></tr>
 <tr><td></td><td>Jan 25, 2026</td><td>Jan 26, 2025</td><td>$<br>Change</td></tr>
-<tr><td></td><td></td><td>($ in millions)</td><td></td></tr>
+<tr><td></td><td></td><td><i>($ in millions)</i></td><td></td></tr>
 <tr><td>Interest income</td><td>$ 2,300</td><td>$ 1,786</td><td>$ 514</td></tr>
 <tr><td>Interest expense</td><td>(259)</td><td>(247)</td><td>(12)</td></tr>
 <tr><td>Other income, net</td><td>9,022</td><td>1,034</td><td>7,988</td></tr>
@@ -1448,7 +1423,7 @@ Refer to Note 13 of the Notes to the Consolidated Financial Statements in Part I
 <table>
 <tr><td></td><td colspan="2">**Year Ended**</td></tr>
 <tr><td></td><td>Jan 25, 2026</td><td>Jan 26, 2025</td></tr>
-<tr><td></td><td colspan="2">*(In millions)*</td></tr>
+<tr><td></td><td colspan="2">(In millions)</td></tr>
 <tr><td>Net cash provided by operating activities</td><td>$ 102,718</td><td>$ 64,089</td></tr>
 <tr><td>Net cash used in investing activities</td><td>$ (52,228)</td><td>$ (20,421)</td></tr>
 <tr><td>Net cash used in financing activities</td><td>$ (48,474)</td><td>$ (42,359)</td></tr>
@@ -1517,13 +1492,13 @@ During fiscal year 2026 and fiscal year 2025, we spent $6.1 billion and $3.4 bil
 
 Unrecognized tax benefits of $4.0 billion, which includes related interest and penalties of $374 million, were recorded in non-current income tax payable at the end of fiscal year 2026. We are unable to estimate the timing of any potential tax liability, interest payments, or penalties in individual years due to uncertainties in the underlying income tax positions and the timing of the effective settlement of such tax positions. We are currently under examination by the Internal Revenue Service for our fiscal years 2023 and 2024. Refer to Note 13 of the Notes to the Consolidated Financial Statements in Part IV, Item 15 of this Annual Report on Form 10-K for further information.
 
-**Adoption of New and Recently Issued Accounting Pronouncements**
+## Adoption of New and Recently Issued Accounting Pronouncements
 
 Refer to Note 1 of the Notes to the Consolidated Financial Statements in Part IV, Item 15 of this Annual Report on Form 10-K for a discussion of adoption of new and recently issued accounting pronouncements.
 
 **Item 7A. Quantitative and Qualitative Disclosures about Market Risk**
 
-**Investment and Interest Rate Risk**
+## Investment and Interest Rate Risk
 
 We are exposed to interest rate risk related to our fixed-rate investment portfolio and outstanding debt. The investment portfolio is managed consistent with our overall liquidity strategy in support of both working capital needs and growth of our businesses.
 
@@ -1581,7 +1556,7 @@ Our management is responsible for establishing and maintaining adequate internal
 
 [Table of Contents](#)
 
-management, including our Chief Executive Officer and Chief Financial Officer, we conducted an evaluation of the effectiveness of our internal control over financial reporting as of January 25, 2026 based on the criteria set forth in *Internal Control - Integrated Framework (2013)* issued by the Committee of Sponsoring Organizations of the Treadway Commission. Based on our evaluation under the criteria set forth in *Internal Control — Integrated Framework*, our management concluded that our internal control over financial reporting was effective as of January 25, 2026.
+management, including our Chief Executive Officer and Chief Financial Officer, we conducted an evaluation of the effectiveness of our internal control over financial reporting as of January 25, 2026 based on the criteria set forth in *Internal Control - Integrated Framework (2013)* issued by the Committee of Sponsoring Organizations of the Treadway Commission. Based on our evaluation under the criteria set forth in *Internal Control - Integrated Framework*, our management concluded that our internal control over financial reporting was effective as of January 25, 2026.
 
 The effectiveness of our internal control over financial reporting as of January 25, 2026 has been audited by PricewaterhouseCoopers LLP, an independent registered public accounting firm, as stated in its report which is included herein.
 
@@ -1603,13 +1578,13 @@ The following members of our Board of Directors and/or officers adopted, modifie
 <tr><td>Colette M. Kress</td><td>Executive Vice President and Chief Financial Officer</td><td>Adoption</td><td>12/18/2025</td><td>500,000</td><td>3/23/2027</td></tr>
 </table>
 
-\*Estimated assuming our closing stock price as of January 23, 2026. The number of shares is based on an estimate because the plan specifies a formulaic dollar amount of shares to be sold.
+*Estimated assuming our closing stock price as of January 23, 2026. The number of shares is based on an estimate because the plan specifies a formulaic dollar amount of shares to be sold.
 
 ## Item 9C. Disclosure Regarding Foreign Jurisdictions that Prevent Inspections
 
 Not Applicable.
 
-**Part III**
+## Part III
 
 Certain information required by Part III is omitted from this report because we will file with the SEC a definitive proxy statement pursuant to Regulation 14A, or the 2026 Proxy Statement, no later than 120 days after the end of fiscal year 2026, and certain information included therein is incorporated herein by reference.
 
@@ -1617,11 +1592,11 @@ Certain information required by Part III is omitted from this report because we 
 
 ### Identification of Directors
 
-Information regarding directors required by this item will be contained in our 2026 Proxy Statement under the caption “Proposal 1 — Election of Directors,” and is hereby incorporated by reference.
+Information regarding directors required by this item will be contained in our 2026 Proxy Statement under the caption "Proposal 1 - Election of Directors," and is hereby incorporated by reference.
 
 **Identification of Executive Officers**
 
-Reference is made to the information regarding executive officers appearing under the heading “Information About Our Executive Officers” in Part I of this Annual Report on Form 10-K, which information is hereby incorporated by reference.
+Reference is made to the information regarding executive officers appearing under the heading "Information About Our Executive Officers" in Part I of this Annual Report on Form 10-K, which information is hereby incorporated by reference.
 
 46
 
@@ -1631,32 +1606,32 @@ Reference is made to the information regarding executive officers appearing unde
 
 **Identification of Audit Committee and Financial Experts**
 
-Information regarding our Audit Committee required by this item will be contained in our 2026 Proxy Statement under the captions “Report of the Audit Committee of the Board of Directors” and “Information About the Board of Directors and Corporate Governance,” and is hereby incorporated by reference.
+Information regarding our Audit Committee required by this item will be contained in our 2026 Proxy Statement under the captions "Report of the Audit Committee of the Board of Directors" and "Information About the Board of Directors and Corporate Governance," and is hereby incorporated by reference.
 
 **Material Changes to Procedures for Recommending Directors**
 
-Information regarding procedures for recommending directors required by this item will be contained in our 2026 Proxy Statement under the caption “Information About the Board of Directors and Corporate Governance,” and is hereby incorporated by reference.
+Information regarding procedures for recommending directors required by this item will be contained in our 2026 Proxy Statement under the caption "Information About the Board of Directors and Corporate Governance," and is hereby incorporated by reference.
 
 **Delinquent Section 16(a) Reports**
 
-Information regarding compliance with Section 16(a) of the Exchange Act required by this item will be contained in our 2026 Proxy Statement under the caption “Delinquent Section 16(a) Reports,” and such disclosure, if any, is hereby incorporated by reference.
+Information regarding compliance with Section 16(a) of the Exchange Act required by this item will be contained in our 2026 Proxy Statement under the caption "Delinquent Section 16(a) Reports," and such disclosure, if any, is hereby incorporated by reference.
 
-### Code of Conduct
+## Code of Conduct
 
-Information regarding our Code of Conduct required by this item will be contained in our 2026 Proxy Statement under the caption “Information About the Board of Directors and Corporate Governance — Code of Conduct,” and is hereby incorporated by reference. The full text of our Code of Conduct and Financial Team Code of Conduct are published on the Investor Relations portion of our website, under Governance, at www.nvidia.com. If we make any amendments to either code, or grant any waiver from a provision of either code to any executive officer or director, we will promptly disclose the nature of the amendment or waiver on our website or in a report on Form 8-K. The contents of our website are not a part of this Annual Report on Form 10-K.
+Information regarding our Code of Conduct required by this item will be contained in our 2026 Proxy Statement under the caption "Information About the Board of Directors and Corporate Governance - Code of Conduct," and is hereby incorporated by reference. The full text of our Code of Conduct and Financial Team Code of Conduct are published on the Investor Relations portion of our website, under Governance, at www.nvidia.com. If we make any amendments to either code, or grant any waiver from a provision of either code to any executive officer or director, we will promptly disclose the nature of the amendment or waiver on our website or in a report on Form 8-K. The contents of our website are not a part of this Annual Report on Form 10-K.
 
 **Insider Trading Policy**
 
-The information required by Item 408(b) of Regulation S-K is incorporated by reference from the information contained in our 2026 Proxy Statement under the heading “Information About the Board of Directors and Corporate Governance.”
+The information required by Item 408(b) of Regulation S-K is incorporated by reference from the information contained in our 2026 Proxy Statement under the heading "Information About the Board of Directors and Corporate Governance."
 
 ## Item 11. Executive Compensation
 
-Information regarding our executive compensation required by this item will be contained in our 2026 Proxy Statement under the captions “Executive Compensation,” “Compensation Committee Interlocks and Insider Participation,” “Director Compensation,” and “Compensation Committee Report,” and is hereby incorporated by reference.
+Information regarding our executive compensation required by this item will be contained in our 2026 Proxy Statement under the captions "Executive Compensation," "Compensation Committee Interlocks and Insider Participation," "Director Compensation," and "Compensation Committee Report," and is hereby incorporated by reference.
 
 ## Item 12. Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters
 
 **Ownership of NVIDIA Securities**
-Information regarding ownership of NVIDIA securities required by this item will be contained in our 2026 Proxy Statement under the caption “Security Ownership of Certain Beneficial Owners and Management,” and is hereby incorporated by reference.
+Information regarding ownership of NVIDIA securities required by this item will be contained in our 2026 Proxy Statement under the caption "Security Ownership of Certain Beneficial Owners and Management," and is hereby incorporated by reference.
 
 **Equity Compensation Plan Information**
 
@@ -1664,11 +1639,11 @@ Information regarding our equity compensation plans required by this item will b
 
 ## Item 13. Certain Relationships and Related Transactions, and Director Independence
 
-Information regarding related transactions and director independence required by this item will be contained in our 2026 Proxy Statement under the captions “Review of Transactions with Related Persons” and “Information About the Board of Directors and Corporate Governance — Independence of the Members of the Board of Directors,” and is hereby incorporated by reference.
+Information regarding related transactions and director independence required by this item will be contained in our 2026 Proxy Statement under the captions "Review of Transactions with Related Persons" and "Information About the Board of Directors and Corporate Governance - Independence of the Members of the Board of Directors," and is hereby incorporated by reference.
 
-**Item 14. Principal Accountant Fees and Services**
+### Item 14. Principal Accountant Fees and Services
 
-Information regarding accounting fees and services required by this item will be contained in our 2026 Proxy Statement under the caption “Fees Billed by the Independent Registered Public Accounting Firm,” and is hereby incorporated by reference.
+Information regarding accounting fees and services required by this item will be contained in our 2026 Proxy Statement under the caption "Fees Billed by the Independent Registered Public Accounting Firm," and is hereby incorporated by reference.
 
 47
 
@@ -1676,9 +1651,9 @@ Information regarding accounting fees and services required by this item will be
 
 [Table of Contents](#)
 
-## Part IV
+**Part IV**
 
-## Item 15. Exhibits and Financial Statement Schedules
+**Item 15. Exhibits and Financial Statement Schedules**
 
 <table>
 <tr><td></td><td colspan="2"></td><td>Page</td></tr>
@@ -1705,13 +1680,13 @@ Information regarding accounting fees and services required by this item will be
 
 To the Board of Directors and Shareholders of NVIDIA Corporation
 
-**_Opinions on the Financial Statements and Internal Control over Financial Reporting_**
+***Opinions on the Financial Statements and Internal Control over Financial Reporting***
 
-We have audited the accompanying consolidated balance sheets of NVIDIA Corporation and its subsidiaries (the “Company”) as of January 25, 2026 and January 26, 2025, and the related consolidated statements of income, comprehensive income, shareholders' equity, and cash flows for each of the three years in the period ended January 25, 2026, including the related notes and financial statement schedule listed in the index appearing under Item 15(a)(2) (collectively referred to as the “consolidated financial statements”). We also have audited the Company's internal control over financial reporting as of January 25, 2026, based on criteria established in Internal Control - Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission (COSO).
+We have audited the accompanying consolidated balance sheets of NVIDIA Corporation and its subsidiaries (the "Company") as of January 25, 2026 and January 26, 2025, and the related consolidated statements of income, comprehensive income, shareholders' equity, and cash flows for each of the three years in the period ended January 25, 2026, including the related notes and financial statement schedule listed in the index appearing under Item 15(a)(2) (collectively referred to as the "consolidated financial statements"). We also have audited the Company's internal control over financial reporting as of January 25, 2026, based on criteria established in Internal Control - Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission (COSO).
 
 In our opinion, the consolidated financial statements referred to above present fairly, in all material respects, the financial position of the Company as of January 25, 2026 and January 26, 2025, and the results of its operations and its cash flows for each of the three years in the period ended January 25, 2026 in conformity with accounting principles generally accepted in the United States of America. Also in our opinion, the Company maintained, in all material respects, effective internal control over financial reporting as of January 25, 2026, based on criteria established in Internal Control - Integrated Framework (2013) issued by the COSO.
 
-### ***Basis for Opinions***
+***Basis for Opinions***
 
 The Company's management is responsible for these consolidated financial statements, for maintaining effective internal control over financial reporting, and for its assessment of the effectiveness of internal control over financial reporting, included in Management's Annual Report on Internal Control over Financial Reporting appearing under Item 9A. Our responsibility is to express opinions on the Company's consolidated financial statements and on the Company's internal control over financial reporting based on our audits. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (PCAOB) and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB.
 
@@ -1744,11 +1719,12 @@ The principal considerations for our determination that performing procedures re
 Addressing the matter involved performing procedures and evaluating audit evidence in connection with forming our overall opinion on the consolidated financial statements. These procedures included testing the effectiveness of controls relating to management's provisions for excess or obsolete inventories and excess product purchase commitments, including controls over management's assumptions related to future demand and market conditions. These procedures also included, among others, testing management's process for developing the provisions for excess or obsolete inventories and excess product purchase commitments; evaluating the appropriateness of management's approach; testing the completeness and accuracy of underlying data used in the approach; and evaluating the reasonableness of management's assumptions related to future demand and market conditions. Evaluating management's assumptions related to future demand and market conditions involved evaluating whether the assumptions used by management were reasonable considering (i) current and past results, including historical product life cycle, (ii) the consistency with external market and industry data, and (iii) changes in technology.
 
 [e-signature]
+/s/PricewaterhouseCoopers LLP
 
 San Jose, California
 February 25, 2026
 
-We have served as the Company’s auditor since 2004.
+We have served as the Company's auditor since 2004.
 
 50
 
@@ -1756,9 +1732,9 @@ We have served as the Company’s auditor since 2004.
 
 [Table of Contents](#)
 
-**NVIDIA Corporation and Subsidiaries**
-**Consolidated Statements of Income**
-**(In millions, except per share data)**
+**NVIDIA Corporation and Subsidiaries
+Consolidated Statements of Income
+(In millions, except per share data)**
 
 <table>
 <tr><td colspan="4">Year Ended</td></tr>
@@ -1801,14 +1777,14 @@ See accompanying Notes to the Consolidated Financial Statements.
 **(In millions)**
 
 <table>
-<tr><td colspan="4">**Year Ended**</td></tr>
+<tr><td colspan="4">Year Ended</td></tr>
 <tr><td></td><td>Jan 25, 2026</td><td>Jan 26, 2025</td><td>Jan 28, 2024</td></tr>
 <tr><td>Net income</td><td>$ 120,067</td><td>$ 72,880</td><td>$ 29,760</td></tr>
 <tr><td colspan="2">Other comprehensive income, net of tax</td><td colspan="2"></td></tr>
-<tr><td>Available-for-sale securities:</td><td colspan="3">""</td></tr>
+<tr><td>Available-for-sale securities:</td><td colspan="3"></td></tr>
 <tr><td>Net change in unrealized gain</td><td>107</td><td>1</td><td>80</td></tr>
 <tr><td>Cash flow hedges:</td><td colspan="2"></td><td></td></tr>
-<tr><td>Net change in unrealized gain (loss)</td><td>43</td><td>—</td><td>(10)</td></tr>
+<tr><td>Net change in unrealized gain (loss)</td><td>43</td><td>-</td><td>(10)</td></tr>
 <tr><td>Other comprehensive income, net of tax</td><td>150</td><td>1</td><td>70</td></tr>
 <tr><td>Total comprehensive income</td><td>$ 120,217</td><td>$ 72,881</td><td>$ 29,830</td></tr>
 </table>
@@ -1821,11 +1797,9 @@ See accompanying Notes to the Consolidated Financial Statements.
 
 [Table of Contents](#)
 
-NVIDIA Corporation and Subsidiaries
-
-Consolidated Balance Sheets
-
-(In millions, except par value)
+**NVIDIA Corporation and Subsidiaries**
+**Consolidated Balance Sheets**
+**(In millions, except par value)**
 
 <table>
 <tr><td></td><td>Jan 25, 2026</td><td>Jan 26, 2025</td></tr>
@@ -1850,15 +1824,15 @@ Consolidated Balance Sheets
 <tr><td colspan="2">Current liabilities:</td><td></td></tr>
 <tr><td>Accounts payable</td><td>$ 9,812</td><td>$ 6,310</td></tr>
 <tr><td>Accrued and other current liabilities</td><td>21,352</td><td>11,737</td></tr>
-<tr><td>Short-term debt</td><td>999</td><td>—</td></tr>
+<tr><td>Short-term debt</td><td>999</td><td>-</td></tr>
 <tr><td>Total current liabilities</td><td>32,163</td><td>18,047</td></tr>
 <tr><td>Long-term debt</td><td>7,469</td><td>8,463</td></tr>
 <tr><td>Long-term operating lease liabilities</td><td>2,572</td><td>1,519</td></tr>
 <tr><td>Other long-term liabilities</td><td>7,306</td><td>4,245</td></tr>
 <tr><td>Total liabilities</td><td>49,510</td><td>32,274</td></tr>
-<tr><td>Commitments and contingencies - see Note 12</td><td>—</td><td>—</td></tr>
+<tr><td>Commitments and contingencies - see Note 12</td><td>-</td><td>-</td></tr>
 <tr><td>Shareholders' equity:</td><td></td><td></td></tr>
-<tr><td>Preferred stock, $0.001 par value; 2 shares authorized; none issued</td><td>—</td><td>—</td></tr>
+<tr><td>Preferred stock, $0.001 par value; 2 shares authorized; none issued</td><td>-</td><td>-</td></tr>
 <tr><td>Common stock, $0.001 par value; 80,000 shares authorized; 24,304 shares issued and outstanding as of January 25, 2026; 24,477 shares issued and outstanding as of January 26, 2025</td><td>24</td><td>24</td></tr>
 <tr><td>Additional paid-in capital</td><td>10,118</td><td>11,237</td></tr>
 <tr><td>Accumulated other comprehensive income</td><td>178</td><td>28</td></tr>
@@ -1882,30 +1856,30 @@ See accompanying Notes to the Consolidated Financial Statements.
 <tr><td></td><td colspan="2">Common Stock Outstanding<br>Shares Amount</td><td>Additional Paid-in Capital</td><td>Accumulated Other Comprehensive Income (Loss)</td><td>Retained Earnings</td><td>Total Shareholders' Equity</td></tr>
 <tr><td colspan="7">**(In millions, except per share data)**</td></tr>
 <tr><td>Balances as of Jan 29, 2023</td><td>24,661</td><td>$ 25</td><td>$ 11,948</td><td>$ (43)</td><td>$ 10,171</td><td>$ 22,101</td></tr>
-<tr><td>Net income</td><td>—</td><td>—</td><td>—</td><td>—</td><td>29,760</td><td>29,760</td></tr>
-<tr><td>Other comprehensive income</td><td>—</td><td>—</td><td>—</td><td>70</td><td>—</td><td>70</td></tr>
-<tr><td>Issuance of common stock</td><td>265</td><td>—</td><td>403</td><td>—</td><td>—</td><td>403</td></tr>
-<tr><td>Tax withholding related to common stock</td><td>(72)</td><td>—</td><td>(2,783)</td><td>—</td><td></td><td>(2,783)</td></tr>
-<tr><td>Shares repurchased</td><td>(211)</td><td>—</td><td>(27)</td><td>—</td><td>(9,719)</td><td>(9,746)</td></tr>
-<tr><td>Cash dividends declared and paid ($0.016 per common share)</td><td>—</td><td>—</td><td>—</td><td>—</td><td>(395)</td><td>(395)</td></tr>
-<tr><td>Stock-based compensation</td><td>—</td><td>—</td><td>3,568</td><td>—</td><td>—</td><td>3,568</td></tr>
+<tr><td>Net income</td><td>-</td><td>-</td><td>-</td><td>-</td><td>29,760</td><td>29,760</td></tr>
+<tr><td>Other comprehensive income</td><td>-</td><td>-</td><td>-</td><td>70</td><td>-</td><td>70</td></tr>
+<tr><td>Issuance of common stock</td><td>265</td><td>-</td><td>403</td><td>-</td><td>-</td><td>403</td></tr>
+<tr><td>Tax withholding related to common stock</td><td>(72)</td><td>-</td><td>(2,783)</td><td>-</td><td></td><td>(2,783)</td></tr>
+<tr><td>Shares repurchased</td><td>(211)</td><td>-</td><td>(27)</td><td>-</td><td>(9,719)</td><td>(9,746)</td></tr>
+<tr><td>Cash dividends declared and paid ($0.016 per common share)</td><td>-</td><td>-</td><td>-</td><td>-</td><td>(395)</td><td>(395)</td></tr>
+<tr><td>Stock-based compensation</td><td>-</td><td>-</td><td>3,568</td><td>-</td><td>-</td><td>3,568</td></tr>
 <tr><td>Balances as of Jan 28, 2024</td><td>24,643</td><td>25</td><td>13,109</td><td>27</td><td>29,817</td><td>42,978</td></tr>
-<tr><td>Net income</td><td>—</td><td>—</td><td>—</td><td>—</td><td>72,880</td><td>72,880</td></tr>
-<tr><td>Other comprehensive income</td><td>—</td><td>—</td><td>—</td><td>1</td><td>—</td><td>1</td></tr>
-<tr><td>Issuance of common stock</td><td>203</td><td>—</td><td>490</td><td>—</td><td>—</td><td>490</td></tr>
-<tr><td>Tax withholding related to common stock</td><td>(59)</td><td>—</td><td>(6,930)</td><td>—</td><td>—</td><td>(6,930)</td></tr>
-<tr><td>Shares repurchased</td><td>(310)</td><td>(1)</td><td>(189)</td><td>—</td><td>(33,825)</td><td>(34,015)</td></tr>
-<tr><td>Cash dividends declared and paid ($0.034 per common share)</td><td>—</td><td>—</td><td>—</td><td>—</td><td>(834)</td><td>(834)</td></tr>
-<tr><td>Stock-based compensation</td><td>—</td><td>—</td><td>4,757</td><td>—</td><td>—</td><td>4,757</td></tr>
+<tr><td>Net income</td><td>-</td><td>-</td><td>-</td><td>-</td><td>72,880</td><td>72,880</td></tr>
+<tr><td>Other comprehensive income</td><td>-</td><td>-</td><td>-</td><td>1</td><td>-</td><td>1</td></tr>
+<tr><td>Issuance of common stock</td><td>203</td><td>-</td><td>490</td><td>-</td><td>-</td><td>490</td></tr>
+<tr><td>Tax withholding related to common stock</td><td>(59)</td><td>-</td><td>(6,930)</td><td>-</td><td>-</td><td>(6,930)</td></tr>
+<tr><td>Shares repurchased</td><td>(310)</td><td>(1)</td><td>(189)</td><td>-</td><td>(33,825)</td><td>(34,015)</td></tr>
+<tr><td>Cash dividends declared and paid ($0.034 per common share)</td><td>-</td><td>-</td><td>-</td><td>-</td><td>(834)</td><td>(834)</td></tr>
+<tr><td>Stock-based compensation</td><td>-</td><td>-</td><td>4,757</td><td>-</td><td>-</td><td>4,757</td></tr>
 <tr><td>Balances as of Jan 26, 2025</td><td>24,477</td><td>24</td><td>11,237</td><td>28</td><td>68,038</td><td>79,327</td></tr>
-<tr><td>Net income</td><td>—</td><td>—</td><td>—</td><td>—</td><td>120,067</td><td>120,067</td></tr>
-<tr><td>Other comprehensive income</td><td>—</td><td>—</td><td>—</td><td>150</td><td>—</td><td>150</td></tr>
-<tr><td>Issuance of common stock</td><td>160</td><td>—</td><td>644</td><td>—</td><td>—</td><td>644</td></tr>
-<tr><td>Tax withholding related to common stock</td><td>(51)</td><td>—</td><td>(7,948)</td><td>—</td><td>—</td><td>(7,948)</td></tr>
-<tr><td>Shares repurchased</td><td>(282)</td><td>—</td><td>(230)</td><td>—</td><td>(40,158)</td><td>(40,388)</td></tr>
-<tr><td>Cash dividends declared and paid ($0.04 per common share)</td><td>—</td><td>—</td><td>—</td><td>—</td><td>(974)</td><td>(974)</td></tr>
-<tr><td>Fair value of partially vested equity awards assumed in connection with acquisitions</td><td>—</td><td>—</td><td>28</td><td>—</td><td>—</td><td>28</td></tr>
-<tr><td>Stock-based compensation</td><td>—</td><td>—</td><td>6,387</td><td>—</td><td>—</td><td>6,387</td></tr>
+<tr><td>Net income</td><td>-</td><td>-</td><td>-</td><td>-</td><td>120,067</td><td>120,067</td></tr>
+<tr><td>Other comprehensive income</td><td></td><td>-</td><td>-</td><td>150</td><td>-</td><td>150</td></tr>
+<tr><td>Issuance of common stock</td><td>160</td><td>-</td><td>644</td><td>-</td><td>-</td><td>644</td></tr>
+<tr><td>Tax withholding related to common stock</td><td>(51)</td><td>-</td><td>(7,948)</td><td>-</td><td>-</td><td>(7,948)</td></tr>
+<tr><td>Shares repurchased</td><td>(282)</td><td>-</td><td>(230)</td><td>-</td><td>(40,158)</td><td>(40,388)</td></tr>
+<tr><td>Cash dividends declared and paid ($0.04 per common share)</td><td>-</td><td>-</td><td>-</td><td>-</td><td>(974)</td><td>(974)</td></tr>
+<tr><td>Fair value of partially vested equity awards assumed in connection with acquisitions</td><td>-</td><td>-</td><td>28</td><td>-</td><td>-</td><td>28</td></tr>
+<tr><td>Stock-based compensation</td><td>-</td><td>-</td><td>6,387</td><td>-</td><td>-</td><td>6,387</td></tr>
 <tr><td>Balances as of Jan 25, 2026</td><td>24,304</td><td>$ 24</td><td>$ 10,118</td><td>$ 178</td><td>$ 146,973</td><td>$ 157,293</td></tr>
 </table>
 
@@ -1922,7 +1896,7 @@ See accompanying Notes to the Consolidated Financial Statements.
 **(In millions)**
 
 <table>
-<tr><td></td><td colspan="3">Year Ended</td></tr>
+<tr><td></td><td colspan="3">**Year Ended**</td></tr>
 <tr><td></td><td>Jan 25, 2026</td><td>Jan 26, 2025</td><td>Jan 28, 2024</td></tr>
 <tr><td colspan="4">Cash flows from operating activities:</td></tr>
 <tr><td>Net income</td><td>$ 120,067</td><td>$ 72,880</td><td>$ 29,760</td></tr>
@@ -1940,16 +1914,16 @@ See accompanying Notes to the Consolidated Financial Statements.
 <tr><td>Accrued and other current liabilities</td><td>5,257</td><td>4,278</td><td>2,025</td></tr>
 <tr><td>Other long-term liabilities</td><td>1,844</td><td>1,221</td><td>514</td></tr>
 <tr><td>Net cash provided by operating activities</td><td>102,718</td><td>64,089</td><td>28,090</td></tr>
-<tr><td colspan="4">Cash flows from investing activities: ___ ___ ___</td></tr>
+<tr><td colspan="4">Cash flows from investing activities:</td></tr>
 <tr><td>Proceeds from sales of marketable securities</td><td>15,157</td><td>495</td><td>50</td></tr>
 <tr><td>Proceeds from maturities of marketable securities</td><td>11,226</td><td>11,195</td><td>9,732</td></tr>
 <tr><td>Proceeds from sales of non-marketable equity securities</td><td>84</td><td>171</td><td>1</td></tr>
 <tr><td>Purchases of marketable securities</td><td>(40,616)</td><td>(26,575)</td><td>(18,211)</td></tr>
 <tr><td>Purchases of non-marketable equity securities</td><td>(17,502)</td><td>(1,486)</td><td>(862)</td></tr>
-<tr><td>Groq, Inc.</td><td>(13,000)</td><td>—</td><td>—</td></tr>
+<tr><td>Groq, Inc.</td><td>(13,000)</td><td>-</td><td>-</td></tr>
 <tr><td>Purchases related to property and equipment and intangible assets</td><td>(6,042)</td><td>(3,236)</td><td>(1,069)</td></tr>
 <tr><td>Acquisitions, net of cash acquired</td><td>(1,535)</td><td>(1,007)</td><td>(83)</td></tr>
-<tr><td>Other</td><td>—</td><td>22</td><td>(124)</td></tr>
+<tr><td>Other</td><td>-</td><td>22</td><td>(124)</td></tr>
 <tr><td>Net cash used in investing activities</td><td>(52,228)</td><td>(20,421)</td><td>(10,566)</td></tr>
 <tr><td colspan="4">Cash flows from financing activities:</td></tr>
 <tr><td>Proceeds related to employee stock plans</td><td>644</td><td>490</td><td>403</td></tr>
@@ -1957,8 +1931,8 @@ See accompanying Notes to the Consolidated Financial Statements.
 <tr><td>Payments related to employee stock plan taxes</td><td>(7,948)</td><td>(6,930)</td><td>(2,783)</td></tr>
 <tr><td>Dividends paid</td><td>(974)</td><td>(834)</td><td>(395)</td></tr>
 <tr><td>Principal payments on property and equipment and intangible assets</td><td>(101)</td><td>(129)</td><td>(74)</td></tr>
-<tr><td>Repayment of debt</td><td>—</td><td>(1,250)</td><td>(1,250)</td></tr>
-<tr><td>Other</td><td>(9)</td><td>—</td><td>(1)</td></tr>
+<tr><td>Repayment of debt</td><td>-</td><td>(1,250)</td><td>(1,250)</td></tr>
+<tr><td>Other</td><td>(9)</td><td>-</td><td>(1)</td></tr>
 <tr><td>Net cash used in financing activities</td><td>(48,474)</td><td>(42,359)</td><td>(13,633)</td></tr>
 <tr><td>Change in cash and cash equivalents</td><td>2,016</td><td>1,309</td><td>3,891</td></tr>
 <tr><td>Cash and cash equivalents at beginning of period</td><td>8,589</td><td>7,280</td><td>3,389</td></tr>
@@ -1980,17 +1954,17 @@ See accompanying Notes to the Consolidated Financial Statements.
 **NVIDIA Corporation and Subsidiaries**
 **Notes to the Consolidated Financial Statements**
 
-## Note 1 - Organization and Summary of Significant Accounting Policies
+# Note 1 - Organization and Summary of Significant Accounting Policies
 
-### Our Company
+## Our Company
 
 Headquartered in Santa Clara, California, NVIDIA was incorporated in California in April 1993 and reincorporated in Delaware in April 1998.
 
-All references to “NVIDIA,” “we,” “us,” “our” or the “Company” mean NVIDIA Corporation and its subsidiaries.
+All references to "NVIDIA," "we," "us," "our" or the "Company" mean NVIDIA Corporation and its subsidiaries.
 
 Certain prior fiscal year balances have been reclassified to conform to the current fiscal year presentation. Non-marketable equity securities, previously presented within other assets, were reclassified to be presented separately on our consolidated balance sheets and had no impact to total assets or consolidated statement of cash flows.
 
-## Fiscal Year
+### Fiscal Year
 
 We operate on a 52- or 53-week year, ending on the last Sunday in January. Fiscal years 2026, 2025 and 2024 were all 52-week years. Fiscal year 2027 will be a 53-week year with the fourth quarter consisting of 14 weeks.
 
@@ -2002,7 +1976,7 @@ Our consolidated financial statements include the accounts of NVIDIA Corporation
 
 The preparation of financial statements in conformity with U.S. GAAP requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities and disclosures of contingent assets and liabilities at the date of the financial statements and the reported amounts of revenue and expenses during the reporting period. Actual results could differ materially from our estimates. On an on-going basis, we evaluate our estimates, including those related to accounts receivable, cash equivalents and marketable securities, goodwill, income taxes, inventories and product purchase commitments, investigation and settlement costs, litigation, non-marketable equity securities, other contingencies, property, plant, and equipment, revenue recognition, and stock-based compensation. These estimates are based on historical facts and various other assumptions that we believe are reasonable.
 
-### Revenue Recognition
+**Revenue Recognition**
 
 We derive our revenue primarily from product sales including hardware and systems. We determine revenue recognition through the following steps: (1) identification of the contract with a customer; (2) identification of the performance obligations in the contract; (3) determination of the transaction price; (4) allocation of the transaction price to the performance obligations in the contract (where revenue is allocated on a relative standalone selling price basis by maximizing the use of observable inputs to determine the standalone selling price for each performance obligation); and (5) recognition of revenue when, or as, we satisfy a performance obligation. Payment from customers, per our standard payment terms, is generally due shortly after delivery of our products.
 
@@ -2034,7 +2008,7 @@ We allocate the total transaction price to each distinct performance obligation 
 
 We offer a limited warranty to end-users ranging from one to three years for products to repair or replace products for manufacturing defects or hardware component failures. Cost of revenue includes the estimated cost of product warranties that are calculated at the point of revenue recognition. Under limited circumstances, we may offer an extended limited warranty to customers for certain products. We also accrue for known warranty and indemnification issues if a loss is probable and can be reasonably estimated.
 
-**Stock-based Compensation**
+### Stock-based Compensation
 
 We use the closing trading price of our common stock on the date of grant, minus a dividend yield discount, as the fair value of awards of restricted stock units, or RSUs, and performance stock units, or PSUs, that are based on our corporate financial performance targets. We use a Monte Carlo simulation on the date of grant to estimate the fair value of PSUs that are based on our stock performance compared to market performance, or market-based PSUs. The compensation expense for RSUs and market-based PSUs is recognized using a straight-line attribution method over the requisite employee service period while compensation expense for PSUs is recognized using an accelerated amortization model based on performance targets probable of achievement. We estimate the fair value of shares to be issued under our employee stock purchase plan, or ESPP, using the Black-Scholes model at the commencement of an offering period in March and September of each year. Stock-based compensation for our ESPP is expensed using an accelerated amortization model. Additionally, for RSUs, PSUs, and market-based PSUs, we estimate expected forfeitures based on our historical forfeitures.
 
@@ -2068,7 +2042,7 @@ As of January 25, 2026, we had a valuation allowance of $768 million related to 
 
 We recognize the benefit from a tax position only if it is more-likely-than-not that the position would be sustained upon audit based solely on the technical merits of the tax position. Our policy is to include interest and penalties related to unrecognized tax benefits as a component of income tax expense.
 
-### Net Income Per Share
+## Net Income Per Share
 
 Basic net income per share is computed using the weighted average number of common shares outstanding during the period. Diluted net income per share is computed using the weighted average number of common and potentially dilutive shares outstanding during the period, using the treasury stock method. Any anti-dilutive effect of equity awards outstanding is not included in the computation of diluted net income per share.
 
@@ -2082,14 +2056,13 @@ Available-for-sale debt securities are subject to impairment review. If the esti
 
 Publicly-held equity securities and money market funds have readily determinable fair values with changes in fair value recorded in Other income, net.
 
-## Fair Value of Financial Instruments
+**Fair Value of Financial Instruments**
 
 The carrying value of cash equivalents, accounts receivable, accounts payable and accrued liabilities approximate their fair values due to their relatively short maturities as of January 25, 2026 and January 26, 2025. Marketable debt and equity securities are reported at fair value. Derivative instruments are recognized as either assets or liabilities and are measured at fair value. The accounting for changes in the fair value of a derivative depends on the intended use of the derivative and the resulting designation. For derivative instruments designated as accounting hedges, the effective portion of the gains or losses on the derivatives is initially reported as a component of other comprehensive income or loss and is subsequently recognized in earnings when the hedged exposure is recognized in earnings. For derivative instruments not designated as accounting hedges, changes in fair value are recognized in earnings.
 
 Financial instruments measured and disclosed at fair value are classified and disclosed based on the observability of inputs used in the determination of fair value as follows:
 
 * Level 1: Observable inputs such as quoted prices in active markets.
-
 * Level 2: Observable inputs other than Level 1 prices, such as quoted prices in less active markets or model-derived valuations that are observable either directly or indirectly.
 
 58
@@ -2116,19 +2089,19 @@ Inventory cost is computed on an adjusted standard basis, which approximates act
 
 Property and equipment are stated at cost less accumulated depreciation. Depreciation of property and equipment is computed using the straight-line method based on the estimated useful lives of the assets of two to seven years. Once an asset is identified for retirement or disposition, the related cost and accumulated depreciation or amortization are removed, and a gain or loss is recorded. The estimated useful lives of our buildings are up to thirty years. Depreciation expense includes the amortization of assets recorded under finance leases. Leasehold improvements and assets recorded under finance leases are amortized over the shorter of the expected lease term or the estimated useful life of the asset.
 
-## Leases
+**Leases**
 
 We determine if an arrangement is or contains a lease at inception. Operating leases with lease terms of more than 12 months are included in operating lease assets, accrued and other current liabilities, and long-term operating lease liabilities on our consolidated balance sheet. Operating lease assets represent our right to use an underlying asset for the lease term and lease liabilities represent our obligation to make lease payments over the lease term. We combine lease and non-lease components for offices and data centers in determining the operating lease assets and liabilities.
 
 Operating lease assets and liabilities are recognized based on the present value of the remaining lease payments discounted using our incremental borrowing rate. Operating lease assets also include initial direct costs incurred and prepaid lease payments, minus any lease incentives. Our lease terms include options to extend or terminate the lease when it is reasonably certain that we will exercise that option. Lease costs are recognized on a straight-line basis over the lease term.
 
-### Goodwill
+**Goodwill**
 
 We allocate goodwill to reporting units based on the expected benefit from the business combination. Goodwill is subject to our annual impairment test during the fourth quarter of our fiscal year, or earlier if indicators of potential impairment exist. In completing our impairment test, we perform either a qualitative or a quantitative analysis on a reporting unit basis.
 
 Qualitative factors include industry and market considerations, overall financial performance, and other relevant events and factors affecting the reporting units. Goodwill impairments were not identified for the periods presented.
 
-## Intangible Assets and Other Long-Lived Assets
+**Intangible Assets and Other Long-Lived Assets**
 
 Intangible assets primarily represent acquired intangible assets including developed technology and customer relationships, as well as rights acquired under technology licenses, patents, and acquired IP. We currently amortize our intangible assets with finite lives over periods ranging from one to twenty years using a method that reflects the pattern
 
@@ -2152,7 +2125,7 @@ The Company applies a screen test to evaluate if substantially all of the fair v
 
 Acquisition-related expenses are recognized separately from the business combination and expensed as incurred.
 
-## Non-Marketable Equity Securities
+### Non-Marketable Equity Securities
 
 Non-marketable equity securities consist of investments in privately-held companies that do not have a readily determinable fair value. These investments are measured at cost minus impairment, if any, and are adjusted for changes resulting from observable price changes in orderly transactions for an identical or similar investment in the same issuer, or the measurement alternative. Fair value is based upon observable inputs in an inactive market and the valuation requires our judgment due to the absence of market prices and inherent lack of liquidity. All gains and losses on these investments, realized and unrealized, are recognized in Other income, net on our Consolidated Statements of Income.
 
@@ -2172,24 +2145,24 @@ In November 2024, the Financial Accounting Standards Board, or FASB, issued a ne
 
 **[Table of Contents](#)**
 
-# NVIDIA Corporation and Subsidiaries
-Notes to the Consolidated Financial Statements
+**NVIDIA Corporation and Subsidiaries**
+**Notes to the Consolidated Financial Statements**
 (Continued)
 
 **Note 2 - Groq**
 
 In December 2025, we entered into a non-exclusive license agreement with Groq, Inc., or Groq, for its language processing unit technology and hired certain Groq employees. No customer contracts, existing products, or equity interests were purchased. We recorded $14.4 billion of goodwill and a $2.5 billion developed technology intangible asset, valued using a cost-to-recreate methodology with a five-year useful life. Goodwill, primarily attributable to the workforce and future development of the licensed technology, was recorded in the Compute & Networking reporting unit. Total consideration consists of $13.0 billion paid at closing and $4 billion, inclusive of imputed interest, payable within one year included in Accrued and Other Current Liabilities on our Consolidated Balance Sheets. The goodwill is tax deductible. Pro forma results of operations have not been presented because the effect was not material.
 
-**Note 3 - Stock-Based Compensation**
+## Note 3 - Stock-Based Compensation
 
 We recognize stock-based compensation expense from grants of restricted stock units, or RSUs, performance stock units, or PSUs, and market-based PSUs, and issuances under our employee stock purchase plan, or ESPP.
 
 Consolidated Statements of Income include stock-based compensation expense as follows:
 
 <table>
-<tr><td></td><td colspan="3">Year Ended</td></tr>
+<tr><td></td><td colspan="3">**Year Ended**</td></tr>
 <tr><td></td><td>Jan 25, 2026</td><td>Jan 26, 2025</td><td>Jan 28, 2024</td></tr>
-<tr><td></td><td colspan="3">*(In millions)*</td></tr>
+<tr><td></td><td colspan="3">_____ _____ _____<br>*(In millions)*</td></tr>
 <tr><td>Cost of revenue</td><td>$ 261</td><td>$ 178</td><td>$ 141</td></tr>
 <tr><td>Research and development</td><td>4,676</td><td>3,423</td><td>2,532</td></tr>
 <tr><td>Sales, general and administrative</td><td>1,449</td><td>1,136</td><td>876</td></tr>
@@ -2201,12 +2174,12 @@ The following is a summary of equity awards granted under our equity incentive p
 <table>
 <tr><td></td><td colspan="3">**Year Ended**</td></tr>
 <tr><td></td><td>Jan 25, 2026</td><td>Jan 26, 2025</td><td>Jan 28, 2024</td></tr>
-<tr><td></td><td colspan="3">*(In millions, except per share data)*</td></tr>
+<tr><td></td><td colspan="3">(In millions, except per share data)</td></tr>
 <tr><td>RSUs, PSUs and Market-based PSUs</td><td colspan="3"></td></tr>
 <tr><td>Awards granted</td><td>70</td><td>89</td><td>140</td></tr>
 <tr><td>Estimated total grant-date fair value</td><td>$ 9,389</td><td>$ 7,834</td><td>$ 5,316</td></tr>
 <tr><td>Weighted average grant-date fair value per share</td><td>$ 133.97</td><td>$ 87.99</td><td>$ 37.41</td></tr>
-<tr><td colspan="4">**ESPP**</td></tr>
+<tr><td colspan="4">ESPP</td></tr>
 <tr><td>Shares purchased</td><td>13</td><td>30</td><td>30</td></tr>
 <tr><td>Weighted average price per share</td><td>$ 49.13</td><td>$ 17.74</td><td>$ 15.81</td></tr>
 <tr><td>Weighted average grant-date fair value per share</td><td>$ 20.75</td><td>$ 8.61</td><td>$ 6.99</td></tr>
@@ -2227,7 +2200,7 @@ As of January 25, 2026, aggregate unearned stock-based compensation expense was 
 The fair value of shares issued under our ESPP has been estimated with the following assumptions:
 
 <table>
-<tr><td></td><td colspan="3">**Year Ended**</td></tr>
+<tr><td></td><td colspan="3">Year Ended</td></tr>
 <tr><td></td><td>Jan 25, 2026</td><td>Jan 26, 2025</td><td>Jan 28, 2024</td></tr>
 <tr><td></td><td colspan="3">(Using the Black-Scholes model)</td></tr>
 <tr><td>ESPP</td><td colspan="3"></td></tr>
@@ -2259,7 +2232,7 @@ Employees who participate in the NVIDIA Corporation Amended and Restated 2012 Em
 
 <!-- PAGE BREAK -->
 
-**[Table of Contents](#)**
+**[Table of Contents](#table-of-contents)**
 
 **NVIDIA Corporation and Subsidiaries**
 **Notes to the Consolidated Financial Statements**
@@ -2316,23 +2289,23 @@ As of January 25, 2026, the total carrying amount of goodwill was $20.8 billion,
 
 <!-- PAGE BREAK -->
 
-**[Table of Contents](#)**
+[**Table of Contents**](#)
 
 **NVIDIA Corporation and Subsidiaries**
 **Notes to the Consolidated Financial Statements**
 (Continued)
 
-## Note 6 - Amortizable Intangible Assets
+# Note 6 - Amortizable Intangible Assets
 
 The components of our amortizable intangible assets are as follows:
 
 <table>
 <tr><td></td><td colspan="3">Jan 25, 2026</td><td colspan="3">**Jan 26, 2025**</td></tr>
 <tr><td></td><td>Gross Carrying Amount</td><td>Accumulated Amortization</td><td>Net Carrying Amount</td><td>Gross Carrying Amount</td><td>Accumulated Amortization</td><td>Net Carrying Amount</td></tr>
-<tr><td></td><td colspan="6">*(In millions)*</td></tr>
+<tr><td></td><td colspan="6">_____ _____ _____ _____ _____<br>*(In millions)*</td></tr>
 <tr><td>Acquisition-related intangible assets</td><td>$ 5,656</td><td>$ (2,580)</td><td>$ 3,076</td><td>$ 2,900</td><td>$ (2,264)</td><td>$ 636</td></tr>
 <tr><td>Patents and licensed technology</td><td>528</td><td>(298)</td><td>230</td><td>449</td><td>(278)</td><td>171</td></tr>
-<tr><td>Total intangible assets</td><td>$ 6,184</td><td>$ (2,878)</td><td>$ 3,306</td><td>$ 3,349</td><td>$ (2,542)</td><td>807</td></tr>
+<tr><td>Total intangible assets</td><td>$ 6,184</td><td>$ (2,878)</td><td>$ 3,306</td><td>$ 3,349</td><td>$ (2,542)</td><td>$ 807</td></tr>
 </table>
 
 Amortization expense associated with intangible assets for fiscal years 2026, 2025, and 2024 was $488 million, $593 million, and $614 million, respectively.
@@ -2370,14 +2343,14 @@ The fair values of our financial assets are determined using quoted market price
 <tr><td></td><td colspan="8">Jan 25, 2026</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="3">**Reported as**</td></tr>
 <tr><td></td><td>Pricing Category</td><td>Cost or Amortized Cost</td><td>Unrealized Gain</td><td>Unrealized Loss</td><td>Estimated Fair Value</td><td>Cash Equivalents</td><td>Marketable Securities</td><td>Other Assets</td></tr>
-<tr><td></td><td colspan="8">(In millions)</td></tr>
-<tr><td>Debt securities issued by the U.S. Treasury</td><td>Level 2</td><td>$ 21,635</td><td>$ 77</td><td>$ (3)</td><td>$ 21,709</td><td>$ —</td><td>$ 21,709</td><td>$ —</td></tr>
-<tr><td>Corporate debt securities</td><td>Level 2</td><td>15,410</td><td>92</td><td>(3)</td><td>15,499</td><td>345</td><td>15,154</td><td>—</td></tr>
-<tr><td>Debt securities issued by U.S. government agencies</td><td>Level 2</td><td>2,157</td><td>4</td><td></td><td>2,161</td><td>—</td><td>2,161</td><td>—</td></tr>
-<tr><td>Certificates of deposit</td><td>Level 2</td><td>110</td><td>—</td><td>—</td><td>110</td><td>110</td><td>—</td><td>—</td></tr>
-<tr><td>Foreign government bonds</td><td>Level 2</td><td>40</td><td>1</td><td>—</td><td>41</td><td>—</td><td>41</td><td>—</td></tr>
-<tr><td>Money market funds</td><td>Level 1</td><td>7,830</td><td>—</td><td>—</td><td>7,830</td><td>7,830</td><td>—</td><td>—</td></tr>
-<tr><td>Publicly-held equity securities <sup>(1)</sup> <sup>(2)</sup></td><td>Level 1</td><td></td><td></td><td></td><td>17,726</td><td>—</td><td>12,886</td><td>4,840</td></tr>
+<tr><td></td><td colspan="8">*(In millions)*</td></tr>
+<tr><td>Debt securities issued by the U.S. Treasury</td><td>Level 2</td><td>$ 21,635</td><td>$ 77</td><td>$ (3)</td><td>$ 21,709</td><td>$ -</td><td>$ 21,709</td><td>$ -</td></tr>
+<tr><td>Corporate debt securities</td><td>Level 2</td><td>15,410</td><td>92</td><td>(3)</td><td>15,499</td><td>345</td><td>15,154</td><td>-</td></tr>
+<tr><td>Debt securities issued by U.S. government agencies</td><td>Level 2</td><td>2,157</td><td>4</td><td></td><td>2,161</td><td>-</td><td>2,161</td><td>-</td></tr>
+<tr><td>Certificates of deposit</td><td>Level 2</td><td>110</td><td>-</td><td>-</td><td>110</td><td>110</td><td>-</td><td>-</td></tr>
+<tr><td>Foreign government bonds</td><td>Level 2</td><td>40</td><td>1</td><td>-</td><td>41</td><td>-</td><td>41</td><td>-</td></tr>
+<tr><td>Money market funds</td><td>Level 1</td><td>7,830</td><td>-</td><td>-</td><td>7,830</td><td>7,830</td><td>-</td><td>-</td></tr>
+<tr><td>Publicly-held equity securities (1) (2)</td><td>Level 1</td><td></td><td></td><td></td><td>17,726</td><td>-</td><td>12,886</td><td>4,840</td></tr>
 <tr><td>Total</td><td></td><td>$ 47,182</td><td>$ 174</td><td>$ (6)</td><td>$ 65,076</td><td>$ 8,285</td><td>$ 51,951</td><td>$ 4,840</td></tr>
 </table>
 
@@ -2393,7 +2366,7 @@ Net realized gains on investments in publicly-held equity securities sold were n
 
 <!-- PAGE BREAK -->
 
-**[Table of Contents](#)**
+[**Table of Contents**](#)
 
 **NVIDIA Corporation and Subsidiaries**
 **Notes to the Consolidated Financial Statements**
@@ -2402,15 +2375,15 @@ Net realized gains on investments in publicly-held equity securities sold were n
 <table>
 <tr><td></td><td colspan="7">Jan 26, 2025</td></tr>
 <tr><td></td><td rowspan="2">Pricing Category</td><td rowspan="2">Cost or<br>Amortized<br>Cost</td><td></td><td></td><td></td><td colspan="2">**Reported as**</td></tr>
-<tr><td></td><td><b>Unrealized Gain</b></td><td>Unrealized Loss</td><td>Estimated Fair Value</td><td>Cash Equivalents</td><td>Marketable Securities</td></tr>
-<tr><td></td><td colspan="7">(In millions)</td></tr>
+<tr><td></td><td>Unrealized Gain</td><td>Unrealized Loss</td><td>Estimated Fair Value</td><td>Cash Equivalents</td><td>Marketable Securities</td></tr>
+<tr><td></td><td colspan="7">*(In millions)*</td></tr>
 <tr><td>Corporate debt securities</td><td>Level 2</td><td>$ 18,504</td><td>$ 51</td><td>$ (29)</td><td>$ 18,526</td><td>$ 2,071</td><td>$ 16,455</td></tr>
 <tr><td>Debt securities issued by the U.S. Treasury</td><td>Level 2</td><td>16,749</td><td>42</td><td>(22)</td><td>16,769</td><td>1,801</td><td>14,968</td></tr>
-<tr><td>Debt securities issued by U.S. government agencies</td><td>Level 2</td><td>2,775</td><td>7</td><td>(5)</td><td>2,777</td><td>—</td><td>2,777</td></tr>
-<tr><td>Foreign government bonds</td><td>Level 2</td><td>177</td><td>—</td><td>—</td><td>177</td><td>137</td><td>40</td></tr>
-<tr><td>Certificates of deposit</td><td>Level 2</td><td>97</td><td>—</td><td>—</td><td>97</td><td>97</td><td>—</td></tr>
-<tr><td>Money market funds</td><td>Level 1</td><td>3,760</td><td>—</td><td>—</td><td>3,760</td><td>3,760</td><td>—</td></tr>
-<tr><td>Publicly-held equity securities</td><td>Level 1</td><td></td><td></td><td></td><td>381</td><td>—</td><td>381</td></tr>
+<tr><td>Debt securities issued by U.S. government agencies</td><td>Level 2</td><td>2,775</td><td>7</td><td>(5)</td><td>2,777</td><td>-</td><td>2,777</td></tr>
+<tr><td>Foreign government bonds</td><td>Level 2</td><td>177</td><td>-</td><td>-</td><td>177</td><td>137</td><td>40</td></tr>
+<tr><td>Certificates of deposit</td><td>Level 2</td><td>97</td><td>-</td><td>-</td><td>97</td><td>97</td><td>-</td></tr>
+<tr><td>Money market funds</td><td>Level 1</td><td>3,760</td><td>-</td><td>-</td><td>3,760</td><td>3,760</td><td>-</td></tr>
+<tr><td>Publicly-held equity securities</td><td>Level 1</td><td></td><td></td><td></td><td>381</td><td>-</td><td>381</td></tr>
 <tr><td>Total</td><td></td><td>$ 42,062</td><td>$ 100</td><td>$ (56)</td><td>$ 42,487</td><td>$ 7,866</td><td>$ 34,621</td></tr>
 </table>
 
@@ -2423,7 +2396,7 @@ The following tables provide the breakdown of unrealized losses, aggregated by i
 <tr><td></td><td></td><td colspan="2">*(In millions)*</td><td></td></tr>
 <tr><td>Debt securities issued by the U.S. Treasury</td><td>$ 10,666</td><td>$ (3)</td><td>$ 6,315</td><td>$ (22)</td></tr>
 <tr><td>Corporate debt securities</td><td>1,332</td><td>(3)</td><td>5,291</td><td>(29)</td></tr>
-<tr><td>Debt securities issued by U.S. government agencies</td><td>1,134</td><td>—</td><td>816</td><td>(5)</td></tr>
+<tr><td>Debt securities issued by U.S. government agencies</td><td>1,134</td><td>-</td><td>816</td><td>(5)</td></tr>
 <tr><td>Total</td><td>$ 13,132</td><td>$ (6)</td><td>$ 12,422</td><td>$ (56)</td></tr>
 </table>
 
@@ -2439,7 +2412,7 @@ The estimated fair value of debt securities included in cash equivalents and mar
 <tr><td>Total</td><td>$ 39,520</td></tr>
 </table>
 
-**Note 8 - Non-marketable Equity Securities**
+## Note 8 - Non-marketable Equity Securities
 
 Our non-marketable equity securities are valued under the measurement alternative applying valuation methods based on observable transactions for similar investments of the same issuer and unobservable inputs such as volatility, expected
 
@@ -2465,7 +2438,7 @@ Adjustments to the carrying value of our non-marketable equity securities during
 <tr><td colspan="3">Adjustments related to non-marketable equity securities:</td></tr>
 <tr><td>Net additions</td><td>17,444</td><td>1,309</td></tr>
 <tr><td>Unrealized gains</td><td>2,369</td><td>816</td></tr>
-<tr><td>Reclassification (1)</td><td>(848)</td><td>—</td></tr>
+<tr><td>Reclassification (1)</td><td>(848)</td><td>-</td></tr>
 <tr><td>Impairments and unrealized losses</td><td>(101)</td><td>(59)</td></tr>
 <tr><td>Balance at end of period</td><td>$ 22,251</td><td>$ 3,387</td></tr>
 </table>
@@ -2527,7 +2500,7 @@ Property, equipment and intangible assets acquired but not paid for during fisca
 
 <table>
 <tr><td></td><td>Jan 25, 2026</td><td>Jan 26, 2025</td></tr>
-<tr><td>Accrued and Other Current Liabilities:</td><td colspan="2">*(In millions)*</td></tr>
+<tr><td>Accrued and Other Current Liabilities:</td><td colspan="2">(In millions)</td></tr>
 <tr><td>Customer program accruals</td><td>$ 5,318</td><td>$ 4,880</td></tr>
 <tr><td>Accrued purchase consideration</td><td>3,921</td><td>9</td></tr>
 <tr><td>Product warranty</td><td>2,807</td><td>1,290</td></tr>
@@ -2545,10 +2518,10 @@ Property, equipment and intangible assets acquired but not paid for during fisca
 
 <table>
 <tr><td></td><td>Jan 25, 2026</td><td>Jan 26, 2025</td></tr>
-<tr><td><b>Other Long-Term Liabilities:</b></td><td colspan="2">(In millions)</td></tr>
-<tr><td>Income tax payable (<sup>1</sup>)</td><td>$ 3,958</td><td>$ 2,188</td></tr>
+<tr><td><b>Other Long-Term Liabilities:</b></td><td colspan="2">*(In millions)*</td></tr>
+<tr><td>Income tax payable (1)</td><td>$ 3,958</td><td>$ 2,188</td></tr>
 <tr><td>Deferred income tax</td><td>1,774</td><td>886</td></tr>
-<tr><td>Deferred revenue (<sup>2</sup>)</td><td>1,193</td><td>976</td></tr>
+<tr><td>Deferred revenue (2)</td><td>1,193</td><td>976</td></tr>
 <tr><td>Other</td><td>381</td><td>195</td></tr>
 <tr><td>Total other long-term liabilities</td><td>$ 7,306</td><td>$ 4,245</td></tr>
 </table>
@@ -2563,7 +2536,7 @@ The following table shows the changes in short- and long-term deferred revenue d
 
 <table>
 <tr><td></td><td>Jan 25, 2026</td><td>Jan 26, 2025</td></tr>
-<tr><td></td><td colspan="2">(In millions)</td></tr>
+<tr><td></td><td colspan="2">*(In millions)*</td></tr>
 <tr><td>Balance at beginning of period</td><td>$ 1,813</td><td>$ 1,337</td></tr>
 <tr><td>Deferred revenue additions (1)</td><td>11,137</td><td>5,083</td></tr>
 <tr><td>Revenue recognized (2)</td><td>(10,378)</td><td>(4,607)</td></tr>
@@ -2623,7 +2596,7 @@ In fiscal year 2026, we entered into agreements to guarantee partners' facility 
 **Notes to the Consolidated Financial Statements**
 (Continued)
 
-**Note 11 - Debt**
+Note 11 - Debt
 
 <table>
 <tr><td></td><td>Expected Remaining Term (years)</td><td>Effective Interest Rate</td><td>Jan 25, 2026</td><td>Jan 26, 2025</td></tr>
@@ -2637,7 +2610,7 @@ In fiscal year 2026, we entered into agreements to guarantee partners' facility 
 <tr><td>3.70% Notes Due 2060</td><td>34.2</td><td>3.73%</td><td>500</td><td>500</td></tr>
 <tr><td>Unamortized debt discount and issuance costs</td><td></td><td></td><td>(32)</td><td>(37)</td></tr>
 <tr><td>Net carrying amount</td><td></td><td></td><td>8,468</td><td>8,463</td></tr>
-<tr><td>Less short-term portion</td><td></td><td></td><td>(999)</td><td>—</td></tr>
+<tr><td>Less short-term portion</td><td></td><td></td><td>(999)</td><td>-</td></tr>
 <tr><td>Total long-term portion</td><td></td><td></td><td>$ 7,469</td><td>$ 8,463</td></tr>
 </table>
 
@@ -2651,7 +2624,7 @@ In January 2026, we increased the size of our commercial paper program from $575
 
 ## Note 12 - Commitments and Contingencies
 
-## Commitments
+**Commitments**
 
 Manufacturing, supply, and capacity commitments reflect datacenter-scale production and longer future ordering horizons across current and future product architectures. We enter into agreements with our supply vendors that allow them to procure inventory based upon our defined criteria, and in certain instances, these agreements are cancellable, able to be rescheduled, or adjustable for our business needs prior to placing firm orders. Changes to these agreements may result in additional costs. As of January 25, 2026, these commitments were $95.2 billion, of which substantially all will be paid through fiscal year 2027.
 
@@ -2781,7 +2754,7 @@ The income tax expense (benefit) differs from the amount computed by applying th
 <tr><td>Tax credits</td><td>(1,933)</td><td>(1.4)%</td></tr>
 <tr><td>Nontaxable or nondeductible items</td><td></td><td></td></tr>
 <tr><td>Stock-based compensation</td><td>(1,475)</td><td>(1.0)%</td></tr>
-<tr><td>Other</td><td>29</td><td>— %</td></tr>
+<tr><td>Other</td><td>29</td><td>- %</td></tr>
 <tr><td>Other (2)</td><td>(133)</td><td>(0.1)%</td></tr>
 <tr><td>Income tax expense</td><td>$ 21,383</td><td>15.1 %</td></tr>
 </table>
@@ -2805,7 +2778,7 @@ The income tax expense (benefit) differs from the amount computed by applying th
 <table>
 <tr><td></td><td colspan="4">**Year Ended**</td></tr>
 <tr><td></td><td colspan="2">**Jan 26, 2025**</td><td colspan="2">Jan 28, 2024</td></tr>
-<tr><td></td><td colspan="4">*(In millions, except percentages)*</td></tr>
+<tr><td></td><td colspan="4">(In millions, except percentages)</td></tr>
 <tr><td>Tax expense computed at federal statutory rate</td><td>$ 17,645</td><td>21.0 %</td><td>$ 7,102</td><td>21.0 %</td></tr>
 <tr><td>Expense (benefit) resulting from:</td><td></td><td></td><td colspan="2"></td></tr>
 <tr><td>State income taxes, net of federal tax effect</td><td>554</td><td>0.7 %</td><td>120</td><td>0.4 %</td></tr>
@@ -2813,7 +2786,7 @@ The income tax expense (benefit) differs from the amount computed by applying th
 <tr><td>Stock-based compensation</td><td>(2,097)</td><td>(2.5)%</td><td>(741)</td><td>(2.2)%</td></tr>
 <tr><td>U.S. federal research and development tax credit</td><td>(990)</td><td>(1.2)%</td><td>(431)</td><td>(1.3)%</td></tr>
 <tr><td>Foreign tax rate differential</td><td>(984)</td><td>(1.2)%</td><td>(467)</td><td>(1.4)%</td></tr>
-<tr><td>Other</td><td>(6)</td><td>— %</td><td>(117)</td><td>(0.3)%</td></tr>
+<tr><td>Other</td><td>(6)</td><td>- %</td><td>(117)</td><td>(0.3)%</td></tr>
 <tr><td>Income tax expense</td><td>$ 11,146</td><td>13.3 %</td><td>$ 4,058</td><td>12.0 %</td></tr>
 </table>
 
@@ -2849,7 +2822,7 @@ The tax effect of temporary differences that gives rise to significant portions 
 
 <table>
 <tr><td></td><td>Jan 25, 2026</td><td>Jan 26, 2025</td></tr>
-<tr><td></td><td colspan="2">(In millions)</td></tr>
+<tr><td></td><td colspan="2">*(In millions)*</td></tr>
 <tr><td colspan="3">Deferred tax assets:</td></tr>
 <tr><td>Capitalized research and development expenditure</td><td>$ 5,436</td><td>$ 6,256</td></tr>
 <tr><td>Net controlled foreign corporation tested income deferred tax assets</td><td>5,389</td><td>2,820</td></tr>
@@ -2886,7 +2859,7 @@ Our tax attributes remain subject to audit and may be adjusted for changes or mo
 
 <!-- PAGE BREAK -->
 
-**[Table of Contents](#)**
+[**Table of Contents**](#)
 
 **NVIDIA Corporation and Subsidiaries**
 **Notes to the Consolidated Financial Statements**
@@ -2896,7 +2869,7 @@ A reconciliation of gross unrecognized tax benefits is as follows:
 
 <table>
 <tr><td></td><td>Jan 25, 2026</td><td>Jan 26, 2025</td><td>Jan 28, 2024</td></tr>
-<tr><td></td><td colspan="2">_______________ _______________ <br> (In millions)</td><td></td></tr>
+<tr><td></td><td colspan="2">_______________________ _______________________<br>*(In millions)*</td><td></td></tr>
 <tr><td>Balance at beginning of period</td><td>$ 2,861</td><td>$ 1,670</td><td>$ 1,238</td></tr>
 <tr><td>Increases in tax positions for current year</td><td>1,959</td><td>1,268</td><td>616</td></tr>
 <tr><td>Increases in tax positions for prior years</td><td>57</td><td>48</td><td>87</td></tr>
@@ -2928,7 +2901,7 @@ In fiscal years 2026, 2025, and 2024, we paid cash dividends to our shareholders
 
 We provide tax-qualified defined contribution plans to eligible employees in the U.S. and certain other countries. Our contribution expense for fiscal years 2026, 2025, and 2024 was $442 million, $314 million, and $255 million, respectively.
 
-**Note 16 - Segment Information**
+## Note 16 - Segment Information
 
 Our Chief Executive Officer is our chief operating decision maker, or CODM, and reviews financial information presented on an operating segment basis for purposes of making decisions and assessing financial performance. Our CODM assesses operating performance of each segment based on regularly provided segment revenue and segment operating income. Operating results by segment include costs or expenses directly attributable to each segment, and costs or expenses that are leveraged across our unified architecture and therefore allocated between our two segments. Our
 
@@ -2990,7 +2963,7 @@ A reconciliation of segment operating income to consolidated income before incom
 <table>
 <tr><td></td><td colspan="3">**Year Ended**</td></tr>
 <tr><td></td><td>Jan 25, 2026</td><td>Jan 26, 2025</td><td>Jan 28, 2024</td></tr>
-<tr><td></td><td></td><td>(In millions)</td><td></td></tr>
+<tr><td></td><td></td><td><i>(In millions)</i></td><td></td></tr>
 <tr><td>Segment operating income</td><td>$ 139,297</td><td>$ 87,960</td><td>$ 37,862</td></tr>
 <tr><td>Stock-based compensation expense</td><td>(6,386)</td><td>(4,737)</td><td>(3,549)</td></tr>
 <tr><td>Unallocated operating expenses</td><td>(1,997)</td><td>(1,171)</td><td>(728)</td></tr>
@@ -3006,7 +2979,7 @@ Revenue by geographic area is based upon the location of the customers' headquar
 <table>
 <tr><td></td><td colspan="3">Year Ended</td></tr>
 <tr><td></td><td>Jan 25, 2026</td><td>Jan 26, 2025</td><td>Jan 28, 2024</td></tr>
-<tr><td>Geographic Revenue based upon Customer Headquarters Location (1):</td><td colspan="3">___ ___ ___<br>(In millions)</td></tr>
+<tr><td>Geographic Revenue based upon Customer Headquarters Location (1):</td><td colspan="3">(In millions)</td></tr>
 <tr><td>United States</td><td>$ 149,617</td><td>$ 77,482</td><td>$ 31,533</td></tr>
 <tr><td>Taiwan (2)</td><td>42,345</td><td>23,600</td><td>14,912</td></tr>
 <tr><td>China (including Hong Kong)</td><td>19,677</td><td>25,048</td><td>12,330</td></tr>
@@ -3022,7 +2995,7 @@ Revenue from sales to customers headquartered outside of the United States accou
 
 We refer to customers who purchase products directly from NVIDIA as direct customers, such as AIBs, distributors, ODMs, OEMs, CSPs, AI model makers, and system integrators. Certain direct customers may use either internal resources or third-party system integrators to complete their build. We refer to indirect customers as those who purchase products through our direct customers; indirect customers include CSPs, Neocloud builders, AI model makers, enterprises, and public sector entities. Our revenue is concentrated among a limited number of direct and indirect customers and this trend may continue.
 
-*Direct Customers* – For fiscal year 2026, sales to one direct customer represented 22% of total revenue and sales to another direct customer represented 14% of total revenue, all of which were primarily attributable to the Compute & Networking segment.
+*Direct Customers* - For fiscal year 2026, sales to one direct customer represented 22% of total revenue and sales to another direct customer represented 14% of total revenue, all of which were primarily attributable to the Compute & Networking segment.
 
 For fiscal year 2025, sales to one direct customer represented 12% of total revenue and sales to two direct customers each represented 11% of total revenue, all of which were primarily attributable to the Compute & Networking segment.
 
@@ -3032,7 +3005,7 @@ For fiscal year 2024, sales to one direct customer represented 13% of total reve
 
 <!-- PAGE BREAK -->
 
-**[Table of Contents](#)**
+[**Table of Contents**](#table-of-contents)
 
 **NVIDIA Corporation and Subsidiaries**
 **Notes to the Consolidated Financial Statements**
@@ -3058,7 +3031,7 @@ The following table presents summarized information for long-lived assets by cou
 
 <table>
 <tr><td></td><td>Jan 25, 2026</td><td>Jan 26, 2025</td></tr>
-<tr><td>Long-lived assets:</td><td colspan="2">(In millions)</td></tr>
+<tr><td>Long-lived assets:</td><td colspan="2">*(In millions)*</td></tr>
 <tr><td>United States</td><td>$ 5,125</td><td>$ 3,626</td></tr>
 <tr><td>Taiwan</td><td>3,219</td><td>1,481</td></tr>
 <tr><td>Israel</td><td>1,471</td><td>840</td></tr>
@@ -3095,7 +3068,7 @@ Between fiscal years 2027 and 2030, we expect to commence leases with future obl
 
 <!-- PAGE BREAK -->
 
-**[Table of Contents](#)**
+[**Table of Contents**](#)
 
 **NVIDIA Corporation and Subsidiaries**
 **Notes to the Consolidated Financial Statements**
@@ -3106,7 +3079,7 @@ Operating lease costs for fiscal years 2026, 2025, and 2024 were $462 million, $
 Other information related to leases was as follows:
 
 <table>
-<tr><td></td><td colspan="3">**Year Ended**<br>___</td></tr>
+<tr><td></td><td colspan="3">Year Ended</td></tr>
 <tr><td></td><td>Jan 25, 2026</td><td>Jan 26, 2025</td><td>Jan 28, 2024</td></tr>
 <tr><td></td><td colspan="2">(In millions)</td><td></td></tr>
 <tr><td colspan="3">**Supplemental cash flows information**</td><td></td></tr>
@@ -3121,21 +3094,21 @@ As of January 25, 2026, our operating leases have a weighted average remaining l
 <!-- PAGE BREAK -->
 
 **NVIDIA Corporation and Subsidiaries**
-**Schedule II – Valuation and Qualifying Accounts**
+**Schedule II - Valuation and Qualifying Accounts**
 
 <table>
-<tr><td>Description</td><td>Balance at Beginning of Period</td><td>Additions</td><td>Deductions</td><td>Balance at<br>End of Period</td></tr>
-<tr><td colspan="5">*(In millions)*</td></tr>
+<tr><td>Description</td><td>Balance at Beginning of Period</td><td>Additions</td><td>Deductions</td><td>Balance at End of Period</td></tr>
+<tr><td colspan="5">_______ _______ _______ _______ *(In millions)*</td></tr>
 <tr><td colspan="5">**Fiscal year 2026**</td></tr>
-<tr><td>Allowance for doubtful accounts</td><td>$ 4</td><td>$ — (1)</td><td>$ — (1)</td><td>$ 4</td></tr>
+<tr><td>Allowance for doubtful accounts</td><td>$ 4</td><td>$ - (1)</td><td>$ - (1)</td><td>$ 4</td></tr>
 <tr><td>Sales return allowance</td><td>$ 82</td><td>$ 188 (2)</td><td>$ (100) (4)</td><td>$ 170</td></tr>
 <tr><td>Deferred tax valuation allowance</td><td>$ 1,610</td><td>$ 31 (3)</td><td>$ (873) (3)</td><td>$ 768</td></tr>
 <tr><td colspan="5">**Fiscal year 2025**</td></tr>
-<tr><td>Allowance for doubtful accounts</td><td>$ 4</td><td>$ — (1)</td><td>$ — (1)</td><td>$ 4</td></tr>
+<tr><td>Allowance for doubtful accounts</td><td>$ 4</td><td>$ - (1)</td><td>$ - (1)</td><td>$ 4</td></tr>
 <tr><td>Sales return allowance</td><td>$ 109</td><td>$ 151 (2)</td><td>$ (178) (4)</td><td>$ 82</td></tr>
-<tr><td>Deferred tax valuation allowance</td><td>$ 1,552</td><td>$ 58 (3)</td><td>$ — (3)</td><td>$ 1,610</td></tr>
+<tr><td>Deferred tax valuation allowance</td><td>$ 1,552</td><td>$ 58 (3)</td><td>$ - (3)</td><td>$ 1,610</td></tr>
 <tr><td colspan="5">**Fiscal year 2024**</td></tr>
-<tr><td>Allowance for doubtful accounts</td><td>$ 4</td><td>$ — (1)</td><td>$ — (1)</td><td>$ 4</td></tr>
+<tr><td>Allowance for doubtful accounts</td><td>$ 4</td><td>$ - (1)</td><td>$ - (1)</td><td>$ 4</td></tr>
 <tr><td>Sales return allowance</td><td>$ 26</td><td>$ 213 (2)</td><td>$ (130) (4)</td><td>$ 109</td></tr>
 <tr><td>Deferred tax valuation allowance</td><td>$ 1,484</td><td>$ 162 (3)</td><td>$ (94) (3)</td><td>$ 1,552</td></tr>
 </table>
@@ -3180,10 +3153,10 @@ Exhibit Index
 <tr><td>10.3+</td><td>Amended and Restated 2007 Equity Incentive Plan - Non-Employee Director Deferred Restricted Stock Unit Grant Notice and Deferred Restricted Stock Unit Agreement (2016)</td><td>10-K</td><td>10.26</td><td>3/12/2015</td></tr>
 <tr><td>10.4+</td><td>Amended and Restated 2007 Equity Incentive Plan - Non-Employee Director Restricted Stock Unit Grant Notice and Restricted Stock Unit Agreement (2016)</td><td>10-K</td><td>10.27</td><td>3/12/2015</td></tr>
 <tr><td>10.5+</td><td>Amended and Restated 2007 Equity Incentive Plan - Global Performance-Based Restricted Stock Unit Grant Notice and Performance-Based Restricted Stock Unit Agreement (2019)</td><td>8-K</td><td>10.1</td><td>3/11/2019</td></tr>
-<tr><td>10.6+</td><td>Amended and Restated 2007 Equity Incentive Plan – Global Restricted Stock Unit Grant Notice and Global Restricted Stock Unit Agreement (2021)</td><td>10-Q</td><td>10.2</td><td>5/26/2021</td></tr>
-<tr><td>10.7+</td><td>Amended and Restated 2007 Equity Incentive Plan – Global Restricted Stock Unit Grant Notice and Global Restricted Stock Unit Agreement (2022)</td><td>10-K</td><td>10.16</td><td>3/18/2022</td></tr>
-<tr><td>10.8+</td><td>Amended and Restated 2007 Equity Incentive Plan – Global Restricted Stock Unit Grant Notice and Global Restricted Stock Unit Agreement (2023)</td><td>10-K</td><td>10.14</td><td>2/24/2023</td></tr>
-<tr><td>10.9+</td><td>Amended and Restated 2007 Equity Incentive Plan – Global Restricted Stock Unit Grant Notice and Global Restricted Stock Unit Agreement (2024) (version 1)</td><td>10-Q</td><td>10.2</td><td>5/29/2024</td></tr>
+<tr><td>10.6+</td><td>Amended and Restated 2007 Equity Incentive Plan - Global Restricted Stock Unit Grant Notice and Global Restricted Stock Unit Agreement (2021)</td><td>10-Q</td><td>10.2</td><td>5/26/2021</td></tr>
+<tr><td>10.7+</td><td>Amended and Restated 2007 Equity Incentive Plan - Global Restricted Stock Unit Grant Notice and Global Restricted Stock Unit Agreement (2022)</td><td>10-K</td><td>10.16</td><td>3/18/2022</td></tr>
+<tr><td>10.8+</td><td>Amended and Restated 2007 Equity Incentive Plan - Global Restricted Stock Unit Grant Notice and Global Restricted Stock Unit Agreement (2023)</td><td>10-K</td><td>10.14</td><td>2/24/2023</td></tr>
+<tr><td>10.9+</td><td>Amended and Restated 2007 Equity Incentive Plan - Global Restricted Stock Unit Grant Notice and Global Restricted Stock Unit Agreement (2024) (version 1)</td><td>10-Q</td><td>10.2</td><td>5/29/2024</td></tr>
 </table>
 
 82
@@ -3192,7 +3165,7 @@ Exhibit Index
 
 <table>
 <tr><td>10.10+</td><td>Amended and Restated 2007 Equity Incentive Plan - Global Performance-Based Restricted Stock Unit Grant Notice and Performance-Based Restricted Stock Unit Agreement (2024)</td><td>10-Q</td><td>10.3</td><td>5/29/2024</td></tr>
-<tr><td>10.11+</td><td>Amended and Restated 2007 Equity Incentive Plan – Global Restricted Stock Unit Grant Notice and Global Restricted Stock Unit Agreement (2024) (version 2)</td><td>10-Q</td><td>10.1</td><td>11/20/2024</td></tr>
+<tr><td>10.11+</td><td>Amended and Restated 2007 Equity Incentive Plan - Global Restricted Stock Unit Grant Notice and Global Restricted Stock Unit Agreement (2024) (version 2)</td><td>10-Q</td><td>10.1</td><td>11/20/2024</td></tr>
 <tr><td>10.12+</td><td>Amended and Restated 2007 Equity Incentive Plan - Global Restricted Stock Unit Grant Notice and Global Restricted Stock Unit Agreement (2025)</td><td>10-K</td><td>10.13</td><td>2/26/2025</td></tr>
 <tr><td>10.13+</td><td>Amended and Restated 2007 Equity Incentive Plan - Global Performance-Based Restricted Stock Unit Grant Notice and Performance-Based Restricted Stock Unit Agreement (2025)</td><td>10-K</td><td>10.14</td><td>2/26/2025</td></tr>
 <tr><td>10.14+</td><td>Amended and Restated 2007 Equity Incentive Plan - Non-Employee Director Deferred Restricted Stock Unit Grant Notice and Deferred Restricted Stock Unit Agreement (2025)</td><td>10-Q</td><td>10.1</td><td>8/27/2025</td></tr>
@@ -3206,7 +3179,7 @@ Exhibit Index
 <tr><td>24.1*</td><td>Power of Attorney (included in signature page)</td><td></td><td></td><td></td></tr>
 <tr><td>31.1*</td><td colspan="3"><u>Certification of Chief Executive Officer as required by Rule 13a-14(a) of the Securities Exchange Act of 1934</u></td><td></td></tr>
 <tr><td>31.2*</td><td colspan="3"><u>Certification of Chief Financial Officer as required by Rule 13a-14(a) of the Securities Exchange Act of 1934</u></td><td></td></tr>
-<tr><td>32.1#*</td><td colspan="3"><u>Certification of Chief Executive Officer as required by Rule 13a-14(b) of the Securities Exchange Act of 1934</u></td><td></td></tr>
+<tr><td>32.1#*</td><td colspan="3">Certification of Chief Executive Officer as required by Rule 13a-14(b) of the Securities Exchange Act of 1934</td><td></td></tr>
 <tr><td>32.2#*</td><td colspan="3"><u>Certification of Chief Financial Officer as required by Rule 13a-14(b) of the Securities Exchange Act of 1934</u></td><td></td></tr>
 <tr><td>97.1+</td><td>Compensation Recovery Policy, as amended and restated November 30, 2023</td><td>10-K</td><td>97.1</td><td>2/21/2024</td></tr>
 <tr><td>101.INS*</td><td>XBRL Instance Document</td><td></td><td></td><td></td></tr>
@@ -3240,13 +3213,9 @@ Not Applicable.
 
 Pursuant to the requirements of Section 13 or 15(d) of the Securities Exchange Act of 1934, the Registrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized, on February 25, 2026.
 
-[e-signature]
 NVIDIA Corporation
-
-By: /s/ Jen-Hsun Huang
-
+By: [e-signature]
 Jen-Hsun Huang
-
 President and Chief Executive Officer
 
 **Power of Attorney**
@@ -3301,30 +3270,34 @@ Any trading activity by persons in your household, family members, or anyone sub
 
 # Policy Statement | Responsibilities
 
-“MNPI” is material, non-public information. Information is material if it would influence a reasonable investor to trade or would significantly alter the total mix of publicly available information. Information is non-public if it has not yet been broadly released to the public by way of a press release, conference call, public filing, or similar means of public dissemination.
+"MNPI" is material, non-public information. Information is material if it would influence a reasonable investor to trade or would significantly alter the total mix of publicly available information. Information is non-public if it has not yet been broadly released to the public by way of a press release, conference call, public filing, or similar means of public dissemination.
 
 While most NVIDIA employees work with company confidential information, only a small subset of non-public information rises to the level of MNPI. Examples of material information could include: financial results; significant mergers or acquisitions; major contracts; significant information regarding NVIDIA's products and services; significant information about competition, customers, or market demand; major cybersecurity breaches, data protection or privacy incidents; key personnel changes; significant litigation; or material regulatory activity.
 
-# BLANKET PROHIBITIONS
+## BLANKET PROHIBITIONS
 
 Federal and state insider trading laws prohibit transacting in securities of any company when in possession of MNPI relevant to that company.
 
-Federal and state laws also prohibit "tipping" or disclosing MNPI to third parties who then transact on that information—the tipper can be legally liable even if they do not benefit financially from any transaction.
+Federal and state laws also prohibit "tipping" or disclosing MNPI to third parties who then transact on that information-the tipper can be legally liable even if they do not benefit financially from any transaction.
 
-The following additional activities also are restricted **_at all times_**, regardless of whether you have MNPI or whether NVIDIA's trading window (if applicable to you) is open:
+The following additional activities also are restricted **at all times**, regardless of whether you have MNPI or whether NVIDIA's trading window (if applicable to you) is open:
 
 * **Trading in NVIDIA Derivatives.** You may not trade in derivatives of NVIDIA securities, including call and put options.
+
 * **Hedging or Shorting NVIDIA.** You may not engage in any form of hedging involving NVIDIA securities, including equity swaps, prepaid forward sale contracts, collars, straddles, or similar instruments. You may not short NVIDIA securities.
+
 * **Purchasing or Holding NVIDIA on Margin.** You may not purchase NVIDIA securities on margin or hold them in a margin account.
+
 * **Pledging NVIDIA Securities.** You may not pledge NVIDIA securities as collateral for a loan.
+
 * **Providing Information to the Press or Financial Community.** Unless you are expressly authorized and are performing your job duties for NVIDIA, you may not provide information to the press or the financial community regarding NVIDIA, competition, customers, market demand, or any other information that could be deemed relevant by stockholders, financial analysts, broker-dealers, or investment research firms.
 
-## ADDITIONAL RESTRICTIONS APPLICABLE TO “DESIGNATED INDIVIDUALS” ONLY
+**ADDITIONAL RESTRICTIONS APPLICABLE TO "DESIGNATED INDIVIDUALS" ONLY**
 
-Designated Individuals’ work involves access to financial information that may be material. Check whether you are a Designated Individual using the DI Trading Restriction Status Tracker. If you are a Designated Individual, you may not trade in or gift NVIDIA securities during the quarterly closed trading window, which starts five weeks prior to the end of the fiscal quarter and generally reopens on the 2<sup>nd</sup> trading day after the quarter’s earnings results are announced, other than pursuant to a 10b5-1 trading plan (as described below), regardless of whether you have MNPI.
+Designated Individuals' work involves access to financial information that may be material. Check whether you are a Designated Individual using the DI Trading Restriction Status Tracker. If you are a Designated Individual, you may not trade in or gift NVIDIA securities during the quarterly closed trading window, which starts five weeks prior to the end of the fiscal quarter and generally reopens on the 2<sup>nd</sup> trading day after the quarter's earnings results are announced, other than pursuant to a 10b5-1 trading plan (as described below), regardless of whether you have MNPI.
 
-Policy Name: Insider Trading Policy    Application: Global
-Policy Owner: Legal    Last Updated: 31 OCT 2025; Effective: 22 SEP 2021
+Policy Name: Insider Trading Policy Application: Global
+Policy Owner: Legal Last Updated: 31 OCT 2025; Effective: 22 SEP 2021
 
 Page 1 of 2
 
@@ -3334,7 +3307,7 @@ Page 1 of 2
 
 **INSIDER TRADING POLICY**
 
-**SPECIAL RESTRICTIONS**
+## SPECIAL RESTRICTIONS
 
 Even if you are not a Designated Individual, NVIDIA may impose a special trading restriction on those who become aware of non-public information that raises a risk of insider trading. You will be notified by Legal if you become subject to a special trading restriction. If so, you may not trade in NVIDIA securities until you are notified that the special restriction has ended.
 
@@ -3368,8 +3341,8 @@ If you are aware of a potential violation of this Policy, report it to Corporate
 
 If you have questions about this Policy, contact Corporate Legal for guidance before proceeding with any trades or communicating potential MNPI to others.
 
-Policy Name: Insider Trading Policy    Application: Global
-Policy Owner: Legal    Last Updated: 31 OCT 2025; Effective: 22 SEP 2021
+Policy Name: Insider Trading Policy Application: Global
+Policy Owner: Legal Last Updated: 31 OCT 2025; Effective: 22 SEP 2021
 
 Page 2 of 2
 
@@ -3399,6 +3372,7 @@ CONSENT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM
 We hereby consent to the incorporation by reference in the Registration Statements on Form S-3 (No. 333-287619) and Form S-8 (Nos. 333-74905, 333-51520, 333-74868, 333-100010, 333-106191, 333-114375, 333-123933, 333-132493, 333-140021, 333-143953, 333-181625, 333-185036, 333-188775, 333-196259, 333-211615, 333-229774, 333-249570, and 333-267207) of NVIDIA Corporation of our report dated February 25, 2026 relating to the financial statements, financial statement schedule and the effectiveness of internal control over financial reporting, which appears in this Form 10-K.
 
 [e-signature]
+
 /s/ PricewaterhouseCoopers LLP
 
 San Jose, California
@@ -3406,9 +3380,9 @@ February 25, 2026
 
 <!-- PAGE BREAK -->
 
-EXHIBIT 31.1
+**EXHIBIT 31.1**
 
-**CERTIFICATION**
+## CERTIFICATION
 
 I, Jen-Hsun Huang, certify that:
 
@@ -3443,9 +3417,9 @@ President and Chief Executive Officer
 
 <!-- PAGE BREAK -->
 
-EXHIBIT 31.2
+**EXHIBIT 31.2**
 
-# CERTIFICATION
+## CERTIFICATION
 
 I, Colette M. Kress, certify that:
 
@@ -3480,13 +3454,13 @@ Executive Vice President and Chief Financial Officer
 
 <!-- PAGE BREAK -->
 
-**EXHIBIT 32.1**
+EXHIBIT 32.1
 
-**CERTIFICATION**
+# CERTIFICATION
 
-Pursuant to the requirement set forth in Rule 13a-14(b) of the Securities Exchange Act of 1934, as amended (the “Exchange Act”), and Section 1350 of Chapter 63 of Title 18 of the United States Code (18 U.S.C. § 1350), Jen-Hsun Huang, the President and Chief Executive Officer of NVIDIA Corporation (the “Company”), hereby certifies that, to the best of his knowledge:
+Pursuant to the requirement set forth in Rule 13a-14(b) of the Securities Exchange Act of 1934, as amended (the "Exchange Act"), and Section 1350 of Chapter 63 of Title 18 of the United States Code (18 U.S.C. § 1350), Jen-Hsun Huang, the President and Chief Executive Officer of NVIDIA Corporation (the "Company"), hereby certifies that, to the best of his knowledge:
 
-1. The Company's Annual Report on Form 10-K for the year ended January 25, 2026, to which this Certification is attached as Exhibit 32.1 (the “Periodic Report”), fully complies with the requirements of Section 13(a) or Section 15(d) of the Exchange Act; and
+1. The Company's Annual Report on Form 10-K for the year ended January 25, 2026, to which this Certification is attached as Exhibit 32.1 (the "Periodic Report"), fully complies with the requirements of Section 13(a) or Section 15(d) of the Exchange Act; and
 
 2. The information contained in the Periodic Report fairly presents, in all material respects, the financial condition of the Company at the end of the period covered by the Periodic Report and results of operations of the Company for the period covered by the Periodic Report.
 
@@ -3507,15 +3481,16 @@ EXHIBIT 32.2
 
 **CERTIFICATION**
 
-Pursuant to the requirement set forth in Rule 13a-14(b) of the Securities Exchange Act of 1934, as amended (the “Exchange Act”), and Section 1350 of Chapter 63 of Title 18 of the United States Code (18 U.S.C. § 1350), Colette M. Kress, Executive Vice President and Chief Financial Officer of NVIDIA Corporation (the “Company”), hereby certifies that, to the best of her knowledge:
+Pursuant to the requirement set forth in Rule 13a-14(b) of the Securities Exchange Act of 1934, as amended (the "Exchange Act"), and Section 1350 of Chapter 63 of Title 18 of the United States Code (18 U.S.C. § 1350), Colette M. Kress, Executive Vice President and Chief Financial Officer of NVIDIA Corporation (the "Company"), hereby certifies that, to the best of her knowledge:
 
-1. The Company's Annual Report on Form 10-K for the year ended January 25, 2026, to which this Certification is attached as Exhibit 32.2 (the “Periodic Report”), fully complies with the requirements of Section 13(a) or Section 15(d) of the Exchange Act; and
+1. The Company's Annual Report on Form 10-K for the year ended January 25, 2026, to which this Certification is attached as Exhibit 32.2 (the "Periodic Report"), fully complies with the requirements of Section 13(a) or Section 15(d) of the Exchange Act; and
 
 2. The information contained in the Periodic Report fairly presents, in all material respects, the financial condition of the Company at the end of the period covered by the Periodic Report and results of operations of the Company for the period covered by the Periodic Report.
 
 Date: February 25, 2026
 
-[e-signature] /s/ COLETTE M. KRESS
+[e-signature]
+/s/ COLETTE M. KRESS
 Colette M. Kress
 Executive Vice President and Chief Financial Officer
 
@@ -3523,4 +3498,4 @@ A signed original of this written statement required by Section 906 of 18 U.S.C.
 
 This certification accompanies the Form 10-K to which it relates, is not deemed filed with the Securities and Exchange Commission and is not to be incorporated by reference into any filing of the Company under the Securities Act of 1933, as amended, or the Exchange Act (whether made before or after the date of the Form 10-K), irrespective of any general incorporation language contained in such filing.
 
-<!-- doc_id=parse-01m7rwbkx80jwg3b8rw1pjm3xg -->
+<!-- doc_id=parse-01mad5b3e3hv76htxd2t4q39ha -->

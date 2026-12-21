@@ -1,0 +1,90 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 3,
+  "page_count": 19,
+  "preview_pages": [
+    1,
+    3,
+    7,
+    11
+  ],
+  "fields": [
+    {
+      "path": "group_name",
+      "label": "Group",
+      "value": "PTL Group",
+      "page": 3,
+      "box": {
+        "xmin": 0.25598,
+        "ymin": 0.45305,
+        "xmax": 0.32406,
+        "ymax": 0.46437
+      },
+      "range": {
+        "end": 2338,
+        "start": 2329
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "group_name.png"
+    },
+    {
+      "path": "seller.name",
+      "label": "Seller",
+      "value": "BDO Canada Limited",
+      "page": 3,
+      "box": {
+        "xmin": 0.14283,
+        "ymin": 0.23072,
+        "xmax": 0.27613,
+        "ymax": 0.24051
+      },
+      "range": {
+        "end": 1150,
+        "start": 1132
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "seller-name.png"
+    },
+    {
+      "path": "seller.capacity",
+      "label": "Seller capacity",
+      "value": "Court-appointed Receiver",
+      "page": 3,
+      "box": {
+        "xmin": 0.69059,
+        "ymin": 0.2309,
+        "xmax": 0.86007,
+        "ymax": 0.24246
+      },
+      "range": {
+        "end": 1239,
+        "start": 1215
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "seller-capacity.png"
+    },
+    {
+      "path": "business_overview.quarry_permits",
+      "label": "Quarry permits",
+      "value": 6,
+      "page": 3,
+      "box": {
+        "xmin": 0.30608,
+        "ymin": 0.48486,
+        "xmax": 0.31387,
+        "ymax": 0.49447
+      },
+      "range": {
+        "end": 2550,
+        "start": 2549
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "business_overview-quarry_permits.png"
+    }
+  ]
+}

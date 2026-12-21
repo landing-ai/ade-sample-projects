@@ -3,7 +3,7 @@
 18201 Von Karman Ave, Suite 330, Irvine, CA 92612
 Main: 888-346-8485 | Direct: (888) 346-8485
 
-## WIRE INSTRUCTIONS
+# WIRE INSTRUCTIONS
 
 For incoming wire transfers please use the following information for the transfer of funds to: **First Integrity Title Company, a California Corporation**
 
@@ -22,4 +22,4 @@ For incoming wire transfers please use the following information for the transfe
 - **Property Address**: **100 SAMPLE RD<br>Anytown , CA 90000**
 - **Attention**: **REO Title Unit**
 
-<!-- doc_id=parse-01m7rzcrwd06h5y1vwm91grw32 -->
+<!-- doc_id=parse-01mad6s6mjmpbgwm73wcz083ae -->

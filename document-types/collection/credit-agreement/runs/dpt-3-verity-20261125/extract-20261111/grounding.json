@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 6,
+  "page_count": 76,
+  "preview_pages": [
+    1,
+    6,
+    7,
+    12
+  ],
+  "fields": [
+    {
+      "path": "agreement_date",
+      "label": "Agreement date",
+      "value": "April 20, 2020",
+      "page": 6,
+      "box": {
+        "xmin": 0.11787,
+        "ymin": 0.15864,
+        "xmax": 0.88281,
+        "ymax": 0.174
+      },
+      "range": {
+        "end": 10749,
+        "start": 10667
+      },
+      "occurrence": 1,
+      "matched": true,
+      "image": "agreement_date.png"
+    },
+    {
+      "path": "borrower.name",
+      "label": "Borrower",
+      "value": "Hillsborough County Aviation Authority",
+      "page": 6,
+      "box": {
+        "xmin": 0.11787,
+        "ymin": 0.15864,
+        "xmax": 0.88281,
+        "ymax": 0.174
+      },
+      "range": {
+        "end": 10749,
+        "start": 10667
+      },
+      "occurrence": 1,
+      "matched": true,
+      "image": "borrower-name.png"
+    },
+    {
+      "path": "lenders[0].name",
+      "label": "Lender (bank)",
+      "value": "Truist Bank",
+      "page": 6,
+      "box": {
+        "xmin": 0.11782,
+        "ymin": 0.17651,
+        "xmax": 0.88238,
+        "ymax": 0.19147
+      },
+      "range": {
+        "end": 10847,
+        "start": 10750
+      },
+      "occurrence": 1,
+      "matched": true,
+      "image": "lenders-0-name.png"
+    },
+    {
+      "path": "lenders[1].name",
+      "label": "Lender (STI)",
+      "value": "STI Institutional & Government, Inc.",
+      "page": 6,
+      "box": {
+        "xmin": 0.11772,
+        "ymin": 0.19372,
+        "xmax": 0.88237,
+        "ymax": 0.2093
+      },
+      "range": {
+        "end": 10940,
+        "start": 10848
+      },
+      "occurrence": 1,
+      "matched": true,
+      "image": "lenders-1-name.png"
+    },
+    {
+      "path": "agent",
+      "label": "Agent",
+      "value": "Truist Bank",
+      "page": 6,
+      "box": {
+        "xmin": 0.11779,
+        "ymin": 0.2112,
+        "xmax": 0.80361,
+        "ymax": 0.22637
+      },
+      "range": {
+        "end": 11027,
+        "start": 10941
+      },
+      "occurrence": 1,
+      "matched": true,
+      "image": "agent.png"
+    }
+  ]
+}

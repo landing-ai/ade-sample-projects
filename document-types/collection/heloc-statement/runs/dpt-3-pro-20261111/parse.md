@@ -8,13 +8,13 @@ Prepared on May 1, 2023
 - **Your account number**: 1234567
 - **Your representative**: Fred Jones
 
-Client name
-Client address
-City, Province PC
-
 Borrowers:
 Client name 1
 Client name 2
+
+Client name
+Client address
+City, Province PC
 
 <table>
 <tr><td colspan="2">Snapshot of your Manulife One account</td></tr>
@@ -28,12 +28,30 @@ Client name 2
 <tr><td>Available limit on April 30, 2023</td><td>$85,853.51</td></tr>
 </table>
 
-<figure type="CHART">Summary of your progress
+<figure type="CHART">
+Summary of your progress
+
 The graph below shows your progress in paying back your borrowings.
 
+<table>
+<tr><td></td><td>($000s)</td></tr>
+<tr><td>Apr 2022</td><td>~175.5</td></tr>
+<tr><td>Sept 2022</td><td>~171</td></tr>
+<tr><td>Dec 2022</td><td>~172</td></tr>
+<tr><td>Jan 2023</td><td>~165</td></tr>
+<tr><td>Feb 2023</td><td>~163</td></tr>
+<tr><td>Mar 2023</td><td>~161</td></tr>
+<tr><td>Apr 2023</td><td>~153.5</td></tr>
+</table>
 
-<description><table><thead><tr><th>Date</th><th>Borrowings ($000s, approx.)</th></tr></thead><tbody><tr><td>Apr 2022</td><td>175.5</td></tr><tr><td>Jun 2022</td><td>179</td></tr><tr><td>Aug 2022</td><td>176</td></tr><tr><td>Sep 2022</td><td>171</td></tr><tr><td>Oct 2022</td><td>171</td></tr><tr><td>Dec 2022</td><td>172</td></tr><tr><td>Jan 2023</td><td>168</td></tr><tr><td>Feb 2023</td><td>164</td></tr><tr><td>Mar 2023</td><td>162</td></tr><tr><td>Mar 2023 (late)</td><td>160</td></tr><tr><td>Apr 2023</td><td>153</td></tr></tbody></table></description>
-Breaking up with paper is easy to do. Move on to something better: e-statements from Manulife Bank. Log into your account at manulifebank.ca to change your statement preference and see how good it feels to be paper-free.</figure>
+($000s)
+
+Borrowings
+
+Breaking up with paper is easy to do. Move on to something better: e-statements from Manulife Bank. Log into your account at manulifebank.ca to change your statement preference and see how good it feels to be paper-free.
+
+<description>Area chart, single unnamed grey series labelled "Borrowings" printed inside the plot. Value axis runs 150 to 190 in $000s; the area starts near 176 in April 2022, falls in steps to about 153 by April 2023, with a sharp drop around late March 2023. Values at tick positions are approximate. The right-hand box is a promotional panel for e-statements.</description>
+</figure>
 
 Page 1 of 5
 
@@ -42,7 +60,7 @@ Page 1 of 5
 [logo: Manulife Bank]
 
 **(For illustrative purposes only)**
-Manulife One account statement – April 2023
+Manulife One account statement - April 2023
 Client name
 Account number: 1234567
 
@@ -55,20 +73,20 @@ Account number: 1234567
 <tr><td>2 Apr 2023</td><td>ATM cash withdrawal</td><td>40.00</td><td></td><td>96,320.32</td></tr>
 <tr><td>3 Apr 2023</td><td>Interac e-Transfer Send</td><td>283.42</td><td></td><td>96,603.74</td></tr>
 <tr><td>4 Apr 2023</td><td>Cheque #16</td><td>129.45</td><td></td><td>96,733.19</td></tr>
-<tr><td>4 Apr 2023</td><td>Bill pay – Toronto Hydro</td><td>218.00</td><td></td><td>96,951.19</td></tr>
+<tr><td>4 Apr 2023</td><td>Bill pay - Toronto Hydro</td><td>218.00</td><td></td><td>96,951.19</td></tr>
 <tr><td>8 Apr 2023</td><td>Cheque #17</td><td>87.25</td><td></td><td>97,038.44</td></tr>
 <tr><td>8 Apr 2023</td><td>Bill pay - Visa<sup>®</sup></td><td>1,321.87</td><td></td><td>98,360.31</td></tr>
 <tr><td>9 Apr 2023</td><td>ATM cash withdrawal</td><td>60.00</td><td></td><td>98,420.31</td></tr>
-<tr><td>10 Apr 2023</td><td>Deposit – dividend cheque</td><td></td><td>89.78</td><td>98,330.53</td></tr>
-<tr><td>11 Apr 2023</td><td>POS – Flora's antiques</td><td>48.22</td><td></td><td>98,378.75</td></tr>
+<tr><td>10 Apr 2023</td><td>Deposit - dividend cheque</td><td></td><td>89.78</td><td>98,330.53</td></tr>
+<tr><td>11 Apr 2023</td><td>POS - Flora's antiques</td><td>48.22</td><td></td><td>98,378.75</td></tr>
 <tr><td>15 Apr 2023</td><td>Direct deposit</td><td></td><td>2,500.00</td><td>95,878.75</td></tr>
 <tr><td>15 Apr 2023</td><td>ATM cash withdrawal</td><td>60.00</td><td></td><td>95,938.75</td></tr>
 <tr><td>15 Apr 2023</td><td>Interac e-Transfer Send</td><td>23.47</td><td></td><td>95,962.22</td></tr>
-<tr><td>19 Apr 2023</td><td>POS – Sam's garage</td><td>108.14</td><td></td><td>96,070.36</td></tr>
-<tr><td>19 Apr 2023</td><td>Pre-authorized withdrawal – Manulife Insurance</td><td>39.91</td><td></td><td>96,110.27</td></tr>
+<tr><td>19 Apr 2023</td><td>POS - Sam's garage</td><td>108.14</td><td></td><td>96,070.36</td></tr>
+<tr><td>19 Apr 2023</td><td>Pre-authorized withdrawal - Manulife Insurance</td><td>39.91</td><td></td><td>96,110.27</td></tr>
 <tr><td>22 Apr 2023</td><td>ATM cash withdrawal</td><td>80.00</td><td></td><td>96,190.27</td></tr>
-<tr><td>23 Apr 2023</td><td>Bill pay – Rogers Cable</td><td>125.00</td><td></td><td>96,315.27</td></tr>
-<tr><td>24 Apr 2023</td><td>POS – Tom's Dinery and Winery</td><td>87.00</td><td></td><td>96,402.27</td></tr>
+<tr><td>23 Apr 2023</td><td>Bill pay - Rogers Cable</td><td>125.00</td><td></td><td>96,315.27</td></tr>
+<tr><td>24 Apr 2023</td><td>POS - Tom's Dinery and Winery</td><td>87.00</td><td></td><td>96,402.27</td></tr>
 <tr><td>25 Apr 2023</td><td>Cheque #18</td><td>45.85</td><td></td><td>96,448.12</td></tr>
 <tr><td>25 Apr 2023</td><td>ATM cash withdrawal</td><td>100.00</td><td></td><td>96,548.12</td></tr>
 <tr><td>29 Apr 2023</td><td>Direct deposit</td><td></td><td>2,500.00</td><td>94,048.12</td></tr>
@@ -88,7 +106,7 @@ Page 2 of 5
 [logo: Manulife Bank]
 
 **(For illustrative purposes only)**
-Manulife One account statement – April 2023
+Manulife One account statement - April 2023
 Client name
 Account number: 1234567
 
@@ -130,7 +148,7 @@ Page 3 of 5
 [logo: Manulife Bank]
 
 **(For illustrative purposes only)**
-Manulife One account statement – April 2023
+Manulife One account statement - April 2023
 Client name
 Account number: 1234567
 
@@ -177,7 +195,7 @@ Page 4 of 5
 [logo: Manulife Bank]
 
 **(For illustrative purposes only)**
-Manulife One account statement – April 2023
+Manulife One account statement - April 2023
 Client name
 Account number: 1234567
 
@@ -190,7 +208,7 @@ Account number: 1234567
 <tr><td>Variable rate sub-account #2</td><td>Apr 1, 2023 to Apr 30, 2023</td><td></td><td>6.25%</td></tr>
 </table>
 
-* The credited rate is applied any time there is a positive balance in the Main account.
+\* The credited rate is applied any time there is a positive balance in the Main account.
 
 Details of the fixed interest rates for your Manulife One account
 
@@ -202,16 +220,17 @@ Details of the fixed interest rates for your Manulife One account
 Want to pay off your fixed rate sub-account faster and reduce your interest costs? Take advantage of the prepayment privileges noted above and you could! You can also make a larger prepayment or payout your remaining balance with an additional charge. For complete details on making prepayments, go to the "Mortgages" page on **[www.manulifebank.ca](http://www.manulifebank.ca)** and while you're there, try our prepayment calculators! Questions? To speak with a knowledgeable representative, please contact us at 1-877- 765-2265 for assistance.
 
 **Managing your Manulife One account**
+
 This statement will be considered correct (except for any credits improperly applied to your account) if no errors are reported to us in writing within 30 days of our sending this statement to you. Please let us know if any of your contact information has changed.
 
 **This is a sample statement only. While every effort has been made to ensure the accuracy of the look and content of this sample in reflecting the Manulife One monthly statement, actual statements may vary slightly.**
 
 Manulife, Manulife Bank & Stylized M Design, and Stylized M Design are trademarks of The Manufacturers Life Insurance Company and are used by it, and by its affiliates under license.
 
-WM0013E    MBPSCS00844EN    FBB    02/24    AODA
+WM0013E  MBPSCS00844EN  FBB  02/24  AODA
 
 500 King Street North, P.O. Box 1602, Stn Waterloo, Waterloo, Ontario N2J 4C6 | 1-877-765-2265 | **manulifebank.ca**
 
 Page 5 of 5
 
-<!-- doc_id=parse-01m7rwsyy3q57z5wp2fq5w0ywh -->
+<!-- doc_id=parse-01mad5h55bp441wrvr0w34avky -->

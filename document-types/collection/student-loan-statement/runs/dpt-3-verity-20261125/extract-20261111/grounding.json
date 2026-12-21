@@ -1,0 +1,108 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 3,
+  "preview_pages": [
+    1,
+    2,
+    3
+  ],
+  "fields": [
+    {
+      "path": "increases[0].amount",
+      "label": "Compulsory course fees",
+      "value": 13509.6,
+      "page": 1,
+      "box": {
+        "xmin": 0.80918,
+        "ymin": 0.48575,
+        "xmax": 0.89656,
+        "ymax": 0.49732
+      },
+      "range": {
+        "end": 627,
+        "start": 617
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "increases-0-amount.png"
+    },
+    {
+      "path": "increases[2].amount",
+      "label": "Living costs",
+      "value": 2958.48,
+      "page": 1,
+      "box": {
+        "xmin": 0.81897,
+        "ymin": 0.53012,
+        "xmax": 0.897,
+        "ymax": 0.54168
+      },
+      "range": {
+        "end": 731,
+        "start": 722
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "increases-2-amount.png"
+    },
+    {
+      "path": "decreases[1].amount",
+      "label": "Interest",
+      "value": -589.12,
+      "page": 1,
+      "box": {
+        "xmin": 0.82727,
+        "ymin": 0.69109,
+        "xmax": 0.89683,
+        "ymax": 0.70254
+      },
+      "range": {
+        "end": 1044,
+        "start": 1036
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "decreases-1-amount.png"
+    },
+    {
+      "path": "decreases[2].amount",
+      "label": "Salary and wage deductions",
+      "value": -2046.12,
+      "page": 1,
+      "box": {
+        "xmin": 0.81244,
+        "ymin": 0.71348,
+        "xmax": 0.89687,
+        "ymax": 0.72516
+      },
+      "range": {
+        "end": 1107,
+        "start": 1097
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "decreases-2-amount.png"
+    },
+    {
+      "path": "current_loan_balance",
+      "label": "Current loan balance",
+      "value": 26452.96,
+      "page": 1,
+      "box": {
+        "xmin": 0.72218,
+        "ymin": 0.34196,
+        "xmax": 0.87154,
+        "ymax": 0.35834
+      },
+      "range": {
+        "end": 273,
+        "start": 263
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "current_loan_balance.png"
+    }
+  ]
+}

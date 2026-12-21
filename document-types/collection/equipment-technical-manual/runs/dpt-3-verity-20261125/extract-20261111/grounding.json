@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 2,
+  "page_count": 5,
+  "preview_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "fields": [
+    {
+      "path": "inch_fastener_torque.rows[4].size",
+      "label": "Bolt size (in)",
+      "value": "1/2",
+      "page": 2,
+      "box": {
+        "xmin": 0.08027,
+        "ymin": 0.48192,
+        "xmax": 0.09804,
+        "ymax": 0.49051
+      },
+      "range": {
+        "end": 6764,
+        "start": 6761
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "inch_fastener_torque-rows-4-size.png"
+    },
+    {
+      "path": "inch_fastener_torque.rows[4].grade_5.lubricated_nm",
+      "label": "SAE grade 5 lubricated torque (N·m)",
+      "value": 85,
+      "page": 2,
+      "box": {
+        "xmin": 0.51621,
+        "ymin": 0.48206,
+        "xmax": 0.53106,
+        "ymax": 0.49082
+      },
+      "range": {
+        "end": 6863,
+        "start": 6861
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "inch_fastener_torque-rows-4-grade_5-lubricated_nm.png"
+    },
+    {
+      "path": "inch_fastener_torque.rows[4].grade_5.lubricated_lb_ft",
+      "label": "SAE grade 5 lubricated torque (lb-ft)",
+      "value": 63,
+      "page": 2,
+      "box": {
+        "xmin": 0.56479,
+        "ymin": 0.48208,
+        "xmax": 0.57916,
+        "ymax": 0.49081
+      },
+      "range": {
+        "end": 6874,
+        "start": 6872
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "inch_fastener_torque-rows-4-grade_5-lubricated_lb_ft.png"
+    },
+    {
+      "path": "inch_fastener_torque.rows[4].grade_5.dry_nm",
+      "label": "SAE grade 5 dry torque (N·m)",
+      "value": 110,
+      "page": 2,
+      "box": {
+        "xmin": 0.61363,
+        "ymin": 0.48202,
+        "xmax": 0.63392,
+        "ymax": 0.49086
+      },
+      "range": {
+        "end": 6886,
+        "start": 6883
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "inch_fastener_torque-rows-4-grade_5-dry_nm.png"
+    },
+    {
+      "path": "inch_fastener_torque.rows[4].grade_5.dry_lb_ft",
+      "label": "SAE grade 5 dry torque (lb-ft)",
+      "value": 80,
+      "page": 2,
+      "box": {
+        "xmin": 0.66132,
+        "ymin": 0.48203,
+        "xmax": 0.67612,
+        "ymax": 0.49087
+      },
+      "range": {
+        "end": 6897,
+        "start": 6895
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "inch_fastener_torque-rows-4-grade_5-dry_lb_ft.png"
+    }
+  ]
+}

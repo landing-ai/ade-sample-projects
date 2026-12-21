@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 20,
+  "preview_pages": [
+    1,
+    5,
+    8,
+    13
+  ],
+  "fields": [
+    {
+      "path": "authority_documents[0].service_date",
+      "label": "Service date",
+      "value": "February 16, 2023",
+      "page": 1,
+      "box": {
+        "xmin": 0.61898,
+        "ymin": 0.19316,
+        "xmax": 0.75084,
+        "ymax": 0.20621
+      },
+      "range": {
+        "end": 167,
+        "start": 150
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "authority_documents-0-service_date.png"
+    },
+    {
+      "path": "authority_documents[0].docket_number",
+      "label": "MC docket number",
+      "value": "MC-1179808-C",
+      "page": 1,
+      "box": {
+        "xmin": 0.40716,
+        "ymin": 0.26253,
+        "xmax": 0.51876,
+        "ymax": 0.2735
+      },
+      "range": {
+        "end": 193,
+        "start": 181
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "authority_documents-0-docket_number.png"
+    },
+    {
+      "path": "authority_documents[0].usdot_number",
+      "label": "U.S. DOT number",
+      "value": "3537401",
+      "page": 1,
+      "box": {
+        "xmin": 0.48733,
+        "ymin": 0.28043,
+        "xmax": 0.54851,
+        "ymax": 0.29127
+      },
+      "range": {
+        "end": 215,
+        "start": 208
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "authority_documents-0-usdot_number.png"
+    },
+    {
+      "path": "authority_documents[0].carrier_name",
+      "label": "Carrier name",
+      "value": "PINK SPARROW SCENIC LLC",
+      "page": 1,
+      "box": {
+        "xmin": 0.35424,
+        "ymin": 0.29614,
+        "xmax": 0.58056,
+        "ymax": 0.30704
+      },
+      "range": {
+        "end": 239,
+        "start": 216
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "authority_documents-0-carrier_name.png"
+    },
+    {
+      "path": "authority_documents[0].carrier_type",
+      "label": "Authority granted",
+      "value": "common carrier",
+      "page": 1,
+      "box": {
+        "xmin": 0.697,
+        "ymin": 0.35102,
+        "xmax": 0.82127,
+        "ymax": 0.36176
+      },
+      "range": {
+        "end": 356,
+        "start": 342
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "authority_documents-0-carrier_type.png"
+    }
+  ]
+}

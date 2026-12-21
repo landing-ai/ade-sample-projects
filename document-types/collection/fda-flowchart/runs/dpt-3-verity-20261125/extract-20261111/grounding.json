@@ -1,0 +1,90 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 5,
+  "page_count": 5,
+  "preview_pages": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "fields": [
+    {
+      "path": "flowcharts[3].figure_caption",
+      "label": "Figure caption",
+      "value": "Figure 4 - Flowchart C: Materials Changes",
+      "page": 5,
+      "box": {
+        "xmin": 0.34984,
+        "ymin": 0.87231,
+        "xmax": 0.65033,
+        "ymax": 0.88417
+      },
+      "range": {
+        "end": 7211,
+        "start": 7170
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "flowcharts-3-figure_caption.png"
+    },
+    {
+      "path": "flowcharts[3].decisions[3].question",
+      "label": "Decision C4",
+      "value": "Does a risk assessment identify any new or increased biocompatibility concerns?",
+      "page": 5,
+      "box": {
+        "xmin": 0.10368,
+        "ymin": 0.15086,
+        "xmax": 0.94523,
+        "ymax": 0.83941
+      },
+      "range": {
+        "end": 6444,
+        "start": 6365
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "flowcharts-3-decisions-3-question.png"
+    },
+    {
+      "path": "flowcharts[3].decisions[4].question",
+      "label": "Decision C4.1",
+      "value": "Could the change affect performance specifications?",
+      "page": 5,
+      "box": {
+        "xmin": 0.10368,
+        "ymin": 0.15086,
+        "xmax": 0.94523,
+        "ymax": 0.83941
+      },
+      "range": {
+        "end": 6508,
+        "start": 6457
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "flowcharts-3-decisions-4-question.png"
+    },
+    {
+      "path": "flowcharts[3].decisions[4].if_no",
+      "label": "C4.1 No outcome",
+      "value": "Documentation",
+      "page": 5,
+      "box": {
+        "xmin": 0.10368,
+        "ymin": 0.15086,
+        "xmax": 0.94523,
+        "ymax": 0.83941
+      },
+      "range": {
+        "end": 6259,
+        "start": 6246
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "flowcharts-3-decisions-4-if_no.png"
+    }
+  ]
+}

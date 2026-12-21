@@ -10,7 +10,7 @@ Principal gives and grants to Agent full power and authority to do and perform e
 
 Principal and Agent hereby acknowledge and agree that Agent has an interest in the subject matter of the powers granted herein, in that the loans evidenced by the Promissory Notes (and the related Mortgage Rights and Documents) were originated and closed in the name of Principal, with Principal being denominated the original payee in the Promissory Notes and the original beneficiary or mortgagee in the deeds of trust or mortgages securing payment of the Promissory Notes, and immediately upon and concurrently with the closing of the loans, Principal and Agent do hereby agree that Agent is hereby vested irrevocably with the powers granted herein and that, with respect to such loans, Principal does hereby forever renounce all right to (1) Revoke this Power of Attorney or any of the powers conferred upon Agent hereby or to appoint any other person to execute the said powers; and (2) do any of the acts that Agent is authorized to perform by this
 
-If , prior to the exercise of the powers hereby conferred upon Agent, Principal shall have become bankrupt, dissolved, liquidated, disabled, incapacitated, or have died, and Agent sha l thereafter exercise such power, Principal hereby declares any such acts performed by Agent pursuant to this [blank] Power of Attorney binding and effective in the same manner that they would have been had such bankruptcy, dissolution, liquidation, disability, incapacity, or death of Principal not have occurred.
+If , prior to the exercise of the powers hereby conferred upon Agent, Principal shall have become bankrupt, dissolved, liquidated, disabled, incapacitated, or have died, and Agent sha l thereafter exercise such power, Principal hereby declares any such acts performed by Agent pursuant to this Power of Attorney binding and effective in the same manner that they would have been had such bankruptcy, dissolution, liquidation, disability, incapacity, or death of Principal not have occurred.
 
 By signing below, I acknowledge that I have received a copy of this Power of Attorney and that I understand its terms. Executed this 01 day of 01 , 2025 .
 PRINCIPAL AGENT
@@ -20,17 +20,14 @@ Name: James Doe
 Title: Senior Loan Officer
 
 Sample Financial Services, Inc.
-By: ____________________________
-Name: ____________________________
-Title: ____________________________
+- **By**: [blank]
+- **Name**: [blank]
+- **Title**: [blank]
 
-- **State of**: California
-- **County of**: Los Angeles
+State of California :
+County of Los Angeles :
+I certify that on 01 , 15 , 2025 personally came before me and acknowledged under oath to my satisfaction that he/she is the President of the Corporation named herein and personally signed this document and that he signed, sealed and delivered this document as his act and deed.
+Notary Commission Expires
+12/14/2029 [signature]
 
-I certify that on 01, 15, 2025 personally came before me and acknowledged under oath to my satisfaction that he/she is the President of the Corporation named herein and personally signed this document and that he signed, sealed and delivered this document as his act and deed.
-
-- **Notary Commission Expires**: 12/14/2029
-
-[e-signature: John Doe]
-
-<!-- doc_id=parse-01m7rycabvyvp8r84xc6pztk50 -->
+<!-- doc_id=parse-01mad6574fmmqw9yqa8gr169mz -->

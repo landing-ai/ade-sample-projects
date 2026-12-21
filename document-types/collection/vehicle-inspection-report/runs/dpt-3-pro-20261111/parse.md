@@ -2,28 +2,39 @@
 
 # USED CAR REPORT
 
-Report No: 4338969002
+**Report No: 4338969002**
 
-<figure type="PHOTOGRAPH"><description>A row of five images. The first two are blank white placeholder frames with thin gray borders. The third shows the interior of a silver car viewed through an open front door, with black leather seats, a steering wheel, and a side mirror, with a blurred garage background. The fourth is a close-up of a car instrument cluster with two large white-faced analog gauges, a red warning light at top center, and small orange indicator lamps below. The fifth is a close-up of the orange-lit multi-function display showing a 'D' gear indicator with a warning triangle, '42 km' range, a fuel pump icon with arrow, and odometer reading '143723' with trip value '648.6'.</description></figure>
+<figure type="PHOTOGRAPH">
+D
+42 km
+143723 648.6
+
+<description>Photograph strip of five panels. The first two panels are blank white frames. The third shows a car's front seat interior through an open door, the fourth shows an instrument cluster with two round gauges and warning lights, and the fifth is a close-up of an orange trip display with a fuel-pump icon, a warning triangle and the printed values above.</description>
+</figure>
 
 **Assignment**
 
 - **Client**: We Buy Cars
 
-<table>
-<tr><td>Vehicle Data</td><td></td><td></td><td></td></tr>
-<tr><td>Vehicle Type</td><td>PASSENGER VEHICLE</td><td>Registration Number</td><td>252B49196</td></tr>
-<tr><td>Manufacturer</td><td>BMW</td><td></td><td></td></tr>
-<tr><td>Model</td><td>X6</td><td>Paint Finish</td><td>C - COMMON</td></tr>
-<tr><td>VIN</td><td>WBAFG71906L919333</td><td>Fuel</td><td>PETROL</td></tr>
-<tr><td>Year Model</td><td>2013</td><td>Transmission</td><td>AUTOMATIC</td></tr>
-<tr><td>Km Reading</td><td>143,723  KM</td><td>Doors</td><td>4</td></tr>
-<tr><td>Cab / Body Type</td><td>STATION WAGON</td><td>Color</td><td>WHITE</td></tr>
-</table>
+## **Vehicle Data**
 
-**General Condition**
+- **Vehicle Type**: PASSENGER VEHICLE
+- **Manufacturer**: BMW
+- **Model**: X6
+- **VIN**: WBAFG71906L919333
+- **Year Model**: 2013
+- **Km Reading**: 143,723  KM
+- **Cab / Body Type**: STATION WAGON
+- **Registration Number**: 252B49196
+- **Paint Finish**: C - COMMON
+- **Fuel**: PETROL
+- **Transmission**: AUTOMATIC
+- **Doors**: 4
+- **Color**: WHITE
 
-**Interior**
+## General Condition
+
+## Interior
 
 <table>
 <tr><td>Components</td><td>Condition</td><td>Inspection Result</td></tr>
@@ -87,7 +98,7 @@ VIN: WBAFG71906L919333
 <tr><td>Drivetrain</td><td>Very Good</td><td>No defects were detected.</td></tr>
 </table>
 
-Axles, Undercarriage
+## Axles, Undercarriage
 
 <table>
 <tr><td>Components</td><td>Condition</td><td>Inspection Result</td></tr>
@@ -104,13 +115,13 @@ Axles, Undercarriage
 
 <table>
 <tr><td></td><td>Left</td><td>Right</td><td></td><td></td></tr>
-<tr><td></td><td>Braking Force [KN]</td><td>Braking Force [KN]</td><td>Axle Weight [KG]</td><td>Deceleration [m/s²]</td></tr>
+<tr><td></td><td>Braking Force [KN]</td><td>Braking Force [KN]</td><td>Axle Weight [KG]</td><td>Deceleration [m/s<sup>2</sup>]</td></tr>
 <tr><td>Front</td><td>2.95</td><td>3.46</td><td>-</td><td></td></tr>
 <tr><td>Rear</td><td>2.36</td><td>2.8</td><td>-</td><td></td></tr>
 <tr><td>Emergency / Parking</td><td>2.32</td><td>2.65</td><td>-</td><td></td></tr>
 </table>
 
-**Tyres and Rims**
+# Tyres and Rims
 
 **Tyre Specification & Measurement**
 
@@ -123,18 +134,16 @@ Axles, Undercarriage
 <tr><td>Spare</td><td>T155/90D18</td><td>113M</td><td>Dunlop</td><td>Temporary</td><td>V</td><td>////</td><td>3 mm</td></tr>
 </table>
 
-* Tyre sizes and rims: Vehicle Pre-Dry
-
 * Tyre Legend: V=Virgin, R=Recap
 *Tyre tread depth minimum 1mm according to National Road Traffic Act 93 of 1996.*
 
-## Diagnostic
+## **Diagnostic**
 
 During the diagnostic no active error messages were detected. (See also attached Diagnostic Report. For more information regarding the Fault Codes (DTC) and the recommended rectifications please contact the workshops of the vehicle manufactures).
 
 # Inspection Conditions
 
-Engine number – not possible to verify engine number (not visible without dismantling)
+Engine number - not possible to verify engine number (not visible without dismantling)
 Inspection conditions for the vehicle inspection were sufficient
 
 DEKRA Automotive (PTY) Ltd.
@@ -154,7 +163,7 @@ VIN: WBAFG71906L919333
 
 - **Report No**: 4338969002
 
-# Comments
+# **Comments**
 
 General Comments: ACCORDING TO AGE AND MILEAGE OF THE VEHICLE.NORMAL WEAR AND TEAR,MARKS ON BODY, INTERIOR AND MECHANICAL PARTS APPEAR
 
@@ -162,7 +171,7 @@ General Comments: ACCORDING TO AGE AND MILEAGE OF THE VEHICLE.NORMAL WEAR AND TE
 
 THIS REPORT HAS BEEN DRAWN UP IMPARTIALLY AND TO THE BEST OF OUR KNOWLEDGE
 
-### Technician
+**Technician**
 
 JANE Q SAMPLE
 
@@ -179,4 +188,4 @@ www.dekraauto.co.za
 VIN: WBAFG71906L919333
 3/8
 
-<!-- doc_id=parse-01m7rz75yarrsjtpkcd2wrrnjy -->
+<!-- doc_id=parse-01mad6pa3yexg62gwe7m6typyj -->

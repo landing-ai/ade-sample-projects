@@ -4,7 +4,7 @@
 
 July 16, 2019
 
-Re: Purchase of Delaplain Disposal Company – sewer utility assets
+Re: Purchase of Delaplain Disposal Company - sewer utility assets
 
 The following terms are set out in this Letter of Intent as the material deal points for Central States Water Resources, Inc., a Missouri corporation, or its affiliate ("CSWR"), to purchase the assets of Delaplain Disposal Company, a company in good standing with the Kentucky Secretary of State, operating a regulated sewer utility ("Utility") in the County of Scott, Commonwealth of Kentucky on or before a date mutually agreed to by the parties (the "Closing Date").
 
@@ -12,18 +12,12 @@ The following terms are set out in this Letter of Intent as the material deal po
 
 2. <u>Assets Sold.</u> On the Closing Date, Utility will transfer to CSWR all right, title and interest Utility may have in and to the following described assets ("Assets") of the Utility free and clear of mortgages, liens, security interests or other claims or charges:
 
-a. Real property and the improvements thereon known, owned by Utility, together with all rights and appurtenances to the same belonging, located in the County of Scott, Commonwealth of Kentucky;
+ a. Real property and the improvements thereon known, owned by Utility, together with all rights and appurtenances to the same belonging, located in the County of Scott, Commonwealth of Kentucky;
 
-b. The following described easements, rights of way, permits and leases_________[TBD]_________
-
-___
-
-___
-
-___;
+ b. The following described easements, rights of way, permits and leases_________[TBD]_________ ___
 
 500 Northwest Plaza Drive, Suite 500, St. Ann, MO 63074
-P: 314-736-4672 | C: 314-494-9522 | F: 314-736-4743 | E: jcox@cswrgroup.com | W: centralstatesw aterresources.com
+P: 314-736-4672 | C: 314-494-9522 | F: 314-736-4743 | E: jcox@cswrgroup.com | W: centralstateswaterresources.com
 
 Case No. 2022-00432
 Bluegrass Water's Response to PSC 4-1
@@ -78,7 +72,7 @@ Page 3 of 49
 
 [logo: CSWR Central States Water Resources]
 
-8. __Binding and Non-Binding Provisions__. It is understood that except for the provisions of Sections 5, 6, and 7 hereof, this Letter of Intent is non-binding upon the parties hereto. In addition, it is understood that this Letter of Intent does not set forth all matters upon which agreement must be reached in order for the transaction to be consummated and creates no rights in favor of either party which would require the transaction to occur. A binding commitment with respect to the transaction will result only from execution and delivery of the formal agreement, subject to the conditions and terms expressed therein and others set forth in the formal agreement. Moreover, except as expressly provided in the binding provisions (or as expressly provided in any binding written agreement that the parties have acknowledged herein or may enter into in the future), no past or future action, course of conduct, or failure to act relating to the transaction, or relating to the negotiation of the terms of the transaction or any definitive agreement, will give rise to or serve as a basis for any obligation or other liability on the part of any party hereto.
+8. <u>Binding and Non-Binding Provisions</u>. It is understood that except for the provisions of Sections 5, 6, and 7 hereof, this Letter of Intent is non-binding upon the parties hereto. In addition, it is understood that this Letter of Intent does not set forth all matters upon which agreement must be reached in order for the transaction to be consummated and creates no rights in favor of either party which would require the transaction to occur. A binding commitment with respect to the transaction will result only from execution and delivery of the formal agreement, subject to the conditions and terms expressed therein and others set forth in the formal agreement. Moreover, except as expressly provided in the binding provisions (or as expressly provided in any binding written agreement that the parties have acknowledged herein or may enter into in the future), no past or future action, course of conduct, or failure to act relating to the transaction, or relating to the negotiation of the terms of the transaction or any definitive agreement, will give rise to or serve as a basis for any obligation or other liability on the part of any party hereto.
 
 9. <u>Conduct of the Business</u>. During the period from the date this letter of intent is executed by the last of the parties to do so, until the Expiration Date or the Closing Date, whichever occurs first, the Utility will operate its business in the ordinary course, consistent with past practice, preserve its relationships with customers, suppliers, employees, and others, and refrain from engaging in any extraordinary transactions. Among other things, until the Expiration Date or the Closing Date, the Utility will not make any material change, alteration, or amendment to compensation, pension, welfare, or other fringe benefit arrangements with any of its officers or employees or its operations.
 
@@ -111,7 +105,6 @@ Accepted and approved:
 Central States Water Resources, Inc.
 
 By: [signature]
-
 Sandy Neal, Regional Director of Utility Acquisitions
 
 500 Northwest Plaza Drive, Suite 500, St. Ann, MO 63074
@@ -178,10 +171,10 @@ Page 7 of 49
 
 **THIS PURCHASE AND SALE AGREEMENT** (*"Agreement"*) is made as of the 23rd day of August, 2019 by and between CENTRAL STATES WATER RESOURCES, INC., a Missouri corporation, or its assigns (*"Buyer"*), and DELAPLAIN DISPOSAL COMPANY, a Kentucky corporation qualified and registered to transact business in the Commonwealth of Kentucky (*"Seller"*).
 
-# ARTICLE I
-## <u>ACQUISITION OF THE PROPERTY</u>
+**ARTICLE I**
+__ACQUISITION OF THE PROPERTY__
 
-Section 1.01 <u>The Property</u>. Subject to the terms and provisions of this Agreement, Seller agrees to sell to Buyer, and Buyer agrees to purchase from Seller, all of the following described property (the *"Property"*):
+Section 1.01 __The Property__. Subject to the terms and provisions of this Agreement, Seller agrees to sell to Buyer, and Buyer agrees to purchase from Seller, all of the following described property (the *"Property"*):
 
 (a) All immovable property, including all right, title and interest therein, described in EXHIBIT A attached hereto, including but not limited to any mineral and other subsurface rights, together with all buildings and improvements located thereon, and all appurtenant rights relating thereto, including, but not limited to, warranties and guaranties, access easements and other easements and rights relating thereto, access to utilities, rights of way and similar rights located on or within or relating to any of the foregoing (collectively, the *"Immovable Property"*);
 
@@ -191,18 +184,18 @@ Section 1.01 <u>The Property</u>. Subject to the terms and provisions of this Ag
 
 (d) All property or rights of whatever nature and kind that Seller owns which in any way is used or is useful in the operation of a sewer utility system located in Scott County, Kentucky (the *"System"*).
 
-Section 1.02 <u>Purchase Price</u>.
+Section 1.02 __Purchase Price__.
 
-(a) The purchase price (the *"Purchase Price"*) for the Property shall be **Eight Hundred Forty-Nine Thousand and 00/100 Dollars (\$849,000.00)**. The reasonable allocation of the Purchase Price between the categories in Sections 1.01(a) and 1.01(b) of the Property shall be set forth in EXHIBIT D prior to the Closing.
+(a) The purchase price (the *"Purchase Price"*) for the Property shall be **Eight Hundred Forty-Nine Thousand and 00/100 Dollars ($849,000.00)**. The reasonable allocation of the Purchase Price between the categories in Sections 1.01(a) and 1.01(b) of the Property shall be set forth in EXHIBIT D prior to the Closing.
 
 (b) The Purchase Price less any Earnest Money shall be payable in cash at Closing by wired funds and shall be paid by Buyer to Seller (to the account notified by Seller to Buyer prior to the Closing Date) on the Closing Date as defined in Section 4.01.
 
-Section 1.03 <u>Earnest Money</u>. Within fifteen (15) days after the Effective Date (as defined below), Buyer shall deposit with a title company of its choice (the *"Title Company"*) the sum of **Twenty-Two Thousand and 00/100 Dollars (\$22,000.00)** as the earnest money under this Agreement (the *"Earnest Money"*). The Earnest Money shall be returned to Buyer or paid to Seller in accordance with the terms and conditions of this Agreement.
+Section 1.03 __Earnest Money__. Within fifteen (15) days after the Effective Date (as defined below), Buyer shall deposit with a title company of its choice (the *"Title Company"*) the sum of **Twenty-Two Thousand and 00/100 Dollars ($22,000.00)** as the earnest money under this Agreement (the *"Earnest Money"*). The Earnest Money shall be returned to Buyer or paid to Seller in accordance with the terms and conditions of this Agreement.
 
-# ARTICLE II
-## SURVEY AND TITLE REVIEW
+**ARTICLE II**
+**SURVEY AND TITLE REVIEW**
 
-Section 2.01 <u>Survey</u>. Buyer shall have the right, for its own benefit, to procure one or more ALTA surveys of the Immovable Property, subject to Section 2.03 (the "*Survey*"). The Survey shall be current, staked, and shall be made on-the-ground and signed, sealed, and certified in favor of Buyer by a duly licensed surveyor selected or approved by Buyer and receipt of the Survey by Buyer prior to Closing, subject to Section 2.03, is a condition to Closing. The cost of the Survey shall be borne by the Buyer.
+Section 2.01 <u>Survey</u>. Buyer shall have the right, for its own benefit, to procure one or more ALTA surveys of the Immovable Property, subject to Section 2.03 (the *"Survey"*). The Survey shall be current, staked, and shall be made on-the-ground and signed, sealed, and certified in favor of Buyer by a duly licensed surveyor selected or approved by Buyer and receipt of the Survey by Buyer prior to Closing, subject to Section 2.03, is a condition to Closing. The cost of the Survey shall be borne by the Buyer.
 
 1
 
@@ -219,7 +212,7 @@ Page 8 of 49
 
 Section 2.02 <u>Title Insurance</u>. The Buyer shall, within fifteen (15) days after the Effective Date, order and must receive prior to the Closing, subject to Section 2.03, as a condition to Closing, a commitment for title insurance and complete, legible copies of all exception documents (the "*Title Commitment*") issued by the Title Company covering the Immovable Property, binding the Title Company to issue to Buyer at Closing an owner's policy of title insurance paid for by Buyer (the "*Title Policy*") on the standard form of policy in the amount specified by Buyer insuring good, merchantable, and insurable fee simple title to the Immovable Property in Buyer, free and clear of all restrictions, easements, encumbrances, mortgages, liens, claims and other matters except any Permitted Exceptions as defined in Section 2.03.
 
-Section 2.03 __Buyer's Review__. Buyer shall have until the expiration of the Feasibility Period to examine the Title Commitment and the Survey, and to deliver to Seller in writing Buyer's objections to any items contained or set forth in the Title Commitment or the Survey (the *"Unacceptable Exceptions"*). If Seller is unable or unwilling to eliminate and remove all of the Unacceptable Exceptions, then within fifteen (15) days after receipt of Buyer's written notice, Seller shall notify Buyer in writing of its inability or unwillingness to remove the Unacceptable Exceptions (and such notice shall set forth which Unacceptable Exceptions that Seller is unable or unwilling to remove) and Buyer may terminate this Agreement by giving written notice of such election delivered to Seller. If Buyer so terminates this Agreement, the Earnest Money shall be promptly returned to Buyer, after which neither Party shall have any further rights, duties or obligations hereunder, except as expressly provided in this Agreement to the contrary. If Buyer does not so terminate this Agreement after receiving Seller's written notice, then the Unacceptable Exceptions together with other exceptions not objected to by Buyer shall become Permitted Exceptions (the *"Permitted Exceptions"*).
+Section 2.03 <u>Buyer's Review</u>. Buyer shall have until the expiration of the Feasibility Period to examine the Title Commitment and the Survey, and to deliver to Seller in writing Buyer's objections to any items contained or set forth in the Title Commitment or the Survey (the *"Unacceptable Exceptions"*). If Seller is unable or unwilling to eliminate and remove all of the Unacceptable Exceptions, then within fifteen (15) days after receipt of Buyer's written notice, Seller shall notify Buyer in writing of its inability or unwillingness to remove the Unacceptable Exceptions (and such notice shall set forth which Unacceptable Exceptions that Seller is unable or unwilling to remove) and Buyer may terminate this Agreement by giving written notice of such election delivered to Seller. If Buyer so terminates this Agreement, the Earnest Money shall be promptly returned to Buyer, after which neither Party shall have any further rights, duties or obligations hereunder, except as expressly provided in this Agreement to the contrary. If Buyer does not so terminate this Agreement after receiving Seller's written notice, then the Unacceptable Exceptions together with other exceptions not objected to by Buyer shall become Permitted Exceptions (the *"Permitted Exceptions"*).
 
 Section 2.04 <u>Feasibility Period</u>.
 
@@ -253,7 +246,7 @@ Section 2.06. <u>Effect of Termination</u>. Subject to Article V, upon the termi
 **ARTICLE III**
 **REPRESENTATIONS, WARRANTIES AND COVENANTS**
 
-Section 3.01 __Representations, Warranties and Covenants of Seller__. Seller hereby represents and warrants to Buyer that the facts recited below are true, complete and accurate as of the date hereof and will continue to be true, complete and accurate at Closing:
+Section 3.01 <u>Representations, Warranties and Covenants of Seller</u>. Seller hereby represents and warrants to Buyer that the facts recited below are true, complete and accurate as of the date hereof and will continue to be true, complete and accurate at Closing:
 
 (a) Seller is a corporation duly formed and in good standing under the laws of the Commonwealth of Kentucky, is qualified to conduct business in the Commonwealth of Kentucky and has the requisite power and authority to enter into and to perform the terms of this Agreement without obtaining any further consents or approvals from, or the taking of any other actions with respect to, any third parties. Seller is not subject to any law, order, decree, restriction or agreement that prohibits or would be violated by this Agreement or the consummation of the transactions contemplated hereby. The execution and delivery of this Agreement and the consummation of the transaction contemplated hereby have been duly authorized by all requisite action of Seller. This Agreement constitutes, and each document and instrument contemplated hereby to be created and delivered by Seller, when executed and delivered, shall constitute the legal, valid, and binding obligation by Seller, enforceable against Seller in accordance with its respective terms (subject to bankruptcy, reorganization and other similar laws affecting the enforcement of creditors' rights generally).
 
@@ -298,7 +291,7 @@ other similar action for the protection or benefit of its creditors. Seller is n
 
 (m) To the best of Seller's Knowledge, there are no pending or contemplated zoning changes, variances, special zoning exceptions, conditions or agreements affecting, or potentially affecting the Property or any part thereof.
 
-(n) Except as has been disclosed to Seller in writing by Buyer, the Property complies with all applicable laws of all governmental or quasi-governmental authorities having jurisdiction over, against or affecting the Property. Seller has not received written notice of any, and there are no violations of any laws, similar rules and regulations relating and/or applicable to the ownership, use and operation of the Property as it is now operated, and/or other licenses or permits, which remain uncured. All governmental or quasi-governmental occupancy and use permits, licenses, consents, approvals, permits, authorizations, certificates, and other requirements of the authorities necessary or required for the continued use and operation of the System and/or the Property for the purposes for which the same are intended (collectively, "Approvals"), if any, have been unconditionally and finally issued and paid for and are in full force and effect in accordance with the respective terms thereof. All work or conditions required to be performed or fulfilled pursuant to the Approvals (on or off-site) have been fully performed in accordance with the requirements thereof and the Property fully complies with the Approvals.
+(n) Except as has been disclosed to Seller in writing by Buyer, the Property complies with all applicable laws of all governmental or quasi-governmental authorities having jurisdiction over, against or affecting the Property. Seller has not received written notice of any, and there are no violations of any laws, similar rules and regulations relating and/or applicable to the ownership, use and operation of the Property as it is now operated, and/or other licenses or permits, which remain uncured. All governmental or quasi-governmental occupancy and use permits, licenses, consents, approvals, permits, authorizations, certificates, and other requirements of the authorities necessary or required for the continued use and operation of the System and/or the Property for the purposes for which the same are intended (collectively, "*Approvals*"), if any, have been unconditionally and finally issued and paid for and are in full force and effect in accordance with the respective terms thereof. All work or conditions required to be performed or fulfilled pursuant to the Approvals (on or off-site) have been fully performed in accordance with the requirements thereof and the Property fully complies with the Approvals.
 
 (o) To the best of Seller's Knowledge, there is no fact or condition which materially and adversely affects the business, operations, affairs, properties or condition of Seller or the Property, which has not been set forth in this Agreement or in the other documents, certificates or written statements furnished to Buyer in connection with the transactions contemplated hereby.
 
@@ -315,7 +308,7 @@ Page 11 of 49
 
 <!-- PAGE BREAK -->
 
-(q) Environmental Matters.
+(q)        Environmental Matters.
 
 (i) Except as disclosed on the attached EXHIBIT E, to the best of Seller's Knowledge, the Property is currently and has been in compliance with all Environmental Laws (as defined below) and Seller has not received any: (i) Environmental Notice (as defined below) or Environmental Claim (as defined below); or (ii) written request for information pursuant to Environmental Law, which, in each case, either remains pending or unresolved, or is the source of ongoing obligations or requirements as of the Closing.
 
@@ -366,7 +359,7 @@ The following definitions apply in this Agreement:
 
 (c) "*Environmental Notice*" means any applicable law, and any governmental order or binding agreement with any governmental authority: (a) relating to pollution (or the cleanup thereof) or the protection of natural resources, endangered or threatened species, human health or safety, or the environment (including ambient air, soil, surface water or groundwater, or subsurface strata); or (b) concerning the presence of, exposure to, or the management, manufacture, use, containment, storage, recycling, reclamation, reuse, treatment, generation, discharge, transportation, processing, production, disposal or remediation of any Hazardous Materials.
 
-(d) "*Environmental Laws*" means any written directive, notice of violation or infraction, or notice respecting any Environmental Claim relating to actual or alleged non-compliance with any Environmental Law or any term or condition of any Environmental Permit. The term "Environmental Laws" includes, without limitation, the following (including their implementing regulations and any state analogs): the Comprehensive Environmental Response, Compensation, and Liability Act of 1980, as amended by the Superfund Amendments and Reauthorization Act of 1986, 42 U.S.C. §§ 9601 et seq.; the Solid Waste Disposal Act, as amended by the Resource Conservation and
+(d) *"Environmental Laws"* means any written directive, notice of violation or infraction, or notice respecting any Environmental Claim relating to actual or alleged non-compliance with any Environmental Law or any term or condition of any Environmental Permit. The term "Environmental Laws" includes, without limitation, the following (including their implementing regulations and any state analogs): the Comprehensive Environmental Response, Compensation, and Liability Act of 1980, as amended by the Superfund Amendments and Reauthorization Act of 1986, 42 U.S.C. §§ 9601 et seq.; the Solid Waste Disposal Act, as amended by the Resource Conservation and
 
 6
 
@@ -393,7 +386,7 @@ Recovery Act of 1976, as amended by the Hazardous and Solid Waste Amendments of 
 
 (i) "*Representatives*" in relation to a person means such person's managers, shareholders, officers, directors, employees, agents, advisors, affiliates, successors, and permitted assigns and for the avoidance of doubt the
 
-Section 3.04 __Indemnification__. From and after the Closing, Seller shall defend, hold harmless and indemnify the Buyer and/or Buyer's Representatives (as defined below) (collectively, "*Indemnified Party*") from and against any and all losses, damages, diminutions in value, liabilities, deficiencies, claims, actions, judgements, settlements, interest, awards, penalties, fines, costs, or expenses of any kind, including professional fees and attorneys' fees, that are suffered or incurred by the Indemnified Party or to which the Indemnified Party may otherwise become subject at any time (collectively, "*Losses*") arising out of or as a result of: (i) any inaccuracy in or breach of any representation, warranty and/or covenant made by Seller in this Agreement; (ii) any breach or non-fulfillment of any covenant, agreement or obligation to be performed by Seller pursuant to this Agreement; (iii) any actual or alleged liability of Seller and/or Seller's Representatives, or any actual or alleged liability of Buyer that derives from any such liability of Seller and/or Seller's Representatives, whether such liability arises before or after the Closing; and (d) any claim by a third party based upon, resulting from or arising out of (A) the business, operations, properties, assets or obligations of Seller conducted, existing or arising on or prior to the Closing; (B) any inaccuracy in or breach of any representation or warranty made by Seller in this Agreement, or any breach or non-fulfillment of any covenant, agreement or obligation to be performed by Seller pursuant to this Agreement; (C) any negligent or more culpable act or omission of Seller or its Representatives (including any reckless or willful misconduct) in connection with the performance of its obligations under this Agreement; or (D) any failure by Seller or its Representatives to comply with any applicable federal, state or local laws, regulations or codes in the performance of its obligations under this Agreement. Notwithstanding anything to the contrary in this Agreement, Seller is not obligated to indemnify, hold harmless, or defend Indemnified Party against any claim (whether direct or indirect) if such claim or corresponding Losses arise out of or result from Indemnified Party's gross negligence or more culpable act or omission (including recklessness or willful misconduct).
+Section 3.04 <u>Indemnification</u>. From and after the Closing, Seller shall defend, hold harmless and indemnify the Buyer and/or Buyer's Representatives (as defined below) (collectively, "*Indemnified Party*") from and against any and all losses, damages, diminutions in value, liabilities, deficiencies, claims, actions, judgements, settlements, interest, awards, penalties, fines, costs, or expenses of any kind, including professional fees and attorneys' fees, that are suffered or incurred by the Indemnified Party or to which the Indemnified Party may otherwise become subject at any time (collectively, "*Losses*") arising out of or as a result of: (i) any inaccuracy in or breach of any representation, warranty and/or covenant made by Seller in this Agreement; (ii) any breach or non-fulfillment of any covenant, agreement or obligation to be performed by Seller pursuant to this Agreement; (iii) any actual or alleged liability of Seller and/or Seller's Representatives, or any actual or alleged liability of Buyer that derives from any such liability of Seller and/or Seller's Representatives, whether such liability arises before or after the Closing; and (d) any claim by a third party based upon, resulting from or arising out of (A) the business, operations, properties, assets or obligations of Seller conducted, existing or arising on or prior to the Closing; (B) any inaccuracy in or breach of any representation or warranty made by Seller in this Agreement, or any breach or non-fulfillment of any covenant, agreement or obligation to be performed by Seller pursuant to this Agreement; (C) any negligent or more culpable act or omission of Seller or its Representatives (including any reckless or willful misconduct) in connection with the performance of its obligations under this Agreement; or (D) any failure by Seller or its Representatives to comply with any applicable federal, state or local laws, regulations or codes in the performance of its obligations under this Agreement. Notwithstanding anything to the contrary in this Agreement, Seller is not obligated to indemnify, hold harmless, or defend Indemnified Party against any claim (whether direct or indirect) if such claim or corresponding Losses arise out of or result from Indemnified Party's gross negligence or more culpable act or omission (including recklessness or willful misconduct).
 
 7
 
@@ -411,7 +404,7 @@ Representatives of Seller.
 <!-- PAGE BREAK -->
 
 # ARTICLE IV
-<u>CLOSING</u>
+# <u>CLOSING</u>
 
 Section 4.01 <u>Closing</u>.
 
@@ -466,14 +459,14 @@ Section 4.02 <u>Closing Costs and Prorations</u>. Buyer and Seller hereby covena
 
 (c) All ad valorem real estate taxes and assessments levied or assessed against the Property shall be prorated according to the calendar year as of the Closing Date, based on the most recent tax bill and assessments levied for the same.
 
-**ARTICLE V**
-**<u>DEFAULTS AND REMEDIES</u>**
+# **ARTICLE V**
+# __DEFAULTS AND REMEDIES__
 
-Section 5.01 <u>Buyer's Default and Seller's Remedies.</u>
+Section 5.01 <u>Buyer's Default and Seller's Remedies</u>.
 
 (a) <u>Buyer's Default</u>. Buyer shall be in default under this Agreement if and only if any and all conditions to be satisfied under the terms of this Agreement prior to Closing have been satisfied (or duly waived) and Buyer fails or refuses to perform Buyer's obligations at Closing for any reason other than a default by Seller. For the avoidance of doubt, a termination under Section 2.04 will not constitute an event of default by Buyer.
 
-(b) __Seller's Remedies__. If Buyer is in default under this Agreement, the sole and exclusive remedy of Seller, shall be receipt of the Earnest Money. Buyer and Seller agree that in such case the Earnest Money shall be liquidated or stipulated damages under Kentucky law for a breach or default by Buyer under this Agreement and/or any other actions or claims that could arise out of or are related to this Agreement because of the difficulty, inconvenience, and uncertainty of ascertaining actual damages for such default. Therefore, in no event shall Buyer be liable for or Seller be entitled to any actual damages or any other type of damages or remedy under any action or claim that could arise out of or that could any way relate to this Agreement other than the right to receive the stipulated amount of the Earnest Money as full satisfaction of Seller's claims.
+(b) <u>Seller's Remedies</u>. If Buyer is in default under this Agreement, the sole and exclusive remedy of Seller, shall be receipt of the Earnest Money. Buyer and Seller agree that in such case the Earnest Money shall be liquidated or stipulated damages under Kentucky law for a breach or default by Buyer under this Agreement and/or any other actions or claims that could arise out of or are related to this Agreement because of the difficulty, inconvenience, and uncertainty of ascertaining actual damages for such default. Therefore, in no event shall Buyer be liable for or Seller be entitled to any actual damages or any other type of damages or remedy under any action or claim that could arise out of or that could any way relate to this Agreement other than the right to receive the stipulated amount of the Earnest Money as full satisfaction of Seller's claims.
 
 Section 5.02 <u>Seller's Defaults and Buyer's Remedies.</u>
 
@@ -481,7 +474,7 @@ Section 5.02 <u>Seller's Defaults and Buyer's Remedies.</u>
 
 (i) Any breach of a representation or warranty made by Seller in this Agreement or failure of any such representation or warranty to be true, accurate and complete; or
 
-(ii)        Any breach or non-fulfillment of any covenant, agreement or obligation to be performed by Seller pursuant to this Agreement.
+(ii) Any breach or non-fulfillment of any covenant, agreement or obligation to be performed by Seller pursuant to this Agreement.
 
 (b) <u>Buyer's Remedies</u>. If Seller defaults under this Agreement (whether before or after the Closing or before termination or after termination in relation to provision that survive termination) Buyer may:
 
@@ -521,6 +514,7 @@ Section 7.01 <u>Effective Date of Agreement</u>. The term "Effective Date" as us
 Section 7.02 <u>Notices</u>. All notices, demands and requests which may be given or which are required to be given by either party to the other, and any exercise of a right of termination provided by this Agreement, shall be in writing and shall be deemed effective when sent to the address or telecopy number of the party to receive such notice set forth below if effected by telecopy, e-mail or other electronic transmission, hand delivery, by Federal Express or other reputable courier service, or when deposited in any post office or mail receptacle regularly maintained by the United States Government, certified or registered mail, return receipt requested, postage prepaid, addressed as follows:
 
 - **If to Buyer**: Josiah M. Cox<br>Central States Water Resources, Inc.<br>500 Northwest Plaza Drive<br>Suite 500<br>St. Ann, MO 63074
+
 - **with a copy to**: James A. Beckemeier<br>The Beckemeier Law Firm, LC
 
 10
@@ -548,7 +542,7 @@ Dona Ray, President
 Delaplain Disposal Company
 1029 Monarch St., Ste. 250
 Lexington, KY 40513
-Phone: (859) 223-0425
+- **Phone**: (859) 223-0425
 - **Facsimile**: [blank]
 E-Mail: dray@rayconsultantsllc.com
 
@@ -560,7 +554,7 @@ Gess Mattingly & Atchison, P.S.C.
 Lexington, KY 40507
 - **Phone**: 859-252-9000
 - **Facsimile**: 859-233-4269
-- **E-Mail**: [blank]
+- **E-Mail**: ___
 
 Section 7.03 <u>Governing Law</u>. THIS AGREEMENT SHALL BE GOVERNED BY AND CONSTRUED IN ACCORDANCE WITH THE LAWS OF THE COMMONWEALTH OF KENTUCKY AND ALL PROCEEDINGS OR OBLIGATIONS HEREUNDER SHALL BE MADE AND ARE PERFORMABLE IN SCOTT COUNTY, KENTUCKY.
 
@@ -625,10 +619,13 @@ DocuSign Envelope ID: 249C8AC4-38C5-4B39-8FDF-16AD1B66FCE5
 **BUYER:**
 
 Central States Water Resources, Inc.,
+
 a Missouri corporation
 
 By: [e-signature]
+
 DocuSigned by:
+
 144D2DD1440B4DC...
 
 Josiah M. Cox, President
@@ -640,7 +637,7 @@ a Kentucky corporation
 
 By: [signature]
 
-Name: Dana D Ray
+Name: Dona D Ray
 
 Title: President
 
@@ -689,7 +686,6 @@ Description of the Movable Property
 (tools, devices, equipment, furniture, fixtures, machinery, supplies, and other tangible items)
 
 [signature]
-
 Purchase and Sale Agreement
 
 15
@@ -804,7 +800,7 @@ Page 28 of 49
 
 **WITNESSETH:**
 
-**WHEREAS**, Seller has developed and operates as a regulated sewer corporation sewer facilities, in the area more particularly described and depicted in the documents attached hereto as ***Exhibit "A"***, situated in Oldham County, Kentucky (hereinafter the "System"); and
+**WHEREAS**, Seller has developed and operates as a regulated sewer corporation sewer facilities, in the area more particularly described and depicted in the documents attached hereto as *Exhibit "A"*, situated in Oldham County, Kentucky (hereinafter the "System"); and
 
 **WHEREAS**, Buyer is a corporation, organized and existing under the constitution and the laws of the State of Missouri, with all the requisite power necessary to enter into the transaction described hereinafter; and
 
@@ -816,7 +812,7 @@ Page 28 of 49
 
 **NOW, THEREFORE**, it is mutually agreed that:
 
-## 1. **__SALE OF ASSETS__**.
+1. **<u>SALE OF ASSETS</u>**.
 
 For and in consideration of the receipt of the Purchase Price, as set forth below, and the covenants and promises hereinafter set forth, Seller agrees that on the date of the Closing (as hereinafter defined), Seller shall sell, transfer, assign and deliver to Buyer, or Buyer's designated affiliate, all of Seller's then existing assets pertaining to the provision of sewer service in the System located in Oldham County, in the Commonwealth of Kentucky, and related properties, including, without limitation, the following:
 
@@ -843,8 +839,7 @@ D. All of Seller's rights, title and interest in and to any franchise agreements
 
 E. All of Seller's inventory, merchandise, contract rights, supplies, goodwill, customer list (non-depreciable asset), and general intangibles including accounts receivable pertaining to the sewer service, except accounts receivable accrued prior to the Closing, Buyer shall deliver to Seller within ten (10) days of receipt, any accounts receivable received by Buyer for sewer treatment services provided by Seller prior to Closing; and
 
-F. All assets not described which are located in Oldham County, Kentucky, and used or useful to operate the System, excepting therefrom, and from any other assets described in the paragraphs above of this Section 1, any and all cash, cash equivalents and banking deposits in existence prior to the Closing, which cash, cash equivalents and banking deposits shall remain Seller's property after the Closing.
-The assets to be sold and delivered, as above described, are hereinafter collectively described as the
+F. All assets not described which are located in Oldham County, Kentucky, and used or useful to operate the System, excepting therefrom, and from any other assets described in the paragraphs above of this Section 1, any and all cash, cash equivalents and banking deposits in existence prior to the Closing, which cash, cash equivalents and banking deposits shall remain Seller's property after the Closing. The assets to be sold and delivered, as above described, are hereinafter collectively described as the
 
 "Assets."
 
@@ -867,13 +862,13 @@ Page 30 of 49
 
 At Buyer's expense, Buyer shall obtain, at least thirty (30) calendar days prior to the Closing, a Commitment to issue an Owner's Policy of Title Insurance to Buyer in the amount of the Purchase Price issued by a company authorized to issue title insurance in the Commonwealth of Kentucky, which policy shall insure the owner's title to be marketable as the same is described and defined in the American Land Title Association ("ALTA") title examination standards ("Title Standards"). After delivery of said title insurance commitment and Buyer's completion of the examination and/or review of the commitment and other relevant title information, Buyer shall notify Seller, in writing, of any objections thereto (the Parties agreeing that any objection falling within the said Title Standards shall not constitute a valid objection so long as Seller furnishes affidavits or other papers as described in such standards in order for the title company to delete the same). If there shall be no such notice of objection, then any exceptions in such Commitment or deficiencies in the title to the property noted on such Commitment shall be deemed waived and delivery of a deed in compliance with the terms of the Commitment shall be deemed compliance with the terms of this Agreement. If notice of any objections to defects in the title, as defined above, shall be delivered to Seller, then Seller shall have five (5) business days to correct the title and the Closing shall be postponed until such time, if necessary. If Seller elects not to, or cannot, correct such defects, then Buyer, at Buyer's option, may waive such defects and proceed to close or may cancel the contract and all obligations hereunder shall be null and void.
 
-3. **REGULATORY APPROVAL**.
+3. **REGULATORY APPROVAL.**
 
 Buyer and Seller shall act diligently and cooperate with each other to obtain any regulatory approvals required from the Kentucky Public Service Commission ("PSC"), Kentucky Division of Water (with respect to Kentucky Pollutant Discharge Elimination System ("KPDES") permit), or any other regulatory agency in the State of Kentucky, as determined by Buyer in its sole discretion, and to obtain transfer of Seller's permits, if any.
 
-4.    **PURCHASE PRICE**. Buyer agrees to pay to Seller at the Closing **Two Hundred Forty Thousand Dollars ($240,000.00)**, for purchase of the Assets ("Purchase Price").
+4. <u>**PURCHASE PRICE**</u>. Buyer agrees to pay to Seller at the Closing **Two Hundred Forty Thousand Dollars (\$240,000.00)**, for purchase of the Assets ("Purchase Price").
 
-5. **<u>CLOSING</u>**.
+5. **CLOSING**.
 
 The Closing of the sale shall take place at a mutually agreeable location no later than forty-five (45) days after the effective date of any necessary regulatory authority approval, satisfaction of Seller's Representations and Warranties and Conditions Precedent set forth herein, and Buyer having obtained financing under terms acceptable to Buyer in Buyer's sole discretion, or at such other time as the parties
 
@@ -894,16 +889,13 @@ hereto may mutually agree (the "Closing"). At the Closing, Seller shall have del
 
 On the date of the Closing, Buyer shall accept and assume ownership and title to the Assets to be conveyed hereunder and Buyer shall assume liability, and become responsible, for all obligations in connection with the Assets going forward, excepting responsibility for any liabilities and/or obligations of Seller in connection with the Assets that existed prior to the date of the Closing, which liabilities and/or obligations of Seller are listed on Exhibit B. Buyer shall be fully responsible for the operation and maintenance of the System after the Closing.
 
-6. **SELLER'S REPRESENTATIONS AND WARRANTIES**.
-
+6. **SELLER'S REPRESENTATIONS AND WARRANTIES**.  
 The Seller represents and warrants as follows:
 
-   A. **Organization and Standing of Seller**.
-
+   A. **Organization and Standing of Seller**.  
    Seller is a corporation organized and existing under the constitution and laws of the Commonwealth of Kentucky in good standing with the Kentucky Secretary of State.
 
-   B. **Liabilities**.
-
+   B. **Liabilities**.  
    All liabilities or obligations of Seller listed on Exhibit E hereto, whether accrued, absolute, contingent or otherwise pertaining to or arising out from the Assets are liabilities and obligations of the Seller and shall remain the obligations of Seller after the date of the Closing.
 
 *Agreement for Sale of Utility System*
@@ -919,15 +911,16 @@ Page 32 of 49
 
 <!-- PAGE BREAK -->
 
-C.     **<u>Absence of Certain Changes</u>**.
-
+C. **__Absence of Certain Changes__**.
 After Buyer's inspection and acceptance of the Assets, there shall not be:
 
-        i. Any material change in the use of the Assets in connection with the business or operations of the System;
+  i. Any material change in the use of the Assets in connection with the business or operations of the System;
 
-        ii. Any damage, destruction or loss whether or not covered by insurance, materially and adversely affecting the Assets.
+  ii. Any damage, destruction or loss whether or not covered by insurance, materially and adversely affecting the Assets.
 
-**D. Title to Properties.** Within twenty (20) days prior to the Closing and with Buyer's assistance, Seller shall have obtained legal right to transfer all of the Assets. To the best of Seller's knowledge, unless Seller has disclosed any information in writing to the Buyer to the contrary, Seller owns the Assets to be sold under this Agreement, in all cases, free and clear of all liens, mortgages, pledges, leases, options, rights of first refusal, conditional sales agreements, encumbrances or other charges, except liens for taxes not yet due or payable, easements or right of ways, streets, railways, pipelines, electric transmission and distribution lines, telephone lines, drainage rights and other similar rights or restrictions of record which do not, either individually or in the aggregate have a materially adverse effect on the value or utility of the Assets to be sold hereunder.
+**D. Title to Properties.**
+
+Within twenty (20) days prior to the Closing and with Buyer's assistance, Seller shall have obtained legal right to transfer all of the Assets. To the best of Seller's knowledge, unless Seller has disclosed any information in writing to the Buyer to the contrary, Seller owns the Assets to be sold under this Agreement, in all cases, free and clear of all liens, mortgages, pledges, leases, options, rights of first refusal, conditional sales agreements, encumbrances or other charges, except liens for taxes not yet due or payable, easements or right of ways, streets, railways, pipelines, electric transmission and distribution lines, telephone lines, drainage rights and other similar rights or restrictions of record which do not, either individually or in the aggregate have a materially adverse effect on the value or utility of the Assets to be sold hereunder.
 
 Notwithstanding, but not in limitation of, the foregoing, Seller agrees to work with Buyer's surveyor prior to closing to establish, at Buyer's expense, the property boundaries and easement locations and to create a written plat of the distribution and collection lines showing the location of said lines with respect to lot lines, platted utility easements, if any, to the extent the same can be shown with reference to such lot lines and platted utility easements.
 
@@ -962,11 +955,11 @@ G. **<u>No Violation or Breach</u>**.
 
 The performance of this Agreement by Seller, including any preconditions or surviving warranties or representations, is not in violation of any laws, statutes, local ordinances, state or federal regulations, court orders or administrative order or ruling, nor is such performance in violation of any loan documents, conditions or restrictions in effect for financing, whether secured or unsecured.
 
-7.    **<u>BUYER'S REPRESENTATIONS AND WARRANTIES</u>**.
+7. **<u>BUYER'S REPRESENTATIONS AND WARRANTIES</u>**.
 
 Buyer represents and warrants as follows:
 
-A.    **<u>Organization and Standing of Buyer</u>**.
+A. **<u>Organization and Standing of Buyer</u>**.
 
 *Agreement for Sale of Utility System*
 
@@ -985,15 +978,13 @@ B. **Authority**.
 
 The execution and delivery of this Agreement by Buyer and the purchase of the Assets as contemplated hereby have been duly authorized by Buyer, and all necessary action on the part of Buyer has been taken to authorize the execution and delivery of this Agreement and to consummate the sale contemplated hereby.
 
-8. **__CONDITIONS PRECEDENT FOR BUYER TO CLOSE__**.
-
-All obligations of Buyer under this Agreement are subject to the fulfillment, prior to or at the Closing, of each of the following conditions:
+8. **CONDITIONS PRECEDENT FOR BUYER TO CLOSE**. All obligations of Buyer under this Agreement are subject to the fulfillment, prior to or at the Closing, of each of the following conditions:
 
 A. **Regulatory Approval**.
 
 Both Parties shall diligently pursue the required approvals and authorizations contemplated herein. In the event the Parties are unable to obtain the required regulatory approval or authorization to complete the transactions contemplated herein, Buyer may terminate this Agreement by providing written notice to Seller at Buyer's sole and absolute discretion.
 
-B.     **<u>Representations and Warranties True at Closing</u>**.
+B. **<u>Representations and Warranties True at Closing</u>**.
 
 Seller's representations and warranties contained in this Agreement shall be true at the time of the Closing as though such representations and warranties were made at such time.
 
@@ -1001,9 +992,7 @@ C. **__Performance__**.
 
 Seller shall have performed and complied with all agreements and conditions required by this Agreement to be performed or complied with by Seller prior to or at the Closing, including the payment of all taxes and assessments, or portions thereof, attributable to periods prior to or ending on the day of the Closing, to include PSC assessments.
 
-D. **Feasibility**.
-
-Completion of Buyer's examination, testing and inspection of the Assets, the securing of any and all licenses, permits or governmental approvals Buyer deems necessary for Buyer's proposed uses of the Assets, and any other due diligence determined by the Buyer as necessary in order to determine the feasibility of this acquisition, the results of any of the foregoing to be satisfactory to Buyer, in its sole and absolute discretion. For purposes of this Agreement, the period
+D. **Feasibility**. Completion of Buyer's examination, testing and inspection of the Assets, the securing of any and all licenses, permits or governmental approvals Buyer deems necessary for Buyer's proposed uses of the Assets, and any other due diligence determined by the Buyer as necessary in order to determine the feasibility of this acquisition, the results of any of the foregoing to be satisfactory to Buyer, in its sole and absolute discretion. For purposes of this Agreement, the period
 
 *Agreement for Sale of Utility System*
 
@@ -1032,21 +1021,21 @@ All obligations of Seller under this Agreement are subject to the fulfillment, p
 
 Closing, of each of the following conditions:
 
-   A. **__Representations and Warranties True at Closing__.**
+   A. **__Representations and Warranties True at Closing__**.
 
    Buyer's representations and warranties contained in this Agreement shall be true at the time of the Closing as though such representations and warranties were made at such time.
 
-B. **Performance**.
+B. **__Performance__**.
 
 Buyer shall have performed and complied with all agreements and conditions required by this Agreement to be performed or complied with by Buyer prior to or at the Closing.
 
-10. **INDEMNIFICATION**.
+10. **__INDEMNIFICATION__**.
 
 Seller shall, and hereby does agree to indemnify and hold harmless Buyer, at any time after the
 
 Closing against and in respect of:
 
-    A. All liabilities or obligations of Seller, whether accrued, absolute, contingent or otherwise, and including all liabilities or obligations arising out of the transactions entered into, or
+   A. All liabilities or obligations of Seller, whether accrued, absolute, contingent or otherwise, and including all liabilities or obligations arising out of the transactions entered into, or
 
 *Agreement for Sale of Utility System*
 
@@ -1135,7 +1124,7 @@ Page 38 of 49
 
 20. **NOTICES**.
 
-All notices, demands, consents, requests or other communications required to or permitted to be given pursuant to this Agreement shall be in writing, shall be given only in accordance with the provisions of this Section 20, shall be addressed to the parties in the manner set forth below, and shall be conclusively deemed to have been properly delivered: (a) upon receipt when hand delivered during normal business hours (provided that, notices which are hand delivered shall not be effective unless the sending party obtains a signature of a person at such address that the notice has been received); (b) upon receipt when sent by facsimile if sent between the hours of 8:00 a.m. and 5:00 p.m. (the recipient's time) on a business day to the number set forth below with written confirmation of a successful transmission by the sender's facsimile machine; (c) when sent by electronic mail if (1) identified in the subject line as a notice under this Agreement, (2) sent between the hours of 8:00 a.m. and 5:00 p.m. on a business day to the email address set forth below, and (3) acknowledged as received by the recipient, by reply or separate email, (d) upon the day of delivery if the notice has been deposited in an authorized receptacle of the United States Postal Service as first-class, registered or certified mail, postage prepaid, with a return receipt requested (provided that, the sender has in its possession the return receipt to prove actual delivery); or (e) one (1) business day after the notice has been deposited with FedEx, United Parcel Service or other reliable overnight courier to be delivered by overnight delivery (provided that, the sending party receives a confirmation of actual delivery from the courier). The addresses of the parties to receive notices are as follows:
+All notices, demands, consents, requests or other communications required to or permitted to be given pursuant to this Agreement shall be in writing, shall be given only in accordance with the provisions of this Section 20, shall be addressed to the parties in the manner set forth below, and shall be conclusively deemed to have been properly delivered: (a) upon receipt when hand delivered during normal business hours (provided that, notices which are hand delivered shall not be effective unless the sending party obtains a signature of a person at such address that the notice has been received); (b) upon receipt when sent by facsimile if sent between the hours of 8:00 a.m. and 5:00 p.m. (the recipient's time) on a business day to the number set forth below with written confirmation of a successful transmission by the sender's facsimile machine; (c) when sent by electronic mail if (1) identified in the subject line as a notice under this Agreement, (2) sent between the hours of 8:00 a.m. and 5:00 p.m. on a business day to the email address set forth below, and (3) acknowledged as received by the recipient, by reply or separate email, (d) upon the day of delivery if the notice has been deposited in an authorized receptacle of the United States Postal Service as first-class; registered or certified mail, postage prepaid, with a return receipt requested (provided that, the sender has in its possession the return receipt to prove actual delivery); or (e) one (1) business day after the notice has been deposited with FedEx, United Parcel Service or other reliable overnight courier to be delivered by overnight delivery (provided that, the sending party receives a confirmation of actual delivery from the courier). The addresses of the parties to receive notices are as follows:
 
 *Agreement for Sale of Utility System*
 
@@ -1150,13 +1139,7 @@ Page 39 of 49
 
 <!-- PAGE BREAK -->
 
-If to Buyer:
-Josiah Cox, President
-Central States Water Resources, Inc.
-500 Northwest Plaza Drive #500
-St. Ann, MO 63074
-Facsimile: (314) 238-7201
-Email: jcox@cswrgroup.com
+- **If to Buyer**:<br>Josiah Cox, President<br>Central States Water Resources, Inc.<br>500 Northwest Plaza Drive #500<br>St. Ann, MO 63074<br>Facsimile: (314) 238-7201<br>Email: jcox@cswrgroup.com
 
 With a Copy to:
 James A. Beckemeier
@@ -1175,14 +1158,14 @@ Phone: (925) 300-3634
 Mobile: (502) 419-3514
 Email: slomosey@iglou.com
 
-With a Copy to:
+- **With a Copy to**: [blank]
 
 Betsy Helm
 5501 West Highway 524
 Westport, KY 40077
-Phone: (502) 222-9096
-Mobile: (502) 221-0555
-Email: Betsyhelm@msm.com
+- **Phone**: (502) 222-9096
+- **Mobile**: (502) 221-0555
+- **Email**: Betsyhelm@msm.com
 
 Wade Helm
 6511 Bass Avenue
@@ -1271,10 +1254,15 @@ Name: Betsy C Helm
 
 Title: President
 
-[signature]
+**BUYER:**
+
+CENTRAL STATES WATER RESOURCES, INC.
+
+By: [signature]
+
+Josiah Cox, President
 
 *Agreement for Sale of Utility System*
-
 31785:2:FRANKFORT
 
 -15-
@@ -1298,8 +1286,8 @@ By: [signature]
 
 Name: Harold H. Helm II
 
-Title: Chairman of Board
-& Majority Stock Holder
+Title: CHAIRMAN & BOARD
+& MAJORITY STOCK HOLDER
 6-10-19
 
 **BUYER:**
@@ -1307,13 +1295,16 @@ Title: Chairman of Board
 CENTRAL STATES WATER RESOURCES, INC.
 
 [e-signature]
+
 DocuSigned by:
+
+By: ____
+
 144D2DD1440B4DC...
 
-By: ________________________
 Josiah Cox, President
 
-*Agreement for Sale of Utility System*
+# Agreement for Sale of Utility System
 
 31785.2:FRANKFORT
 
@@ -1326,9 +1317,9 @@ Page 44 of 49
 
 <!-- PAGE BREAK -->
 
-***EXHIBIT "A" to Agreement to Sale of Utility System between Central States Water Resources, Inc. and River Bluffs, Inc.***
+**_EXHIBIT "A" to Agreement to Sale of Utility System between Central States Water Resources, Inc. and River Bluffs, Inc._**
 
-<u>Service Area Description</u>
+Service Area Description
 
 -16-
 
@@ -1360,7 +1351,7 @@ Page 46 of 49
 
 <!-- PAGE BREAK -->
 
-<u>***EXHIBIT "C" to Agreement to Sale of Utility System between Central States Water Resources, Inc. and River Bluffs, Inc.***</u>
+**<u>*EXHIBIT "C" to Agreement to Sale of Utility System between Central States Water Resources, Inc. and River Bluffs, Inc.*</u>**
 
 Personal Property and Equipment
 (meters, tools, devices, mobile work equipment, furniture, fixtures, machinery, supplies, and other tangible items)
@@ -1406,7 +1397,7 @@ Page 48 of 49
 
 <!-- PAGE BREAK -->
 
-**_<u>EXHIBIT "E" to Agreement to Sale of Utility System between Central States Water Resources, Inc. and River Bluffs, Inc.</u>_**
+***EXHIBIT "E" to Agreement to Sale of Utility System between Central States Water Resources, Inc. and River Bluffs, Inc.***
 
 Liabilities and/or obligations of Seller for which Seller shall have an indemnification liability and/or obligation
 
@@ -1423,4 +1414,4 @@ Bluegrass Water's Response to PSC 4-1
 Exhibit PSC 4-1(b)
 Page 49 of 49
 
-<!-- doc_id=parse-01m7rxqr8gt7jc5xev9ve1dkag -->
+<!-- doc_id=parse-01mad5w78wbmd03mqfdaygaz0t -->

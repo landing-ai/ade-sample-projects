@@ -1,16 +1,16 @@
-<figure type="ILLUSTRATION"><description>Logo of the Texas Association of Counties Risk Management Pool. On the left is a circular red emblem with a white outline of the state of Texas containing a blue map pattern of counties, with curved text around the top and bottom edge reading "Texas Association of Counties" and small red stars on either side. To the right, in blue serif text, is "TEXAS ASSOCIATION of COUNTIES" in large small-caps on the first line, with "RISK MANAGEMENT POOL" in smaller small-caps on the second line beneath it.</description></figure>
+[logo: Texas Association of Counties Risk Management Pool]
 
-# Claim/Loss Report 02/29/2016
+**Claim/Loss Report   02/29/2016**
 
 **Cameron County**
 
-**Coverage Period Year Range: 2011-2016**
+**Coverage Period Year Range**: 2011-2016
 
 <table>
 <tr><td>Claim Number</td><td>Claimant Full Name</td><td>Loss Date</td><td>Status</td><td>Total Incurred</td><td>Pool Paid</td><td>Recoveries</td><td>Total Outstanding Reserve</td><td>Deductible</td><td>Cause of Loss</td></tr>
 </table>
 
-Automobile Physical Damage    Policy ID:  RMP-00370-201107    Effective Date:  07/01/2011-07/01/2012
+**Automobile Physical Damage**  **Policy ID:**  **RMP-00370-201107**  **Effective Date:**  **07/01/2011-07/01/2012**
 
 <table>
 <tr><td>APD201102090-1</td><td>Cameron County</td><td>Jul 25, 2011</td><td>Closed</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>BACKED INTO VEHICLE OR OBJECT</td></tr>
@@ -42,9 +42,7 @@ Automobile Physical Damage    Policy ID:  RMP-00370-201107    Effective Date:  0
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 </table>
 
-<table>
-<tr><td>Totals: 07/01/2011-07/01/2012</td><td>Count of Claims</td><td>26</td><td>$17,240</td><td>$19,468</td><td>$6,228</td><td>$0</td><td>$4,000</td><td></td></tr>
-</table>
+- **Totals**: 07/01/2011-07/01/2012 **Count of Claims** 26 $17,240 $19,468 $6,228 $0 $4,000
 
 <table>
 <tr><td>Automobile Physical Damage</td><td colspan="2">Policy ID: RMP-00370-201207</td><td></td><td colspan="3">Effective Date: 07/01/2012-07/01/2013</td><td></td><td></td></tr>
@@ -82,9 +80,9 @@ Automobile Physical Damage    Policy ID:  RMP-00370-201107    Effective Date:  0
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 </table>
 
-**Totals: 07/01/2012-07/01/2013**
+**Totals:** 07/01/2012-07/01/2013
 
-**Count of Claims** &nbsp; **25**
+- **Count of Claims**: 25
 
 **$42,477** **$36,319**
 
@@ -114,9 +112,15 @@ Automobile Physical Damage    Policy ID:  RMP-00370-201107    Effective Date:  0
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 </table>
 
-**Totals: 07/01/2013-07/01/2014**          **Count of Claims**          17          $21,652          $34,017          $19,365          $1,000          $6,000
+- **Totals**: 07/01/2013-07/01/2014
+- **Count of Claims**: 17
+- $21,652
+- $34,017
+- $19,365
+- $1,000
+- $6,000
 
-**Automobile Physical Damage**    **Policy ID:  RMP-00370-201407**    **Effective Date:  07/01/2014-07/01/2015**
+**Automobile Physical Damage** **Policy ID: RMP-00370-201407** **Effective Date: 07/01/2014-07/01/2015**
 
 <table>
 <tr><td>APD201406569-1</td><td>Cameron County</td><td>Jul 14, 2014</td><td>Closed</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td><td>DAMAGE BY ANIMAL</td></tr>
@@ -157,13 +161,12 @@ Automobile Physical Damage    Policy ID:  RMP-00370-201107    Effective Date:  0
 
 **Totals: 07/01/2014-07/01/2015**
 
-**Count of Claims** **27**
+- **Count of Claims**: 27
 
-**$21,743      $16,737**
+- $21,743      $16,737
 
-$2,000          $4,000
-
----
+- $2,000
+- $4,000
 
 **Automobile Physical Damage** **Policy ID: RMP-00370-201507** **Effective Date: 07/01/2015-07/01/2016**
 
@@ -189,14 +192,14 @@ $2,000          $4,000
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 </table>
 
-**Totals: 07/01/2015-07/01/2016**          **Count of Claims**          **17**          **$106,192**          **$83,167**          **$1,237**          **$18,263**          **$6,000**
+**Totals: 07/01/2015-07/01/2016**  **Count of Claims**  **17**  **$106,192**  **$83,167**  **$1,237**  **$18,263**  **$6,000**
 
 <table>
 <tr><td colspan="8">**Automobile Physical Damage Totals**</td></tr>
 <tr><td>Totals: 07/01/2011-07/01/2012</td><td>Count of Claims</td><td>26</td><td>$17,240</td><td>$19,468</td><td>$6,228</td><td>$0</td><td>$4,000</td></tr>
 </table>
 
-**$995**
+- $995
 
 <!-- PAGE BREAK -->
 
@@ -208,4 +211,4 @@ $2,000          $4,000
 <tr><td>Totals: 07/01/2015-07/01/2016</td><td>Count of Claims</td><td>17</td><td></td><td>$106,192</td><td>$83,167</td><td>$1,237</td><td>$18,263</td><td>$6,000</td><td></td></tr>
 </table>
 
-<!-- doc_id=parse-01m7rt7qkb7k6tnfy8vw5dhpsj -->
+<!-- doc_id=parse-01mad4ecnec4xj1bypca9wfpxd -->

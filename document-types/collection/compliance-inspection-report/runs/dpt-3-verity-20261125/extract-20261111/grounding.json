@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 7,
+  "preview_pages": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "fields": [
+    {
+      "path": "permit_number",
+      "label": "Permit number",
+      "value": "WAR313805",
+      "page": 1,
+      "box": {
+        "xmin": 0.27737,
+        "ymin": 0.03137,
+        "xmax": 0.37552,
+        "ymax": 0.04236
+      },
+      "range": {
+        "end": 36,
+        "start": 27
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "permit_number.png"
+    },
+    {
+      "path": "entry_time",
+      "label": "Entry time",
+      "value": "11:28",
+      "page": 1,
+      "box": {
+        "xmin": 0.50506,
+        "ymin": 0.20878,
+        "xmax": 0.60224,
+        "ymax": 0.22239
+      },
+      "range": {
+        "end": 478,
+        "start": 473
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "entry_time.png"
+    },
+    {
+      "path": "inspection_type",
+      "label": "Inspection type",
+      "value": "Unannounced",
+      "page": 1,
+      "box": {
+        "xmin": 0.73367,
+        "ymin": 0.18458,
+        "xmax": 0.84369,
+        "ymax": 0.19604
+      },
+      "range": {
+        "end": 521,
+        "start": 510
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "inspection_type.png"
+    },
+    {
+      "path": "receiving_waters",
+      "label": "Receiving waters",
+      "value": "Groundwater",
+      "page": 1,
+      "box": {
+        "xmin": 0.50441,
+        "ymin": 0.24017,
+        "xmax": 0.61204,
+        "ymax": 0.25178
+      },
+      "range": {
+        "end": 550,
+        "start": 539
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "receiving_waters.png"
+    },
+    {
+      "path": "weather",
+      "label": "Weather at inspection",
+      "value": "39 degrees Fahrenheit, mostly cloudy with a WSW wind at 1 mph.",
+      "page": 1,
+      "box": {
+        "xmin": 0.30582,
+        "ymin": 0.86828,
+        "xmax": 0.82919,
+        "ymax": 0.88233
+      },
+      "range": {
+        "end": 1507,
+        "start": 1445
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "weather.png"
+    }
+  ]
+}

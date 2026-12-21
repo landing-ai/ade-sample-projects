@@ -1,6 +1,6 @@
 [logo: enterprise FLEET MANAGEMENT]
 
-**Open-End (Equity) Lease Rate Quote**
+# **Open-End (Equity) Lease Rate Quote**
 
 - **Quote No**: 4270575
 
@@ -17,6 +17,19 @@
 - **State**: TX
 - **Customer#**: 959468
 
+All language and acknowledgments contained in the signed quote apply to all vehicles that are ordered under this signed quote.
+
+**Order Information**
+
+| Driver Name | |
+|---|---|
+| Exterior Color | (0 P) Ingot Silver Metallic |
+| Interior Color | (0 I) Medium Earth Gray w/HD Vinyl 40/20/40 S |
+| Lic. Plate Type | Exempt |
+| GVWR | 0 |
+
+t to a Floor)<sup>2</sup>
+
 <table>
 <tr><td>$ 37,800.00</td><td>Capitalized Price of Vehicle<sup>1</sup></td></tr>
 <tr><td>$ 0.00 *</td><td>License and Certain Other Charges 6.2500% <b>State</b> TX</td></tr>
@@ -31,9 +44,9 @@
 <tr><td>$ 0.00 *</td><td>Tax on Incentive( Taxable Incentive Total : $0.00 )</td></tr>
 <tr><td>$ 38,000.00</td><td>Total Capitalized Amount (Delivered Price)</td></tr>
 <tr><td>$ 494.00</td><td>Depreciation Reserve @ 1.3000%</td></tr>
-<tr><td>$ 146.55</td><td>Monthly Lease Charge (Based on Interest Rate - Subjec</td></tr>
+<tr><td>$ 146.55</td><td>Monthly Lease Charge (Based on Interest Rate - Subject</td></tr>
 <tr><td>$ 640.55</td><td>Total Monthly Rental Excluding Additional Services</td></tr>
-<tr><td></td><td><b>Additional Fleet Management</b></td></tr>
+<tr><td></td><td>Additional Fleet Management</td></tr>
 <tr><td></td><td>Master Policy Enrollment Fees</td></tr>
 <tr><td>$ 0.00</td><td>Commercial Automobile Liability Enrollment</td></tr>
 <tr><td></td><td>Liability Limit <u>$0.00</u></td></tr>
@@ -47,22 +60,6 @@
 <tr><td>$ 300.00</td><td>Service Charge Due at Lease Termination</td></tr>
 </table>
 
-All language and acknowledgments contained in the signed quote apply to all vehicles that are ordered under this signed quote.
-
-**Order Information**
-
-**Driver Name**
-
-**Exterior Color** (0 P) Ingot Silver Metallic
-
-**Interior Color** (0 I) Medium Earth Gray w/HD Vinyl 40/20/40 S
-
-**Lic. Plate Type** Exempt
-
-**GVWR** 0
-
-t to a Floor)<sup>2</sup>
-
 Comp/Coll Deductible 0 / 0
 
 OverMileage Charge $ 0.0450 Per Mile
@@ -71,23 +68,22 @@ OverMileage Charge $ 0.0450 Per Mile
 
 **State**
 
-Quote based on estimated annual mileage of 10,000
-(Current market and vehicle conditions may also affect value of vehicle)
-(Quote is Subject to Customer's Credit Approval)
-Notes
+Quote based on estimated annual mileage of 10,000 (Current market and vehicle conditions may also affect value of vehicle) (Quote is Subject to Customer's Credit Approval) Notes
 
 Enterprise FM Trust will be the owner of the vehicle covered by this Quote. Enterprise FM Trust (not Enterprise Fleet Management) will be the Lessor of such vehicle under the Master Open - End (Equity) Lease Agreement and shall have all rights and obligations of the Lessor under the Master Open - End (Equity) Lease Agreement with respect to such vehicle.
 
-**ALL TAX AND LICENSE FEES TO BE BILLED TO LESSEE AS THEY OCCUR.**
+**ALL TAX AND LICENSE FEES TO BE BILLED TO LESSEE AS THEY OCCUR.** Lessee hereby authorizes this vehicle order, agrees to lease the vehicle on the terms set forth herein and in the Master Equity Lease Agreement and agrees that Lessor shall have the right to collect damages in the event Lessee fails or refuses to accept delivery of the ordered vehicle. Lessee certifies that it intends that more than 50% of the use of the vehicle is to be in a trade or business of the Lessee.
 
-Lessee hereby authorizes this vehicle order, agrees to lease the vehicle on the terms set forth herein and in the Master Equity Lease Agreement and agrees that Lessor shall have the right to collect damages in the event Lessee fails or refuses to accept delivery of the ordered vehicle. Lessee certifies that it intends that more than 50% of the use of the vehicle is to be in a trade or business of the Lessee.
+- **LESSEE**: Hidalgo County
 
-**LESSEE** Hidalgo County
-**BY**          **TITLE**          **DATE**
+**BY**                                                                    **TITLE**                                                                    **DATE**
 
 * INDICATES ITEMS TO BE BILLED ON DELIVERY.
+
 <sup>1</sup> Capitalized Price of Vehicle May be Adjusted to Reflect Final Manufacturer's Invoice. Lessee Hereby Assigns to Lessor any Manufacturer Rebates And/Or Manufacturer Incentives Intended for the Lessee, Which Rebates And/Or Incentives Have Been Used By Lessor to Reduce the Capitalized Price of the Vehicle.
+
 <sup>2</sup> Monthly Lease Charge Will Be Adjusted to Reflect the Interest Rate on the Delivery Date (Subject to a Floor).
+
 <sup>3</sup> The inclusion herein of references to maintenance fees/services are solely for the administrative convenience of Lessee. Notwithstanding the inclusion of such references in this [Invoice/Schedule/Quote], all such maintenance services are to be performed by Enterprise Fleet Management, Inc., and all such maintenance fees are payable by Lessee solely for the account of Enterprise Fleet Management, Inc., pursuant to that certain separate [Maintenance Agreement] entered into by and between Lessee and Enterprise Fleet Management, Inc.; provided that such maintenance fees are being billed by Enterprise FM Trust, and are payable at the direction of Enterprise FM Trust, solely as an authorized agent for collection on behalf of Enterprise Fleet Management, Inc.
 
 Printed On 05/13/2019 03:51 PM
@@ -100,7 +96,7 @@ Page 1 of 4
 
 # **Open-End (Equity) Lease Rate Quote**
 
-**Quote No: 4270575**
+Quote No: 4270575
 
 **VEHICLE INFORMATION:**
 
@@ -160,6 +156,7 @@ Page 2 of 4
 **CONFIGURED FEATURES:**
 
 Body Exterior Features:
+
   - **Number Of Doors**: 4
   - **Rear Cargo Door Type**: tailgate
   - **Driver And Passenger Mirror**: power remote heated manual folding side-view door mirrors with turn signal indicator
@@ -172,10 +169,11 @@ Body Exterior Features:
   - **Front License Plate Bracket**: front license plate bracket
   - **Box Style**: regular
   - **Body Material**: aluminum body material
-  - **[blank]**: class V trailering with harness, hitch
+  - **:** class V trailering with harness, hitch
   - **Grille**: black grille
 
 Convenience Features:
+
   - **Air Conditioning**: manual air conditioning
   - **Air Filter**: air filter
   - **Cruise Control**: cruise control with steering wheel controls
@@ -196,12 +194,14 @@ Convenience Features:
   - **Power Accessory Outlet**: 2 12V DC power outlets
 
 Entertainment Features:
+
   - **radio**: AM/FM stereo with seek-scan
   - **Speakers**: 8 speakers
   - **1st Row LCD**: 1 1st row LCD monitor
   - **Antenna**: fixed antenna
 
 Lighting, Visibility and Instrumentation Features:
+
   - **Headlamp Type**: delay-off aero-composite halogen headlamps
   - **Cab Clearance Lights**: cargo bed light
   - **Underhood Light**: underhood light
@@ -239,56 +239,52 @@ Page 3 of 4
 - **Door Ajar Warning**: door-ajar warning
 - **Brake Fluid Warning**: brake-fluid warning
 
-Safety And Security:
+**Safety And Security:**
+- **ABS**: four-wheel ABS brakes
+- **Number of ABS Channels**: 4 ABS channels
+- **Brake Assistance**: brake assist
+- **Brake Type**: four-wheel disc brakes
+- **Vented Disc Brakes**: front and rear ventilated disc brakes
+- **Daytime Running Lights**: daytime running lights
+- **Spare Tire Type**: full-size spare tire
+- **Spare Tire Mount**: underbody mounted spare tire w/crankdown
+- **Driver Front Impact Airbag**: driver and passenger front-impact airbags
+- **Driver Side Airbag**: seat-mounted driver and passenger side-impact airbags
+- **Overhead Airbag**: Safety Canopy System curtain 1st and 2nd row overhead airbag
+- **Height Adjustable Seatbelts**: height adjustable front seatbelts
+- **3Point Rear Centre Seatbelt**: 3 point rear centre seatbelt
+- **Side Impact Bars**: side-impact bars
+- **Perimeter Under Vehicle Lights**: remote activated perimeter/approach lights
+- **Tailgate/Rear Door Lock Type**: tailgate/rear door lock included with power door locks
+- **Ignition Disable**: SecuriLock immobilizer
+- **Security System**: security system
+- **Panic Alarm**: panic alarm
+- **Electronic Stability**: electronic stability stability control with anti-roll
+- **Traction Control**: ABS and driveline traction control
+- **Front and Rear Headrests**: manual adjustable front head restraints
+- **Rear Headrest Control**: 3 rear head restraints
 
-  - **ABS**: four-wheel ABS brakes
-  - **Number of ABS Channels**: 4 ABS channels
-  - **Brake Assistance**: brake assist
-  - **Brake Type**: four-wheel disc brakes
-  - **Vented Disc Brakes**: front and rear ventilated disc brakes
-  - **Daytime Running Lights**: daytime running lights
-  - **Spare Tire Type**: full-size spare tire
-  - **Spare Tire Mount**: underbody mounted spare tire w/crankdown
-  - **Driver Front Impact Airbag**: driver and passenger front-impact airbags
-  - **Driver Side Airbag**: seat-mounted driver and passenger side-impact airbags
-  - **Overhead Airbag**: Safety Canopy System curtain 1st and 2nd row overhead airbag
-  - **Height Adjustable Seatbelts**: height adjustable front seatbelts
-  - **3Point Rear Centre Seatbelt**: 3 point rear centre seatbelt
-  - **Side Impact Bars**: side-impact bars
-  - **Perimeter Under Vehicle Lights**: remote activated perimeter/approach lights
-  - **Tailgate/Rear Door Lock Type**: tailgate/rear door lock included with power door locks
-  - **Ignition Disable**: SecuriLock immobilizer
-  - **Security System**: security system
-  - **Panic Alarm**: panic alarm
-  - **Electronic Stability**: electronic stability stability control with anti-roll
-  - **Traction Control**: ABS and driveline traction control
-  - **Front and Rear Headrests**: manual adjustable front head restraints
-  - **Rear Headrest Control**: 3 rear head restraints
+**Seats And Trim:**
+- **Seating Capacity**: max. seating capacity of 6
+- **Front Bucket Seats**: front split-bench 40-20-40 seats
+- **Number of Driver Seat Adjustments**: 4-way driver and passenger seat adjustments
+- **Reclining Driver Seat**: manual reclining driver and passenger seats
+- **Driver Lumbar**: manual driver and passenger lumbar support
+- **Driver Fore/Aft**: manual driver and passenger fore/aft adjustment
+- **Front Centre Armrest Storage**: front centre armrest with storage
+- **Rear Seat Type**: rear 60-40 split-bench seat
+- **Rear Folding Position**: rear seat fold-up cushion
+- **Leather Upholstery**: vinyl front and rear seat upholstery
+- **Headliner Material**: full cloth headliner
+- **Floor Covering**: full vinyl/rubber floor covering
+- **Shift Knob Trim**: urethane shift knob
+- **Interior Accents**: chrome interior accents
 
-Seats And Trim:
+**Standard Engine:**
+- **Engine**: 385-hp, 6.2-liter V-8 (regular gas)
 
-  - **Seating Capacity**: max. seating capacity of 6
-  - **Front Bucket Seats**: front split-bench 40-20-40 seats
-  - **Number of Driver Seat Adjustments**: 4-way driver and passenger seat adjustments
-  - **Reclining Driver Seat**: manual reclining driver and passenger seats
-  - **Driver Lumbar**: manual driver and passenger lumbar support
-  - **Driver Fore/Aft**: manual driver and passenger fore/aft adjustment
-  - **Front Centre Armrest Storage**: front centre armrest with storage
-  - **Rear Seat Type**: rear 60-40 split-bench seat
-  - **Rear Folding Position**: rear seat fold-up cushion
-  - **Leather Upholstery**: vinyl front and rear seat upholstery
-  - **Headliner Material**: full cloth headliner
-  - **Floor Covering**: full vinyl/rubber floor covering
-  - **Shift Knob Trim**: urethane shift knob
-  - **Interior Accents**: chrome interior accents
-
-Standard Engine:
-
-  - **Engine**: 385-hp, 6.2-liter V-8 (regular gas)
-
-Standard Transmission:
-
-  - **Transmission**: 6-speed automatic w/ OD and PowerShift automatic
+**Standard Transmission:**
+- **Transmission**: 6-speed automatic w/ OD and PowerShift automatic
 
 Printed On 05/13/2019 03:51 PM
 
@@ -298,7 +294,7 @@ Page 4 of 4
 
 [logo: enterprise FLEET MANAGEMENT]
 
-**Open-End (Equity) Lease Rate Quote**
+# Open-End (Equity) Lease Rate Quote
 
 **Quote No: 4270567**
 
@@ -315,13 +311,12 @@ Page 4 of 4
 - **State**: TX
 - **Customer#**: 959468
 
-All language and acknowledgments contained in the signed quote apply to all vehicles that are ordered under this signed quote.
+**All language and acknowledgments contained in the signed quote apply to all vehicles that are ordered under this signed quote.**
 
 **Order Information**
 
-| | |
-|---|---|
 | **Driver Name** | |
+|---|---|
 | **Exterior Color** | (0 P) Oxford White |
 | **Interior Color** | (0 I) Medium Earth Gray w/HD Vinyl 40/20/40 S |
 | **Lic. Plate Type** | Exempt |
@@ -341,7 +336,7 @@ All language and acknowledgments contained in the signed quote apply to all vehi
 <tr><td>$ 0.00 *</td><td>Tax on Incentive( Taxable Incentive Total : $0.00 )</td></tr>
 <tr><td>$ 38,000.00</td><td>Total Capitalized Amount (Delivered Price)</td></tr>
 <tr><td>$ 494.00</td><td>Depreciation Reserve @ 1.3000%</td></tr>
-<tr><td>$ 146.55</td><td>Monthly Lease Charge (Based on Interest Rate - Subjec</td></tr>
+<tr><td>$ 146.55</td><td>Monthly Lease Charge (Based on Interest Rate - Subject</td></tr>
 <tr><td>$ 640.55</td><td>Total Monthly Rental Excluding Additional Services</td></tr>
 <tr><td></td><td><b>Additional Fleet Management</b></td></tr>
 <tr><td></td><td>Master Policy Enrollment Fees</td></tr>
@@ -367,16 +362,11 @@ OverMileage Charge $ 0.0450 Per Mile
 
 **State**
 
-Quote based on estimated annual mileage of 10,000
-(Current market and vehicle conditions may also affect value of vehicle)
-(Quote is Subject to Customer's Credit Approval)
-Notes
+Quote based on estimated annual mileage of 10,000 (Current market and vehicle conditions may also affect value of vehicle) (Quote is Subject to Customer's Credit Approval) Notes
 
 Enterprise FM Trust will be the owner of the vehicle covered by this Quote. Enterprise FM Trust (not Enterprise Fleet Management) will be the Lessor of such vehicle under the Master Open - End (Equity) Lease Agreement and shall have all rights and obligations of the Lessor under the Master Open - End (Equity) Lease Agreement with respect to such vehicle.
 
-**ALL TAX AND LICENSE FEES TO BE BILLED TO LESSEE AS THEY OCCUR.**
-
-Lessee hereby authorizes this vehicle order, agrees to lease the vehicle on the terms set forth herein and in the Master Equity Lease Agreement and agrees that Lessor shall have the right to collect damages in the event Lessee fails or refuses to accept delivery of the ordered vehicle. Lessee certifies that it intends that more than 50% of the use of the vehicle is to be in a trade or business of the Lessee.
+**ALL TAX AND LICENSE FEES TO BE BILLED TO LESSEE AS THEY OCCUR.** Lessee hereby authorizes this vehicle order, agrees to lease the vehicle on the terms set forth herein and in the Master Equity Lease Agreement and agrees that Lessor shall have the right to collect damages in the event Lessee fails or refuses to accept delivery of the ordered vehicle. Lessee certifies that it intends that more than 50% of the use of the vehicle is to be in a trade or business of the Lessee.
 
 **LESSEE** Hidalgo County
 **BY** **TITLE** **DATE**
@@ -401,7 +391,7 @@ Page 1 of 4
 
 **Quote No: 4270567**
 
-**VEHICLE INFORMATION:**
+__**VEHICLE INFORMATION:**__
 
 2019 Ford F-250 XL 4x4 SD Crew Cab 6.75 ft. box 160 in. WB SRW - US
 Series ID: W2B
@@ -416,7 +406,8 @@ Series ID: W2B
 <tr><td>Total Price</td><td>$ 40,550.00</td><td>$ 42,665.00</td></tr>
 </table>
 
-**SELECTED COLOR:**
+**<u>SELECTED COLOR:</u>**
+
 
 - **Exterior**: Z1 - (0 P) Oxford White
 - **Interior**: AS - (0 I) Medium Earth Gray w/HD Vinyl 40/20/40 Split Bench Seat
@@ -459,6 +450,7 @@ Page 2 of 4
 **CONFIGURED FEATURES:**
 
 Body Exterior Features:
+
   - **Number Of Doors**: 4
   - **Rear Cargo Door Type**: tailgate
   - **Driver And Passenger Mirror**: power remote heated manual folding side-view door mirrors with turn signal indicator
@@ -471,10 +463,11 @@ Body Exterior Features:
   - **Front License Plate Bracket**: front license plate bracket
   - **Box Style**: regular
   - **Body Material**: aluminum body material
-  - **Trailering**: class V trailering with harness, hitch
+  - **:** class V trailering with harness, hitch
   - **Grille**: black grille
 
 Convenience Features:
+
   - **Air Conditioning**: manual air conditioning
   - **Air Filter**: air filter
   - **Cruise Control**: cruise control with steering wheel controls
@@ -495,12 +488,14 @@ Convenience Features:
   - **Power Accessory Outlet**: 2 12V DC power outlets
 
 Entertainment Features:
+
   - **radio**: AM/FM stereo with seek-scan
   - **Speakers**: 8 speakers
   - **1st Row LCD**: 1 1st row LCD monitor
   - **Antenna**: fixed antenna
 
 Lighting, Visibility and Instrumentation Features:
+
   - **Headlamp Type**: delay-off aero-composite halogen headlamps
   - **Cab Clearance Lights**: cargo bed light
   - **Underhood Light**: underhood light
@@ -539,55 +534,51 @@ Page 3 of 4
 - **Brake Fluid Warning**: brake-fluid warning
 
 Safety And Security:
-
-  - **ABS**: four-wheel ABS brakes
-  - **Number of ABS Channels**: 4 ABS channels
-  - **Brake Assistance**: brake assist
-  - **Brake Type**: four-wheel disc brakes
-  - **Vented Disc Brakes**: front and rear ventilated disc brakes
-  - **Daytime Running Lights**: daytime running lights
-  - **Spare Tire Type**: full-size spare tire
-  - **Spare Tire Mount**: underbody mounted spare tire w/crankdown
-  - **Driver Front Impact Airbag**: driver and passenger front-impact airbags
-  - **Driver Side Airbag**: seat-mounted driver and passenger side-impact airbags
-  - **Overhead Airbag**: Safety Canopy System curtain 1st and 2nd row overhead airbag
-  - **Height Adjustable Seatbelts**: height adjustable front seatbelts
-  - **3Point Rear Centre Seatbelt**: 3 point rear centre seatbelt
-  - **Side Impact Bars**: side-impact bars
-  - **Perimeter Under Vehicle Lights**: remote activated perimeter/approach lights
-  - **Tailgate/Rear Door Lock Type**: tailgate/rear door lock included with power door locks
-  - **Ignition Disable**: SecuriLock immobilizer
-  - **Security System**: security system
-  - **Panic Alarm**: panic alarm
-  - **Electronic Stability**: electronic stability stability control with anti-roll
-  - **Traction Control**: ABS and driveline traction control
-  - **Front and Rear Headrests**: manual adjustable front head restraints
-  - **Rear Headrest Control**: 3 rear head restraints
+- **ABS**: four-wheel ABS brakes
+- **Number of ABS Channels**: 4 ABS channels
+- **Brake Assistance**: brake assist
+- **Brake Type**: four-wheel disc brakes
+- **Vented Disc Brakes**: front and rear ventilated disc brakes
+- **Daytime Running Lights**: daytime running lights
+- **Spare Tire Type**: full-size spare tire
+- **Spare Tire Mount**: underbody mounted spare tire w/crankdown
+- **Driver Front Impact Airbag**: driver and passenger front-impact airbags
+- **Driver Side Airbag**: seat-mounted driver and passenger side-impact airbags
+- **Overhead Airbag**: Safety Canopy System curtain 1st and 2nd row overhead airbag
+- **Height Adjustable Seatbelts**: height adjustable front seatbelts
+- **3Point Rear Centre Seatbelt**: 3 point rear centre seatbelt
+- **Side Impact Bars**: side-impact bars
+- **Perimeter Under Vehicle Lights**: remote activated perimeter/approach lights
+- **Tailgate/Rear Door Lock Type**: tailgate/rear door lock included with power door locks
+- **Ignition Disable**: SecuriLock immobilizer
+- **Security System**: security system
+- **Panic Alarm**: panic alarm
+- **Electronic Stability**: electronic stability stability control with anti-roll
+- **Traction Control**: ABS and driveline traction control
+- **Front and Rear Headrests**: manual adjustable front head restraints
+- **Rear Headrest Control**: 3 rear head restraints
 
 Seats And Trim:
-
-  - **Seating Capacity**: max. seating capacity of 6
-  - **Front Bucket Seats**: front split-bench 40-20-40 seats
-  - **Number of Driver Seat Adjustments**: 4-way driver and passenger seat adjustments
-  - **Reclining Driver Seat**: manual reclining driver and passenger seats
-  - **Driver Lumbar**: manual driver and passenger lumbar support
-  - **Driver Fore/Aft**: manual driver and passenger fore/aft adjustment
-  - **Front Centre Armrest Storage**: front centre armrest with storage
-  - **Rear Seat Type**: rear 60-40 split-bench seat
-  - **Rear Folding Position**: rear seat fold-up cushion
-  - **Leather Upholstery**: vinyl front and rear seat upholstery
-  - **Headliner Material**: full cloth headliner
-  - **Floor Covering**: full vinyl/rubber floor covering
-  - **Shift Knob Trim**: urethane shift knob
-  - **Interior Accents**: chrome interior accents
+- **Seating Capacity**: max. seating capacity of 6
+- **Front Bucket Seats**: front split-bench 40-20-40 seats
+- **Number of Driver Seat Adjustments**: 4-way driver and passenger seat adjustments
+- **Reclining Driver Seat**: manual reclining driver and passenger seats
+- **Driver Lumbar**: manual driver and passenger lumbar support
+- **Driver Fore/Aft**: manual driver and passenger fore/aft adjustment
+- **Front Centre Armrest Storage**: front centre armrest with storage
+- **Rear Seat Type**: rear 60-40 split-bench seat
+- **Rear Folding Position**: rear seat fold-up cushion
+- **Leather Upholstery**: vinyl front and rear seat upholstery
+- **Headliner Material**: full cloth headliner
+- **Floor Covering**: full vinyl/rubber floor covering
+- **Shift Knob Trim**: urethane shift knob
+- **Interior Accents**: chrome interior accents
 
 Standard Engine:
-
-  - **Engine**: 385-hp, 6.2-liter V-8 (regular gas)
+- **Engine**: 385-hp, 6.2-liter V-8 (regular gas)
 
 Standard Transmission:
-
-  - **Transmission**: 6-speed automatic w/ OD and PowerShift automatic
+- **Transmission**: 6-speed automatic w/ OD and PowerShift automatic
 
 Printed On 05/13/2019 03:52 PM
 
@@ -612,8 +603,10 @@ Page 4 of 4
 - **State**: TX
 - **Customer#**: 959468
 
-- **Date**: 05/13/2019
+- **Date**: 05/13/2019<br>
 - **AE/AM**: 0AB/CD0
+
+**Vehicle Order Type** Ordered **Term** 60 **State** TX **Customer#** 959468
 
 <table>
 <tr><td>$ 32,142.00</td><td>Capitalized Price of Vehicle<sup>1</sup></td></tr>
@@ -653,21 +646,24 @@ Page 4 of 4
 - **Lic. Plate Type**: Exempt
 - **GVWR**: 0
 
-- **$ 34.29**: **Additional Services SubTotal**
-- $ 0.00: Use Tax [0.0000%] **State**
-- **$ 589.13**: **Total Monthly Rental Including Additional Services**
-- $ 7,115.00: Reduced Book Value at 60 Months
-- $ 400.00: Service Charge Due at Lease Termination
+<table>
+<tr><td>$ 34.29</td><td>Additional Services SubTotal</td></tr>
+<tr><td>$ 0.00</td><td>Use Tax 0.0000% State</td></tr>
+<tr><td>$ 589.13</td><td>Total Monthly Rental Including Additional Services</td></tr>
+<tr><td>$ 7,115.00</td><td>Reduced Book Value at 60 Months</td></tr>
+<tr><td>$ 400.00</td><td>Service Charge Due at Lease Termination</td></tr>
+</table>
 
 Quote based on estimated annual mileage of 10,000 (Current market and vehicle conditions may also affect value of vehicle) (Quote is Subject to Customer's Credit Approval) Notes
 
 Enterprise FM Trust will be the owner of the vehicle covered by this Quote. Enterprise FM Trust (not Enterprise Fleet Management) will be the Lessor of such vehicle under the Master Open - End (Equity) Lease Agreement and shall have all rights and obligations of the Lessor under the Master Open - End (Equity) Lease Agreement with respect to such vehicle.
 
 ***ALL TAX AND LICENSE FEES TO BE BILLED TO LESSEE AS THEY OCCUR.***
+
 Lessee hereby authorizes this vehicle order, agrees to lease the vehicle on the terms set forth herein and in the Master Equity Lease Agreement and agrees that Lessor shall have the right to collect damages in the event Lessee fails or refuses to accept delivery of the ordered vehicle. Lessee certifies that it intends that more than 50% of the use of the vehicle is to be in a trade or business of the Lessee.
 
-LESSEE Hidalgo County
-BY TITLE DATE
+**LESSEE** Hidalgo County
+**BY** &nbsp;&nbsp; **TITLE** &nbsp;&nbsp; **DATE**
 
 * INDICATES ITEMS TO BE BILLED ON DELIVERY.
 
@@ -681,13 +677,12 @@ Printed On 05/13/2019 01:40 PM
 
 Page 1 of 4
 
-uage and acknowledgments contained in the signed quote
-all vehicles that are ordered under this signed quote.
+uage and acknowledgments contained in the signed quote all vehicles that are ordered under this signed quote.
 
 - **Comp/Coll Deductible**: 0 / 0
 - **OverMileage Charge**: $ 0.0450 Per Mile
 - **Tires**: 0
-- **Loaner Vehicle Not Included**: [blank]
+- Loaner Vehicle Not Included
 
 <!-- PAGE BREAK -->
 
@@ -695,7 +690,7 @@ all vehicles that are ordered under this signed quote.
 
 **Open-End (Equity) Lease Rate Quote**
 
-Quote No: 4226809
+**Quote No: 4226809**
 
 **VEHICLE INFORMATION:**
 
@@ -712,7 +707,7 @@ Series ID: W1E
 <tr><td>Total Price</td><td>$ 41,142.00</td><td>$ 43,965.00</td></tr>
 </table>
 
-**SELECTED COLOR:**
+**<u>SELECTED COLOR:</u>**
 
 - **Exterior**: YZ - (0 P) Oxford White
 - **Interior**: AG - (0 I) Medium Earth Gray w/Vinyl 40/20/40 Front Seat
@@ -771,7 +766,7 @@ Body Exterior Features:
   - **Front License Plate Bracket**: front license plate bracket
   - **Box Style**: regular
   - **Body Material**: aluminum body material
-  - **[blank]**: class IV trailering with harness, hitch, brake controller
+  - [blank]: class IV trailering with harness, hitch, brake controller
   - **Grille**: black grille
 
 Convenience Features:
@@ -861,26 +856,26 @@ Safety And Security:
   - **Rear Headrest Control**: 3 rear head restraints
 
 **Seats And Trim**:
-- **Seating Capacity**: max. seating capacity of 6
-- **Front Bucket Seats**: front split-bench 40-20-40 seats
-- **Number of Driver Seat Adjustments**: 4-way driver and passenger seat adjustments
-- **Reclining Driver Seat**: manual reclining driver and passenger seats
-- **Driver Fore/Aft**: manual driver and passenger fore/aft adjustment
-- **Front Centre Armrest Storage**: front centre armrest
-- **Rear Seat Type**: rear 60-40 split-bench seat
-- **Rear Folding Position**: rear seat fold-up cushion
-- **Leather Upholstery**: vinyl front and rear seat upholstery
-- **Headliner Material**: full cloth headliner
-- **Floor Covering**: full vinyl/rubber floor covering
-- **Cabback Insulator**: cabback insulator
-- **Shift Knob Trim**: urethane shift knob
-- **Interior Accents**: chrome interior accents
+  - **Seating Capacity**: max. seating capacity of 6
+  - **Front Bucket Seats**: front split-bench 40-20-40 seats
+  - **Number of Driver Seat Adjustments**: 4-way driver and passenger seat adjustments
+  - **Reclining Driver Seat**: manual reclining driver and passenger seats
+  - **Driver Fore/Aft**: manual driver and passenger fore/aft adjustment
+  - **Front Centre Armrest Storage**: front centre armrest
+  - **Rear Seat Type**: rear 60-40 split-bench seat
+  - **Rear Folding Position**: rear seat fold-up cushion
+  - **Leather Upholstery**: vinyl front and rear seat upholstery
+  - **Headliner Material**: full cloth headliner
+  - **Floor Covering**: full vinyl/rubber floor covering
+  - **Cabback Insulator**: cabback insulator
+  - **Shift Knob Trim**: urethane shift knob
+  - **Interior Accents**: chrome interior accents
 
 **Standard Engine**:
-- **Engine**: 395-hp, 5.0-liter V-8 (regular gas)
+  - **Engine**: 395-hp, 5.0-liter V-8 (regular gas)
 
-Standard Transmission:
-Transmission  10-speed automatic w/ OD and auto-manual
+- **Standard Transmission**:
+  - Transmission  10-speed automatic w/ OD and auto-manual
 
 Printed On 05/13/2019 01:40 PM
 
@@ -890,7 +885,7 @@ Page 4 of 4
 
 [logo: enterprise FLEET MANAGEMENT]
 
-**Open-End (Equity) Lease Rate Quote**
+# **Open-End (Equity) Lease Rate Quote**
 
 Quote No: 4226805
 
@@ -907,66 +902,54 @@ Quote No: 4226805
 - **State**: TX
 - **Customer#**: 959468
 
-<table>
-<tr><td>$ 26,973.00</td><td>Capitalized Price of Vehicle<sup>1</sup></td></tr>
-<tr><td>$ 0.00 *</td><td>License and Certain Other Charges 6.2500% <sub></sub>State TX</td></tr>
-<tr><td>$ 158.50 *</td><td>Initial License Fee</td></tr>
-<tr><td>$ 0.00</td><td>Registration Fee</td></tr>
-<tr><td>$ 200.00</td><td>Other:Courtesy Delivery Fee</td></tr>
-<tr><td>$ 0.00</td><td>Capitalized Price Reduction</td></tr>
-<tr><td>$ 0.00</td><td>Tax on Capitalized Price Reduction</td></tr>
-<tr><td>$ 0.00</td><td>Gain Applied From Prior Unit</td></tr>
-<tr><td>$ 0.00 *</td><td>Tax on Gain On Prior</td></tr>
-<tr><td>$ 0.00 *</td><td>Security Deposit</td></tr>
-<tr><td>$ 0.00 *</td><td>Tax on Incentive( Taxable Incentive Total : $0.00 )</td></tr>
-<tr><td>$ 27,173.00</td><td>Total Capitalized Amount (Delivered Price)</td></tr>
-<tr><td>$ 353.25</td><td>Depreciation Reserve @ 1.3000%</td></tr>
-<tr><td>$ 114.64</td><td>Monthly Lease Charge (Based on Interest Rate - Subject</td></tr>
-<tr><td>$ 467.89</td><td>Total Monthly Rental Excluding Additional Services</td></tr>
-<tr><td></td><td><b>Additional Fleet Management</b></td></tr>
-<tr><td></td><td>Master Policy Enrollment Fees</td></tr>
-<tr><td>$ 0.00</td><td>Commercial Automobile Liability Enrollment</td></tr>
-<tr><td></td><td>Liability Limit <u>$0.00</u></td></tr>
-<tr><td>$ 0.00</td><td>Physical Damage Management</td></tr>
-<tr><td>$ 32.17</td><td>Full Maintenance Program<sup>3</sup> Contract Miles 50,000</td></tr>
-<tr><td></td><td>Incl: # Brake Sets (1 set = 1 Axle) 1</td></tr>
-<tr><td>$ 32.17</td><td>Additional Services SubTotal</td></tr>
-<tr><td>$ 0.00</td><td>Use Tax 0.0000%</td></tr>
-<tr><td>$ 500.06</td><td>Total Monthly Rental Including Additional Services</td></tr>
-<tr><td>$ 5,978.00</td><td>Reduced Book Value at 60 Months</td></tr>
-<tr><td>$ 400.00</td><td>Service Charge Due at Lease Termination</td></tr>
-</table>
+- $ 26,973.00 Capitalized Price of Vehicle<sup>1</sup>
+- $ 0.00 * License and Certain Other Charges 6.2500% **State** TX
+- $ 158.50 * Initial License Fee
+- $ 0.00 Registration Fee
+- $ 200.00 Other:Courtesy Delivery Fee
+- $ 0.00 Capitalized Price Reduction
+- $ 0.00 Tax on Capitalized Price Reduction
+- $ 0.00 Gain Applied From Prior Unit
+- $ 0.00 * Tax on Gain On Prior
+- $ 0.00 * Security Deposit
+- $ 0.00 * Tax on Incentive( Taxable Incentive Total : $0.00 )
+- $ 27,173.00 Total Capitalized Amount (Delivered Price)
+- $ 353.25 Depreciation Reserve @ 1.3000%
+- $ 114.64 Monthly Lease Charge (Based on Interest Rate - Subject to a Floor)<sup>2</sup>
+- **$ 467.89** **Total Monthly Rental Excluding Additional Services**
 
-All language and acknowledgments contained in the signed quote apply to all vehicles that are ordered under this signed quote.
+**Additional Fleet Management**
+
+Master Policy Enrollment Fees
+
+- $ 0.00 Commercial Automobile Liability Enrollment
+- Liability Limit $0.00
+- $ 0.00 Physical Damage Management Comp/Coll Deductible 0 / 0
+- $ 32.17 Full Maintenance Program<sup>3</sup> Contract Miles 50,000 OverMileage Charge $ 0.0450 Per Mile
+- Incl: # Brake Sets (1 set = 1 Axle) 1 # Tires 0 Loaner Vehicle Not Included
+- **$ 32.17** **Additional Services SubTotal**
+
+- $ 0.00 Use Tax 0.0000% **State**
+- **$ 500.06** **Total Monthly Rental Including Additional Services**
+- $ 5,978.00 Reduced Book Value at 60 Months
+- $ 400.00 Service Charge Due at Lease Termination
+
+**All language and acknowledgments contained in the signed quote apply to all vehicles that are ordered under this signed quote.**
 
 **Order Information**
 
-| | |
+| Driver Name | |
 |---|---|
-| **Driver Name** | |
-| **Exterior Color** | (0 P) Oxford White |
-| **Interior Color** | (0 I) Medium Earth Gray w/Vinyl 40/20/40 Fron |
-| **Lic. Plate Type** | Exempt |
-| **GVWR** | 0 |
+| Exterior Color | (0 P) Oxford White |
+| Interior Color | (0 I) Medium Earth Gray w/Vinyl 40/20/40 Fron |
+| Lic. Plate Type | Exempt |
+| GVWR | 0 |
 
-to a Floor)<sup>2</sup>
-
-Comp/Coll Deductible 0 / 0
-
-OverMileage Charge $ 0.0450 Per Mile
-
-# Tires 0 Loaner Vehicle Not Included
-
-**State**
-
-Quote based on estimated annual mileage of 10,000
-(Current market and vehicle conditions may also affect value of vehicle)
-(Quote is Subject to Customer's Credit Approval)
-Notes
+Quote based on estimated annual mileage of 10,000 (Current market and vehicle conditions may also affect value of vehicle) (Quote is Subject to Customer's Credit Approval) Notes
 
 Enterprise FM Trust will be the owner of the vehicle covered by this Quote. Enterprise FM Trust (not Enterprise Fleet Management) will be the Lessor of such vehicle under the Master Open - End (Equity) Lease Agreement and shall have all rights and obligations of the Lessor under the Master Open - End (Equity) Lease Agreement with respect to such vehicle.
 
-**ALL TAX AND LICENSE FEES TO BE BILLED TO LESSEE AS THEY OCCUR.**
+***ALL TAX AND LICENSE FEES TO BE BILLED TO LESSEE AS THEY OCCUR.***
 
 Lessee hereby authorizes this vehicle order, agrees to lease the vehicle on the terms set forth herein and in the Master Equity Lease Agreement and agrees that Lessor shall have the right to collect damages in the event Lessee fails or refuses to accept delivery of the ordered vehicle. Lessee certifies that it intends that more than 50% of the use of the vehicle is to be in a trade or business of the Lessee.
 
@@ -974,8 +957,11 @@ Lessee hereby authorizes this vehicle order, agrees to lease the vehicle on the 
 **BY** **TITLE** **DATE**
 
 * INDICATES ITEMS TO BE BILLED ON DELIVERY.
+
 <sup>1</sup> Capitalized Price of Vehicle May be Adjusted to Reflect Final Manufacturer's Invoice. Lessee Hereby Assigns to Lessor any Manufacturer Rebates And/Or Manufacturer Incentives Intended for the Lessee, Which Rebates And/Or Incentives Have Been Used By Lessor to Reduce the Capitalized Price of the Vehicle.
+
 <sup>2</sup> Monthly Lease Charge Will Be Adjusted to Reflect the Interest Rate on the Delivery Date (Subject to a Floor).
+
 <sup>3</sup> The inclusion herein of references to maintenance fees/services are solely for the administrative convenience of Lessee. Notwithstanding the inclusion of such references in this [Invoice/Schedule/Quote], all such maintenance services are to be performed by Enterprise Fleet Management, Inc., and all such maintenance fees are payable by Lessee solely for the account of Enterprise Fleet Management, Inc., pursuant to that certain separate [Maintenance Agreement] entered into by and between Lessee and Enterprise Fleet Management, Inc.; provided that such maintenance fees are being billed by Enterprise FM Trust, and are payable at the direction of Enterprise FM Trust, solely as an authorized agent for collection on behalf of Enterprise Fleet Management, Inc.
 
 Printed On 05/13/2019 01:42 PM
@@ -1005,7 +991,7 @@ Series ID: W1C
 <tr><td>Total Price</td><td>$ 35,973.00</td><td>$ 38,460.00</td></tr>
 </table>
 
-**SELECTED COLOR:**
+**<u>SELECTED COLOR:</u>**
 
 - **Exterior**: YZ - (0 P) Oxford White
 - **Interior**: AG - (0 I) Medium Earth Gray w/Vinyl 40/20/40 Front Seat
@@ -1054,71 +1040,71 @@ Page 2 of 4
 
 Body Exterior Features:
 
-- **Number Of Doors**: 4
-- **Rear Cargo Door Type**: tailgate
-- **Driver And Passenger Mirror**: power remote manual folding side-view door mirrors
-- **Convex Driver Mirror**: convex driver and passenger mirror
-- **Door Handles**: black
-- **Front And Rear Bumpers**: black front and rear bumpers with black rub strip
-- **Rear Step Bumper**: rear step bumper
-- **Front License Plate Bracket**: front license plate bracket
-- **Box Style**: regular
-- **Body Material**: aluminum body material
-- **[blank]**: class IV trailering with harness, hitch, brake controller
-- **Grille**: black grille
+  - **Number Of Doors**: 4
+  - **Rear Cargo Door Type**: tailgate
+  - **Driver And Passenger Mirror**: power remote manual folding side-view door mirrors
+  - **Convex Driver Mirror**: convex driver and passenger mirror
+  - **Door Handles**: black
+  - **Front And Rear Bumpers**: black front and rear bumpers with black rub strip
+  - **Rear Step Bumper**: rear step bumper
+  - **Front License Plate Bracket**: front license plate bracket
+  - **Box Style**: regular
+  - **Body Material**: aluminum body material
+  - :  class IV trailering with harness, hitch, brake controller
+  - **Grille**: black grille
 
 Convenience Features:
 
-- **Air Conditioning**: manual air conditioning
-- **Cruise Control**: cruise control with steering wheel controls
-- **Power Windows**: power windows with driver and passenger 1-touch down
-- **Remote Keyless Entry**: keyfob (all doors) remote keyless entry
-- **Illuminated Entry**: illuminated entry
-- **Integrated Key Remote**: integrated key/remote
-- **Auto Locking**: auto-locking doors
-- **Steering Wheel**: steering wheel with manual tilting, manual telescoping
-- **Day-Night Rearview Mirror**: day-night rearview mirror
-- **Emergency SOS**: 911 Assist emergency communication system
-- **Front Cupholder**: front and rear cupholders
-- **Glove Box**: glove box
-- **Driver Door Bin**: driver and passenger door bins
-- **Rear Door Bins**: rear door bins
-- **Dashboard Storage**: dashboard storage
-- **IP Storage**: bin instrument-panel storage
-- **Retained Accessory Power**: retained accessory power
-- **Power Accessory Outlet**: 3 12V DC power outlets
+  - **Air Conditioning**: manual air conditioning
+  - **Cruise Control**: cruise control with steering wheel controls
+  - **Power Windows**: power windows with driver and passenger 1-touch down
+  - **Remote Keyless Entry**: keyfob (all doors) remote keyless entry
+  - **Illuminated Entry**: illuminated entry
+  - **Integrated Key Remote**: integrated key/remote
+  - **Auto Locking**: auto-locking doors
+  - **Steering Wheel**: steering wheel with manual tilting, manual telescoping
+  - **Day-Night Rearview Mirror**: day-night rearview mirror
+  - **Emergency SOS**: 911 Assist emergency communication system
+  - **Front Cupholder**: front and rear cupholders
+  - **Glove Box**: glove box
+  - **Driver Door Bin**: driver and passenger door bins
+  - **Rear Door Bins**: rear door bins
+  - **Dashboard Storage**: dashboard storage
+  - **IP Storage**: bin instrument-panel storage
+  - **Retained Accessory Power**: retained accessory power
+  - **Power Accessory Outlet**: 3 12V DC power outlets
 
 Entertainment Features:
 
-- **radio**: AM/FM stereo with seek-scan
-- **Voice Activated Radio**: voice activated radio
-- **Steering Wheel Radio Controls**: steering-wheel mounted audio controls
-- **Speakers**: 12 speakers
-- **1st Row LCD**: 2 1st row LCD monitor
-- **Wireless Connectivity**: wireless phone connectivity
-- **Antenna**: fixed antenna
+  - **radio**: AM/FM stereo with seek-scan
+  - **Voice Activated Radio**: voice activated radio
+  - **Steering Wheel Radio Controls**: steering-wheel mounted audio controls
+  - **Speakers**: 12 speakers
+  - **1st Row LCD**: 2 1st row LCD monitor
+  - **Wireless Connectivity**: wireless phone connectivity
+  - **Antenna**: fixed antenna
 
 Lighting, Visibility and Instrumentation Features:
 
-- **Headlamp Type**: delay-off aero-composite halogen headlamps
-- **Auto-Dimming Headlights**: auto high-beam headlights
-- **Cab Clearance Lights**: cargo bed light
-- **Front Wipers**: variable intermittent wipers
-- **Tinted Windows**: light-tinted windows
-- **Dome Light**: dome light with fade
-- **Variable IP Lighting**: variable instrument panel lighting
-- **Display Type**: analog display
-- **Tachometer**: tachometer
-- **Voltmeter**: voltmeter
-- **Compass**: compass
-- **Exterior Temp**: outside-temperature display
-- **Low Tire Pressure Warning**: tire specific low-tire-pressure warning
-- **Trip Computer**: trip computer
-- **Trip Odometer**: trip odometer
-- **Oil Pressure Gauge**: oil pressure gauge
-- **Water Temp Gauge**: water temp. gauge
-- **Inclinometer**: inclinometer
-- **Transmission Oil Temp Gauge**: transmission oil temp. gauge
+  - **Headlamp Type**: delay-off aero-composite halogen headlamps
+  - **Auto-Dimming Headlights**: auto high-beam headlights
+  - **Cab Clearance Lights**: cargo bed light
+  - **Front Wipers**: variable intermittent wipers
+  - **Tinted Windows**: light-tinted windows
+  - **Dome Light**: dome light with fade
+  - **Variable IP Lighting**: variable instrument panel lighting
+  - **Display Type**: analog display
+  - **Tachometer**: tachometer
+  - **Voltometer**: voltmeter
+  - **Compass**: compass
+  - **Exterior Temp**: outside-temperature display
+  - **Low Tire Pressure Warning**: tire specific low-tire-pressure warning
+  - **Trip Computer**: trip computer
+  - **Trip Odometer**: trip odometer
+  - **Oil Pressure Gauge**: oil pressure gauge
+  - **Water Temp Gauge**: water temp. gauge
+  - **Inclinometer**: inclinometer
+  - **Transmission Oil Temp Gauge**: transmission oil temp. gauge
 
 Printed On 05/13/2019 01:42 PM
 
@@ -1127,64 +1113,72 @@ Page 3 of 4
 <!-- PAGE BREAK -->
 
 Clock:  in-radio display clock
-    Systems Monitor:  systems monitor
-    Check Control:  redundant digital speedometer
-    Rear Vision Camera:  rear vision camera
-    Oil Pressure Warning:  oil-pressure warning
-    Water Temp Warning:  water-temp. warning
-    Battery Warning:  battery warning
-    Lights On Warning:  lights-on warning
-    Key in Ignition Warning:  key-in-ignition warning
-    Low Fuel Warning:  low-fuel warning
-    Bulb Failure Warning:  bulb-failure warning
-    Door Ajar Warning:  door-ajar warning
-    Brake Fluid Warning:  brake-fluid warning
+Systems Monitor:  systems monitor
+Check Control:  redundant digital speedometer
+Rear Vision Camera:  rear vision camera
+Oil Pressure Warning:  oil-pressure warning
+Water Temp Warning:  water-temp. warning
+Battery Warning:  battery warning
+Lights On Warning:  lights-on warning
+Key in Ignition Warning:  key-in-ignition warning
+Low Fuel Warning:  low-fuel warning
+Bulb Failure Warning:  bulb-failure warning
+Door Ajar Warning:  door-ajar warning
+Brake Fluid Warning:  brake-fluid warning
+
 Safety And Security:
-    ABS  four-wheel ABS brakes
-    Number of ABS Channels:  4 ABS channels
-    Brake Assistance:  brake assist
-    Brake Type:  four-wheel disc brakes
-    Vented Disc Brakes:  front and rear ventilated disc brakes
-    Daytime Running Lights:  daytime running lights
-    Spare Tire Type:  full-size spare tire
-    Spare Tire Mount:  underbody mounted spare tire w/crankdown
-    Driver Front Impact Airbag:  driver and passenger front-impact airbags
-    Driver Side Airbag:  seat-mounted driver and passenger side-impact airbags
-    Overhead Airbag:  Safety Canopy System curtain 1st and 2nd row overhead airbag
-    Occupancy Sensor:  front passenger airbag occupancy sensor
-    Height Adjustable Seatbelts:  height adjustable front seatbelts
-    Seatbelt Pretensioners:  front seatbelt pre-tensioners
-    3Point Rear Centre Seatbelt:  3 point rear centre seatbelt
-    Side Impact Bars:  side-impact bars
-    Perimeter Under Vehicle Lights:  remote activated perimeter/approach lights
-    Tailgate/Rear Door Lock Type:  tailgate/rear door lock included with power door locks
-    Rear Child Safety Locks:  rear child safety locks
-    Ignition Disable:  SecuriLock immobilizer
-    Security System:  security system
-    Panic Alarm:  panic alarm
-    Electronic Stability:  electronic stability stability control with anti-roll
-    Traction Control:  ABS and driveline traction control
-    Front and Rear Headrests:  manual adjustable front head restraints
-    Rear Headrest Control:  3 rear head restraints
+
+ABS  four-wheel ABS brakes
+Number of ABS Channels:  4 ABS channels
+Brake Assistance:  brake assist
+Brake Type:  four-wheel disc brakes
+Vented Disc Brakes:  front and rear ventilated disc brakes
+Daytime Running Lights:  daytime running lights
+Spare Tire Type:  full-size spare tire
+Spare Tire Mount:  underbody mounted spare tire w/crankdown
+Driver Front Impact Airbag:  driver and passenger front-impact airbags
+Driver Side Airbag:  seat-mounted driver and passenger side-impact airbags
+Overhead Airbag:  Safety Canopy System curtain 1st and 2nd row overhead airbag
+Occupancy Sensor:  front passenger airbag occupancy sensor
+Height Adjustable Seatbelts:  height adjustable front seatbelts
+Seatbelt Pretensioners:  front seatbelt pre-tensioners
+3Point Rear Centre Seatbelt:  3 point rear centre seatbelt
+Side Impact Bars:  side-impact bars
+Perimeter Under Vehicle Lights:  remote activated perimeter/approach lights
+Tailgate/Rear Door Lock Type:  tailgate/rear door lock included with power door locks
+Rear Child Safety Locks:  rear child safety locks
+Ignition Disable:  SecuriLock immobilizer
+Security System:  security system
+Panic Alarm:  panic alarm
+Electronic Stability:  electronic stability stability control with anti-roll
+Traction Control:  ABS and driveline traction control
+Front and Rear Headrests:  manual adjustable front head restraints
+Rear Headrest Control:  3 rear head restraints
+
 Seats And Trim:
-    Seating Capacity  max. seating capacity of 6
-    Front Bucket Seats:  front split-bench 40-20-40 seats
-    Number of Driver Seat Adjustments:  4-way driver and passenger seat adjustments
-    Reclining Driver Seat:  manual reclining driver and passenger seats
-    Driver Fore/Aft:  manual driver and passenger fore/aft adjustment
-    Front Centre Armrest Storage:  front centre armrest
-    Rear Seat Type:  rear 60-40 split-bench seat
-    Rear Folding Position:  rear seat fold-up cushion
-    Leather Upholstery:  vinyl front and rear seat upholstery
-    Headliner Material:  full cloth headliner
-    Floor Covering:  full vinyl/rubber floor covering
-    Cabback Insulator:  cabback insulator
-    Shift Knob Trim:  urethane shift knob
-    Interior Accents:  chrome interior accents
+
+Seating Capacity  max. seating capacity of 6
+Front Bucket Seats:  front split-bench 40-20-40 seats
+Number of Driver Seat Adjustments:  4-way driver and passenger seat adjustments
+Reclining Driver Seat:  manual reclining driver and passenger seats
+Driver Fore/Aft:  manual driver and passenger fore/aft adjustment
+Front Centre Armrest Storage:  front centre armrest
+Rear Seat Type:  rear 60-40 split-bench seat
+Rear Folding Position:  rear seat fold-up cushion
+Leather Upholstery:  vinyl front and rear seat upholstery
+Headliner Material:  full cloth headliner
+Floor Covering:  full vinyl/rubber floor covering
+Cabback Insulator:  cabback insulator
+Shift Knob Trim:  urethane shift knob
+Interior Accents:  chrome interior accents
+
 Standard Engine:
-    Engine  290-hp, 3.3-liter V-6 (regular gas)
+
+Engine  290-hp, 3.3-liter V-6 (regular gas)
+
 Standard Transmission:
-    Transmission  6-speed automatic w/ OD and auto-manual
+
+Transmission  6-speed automatic w/ OD and auto-manual
 
 Printed On 05/13/2019 01:42 PM
 
@@ -1196,7 +1190,7 @@ Page 4 of 4
 
 # **Open-End (Equity) Lease Rate Quote**
 
-**Quote No: 4263806**
+Quote No: 4263806
 
 - **Prepared For**: Hidalgo County<br>Sample, Jane
 - **Date**: 05/13/2019
@@ -1217,7 +1211,7 @@ Page 4 of 4
 
 <table>
 <tr><td>$ 30,361.28</td><td>Capitalized Price of Vehicle<sup>1</sup></td></tr>
-<tr><td>$ 0.00 *</td><td>License and Certain Other Charges 6.2500% **State** TX</td></tr>
+<tr><td>$ 0.00 *</td><td>License and Certain Other Charges 6.2500% <b>State</b> TX</td></tr>
 <tr><td>$ 158.50 *</td><td>Initial License Fee</td></tr>
 <tr><td>$ 0.00</td><td>Registration Fee</td></tr>
 <tr><td>$ 0.00</td><td>Other:Courtesy Delivery Fee</td></tr>
@@ -1228,8 +1222,8 @@ Page 4 of 4
 <tr><td>$ 0.00 *</td><td>Security Deposit</td></tr>
 <tr><td>$ 0.00 *</td><td>Tax on Incentive( Taxable Incentive Total : $0.00 )</td></tr>
 <tr><td>$ 30,361.28</td><td>Total Capitalized Amount (Delivered Price)</td></tr>
-<tr><td>$ 394.70</td><td>Depreciation Reserve  @ 1.3000%</td></tr>
-<tr><td>$ 126.82</td><td>Monthly Lease Charge (Based on Interest Rate - Subjec</td></tr>
+<tr><td>$ 394.70</td><td>Depreciation Reserve @ 1.3000%</td></tr>
+<tr><td>$ 126.82</td><td>Monthly Lease Charge (Based on Interest Rate - Subject</td></tr>
 <tr><td>$ 521.52</td><td>Total Monthly Rental Excluding Additional Services</td></tr>
 <tr><td></td><td><b>Additional Fleet Management</b></td></tr>
 <tr><td></td><td>Master Policy Enrollment Fees</td></tr>
@@ -1247,22 +1241,19 @@ Page 4 of 4
 
 to a Floor)<sup>2</sup>
 
-Comp/Coll Deductible 0 / 0
+Comp/Coll Deductible <u>0 / 0</u>
 
-OverMileage Charge $ 0.0450 Per Mile
+OverMileage Charge <u>$ 0.0450</u> Per Mile
 
-# Tires 0 Loaner Vehicle Not Included
+# Tires <u>0</u> Loaner Vehicle Not Included
 
 **State**
 
-Quote based on estimated annual mileage of 10,000
-(Current market and vehicle conditions may also affect value of vehicle)
-(Quote is Subject to Customer's Credit Approval)
-Notes
+Quote based on estimated annual mileage of 10,000 (Current market and vehicle conditions may also affect value of vehicle) (Quote is Subject to Customer's Credit Approval) Notes
 
 Enterprise FM Trust will be the owner of the vehicle covered by this Quote. Enterprise FM Trust (not Enterprise Fleet Management) will be the Lessor of such vehicle under the Master Open - End (Equity) Lease Agreement and shall have all rights and obligations of the Lessor under the Master Open - End (Equity) Lease Agreement with respect to such vehicle.
 
-**_ALL TAX AND LICENSE FEES TO BE BILLED TO LESSEE AS THEY OCCUR._**
+***ALL TAX AND LICENSE FEES TO BE BILLED TO LESSEE AS THEY OCCUR.***
 
 Lessee hereby authorizes this vehicle order, agrees to lease the vehicle on the terms set forth herein and in the Master Equity Lease Agreement and agrees that Lessor shall have the right to collect damages in the event Lessee fails or refuses to accept delivery of the ordered vehicle. Lessee certifies that it intends that more than 50% of the use of the vehicle is to be in a trade or business of the Lessee.
 
@@ -1271,11 +1262,7 @@ Lessee hereby authorizes this vehicle order, agrees to lease the vehicle on the 
 
 * INDICATES ITEMS TO BE BILLED ON DELIVERY.
 
-<sup>1</sup> Capitalized Price of Vehicle May be Adjusted to Reflect Final Manufacturer's Invoice. Lessee Hereby Assigns to Lessor any Manufacturer Rebates And/Or Manufacturer Incentives Intended for the Lessee, Which Rebates And/Or Incentives Have Been Used By Lessor to Reduce the Capitalized Price of the Vehicle.
-
-<sup>2</sup> Monthly Lease Charge Will Be Adjusted to Reflect the Interest Rate on the Delivery Date (Subject to a Floor).
-
-<sup>3</sup> The inclusion herein of references to maintenance fees/services are solely for the administrative convenience of Lessee. Notwithstanding the inclusion of such references in this [Invoice/Schedule/Quote], all such maintenance services are to be performed by Enterprise Fleet Management, Inc., and all such maintenance fees are payable by Lessee solely for the account of Enterprise Fleet Management, Inc., pursuant to that certain separate [Maintenance Agreement] entered into by and between Lessee and Enterprise Fleet Management, Inc.; provided that such maintenance fees are being billed by Enterprise FM Trust, and are payable at the direction of Enterprise FM Trust, solely as an authorized agent for collection on behalf of Enterprise Fleet Management, Inc.
+<sup>1</sup> Capitalized Price of Vehicle May be Adjusted to Reflect Final Manufacturer's Invoice. Lessee Hereby Assigns to Lessor any Manufacturer Rebates And/Or Manufacturer Incentives Intended for the Lessee, Which Rebates And/Or Incentives Have Been Used By Lessor to Reduce the Capitalized Price of the Vehicle. <sup>2</sup> Monthly Lease Charge Will Be Adjusted to Reflect the Interest Rate on the Delivery Date (Subject to a Floor). <sup>3</sup> The inclusion herein of references to maintenance fees/services are solely for the administrative convenience of Lessee. Notwithstanding the inclusion of such references in this [Invoice/Schedule/Quote], all such maintenance services are to be performed by Enterprise Fleet Management, Inc., and all such maintenance fees are payable by Lessee solely for the account of Enterprise Fleet Management, Inc., pursuant to that certain separate [Maintenance Agreement] entered into by and between Lessee and Enterprise Fleet Management, Inc.; provided that such maintenance fees are being billed by Enterprise FM Trust, and are payable at the direction of Enterprise FM Trust, solely as an authorized agent for collection on behalf of Enterprise Fleet Management, Inc.
 
 Printed On 05/13/2019 01:36 PM
 
@@ -1287,12 +1274,11 @@ Page 1 of 6
 
 **Open-End (Equity) Lease Rate Quote**
 
-**Quote No: 4263806**
+Quote No: 4263806
 
 **VEHICLE INFORMATION:**
 
-2019 Ford F-150 XL 4x2 SuperCrew Cab Styleside 5.5 ft. box 145 in. WB - US
-Series ID: W1C
+2019 Ford F-150 XL 4x2 SuperCrew Cab Styleside 5.5 ft. box 145 in. WB - US Series ID: W1C
 
 **Pricing Summary:**
 
@@ -1309,16 +1295,16 @@ Series ID: W1C
 - **Exterior**: YZ - (0 P) Oxford White
 - **Interior**: JG - (0 I) Black w/Unique Sport Cloth 40/Console/40 Front-Seats
 
-**SELECTED OPTIONS:**
+SELECTED OPTIONS:
 
 <table>
 <tr><td></td><td></td><td>INVOICE</td><td>MSRP</td></tr>
-<tr><td>CODE</td><td>DESCRIPTION</td><td>$ 1,369.00</td><td>$ 1,505.00</td></tr>
-<tr><td>101A</td><td>Equipment Group 101A Mid</td><td>STD</td><td>STD</td></tr>
-<tr><td>145WB</td><td>145" Wheelbase</td><td>$ 132.00</td><td>$ 145.00</td></tr>
-<tr><td>168_</td><td>Color-Coordinated Carpet w/Carpeted Floor Mats</td><td>NC</td><td>NC</td></tr>
-<tr><td>44G</td><td>Transmission: Electronic 10-Speed Automatic</td><td>Included</td><td>Included</td></tr>
+<tr><td>101A</td><td>Equipment Group 101A Mid</td><td>$ 1,369.00</td><td>$ 1,505.00</td></tr>
+<tr><td>145WB</td><td>145" Wheelbase</td><td>STD</td><td>STD</td></tr>
+<tr><td>168_</td><td>Color-Coordinated Carpet w/Carpeted Floor Mats</td><td>$ 132.00</td><td>$ 145.00</td></tr>
+<tr><td>44G</td><td>Transmission: Electronic 10-Speed Automatic</td><td>NC</td><td>NC</td></tr>
 <tr><td>50S</td><td>Cruise Control</td><td>Included</td><td>Included</td></tr>
+<tr><td>52P</td><td>SYNC</td><td>Included</td><td>Included</td></tr>
 <tr><td>57Q</td><td>Rear Window Defroster</td><td>Included</td><td>Included</td></tr>
 <tr><td>595_</td><td>Fog Lamps</td><td>Included</td><td>Included</td></tr>
 <tr><td>61CLCD</td><td>4.2" Productivity Screen in Instrument Cluster</td><td>Included</td><td>Included</td></tr>
@@ -1377,7 +1363,7 @@ Body Exterior Features:
 - **Rear Step Bumper**: rear step bumper
 - **Box Style**: regular
 - **Body Material**: aluminum body material
-- **[blank]**: trailering with harness
+- : trailering with harness
 - **Paint Type**: badging
 - **Grille**: black w/body-colour surround grille
 
@@ -1427,7 +1413,7 @@ Lighting, Visibility and Instrumentation Features:
 - **Variable IP Lighting**: variable instrument panel lighting
 - **Display Type**: analog display
 - **Tachometer**: tachometer
-- **Voltmeter**: voltmeter
+- **Voltometer**: voltmeter
 - **Compass**: compass
 - **Exterior Temp**: outside-temperature display
 
@@ -1437,15 +1423,70 @@ Page 4 of 6
 
 <!-- PAGE BREAK -->
 
-- **Low Tire Pressure Warning**: tire specific low-tire-pressure warning<br>- **Trip Computer**: trip computer<br>- **Trip Odometer**: trip odometer<br>- **Forward Collision Alert**: forward collision<br>- **Oil Pressure Gauge**: oil pressure gauge<br>- **Water Temp Gauge**: water temp. gauge<br>- **Inclinometer**: inclinometer<br>- **Transmission Oil Temp Gauge**: transmission oil temp. gauge<br>- **Clock**: in-radio display clock<br>- **Systems Monitor**: systems monitor<br>- **Check Control**: redundant digital speedometer<br>- **Rear Vision Camera**: rear vision camera<br>- **Oil Pressure Warning**: oil-pressure warning<br>- **Water Temp Warning**: water-temp. warning<br>- **Battery Warning**: battery warning<br>- **Lights On Warning**: lights-on warning<br>- **Key in Ignition Warning**: key-in-ignition warning<br>- **Low Fuel Warning**: low-fuel warning<br>- **Bulb Failure Warning**: bulb-failure warning<br>- **Door Ajar Warning**: door-ajar warning<br>- **Brake Fluid Warning**: brake-fluid warning
+- **Low Tire Pressure Warning**: tire specific low-tire-pressure warning
+- **Trip Computer**: trip computer
+- **Trip Odometer**: trip odometer
+- **Forward Collision Alert**: forward collision
+- **Oil Pressure Gauge**: oil pressure gauge
+- **Water Temp Gauge**: water temp. gauge
+- **Inclinometer**: inclinometer
+- **Transmission Oil Temp Gauge**: transmission oil temp. gauge
+- **Clock**: in-radio display clock
+- **Systems Monitor**: systems monitor
+- **Check Control**: redundant digital speedometer
+- **Rear Vision Camera**: rear vision camera
+- **Oil Pressure Warning**: oil-pressure warning
+- **Water Temp Warning**: water-temp. warning
+- **Battery Warning**: battery warning
+- **Lights On Warning**: lights-on warning
+- **Key in Ignition Warning**: key-in-ignition warning
+- **Low Fuel Warning**: low-fuel warning
+- **Bulb Failure Warning**: bulb-failure warning
+- **Door Ajar Warning**: door-ajar warning
+- **Brake Fluid Warning**: brake-fluid warning
 
-## Safety And Security
+**Safety And Security**:
+- **ABS**: four-wheel ABS brakes
+- **Number of ABS Channels**: 4 ABS channels
+- **Brake Assistance**: brake assist
+- **Brake Type**: four-wheel disc brakes
+- **Vented Disc Brakes**: front and rear ventilated disc brakes
+- **Daytime Running Lights**: daytime running lights
+- **Spare Tire Type**: full-size spare tire
+- **Spare Tire Mount**: underbody mounted spare tire w/crankdown
+- **Driver Front Impact Airbag**: driver and passenger front-impact airbags
+- **Driver Side Airbag**: seat-mounted driver and passenger side-impact airbags
+- **Overhead Airbag**: Safety Canopy System curtain 1st and 2nd row overhead airbag
+- **Occupancy Sensor**: front passenger airbag occupancy sensor
+- **Height Adjustable Seatbelts**: height adjustable front seatbelts
+- **Seatbelt Pretensioners**: front seatbelt pre-tensioners
+- **3Point Rear Centre Seatbelt**: 3 point rear centre seatbelt
+- **Side Impact Bars**: side-impact bars
+- **Perimeter Under Vehicle Lights**: remote activated perimeter/approach lights
+- **Tailgate/Rear Door Lock Type**: tailgate/rear door lock included with power door locks
+- **Rear Child Safety Locks**: rear child safety locks
+- **Ignition Disable**: SecuriLock immobilizer
+- **Security System**: security system
+- **Panic Alarm**: panic alarm
+- **Electronic Stability**: electronic stability stability control with anti-roll
+- **Traction Control**: ABS and driveline traction control
+- **Front and Rear Headrests**: manual adjustable front head restraints with tilt
+- **Rear Headrest Control**: 3 rear head restraints
 
-- **ABS**: four-wheel ABS brakes<br>- **Number of ABS Channels**: 4 ABS channels<br>- **Brake Assistance**: brake assist<br>- **Brake Type**: four-wheel disc brakes<br>- **Vented Disc Brakes**: front and rear ventilated disc brakes<br>- **Daytime Running Lights**: daytime running lights<br>- **Spare Tire Type**: full-size spare tire<br>- **Spare Tire Mount**: underbody mounted spare tire w/crankdown<br>- **Driver Front Impact Airbag**: driver and passenger front-impact airbags<br>- **Driver Side Airbag**: seat-mounted driver and passenger side-impact airbags<br>- **Overhead Airbag**: Safety Canopy System curtain 1st and 2nd row overhead airbag<br>- **Occupancy Sensor**: front passenger airbag occupancy sensor<br>- **Height Adjustable Seatbelts**: height adjustable front seatbelts<br>- **Seatbelt Pretensioners**: front seatbelt pre-tensioners<br>- **3Point Rear Centre Seatbelt**: 3 point rear centre seatbelt<br>- **Side Impact Bars**: side-impact bars<br>- **Perimeter Under Vehicle Lights**: remote activated perimeter/approach lights<br>- **Tailgate/Rear Door Lock Type**: tailgate/rear door lock included with power door locks<br>- **Rear Child Safety Locks**: rear child safety locks<br>- **Ignition Disable**: SecuriLock immobilizer<br>- **Security System**: security system<br>- **Panic Alarm**: panic alarm<br>- **Electronic Stability**: electronic stability stability control with anti-roll<br>- **Traction Control**: ABS and driveline traction control<br>- **Front and Rear Headrests**: manual adjustable front head restraints with tilt<br>- **Rear Headrest Control**: 3 rear head restraints
-
-## Seats And Trim
-
-- **Seating Capacity**: max. seating capacity of 5<br>- **Front Bucket Seats**: front bucket seats<br>- **Number of Driver Seat Adjustments**: 4-way driver and passenger seat adjustments<br>- **Reclining Driver Seat**: manual reclining driver and passenger seats<br>- **Driver Lumbar**: manual driver and passenger lumbar support<br>- **Driver Fore/Aft**: manual driver and passenger fore/aft adjustment<br>- **Front Centre Armrest Storage**: front centre armrest<br>- **Rear Seat Type**: rear 60-40 split-bench seat<br>- **Rear Folding Position**: rear seat fold-up cushion<br>- **Leather Upholstery**: cloth front and rear seat upholstery<br>- **Headliner Material**: full cloth headliner<br>- **Floor Covering**: full carpet floor covering<br>- **Cabback Insulator**: cabback insulator
+**Seats And Trim**:
+- **Seating Capacity**: max. seating capacity of 5
+- **Front Bucket Seats**: front bucket seats
+- **Number of Driver Seat Adjustments**: 4-way driver and passenger seat adjustments
+- **Reclining Driver Seat**: manual reclining driver and passenger seats
+- **Driver Lumbar**: manual driver and passenger lumbar support
+- **Driver Fore/Aft**: manual driver and passenger fore/aft adjustment
+- **Front Centre Armrest Storage**: front centre armrest
+- **Rear Seat Type**: rear 60-40 split-bench seat
+- **Rear Folding Position**: rear seat fold-up cushion
+- **Leather Upholstery**: cloth front and rear seat upholstery
+- **Headliner Material**: full cloth headliner
+- **Floor Covering**: full carpet floor covering
+- **Cabback Insulator**: cabback insulator
 
 Printed On 05/13/2019 01:36 PM
 
@@ -1453,12 +1494,10 @@ Page 5 of 6
 
 <!-- PAGE BREAK -->
 
-- **Shift Knob Trim**: urethane shift knob
-- **Floor Mats**: carpet front and rear floor mats
-- **Interior Accents**: chrome interior accents
+- **Shift Knob Trim**: urethane shift knob<br>- **Floor Mats**: carpet front and rear floor mats<br>- **Interior Accents**: chrome interior accents
 
-- **Standard Engine**:
-  Engine  325-hp, 2.7-liter V-6 (regular gas)
+Standard Engine:
+Engine  325-hp, 2.7-liter V-6 (regular gas)
 
 Standard Transmission:
 Transmission 10-speed automatic w/ OD and PowerShift automatic
@@ -1473,7 +1512,7 @@ Page 6 of 6
 
 **Open-End (Equity) Lease Rate Quote**
 
-**Quote No: 4270875**
+Quote No: 4270875
 
 - **Prepared For**: Hidalgo County<br>Sample, Jane
 - **Date**: 05/13/2019
@@ -1487,8 +1526,6 @@ Page 6 of 6
 - **Term**: 60
 - **State**: TX
 - **Customer#**: 959468
-
-All language and acknowledgments contained in the signed quote apply to all vehicles that are ordered under this signed quote.
 
 <table>
 <tr><td>$ 23,856.35</td><td>Capitalized Price of Vehicle<sup>1</sup></td></tr>
@@ -1520,6 +1557,8 @@ All language and acknowledgments contained in the signed quote apply to all vehi
 <tr><td>$ 400.00</td><td>Service Charge Due at Lease Termination</td></tr>
 </table>
 
+**All language and acknowledgments contained in the signed quote apply to all vehicles that are ordered under this signed quote.**
+
 **Order Information**
 
 **Driver Name**
@@ -1542,7 +1581,10 @@ OverMileage Charge $ 0.0450 Per Mile
 
 **State**
 
-Quote based on estimated annual mileage of 10,000 (Current market and vehicle conditions may also affect value of vehicle) (Quote is Subject to Customer's Credit Approval) Notes
+Quote based on estimated annual mileage of 10,000
+(Current market and vehicle conditions may also affect value of vehicle)
+(Quote is Subject to Customer's Credit Approval)
+Notes
 
 Enterprise FM Trust will be the owner of the vehicle covered by this Quote. Enterprise FM Trust (not Enterprise Fleet Management) will be the Lessor of such vehicle under the Master Open - End (Equity) Lease Agreement and shall have all rights and obligations of the Lessor under the Master Open - End (Equity) Lease Agreement with respect to such vehicle.
 
@@ -1554,8 +1596,11 @@ Lessee hereby authorizes this vehicle order, agrees to lease the vehicle on the 
 **BY** **TITLE** **DATE**
 
 * INDICATES ITEMS TO BE BILLED ON DELIVERY.
+
 <sup>1</sup> Capitalized Price of Vehicle May be Adjusted to Reflect Final Manufacturer's Invoice. Lessee Hereby Assigns to Lessor any Manufacturer Rebates And/Or Manufacturer Incentives Intended for the Lessee, Which Rebates And/Or Incentives Have Been Used By Lessor to Reduce the Capitalized Price of the Vehicle.
+
 <sup>2</sup> Monthly Lease Charge Will Be Adjusted to Reflect the Interest Rate on the Delivery Date (Subject to a Floor).
+
 <sup>3</sup> The inclusion herein of references to maintenance fees/services are solely for the administrative convenience of Lessee. Notwithstanding the inclusion of such references in this [Invoice/Schedule/Quote], all such maintenance services are to be performed by Enterprise Fleet Management, Inc., and all such maintenance fees are payable by Lessee solely for the account of Enterprise Fleet Management, Inc., pursuant to that certain separate [Maintenance Agreement] entered into by and between Lessee and Enterprise Fleet Management, Inc.; provided that such maintenance fees are being billed by Enterprise FM Trust, and are payable at the direction of Enterprise FM Trust, solely as an authorized agent for collection on behalf of Enterprise Fleet Management, Inc.
 
 Printed On 05/13/2019 01:29 PM
@@ -1568,11 +1613,11 @@ Page 1 of 5
 
 [logo: FLEET MANAGEMENT]
 
-# **Open-End (Equity) Lease Rate Quote**
+**Open-End (Equity) Lease Rate Quote**
 
-**Quote No: 4270875**
+Quote No: 4270875
 
-**Other Totals**
+## Other Totals
 
 <table>
 <tr><td>Description</td><td>(B)illed or (C)apped</td><td>Price</td></tr>
@@ -1657,7 +1702,6 @@ Page 3 of 5
 **CONFIGURED FEATURES:**
 
 Body Exterior Features:
-
   - **Number Of Doors**: 4
   - **Rear Driver Door**: reverse opening rear passenger doors
   - **Rear Cargo Door Type**: tailgate
@@ -1670,7 +1714,6 @@ Body Exterior Features:
   - **Grille**: chrome grille
 
 Convenience Features:
-
   - **Air Conditioning**: manual air conditioning
   - **Cruise Control**: cruise control with steering wheel controls
   - **Power Windows**: power windows with driver 1-touch down
@@ -1692,7 +1735,6 @@ Convenience Features:
   - **Power Accessory Outlet**: 2 12V DC power outlets
 
 Entertainment Features:
-
   - **radio**: AM/FM stereo with seek-scan
   - **Radio Data System**: radio data system
   - **Speakers**: 12 speakers
@@ -1701,7 +1743,6 @@ Entertainment Features:
   - **Antenna**: integrated roof antenna
 
 Lighting, Visibility and Instrumentation Features:
-
   - **Headlamp Type**: delay-off aero-composite halogen headlamps
   - **Cab Clearance Lights**: cargo bed light
   - **Front Wipers**: variable intermittent wipers
@@ -1732,31 +1773,30 @@ Page 4 of 5
 
 - **Key in Ignition Warning**: key-in-ignition warning<br>- **Low Fuel Warning**: low-fuel warning<br>- **Low Washer Fluid Warning**: low-washer-fluid warning<br>- **Door Ajar Warning**: door-ajar warning<br>- **Brake Fluid Warning**: brake-fluid warning<br>- **Turn Signal On Warning**: turn-signal-on warning<br>- **Transmission Fluid Temperature Warning**: transmission-fluid-temperature w
 
-Safety And Security:
+**Safety And Security:**
+- **ABS**: four-wheel ABS brakes
+- **Number of ABS Channels**: 4 ABS channels
+- **Brake Type**: four-wheel disc brakes
+- **Vented Disc Brakes**: front ventilated disc brakes
+- **Daytime Running Lights**: daytime running lights
+- **Spare Tire Type**: compact spare tire
+- **Spare Tire Mount**: underbody mounted spare tire w/crankdown
+- **Driver Front Impact Airbag**: driver and passenger front-impact airbags
+- **Driver Side Airbag**: seat-mounted driver and passenger side-impact airbags
+- **Overhead Airbag**: curtain 1st and 2nd row overhead airbag
+- **Occupancy Sensor**: front passenger airbag occupancy sensor
+- **Height Adjustable Seatbelts**: height adjustable front seatbelts
+- **Seatbelt Pretensioners**: front seatbelt pre-tensioners
+- **Side Impact Bars**: side-impact bars
+- **Tailgate/Rear Door Lock Type**: manual tailgate/rear door lock
+- **Ignition Disable**: PASS-Key III+ immobilizer
+- **Security System**: security system
+- **Panic Alarm**: panic alarm
+- **Electronic Stability**: StabiliTrak w/Proactive Roll Avoidance electronic stability stability control with anti-roll
+- **Traction Control**: ABS and driveline traction control
+- **Front and Rear Headrests**: manual adjustable front head restraints
 
-  - **ABS**: four-wheel ABS brakes
-  - **Number of ABS Channels**: 4 ABS channels
-  - **Brake Type**: four-wheel disc brakes
-  - **Vented Disc Brakes**: front ventilated disc brakes
-  - **Daytime Running Lights**: daytime running lights
-  - **Spare Tire Type**: compact spare tire
-  - **Spare Tire Mount**: underbody mounted spare tire w/crankdown
-  - **Driver Front Impact Airbag**: driver and passenger front-impact airbags
-  - **Driver Side Airbag**: seat-mounted driver and passenger side-impact airbags
-  - **Overhead Airbag**: curtain 1st and 2nd row overhead airbag
-  - **Occupancy Sensor**: front passenger airbag occupancy sensor
-  - **Height Adjustable Seatbelts**: height adjustable front seatbelts
-  - **Seatbelt Pretensioners**: front seatbelt pre-tensioners
-  - **Side Impact Bars**: side-impact bars
-  - **Tailgate/Rear Door Lock Type**: manual tailgate/rear door lock
-  - **Ignition Disable**: PASS-Key III+ immobilizer
-  - **Security System**: security system
-  - **Panic Alarm**: panic alarm
-  - **Electronic Stability**: StabiliTrak w/Proactive Roll Avoidance electronic stability stability control with anti-roll
-  - **Traction Control**: ABS and driveline traction control
-  - **Front and Rear Headrests**: manual adjustable front head restraints
-
-Seats And Trim:
+**Seats And Trim**:
   - **Seating Capacity**: max. seating capacity of 2
   - **Front Bucket Seats**: front bucket seats
   - **Number of Driver Seat Adjustments**: 6-way driver and passenger seat adjustments
@@ -1770,11 +1810,11 @@ Seats And Trim:
   - **Cabback Insulator**: cabback insulator
   - **Shift Knob Trim**: urethane shift knob
 
-- **Standard Engine**: 
-  Engine  200-hp, 2.5-liter I-4 (regular gas)
+Standard Engine:
+Engine  200-hp, 2.5-liter I-4 (regular gas)
 
 Standard Transmission:
-- Transmission  6-speed automatic w/ OD and auto-manual
+Transmission  6-speed automatic w/ OD and auto-manual
 
 Printed On 05/13/2019 01:29 PM
 
@@ -1786,7 +1826,7 @@ Warning
 
 [logo: enterprise FLEET MANAGEMENT]
 
-# Open-End (Equity) Lease Rate Quote
+# **Open-End (Equity) Lease Rate Quote**
 
 Quote No: 4273690
 
@@ -1805,36 +1845,36 @@ Quote No: 4273690
 - **AE/AM**: 0AB/CD0
 
 <table>
-<tr><td>$ 27,561.63</td><td></td><td>Capitalized Price of Vehicle<sup>1</sup></td><td>All langua apply to a</td></tr>
-<tr><td>$ 0.00</td><td>*</td><td>License and Certain Other Charges 6.2500% State TX</td><td></td></tr>
-<tr><td>$ 200.00</td><td>*</td><td>Initial License Fee</td><td></td></tr>
-<tr><td>$ 150.00</td><td>*</td><td>Registration Fee</td><td>Order Inf</td></tr>
-<tr><td>$ 0.00</td><td></td><td>Other:Courtesy Delivery Fee</td><td>Driver</td></tr>
-<tr><td>$ 0.00</td><td></td><td>Capitalized Price Reduction</td><td>Exterior</td></tr>
-<tr><td>$ 0.00</td><td></td><td>Tax on Capitalized Price Reduction</td><td>Interior</td></tr>
-<tr><td>$ 0.00</td><td></td><td>Gain Applied From Prior Unit</td><td>Lic. Plat</td></tr>
-<tr><td>$ 0.00</td><td>*</td><td>Tax on Gain On Prior</td><td></td></tr>
-<tr><td>$ 0.00</td><td>*</td><td>Security Deposit</td><td></td></tr>
-<tr><td>$ 0.00</td><td>*</td><td>Tax on Incentive( Taxable Incentive Total : $0.00 )</td><td></td></tr>
-<tr><td>$ 27,561.63</td><td></td><td>Total Capitalized Amount (Delivered Price)</td><td></td></tr>
-<tr><td>$ 358.30</td><td></td><td>Depreciation Reserve @ 1.3000%</td><td></td></tr>
-<tr><td>$ 107.12</td><td></td><td colspan="2">Monthly Lease Charge (Based on Interest Rate - Subject to a Floor)</td></tr>
-<tr><td colspan="2">$ 465.42</td><td>Total Monthly Rental Excluding Additional Services</td><td></td></tr>
-<tr><td></td><td></td><td>Additional Fleet Management</td><td></td></tr>
-<tr><td></td><td></td><td>Master Policy Enrollment Fees</td><td></td></tr>
-<tr><td colspan="2">$ 0.00</td><td>Commercial Automobile Liability Enrollment</td><td></td></tr>
-<tr><td></td><td></td><td>Liability Limit $0.00</td><td></td></tr>
-<tr><td colspan="2">$ 0.00</td><td>Physical Damage Management</td><td></td></tr>
-<tr><td colspan="2">$ 35.44</td><td>Full Maintenance Program<sup>3</sup> Contract Miles 50,000</td><td></td></tr>
-<tr><td colspan="2"></td><td>Incl: # Brake Sets (1 set = 1 Axle) 1</td><td></td></tr>
-<tr><td>$ 35.44</td><td></td><td>Additional Services SubTotal</td><td></td></tr>
+<tr><td>$ 27,561.63</td><td>Capitalized Price of Vehicle<sup>1</sup></td><td>All language does not apply to a</td></tr>
+<tr><td>$ 0.00 *</td><td>License and Certain Other Charges 6.2500% State TX</td><td></td></tr>
+<tr><td>$ 200.00 *</td><td>Initial License Fee</td><td></td></tr>
+<tr><td>$ 150.00 *</td><td>Registration Fee</td><td>Order Info</td></tr>
+<tr><td>$ 0.00</td><td>Other:Courtesy Delivery Fee</td><td>Driver</td></tr>
+<tr><td>$ 0.00</td><td>Capitalized Price Reduction</td><td>Exterior</td></tr>
+<tr><td>$ 0.00</td><td>Tax on Capitalized Price Reduction</td><td>Interior</td></tr>
+<tr><td>$ 0.00</td><td>Gain Applied From Prior Unit</td><td>Lic. Plate</td></tr>
+<tr><td>$ 0.00 *</td><td>Tax on Gain On Prior</td><td></td></tr>
+<tr><td>$ 0.00 *</td><td>Security Deposit</td><td></td></tr>
+<tr><td>$ 0.00 *</td><td>Tax on Incentive( Taxable Incentive Total : $0.00 )</td><td></td></tr>
+<tr><td>$ 27,561.63</td><td>Total Capitalized Amount (Delivered Price)</td><td></td></tr>
+<tr><td>$ 358.30</td><td>Depreciation Reserve @ 1.3000%</td><td></td></tr>
+<tr><td>$ 107.12</td><td colspan="2">Monthly Lease Charge (Based on Interest Rate - Subject to a Floor)<sup>2</sup></td></tr>
+<tr><td>$ 465.42</td><td>Total Monthly Rental Excluding Additional Services</td><td></td></tr>
+<tr><td></td><td>Additional Fleet Management</td><td></td></tr>
+<tr><td></td><td>Master Policy Enrollment Fees</td><td></td></tr>
+<tr><td>$ 0.00</td><td>Commercial Automobile Liability Enrollment</td><td></td></tr>
+<tr><td></td><td>Liability Limit <u>$0.00</u></td><td></td></tr>
+<tr><td>$ 0.00</td><td>Physical Damage Management</td><td>Co</td></tr>
+<tr><td>$ 35.44</td><td>Full Maintenance Program<sup>3</sup> Contract Miles <u>50,000</u></td><td>C</td></tr>
+<tr><td></td><td>Incl: # Brake Sets (1 set = 1 Axle) <u>1</u></td><td># T</td></tr>
 </table>
 
 <table>
-<tr><td>$ 0.00</td><td>Use Tax 0.0000% State</td></tr>
-<tr><td>$ 500.86</td><td>Total Monthly Rental Including Additional Services</td></tr>
-<tr><td>$ 6,063.63</td><td>Reduced Book Value at 60 Months</td></tr>
-<tr><td>$ 400.00</td><td>Service Charge Due at Lease Termination</td></tr>
+<tr><td>$ 35.44</td><td>Additional Services SubTotal</td><td></td></tr>
+<tr><td>$ 0.00</td><td>Use Tax 0.0000%</td><td>State</td></tr>
+<tr><td>$ 500.86</td><td>Total Monthly Rental Including Additional Services</td><td></td></tr>
+<tr><td>$ 6,063.63</td><td>Reduced Book Value at 60 Months</td><td></td></tr>
+<tr><td>$ 400.00</td><td>Service Charge Due at Lease Termination</td><td></td></tr>
 </table>
 
 **Order Information**
@@ -1845,30 +1885,24 @@ Quote No: 4273690
 - **Lic. Plate Type**: Exempt
 - **GVWR**: 0
 
-| | | |
-|---|---|---|
-| $ 0.00 | Use Tax 0.0000% | **State** |
-| **$ 500.86** | **Total Monthly Rental Including Additional Services** | |
-| $ 6,063.63 | Reduced Book Value at 60 Months | |
-| $ 400.00 | Service Charge Due at Lease Termination | |
+- $ 0.00 Use Tax 0.0000% **State**
+- **$ 500.86** **Total Monthly Rental Including Additional Services**
+- $ 6,063.63 Reduced Book Value at 60 Months
+- $ 400.00 Service Charge Due at Lease Termination
 
 Quote based on estimated annual mileage of 10,000 (Current market and vehicle conditions may also affect value of vehicle) (Quote is Subject to Customer's Credit Approval) Notes
 
 Enterprise FM Trust will be the owner of the vehicle covered by this Quote. Enterprise FM Trust (not Enterprise Fleet Management) will be the Lessor of such vehicle under the Master Open - End (Equity) Lease Agreement and shall have all rights and obligations of the Lessor under the Master Open - End (Equity) Lease Agreement with respect to such vehicle.
 
 ***ALL TAX AND LICENSE FEES TO BE BILLED TO LESSEE AS THEY OCCUR.***
+
 Lessee hereby authorizes this vehicle order, agrees to lease the vehicle on the terms set forth herein and in the Master Equity Lease Agreement and agrees that Lessor shall have the right to collect damages in the event Lessee fails or refuses to accept delivery of the ordered vehicle. Lessee certifies that it intends that more than 50% of the use of the vehicle is to be in a trade or business of the Lessee.
 
 **LESSEE** Hidalgo County
-**BY**                                                    **TITLE**                                                    **DATE**
+**BY** **TITLE** **DATE**
 
 * INDICATES ITEMS TO BE BILLED ON DELIVERY.
-
-<sup>1</sup> Capitalized Price of Vehicle May be Adjusted to Reflect Final Manufacturer's Invoice. Lessee Hereby Assigns to Lessor any Manufacturer Rebates And/Or Manufacturer Incentives Intended for the Lessee, Which Rebates And/Or Incentives Have Been Used By Lessor to Reduce the Capitalized Price of the Vehicle.
-
-<sup>2</sup> Monthly Lease Charge Will Be Adjusted to Reflect the Interest Rate on the Delivery Date (Subject to a Floor).
-
-<sup>3</sup> The inclusion herein of references to maintenance fees/services is solely for the administrative convenience of Lessee. Notwithstanding the inclusion of such references in this [Invoice/Schedule/Quote], all such maintenance services are to be performed by Enterprise Fleet Management, Inc., and all such maintenance fees are payable by Lessee solely for the account of Enterprise Fleet Management, Inc., pursuant to that certain separate [Maintenance Agreement] entered into by and between Lessee and Enterprise Fleet Management, Inc.; provided that such maintenance fees are being billed by Enterprise FM Trust, and are payable at the direction of Enterprise FM Trust, solely as an authorized agent for collection on behalf of Enterprise Fleet Management, Inc.
+<sup>1</sup> Capitalized Price of Vehicle May be Adjusted to Reflect Final Manufacturer's Invoice. Lessee Hereby Assigns to Lessor any Manufacturer Rebates And/Or Manufacturer Incentives Intended for the Lessee, Which Rebates And/Or Incentives Have Been Used By Lessor to Reduce the Capitalized Price of the Vehicle. <sup>2</sup> Monthly Lease Charge Will Be Adjusted to Reflect the Interest Rate on the Delivery Date (Subject to a Floor). <sup>3</sup> The inclusion herein of references to maintenance fees/services are solely for the administrative convenience of Lessee. Notwithstanding the inclusion of such references in this [Invoice/Schedule/Quote], all such maintenance services are to be performed by Enterprise Fleet Management, Inc., and all such maintenance fees are payable by Lessee solely for the account of Enterprise Fleet Management, Inc., pursuant to that certain separate [Maintenance Agreement] entered into by and between Lessee and Enterprise Fleet Management, Inc.; provided that such maintenance fees are being billed by Enterprise FM Trust, and are payable at the direction of Enterprise FM Trust, solely as an authorized agent for collection on behalf of Enterprise Fleet Management, Inc.
 
 Printed On 05/13/2019 01:33 PM
 
@@ -1876,10 +1910,7 @@ Page 1 of 5
 
 age and acknowledgments contained in the signed quote all vehicles that are ordered under this signed quote.
 
-- **Comp/Coll Deductible**: 0 / 0
-- **OverMileage Charge**: $ 0.0450 Per Mile
-- **Tires**: 0
-- **Loaner Vehicle**: Not Included
+- **Comp/Coll Deductible**: 0 / 0<br>- **OverMileage Charge**: $ 0.0450 Per Mile<br>- **Tires**: 0<br>Loaner Vehicle Not Included
 
 <!-- PAGE BREAK -->
 
@@ -1908,13 +1939,14 @@ Page 2 of 5
 
 [logo: enterprise FLEET MANAGEMENT]
 
-# Open-End (Equity) Lease Rate Quote
+**Open-End (Equity) Lease Rate Quote**
 
 Quote No: 4273690
 
 **VEHICLE INFORMATION:**
 
-- **2018 Chevrolet Express 2500 Work Van Rear-wheel Drive Cargo Van - US Series ID**: CG23405
+2018 Chevrolet Express 2500 Work Van Rear-wheel Drive Cargo Van - US
+Series ID: CG23405
 
 **Pricing Summary:**
 
@@ -1937,7 +1969,7 @@ Quote No: 4273690
 <tr><td>CODE</td><td>DESCRIPTION</td><td>INVOICE</td><td>MSRP</td></tr>
 <tr><td>1WT</td><td>Preferred Equipment Group 1WT</td><td>NC</td><td>NC</td></tr>
 <tr><td>8E1</td><td>SEO: 3-Gallons Additional Fuel</td><td>$ 16.38</td><td>$ 18.00</td></tr>
-<tr><td>93W_01</td><td>(0 l) Medium Pewter w/Vinyl Seat Trim</td><td>NC</td><td>NC</td></tr>
+<tr><td>93W_01</td><td>(0 I) Medium Pewter w/Vinyl Seat Trim</td><td>NC</td><td>NC</td></tr>
 <tr><td>A12</td><td>Fixed Rear Door Window Glass</td><td>Included</td><td>Included</td></tr>
 <tr><td>AR7</td><td>Front Reclining High-Back Bucket Seats</td><td>Included</td><td>Included</td></tr>
 <tr><td>ATG</td><td>Remote Keyless Entry</td><td>$ 154.70</td><td>$ 170.00</td></tr>
@@ -2048,7 +2080,8 @@ Page 4 of 5
 
 - **Lights On Warning**: lights-on warning<br>- **Key in Ignition Warning**: key-in-ignition warning<br>- **Low Fuel Warning**: low-fuel warning
 
-Safety And Security:
+**Safety And Security:**
+
   - **ABS**: four-wheel ABS brakes
   - **Number of ABS Channels**: 4 ABS channels
   - **Brake Type**: four-wheel disc brakes
@@ -2071,7 +2104,8 @@ Safety And Security:
   - **Traction Control**: ABS and driveline traction control
   - **Front and Rear Headrests**: fixed front head restraints
 
-Seats And Trim:
+**Seats And Trim:**
+
   - **Seating Capacity**: max. seating capacity of 2
   - **Front Bucket Seats**: front bucket seats
   - **Number of Driver Seat Adjustments**: 4-way driver and passenger seat adjustments
@@ -2088,14 +2122,16 @@ Seats And Trim:
   - **Cargo Tie Downs**: cargo tie-downs
   - **Cargo Light**: cargo light
 
-Standard Engine:
+**Standard Engine:**
+
   - **Engine**: 276-hp, 4.3-liter V-6 (regular gas)
 
-Standard Transmission:
+**Standard Transmission:**
+
   - **Transmission**: 8-speed automatic w/ OD and auto-manual
 
 Printed On 05/13/2019 01:33 PM
 
 Page 5 of 5
 
-<!-- doc_id=parse-01m7rv0p2h2p7wddh5n5k772jz -->
+<!-- doc_id=parse-01mad4rddw6c8sqsczndzyqq9j -->

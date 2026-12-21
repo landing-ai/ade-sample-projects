@@ -27,9 +27,8 @@
       "occurrence": 0
     },
     {
-      "path": "part_ii_amt.line_5_exemption",
-      "label": "Exemption (line 5)",
-      "occurrence": 0
+      "path": "part_i_amti.line_2a_taxes_or_standard_deduction",
+      "label": "Taxes or standard deduction (line 2a)"
     },
     {
       "path": "part_ii_amt.line_10_regular_tax",
@@ -59,13 +58,22 @@
       "path": "runs/dpt-3-pro-20261111/extract-20261111",
       "pages": 2,
       "service_tier": "standard",
-      "parse_credits": 5.1,
-      "extract_credits": 3.8
+      "parse_credits": 4.0,
+      "extract_credits": 3.0
     },
     {
       "parse_model": "dpt-3-verity-20261111",
       "extract_model": "extract-20261111",
       "path": "runs/dpt-3-verity-20261111/extract-20261111",
+      "pages": 2,
+      "service_tier": "standard",
+      "parse_credits": 1.8,
+      "extract_credits": 3.5
+    },
+    {
+      "parse_model": "dpt-3-verity-20261125",
+      "extract_model": "extract-20261111",
+      "path": "runs/dpt-3-verity-20261125/extract-20261111",
       "pages": 2,
       "service_tier": "standard",
       "parse_credits": 1.8,

@@ -295,8 +295,8 @@
     "account_number": {
       "ranges": [
         {
-          "end": 312,
-          "start": 302
+          "end": 307,
+          "start": 297
         }
       ],
       "value": "1234567890"
@@ -304,12 +304,12 @@
     "analysis_result": {
       "ranges": [
         {
-          "end": 660,
-          "start": 652
+          "end": 655,
+          "start": 647
         },
         {
-          "end": 4133,
-          "start": 3954
+          "end": 4041,
+          "start": 3862
         }
       ],
       "value": "shortage"
@@ -319,8 +319,8 @@
         "current_annual_amount": {
           "ranges": [
             {
-              "end": 2509,
-              "start": 2500
+              "end": 2517,
+              "start": 2508
             }
           ],
           "value": 4980.16
@@ -328,8 +328,8 @@
         "new_annual_amount": {
           "ranges": [
             {
-              "end": 2527,
-              "start": 2518
+              "end": 2535,
+              "start": 2526
             }
           ],
           "value": 5293.9
@@ -337,8 +337,8 @@
         "type": {
           "ranges": [
             {
-              "end": 2491,
-              "start": 2483
+              "end": 2499,
+              "start": 2491
             }
           ],
           "value": "City Tax"
@@ -348,8 +348,8 @@
         "current_annual_amount": {
           "ranges": [
             {
-              "end": 2580,
-              "start": 2571
+              "end": 2588,
+              "start": 2579
             }
           ],
           "value": 1319.0
@@ -357,8 +357,8 @@
         "new_annual_amount": {
           "ranges": [
             {
-              "end": 2598,
-              "start": 2589
+              "end": 2606,
+              "start": 2597
             }
           ],
           "value": 1700.0
@@ -366,8 +366,8 @@
         "type": {
           "ranges": [
             {
-              "end": 2562,
-              "start": 2546
+              "end": 2570,
+              "start": 2554
             }
           ],
           "value": "Hazard Insurance"
@@ -377,8 +377,8 @@
     "borrower_name": {
       "ranges": [
         {
-          "end": 204,
-          "start": 194
+          "end": 201,
+          "start": 191
         }
       ],
       "value": "JOHN SMITH"
@@ -386,8 +386,8 @@
     "current_annual_escrow_total": {
       "ranges": [
         {
-          "end": 2648,
-          "start": 2639
+          "end": 2656,
+          "start": 2647
         }
       ],
       "value": 6299.16
@@ -396,8 +396,8 @@
       "anticipated_escrow_balance": {
         "ranges": [
           {
-            "end": 3237,
-            "start": 3228
+            "end": 3283,
+            "start": 3240
           }
         ],
         "value": 2099.81
@@ -405,12 +405,8 @@
       "cushion_months": {
         "ranges": [
           {
-            "end": 3306,
-            "start": 3305
-          },
-          {
-            "end": 3634,
-            "start": 3408
+            "end": 3148,
+            "start": 3147
           }
         ],
         "value": 2
@@ -418,8 +414,8 @@
       "required_minimum_escrow_balance": {
         "ranges": [
           {
-            "end": 3174,
-            "start": 3165
+            "end": 3239,
+            "start": 3191
           }
         ],
         "value": 2914.08
@@ -427,12 +423,8 @@
       "shortage_amount": {
         "ranges": [
           {
-            "end": 3387,
-            "start": 3381
-          },
-          {
-            "end": 4133,
-            "start": 3954
+            "end": 3314,
+            "start": 3308
           }
         ],
         "value": 814.27
@@ -446,8 +438,8 @@
       "interest_on_escrow": {
         "ranges": [
           {
-            "end": 4947,
-            "start": 4942
+            "end": 4855,
+            "start": 4850
           }
         ],
         "value": 13.08
@@ -457,8 +449,8 @@
           "balance_actual": {
             "ranges": [
               {
-                "end": 7760,
-                "start": 7752
+                "end": 7678,
+                "start": 7670
               }
             ],
             "value": 2873.32
@@ -466,8 +458,8 @@
           "balance_estimated": {
             "ranges": [
               {
-                "end": 7743,
-                "start": 7735
+                "end": 7661,
+                "start": 7653
               }
             ],
             "value": 3149.58
@@ -477,11 +469,21 @@
             "value": null
           },
           "differs_from_projection": {
-            "ranges": null,
+            "ranges": [
+              {
+                "end": 7626,
+                "start": 7618
+              }
+            ],
             "value": true
           },
           "estimated_not_yet_happened": {
-            "ranges": null,
+            "ranges": [
+              {
+                "end": 7585,
+                "start": 7577
+              }
+            ],
             "value": false
           },
           "month": {
@@ -499,8 +501,8 @@
           "paid_to_escrow_actual": {
             "ranges": [
               {
-                "end": 7706,
-                "start": 7700
+                "end": 7624,
+                "start": 7618
               }
             ],
             "value": 550.04
@@ -508,8 +510,8 @@
           "paid_to_escrow_estimated": {
             "ranges": [
               {
-                "end": 7691,
-                "start": 7685
+                "end": 7609,
+                "start": 7603
               }
             ],
             "value": 524.93
@@ -519,8 +521,8 @@
           "balance_actual": {
             "ranges": [
               {
-                "end": 7880,
-                "start": 7872
+                "end": 7798,
+                "start": 7790
               }
             ],
             "value": 3436.44
@@ -528,8 +530,8 @@
           "balance_estimated": {
             "ranges": [
               {
-                "end": 7863,
-                "start": 7855
+                "end": 7781,
+                "start": 7773
               }
             ],
             "value": 3674.51
@@ -539,11 +541,21 @@
             "value": null
           },
           "differs_from_projection": {
-            "ranges": null,
+            "ranges": [
+              {
+                "end": 7746,
+                "start": 7738
+              }
+            ],
             "value": true
           },
           "estimated_not_yet_happened": {
-            "ranges": null,
+            "ranges": [
+              {
+                "end": 7705,
+                "start": 7697
+              }
+            ],
             "value": false
           },
           "month": {
@@ -561,8 +573,8 @@
           "paid_to_escrow_actual": {
             "ranges": [
               {
-                "end": 7826,
-                "start": 7820
+                "end": 7744,
+                "start": 7738
               }
             ],
             "value": 563.12
@@ -570,8 +582,8 @@
           "paid_to_escrow_estimated": {
             "ranges": [
               {
-                "end": 7811,
-                "start": 7805
+                "end": 7729,
+                "start": 7723
               }
             ],
             "value": 524.93
@@ -581,8 +593,8 @@
           "balance_actual": {
             "ranges": [
               {
-                "end": 8027,
-                "start": 8019
+                "end": 7945,
+                "start": 7937
               }
             ],
             "value": 1496.4
@@ -590,8 +602,8 @@
           "balance_estimated": {
             "ranges": [
               {
-                "end": 8010,
-                "start": 8002
+                "end": 7928,
+                "start": 7920
               }
             ],
             "value": 1709.36
@@ -599,18 +611,32 @@
           "description": {
             "ranges": [
               {
-                "end": 7928,
-                "start": 7916
+                "end": 7846,
+                "start": 7834
               }
             ],
             "value": "CITY/TWN TAX"
           },
           "differs_from_projection": {
-            "ranges": null,
+            "ranges": [
+              {
+                "end": 7878,
+                "start": 7870
+              },
+              {
+                "end": 7911,
+                "start": 7904
+              }
+            ],
             "value": true
           },
           "estimated_not_yet_happened": {
-            "ranges": null,
+            "ranges": [
+              {
+                "end": 7825,
+                "start": 7817
+              }
+            ],
             "value": false
           },
           "month": {
@@ -620,8 +646,8 @@
           "paid_from_escrow_actual": {
             "ranges": [
               {
-                "end": 7993,
-                "start": 7986
+                "end": 7911,
+                "start": 7904
               }
             ],
             "value": 2490.08
@@ -629,8 +655,8 @@
           "paid_from_escrow_estimated": {
             "ranges": [
               {
-                "end": 7977,
-                "start": 7969
+                "end": 7895,
+                "start": 7887
               }
             ],
             "value": 2490.08
@@ -638,8 +664,8 @@
           "paid_to_escrow_actual": {
             "ranges": [
               {
-                "end": 7958,
-                "start": 7952
+                "end": 7876,
+                "start": 7870
               }
             ],
             "value": 550.04
@@ -647,8 +673,8 @@
           "paid_to_escrow_estimated": {
             "ranges": [
               {
-                "end": 7943,
-                "start": 7937
+                "end": 7861,
+                "start": 7855
               }
             ],
             "value": 524.93
@@ -658,8 +684,8 @@
           "balance_actual": {
             "ranges": [
               {
-                "end": 8147,
-                "start": 8139
+                "end": 8065,
+                "start": 8057
               }
             ],
             "value": 2046.44
@@ -667,8 +693,8 @@
           "balance_estimated": {
             "ranges": [
               {
-                "end": 8130,
-                "start": 8122
+                "end": 8048,
+                "start": 8040
               }
             ],
             "value": 2234.29
@@ -678,11 +704,21 @@
             "value": null
           },
           "differs_from_projection": {
-            "ranges": null,
+            "ranges": [
+              {
+                "end": 8013,
+                "start": 8005
+              }
+            ],
             "value": true
           },
           "estimated_not_yet_happened": {
-            "ranges": null,
+            "ranges": [
+              {
+                "end": 7972,
+                "start": 7964
+              }
+            ],
             "value": false
           },
           "month": {
@@ -700,8 +736,8 @@
           "paid_to_escrow_actual": {
             "ranges": [
               {
-                "end": 8093,
-                "start": 8087
+                "end": 8011,
+                "start": 8005
               }
             ],
             "value": 550.04
@@ -709,8 +745,8 @@
           "paid_to_escrow_estimated": {
             "ranges": [
               {
-                "end": 8078,
-                "start": 8072
+                "end": 7996,
+                "start": 7990
               }
             ],
             "value": 524.93
@@ -720,8 +756,8 @@
           "balance_actual": {
             "ranges": [
               {
-                "end": 8267,
-                "start": 8259
+                "end": 8185,
+                "start": 8177
               }
             ],
             "value": 2596.48
@@ -729,8 +765,8 @@
           "balance_estimated": {
             "ranges": [
               {
-                "end": 8250,
-                "start": 8242
+                "end": 8168,
+                "start": 8160
               }
             ],
             "value": 2759.22
@@ -740,11 +776,21 @@
             "value": null
           },
           "differs_from_projection": {
-            "ranges": null,
+            "ranges": [
+              {
+                "end": 8133,
+                "start": 8125
+              }
+            ],
             "value": true
           },
           "estimated_not_yet_happened": {
-            "ranges": null,
+            "ranges": [
+              {
+                "end": 8092,
+                "start": 8084
+              }
+            ],
             "value": false
           },
           "month": {
@@ -762,8 +808,8 @@
           "paid_to_escrow_actual": {
             "ranges": [
               {
-                "end": 8213,
-                "start": 8207
+                "end": 8131,
+                "start": 8125
               }
             ],
             "value": 550.04
@@ -771,8 +817,8 @@
           "paid_to_escrow_estimated": {
             "ranges": [
               {
-                "end": 8198,
-                "start": 8192
+                "end": 8116,
+                "start": 8110
               }
             ],
             "value": 524.93
@@ -782,8 +828,8 @@
           "balance_actual": {
             "ranges": [
               {
-                "end": 8415,
-                "start": 8407
+                "end": 8333,
+                "start": 8325
               }
             ],
             "value": 1446.52
@@ -791,8 +837,8 @@
           "balance_estimated": {
             "ranges": [
               {
-                "end": 8398,
-                "start": 8390
+                "end": 8316,
+                "start": 8308
               }
             ],
             "value": 1965.15
@@ -800,18 +846,32 @@
           "description": {
             "ranges": [
               {
-                "end": 8314,
-                "start": 8303
+                "end": 8232,
+                "start": 8221
               }
             ],
             "value": "HAZARD INS."
           },
           "differs_from_projection": {
-            "ranges": null,
+            "ranges": [
+              {
+                "end": 8264,
+                "start": 8256
+              },
+              {
+                "end": 8299,
+                "start": 8290
+              }
+            ],
             "value": true
           },
           "estimated_not_yet_happened": {
-            "ranges": null,
+            "ranges": [
+              {
+                "end": 8212,
+                "start": 8204
+              }
+            ],
             "value": false
           },
           "month": {
@@ -821,8 +881,8 @@
           "paid_from_escrow_actual": {
             "ranges": [
               {
-                "end": 8378,
-                "start": 8372
+                "end": 8296,
+                "start": 8290
               }
             ],
             "value": 1700.0
@@ -830,8 +890,8 @@
           "paid_from_escrow_estimated": {
             "ranges": [
               {
-                "end": 8363,
-                "start": 8355
+                "end": 8281,
+                "start": 8273
               }
             ],
             "value": 1319.0
@@ -839,8 +899,8 @@
           "paid_to_escrow_actual": {
             "ranges": [
               {
-                "end": 8344,
-                "start": 8338
+                "end": 8262,
+                "start": 8256
               }
             ],
             "value": 550.04
@@ -848,8 +908,8 @@
           "paid_to_escrow_estimated": {
             "ranges": [
               {
-                "end": 8329,
-                "start": 8323
+                "end": 8247,
+                "start": 8241
               }
             ],
             "value": 524.93
@@ -859,8 +919,8 @@
           "balance_actual": {
             "ranges": [
               {
-                "end": 8535,
-                "start": 8527
+                "end": 8453,
+                "start": 8445
               }
             ],
             "value": 1996.56
@@ -868,8 +928,8 @@
           "balance_estimated": {
             "ranges": [
               {
-                "end": 8518,
-                "start": 8510
+                "end": 8436,
+                "start": 8428
               }
             ],
             "value": 2490.08
@@ -879,11 +939,21 @@
             "value": null
           },
           "differs_from_projection": {
-            "ranges": null,
+            "ranges": [
+              {
+                "end": 8401,
+                "start": 8393
+              }
+            ],
             "value": true
           },
           "estimated_not_yet_happened": {
-            "ranges": null,
+            "ranges": [
+              {
+                "end": 8360,
+                "start": 8352
+              }
+            ],
             "value": false
           },
           "month": {
@@ -901,8 +971,8 @@
           "paid_to_escrow_actual": {
             "ranges": [
               {
-                "end": 8481,
-                "start": 8475
+                "end": 8399,
+                "start": 8393
               }
             ],
             "value": 550.04
@@ -910,8 +980,8 @@
           "paid_to_escrow_estimated": {
             "ranges": [
               {
-                "end": 8466,
-                "start": 8460
+                "end": 8384,
+                "start": 8378
               }
             ],
             "value": 524.93
@@ -921,8 +991,8 @@
           "balance_actual": {
             "ranges": [
               {
-                "end": 8655,
-                "start": 8647
+                "end": 8573,
+                "start": 8565
               }
             ],
             "value": 2546.6
@@ -930,8 +1000,8 @@
           "balance_estimated": {
             "ranges": [
               {
-                "end": 8638,
-                "start": 8630
+                "end": 8556,
+                "start": 8548
               }
             ],
             "value": 3015.01
@@ -941,11 +1011,21 @@
             "value": null
           },
           "differs_from_projection": {
-            "ranges": null,
+            "ranges": [
+              {
+                "end": 8521,
+                "start": 8513
+              }
+            ],
             "value": true
           },
           "estimated_not_yet_happened": {
-            "ranges": null,
+            "ranges": [
+              {
+                "end": 8480,
+                "start": 8472
+              }
+            ],
             "value": false
           },
           "month": {
@@ -963,8 +1043,8 @@
           "paid_to_escrow_actual": {
             "ranges": [
               {
-                "end": 8601,
-                "start": 8595
+                "end": 8519,
+                "start": 8513
               }
             ],
             "value": 550.04
@@ -972,8 +1052,8 @@
           "paid_to_escrow_estimated": {
             "ranges": [
               {
-                "end": 8586,
-                "start": 8580
+                "end": 8504,
+                "start": 8498
               }
             ],
             "value": 524.93
@@ -983,8 +1063,8 @@
           "balance_actual": {
             "ranges": [
               {
-                "end": 8802,
-                "start": 8796
+                "end": 8720,
+                "start": 8714
               }
             ],
             "value": 449.69
@@ -992,8 +1072,8 @@
           "balance_estimated": {
             "ranges": [
               {
-                "end": 8787,
-                "start": 8779
+                "end": 8705,
+                "start": 8697
               }
             ],
             "value": 1049.86
@@ -1001,18 +1081,32 @@
           "description": {
             "ranges": [
               {
-                "end": 8703,
-                "start": 8691
+                "end": 8621,
+                "start": 8609
               }
             ],
             "value": "CITY/TWN TAX"
           },
           "differs_from_projection": {
-            "ranges": null,
+            "ranges": [
+              {
+                "end": 8653,
+                "start": 8645
+              },
+              {
+                "end": 8688,
+                "start": 8679
+              }
+            ],
             "value": true
           },
           "estimated_not_yet_happened": {
-            "ranges": null,
+            "ranges": [
+              {
+                "end": 8600,
+                "start": 8592
+              }
+            ],
             "value": false
           },
           "month": {
@@ -1022,8 +1116,8 @@
           "paid_from_escrow_actual": {
             "ranges": [
               {
-                "end": 8768,
-                "start": 8761
+                "end": 8686,
+                "start": 8679
               }
             ],
             "value": 2646.95
@@ -1031,8 +1125,8 @@
           "paid_from_escrow_estimated": {
             "ranges": [
               {
-                "end": 8752,
-                "start": 8744
+                "end": 8670,
+                "start": 8662
               }
             ],
             "value": 2490.08
@@ -1040,8 +1134,8 @@
           "paid_to_escrow_actual": {
             "ranges": [
               {
-                "end": 8733,
-                "start": 8727
+                "end": 8651,
+                "start": 8645
               }
             ],
             "value": 550.04
@@ -1049,8 +1143,8 @@
           "paid_to_escrow_estimated": {
             "ranges": [
               {
-                "end": 8718,
-                "start": 8712
+                "end": 8636,
+                "start": 8630
               }
             ],
             "value": 524.93
@@ -1060,8 +1154,8 @@
           "balance_actual": {
             "ranges": [
               {
-                "end": 8920,
-                "start": 8914
+                "end": 8838,
+                "start": 8832
               }
             ],
             "value": 999.73
@@ -1069,8 +1163,8 @@
           "balance_estimated": {
             "ranges": [
               {
-                "end": 8905,
-                "start": 8897
+                "end": 8823,
+                "start": 8815
               }
             ],
             "value": 1574.79
@@ -1080,11 +1174,21 @@
             "value": null
           },
           "differs_from_projection": {
-            "ranges": null,
+            "ranges": [
+              {
+                "end": 8788,
+                "start": 8780
+              }
+            ],
             "value": true
           },
           "estimated_not_yet_happened": {
-            "ranges": null,
+            "ranges": [
+              {
+                "end": 8747,
+                "start": 8739
+              }
+            ],
             "value": false
           },
           "month": {
@@ -1102,8 +1206,8 @@
           "paid_to_escrow_actual": {
             "ranges": [
               {
-                "end": 8868,
-                "start": 8862
+                "end": 8786,
+                "start": 8780
               }
             ],
             "value": 550.04
@@ -1111,8 +1215,8 @@
           "paid_to_escrow_estimated": {
             "ranges": [
               {
-                "end": 8853,
-                "start": 8847
+                "end": 8771,
+                "start": 8765
               }
             ],
             "value": 524.93
@@ -1122,8 +1226,8 @@
           "balance_actual": {
             "ranges": [
               {
-                "end": 9040,
-                "start": 9032
+                "end": 8958,
+                "start": 8950
               }
             ],
             "value": 1549.77
@@ -1131,8 +1235,8 @@
           "balance_estimated": {
             "ranges": [
               {
-                "end": 9023,
-                "start": 9015
+                "end": 8941,
+                "start": 8933
               }
             ],
             "value": 2099.72
@@ -1142,11 +1246,21 @@
             "value": null
           },
           "differs_from_projection": {
-            "ranges": null,
+            "ranges": [
+              {
+                "end": 8906,
+                "start": 8898
+              }
+            ],
             "value": true
           },
           "estimated_not_yet_happened": {
-            "ranges": null,
+            "ranges": [
+              {
+                "end": 8865,
+                "start": 8857
+              }
+            ],
             "value": false
           },
           "month": {
@@ -1164,8 +1278,8 @@
           "paid_to_escrow_actual": {
             "ranges": [
               {
-                "end": 8986,
-                "start": 8980
+                "end": 8904,
+                "start": 8898
               }
             ],
             "value": 550.04
@@ -1173,8 +1287,8 @@
           "paid_to_escrow_estimated": {
             "ranges": [
               {
-                "end": 8971,
-                "start": 8965
+                "end": 8889,
+                "start": 8883
               }
             ],
             "value": 524.93
@@ -1184,8 +1298,8 @@
           "balance_actual": {
             "ranges": [
               {
-                "end": 9163,
-                "start": 9155
+                "end": 9081,
+                "start": 9073
               }
             ],
             "value": 2099.81
@@ -1193,8 +1307,8 @@
           "balance_estimated": {
             "ranges": [
               {
-                "end": 9146,
-                "start": 9138
+                "end": 9064,
+                "start": 9056
               }
             ],
             "value": 2624.65
@@ -1204,7 +1318,16 @@
             "value": null
           },
           "differs_from_projection": {
-            "ranges": null,
+            "ranges": [
+              {
+                "end": 9028,
+                "start": 9018
+              },
+              {
+                "end": 9047,
+                "start": 9046
+              }
+            ],
             "value": true
           },
           "estimated_not_yet_happened": {
@@ -1226,8 +1349,8 @@
           "paid_to_escrow_actual": {
             "ranges": [
               {
-                "end": 9106,
-                "start": 9100
+                "end": 9024,
+                "start": 9018
               }
             ],
             "value": 550.04
@@ -1235,8 +1358,8 @@
           "paid_to_escrow_estimated": {
             "ranges": [
               {
-                "end": 9091,
-                "start": 9085
+                "end": 9009,
+                "start": 9003
               }
             ],
             "value": 524.93
@@ -1247,8 +1370,8 @@
     "new_annual_escrow_total": {
       "ranges": [
         {
-          "end": 2666,
-          "start": 2657
+          "end": 2674,
+          "start": 2665
         }
       ],
       "value": 6993.9
@@ -1257,8 +1380,8 @@
       "current_escrow_payment": {
         "ranges": [
           {
-            "end": 1610,
-            "start": 1604
+            "end": 1618,
+            "start": 1612
           }
         ],
         "value": 550.04
@@ -1266,8 +1389,8 @@
       "current_principal_and_interest": {
         "ranges": [
           {
-            "end": 1545,
-            "start": 1539
+            "end": 1553,
+            "start": 1547
           }
         ],
         "value": 798.02
@@ -1275,8 +1398,8 @@
       "current_total_monthly_payment": {
         "ranges": [
           {
-            "end": 1750,
-            "start": 1741
+            "end": 1758,
+            "start": 1749
           }
         ],
         "value": 1348.06
@@ -1288,8 +1411,8 @@
       "monthly_payment_difference": {
         "ranges": [
           {
-            "end": 1839,
-            "start": 1833
+            "end": 1847,
+            "start": 1841
           }
         ],
         "value": 100.65
@@ -1297,8 +1420,8 @@
       "new_escrow_payment": {
         "ranges": [
           {
-            "end": 1626,
-            "start": 1620
+            "end": 1634,
+            "start": 1628
           }
         ],
         "value": 582.83
@@ -1306,8 +1429,8 @@
       "new_principal_and_interest": {
         "ranges": [
           {
-            "end": 1561,
-            "start": 1555
+            "end": 1569,
+            "start": 1563
           }
         ],
         "value": 798.02
@@ -1315,8 +1438,12 @@
       "new_total_monthly_payment": {
         "ranges": [
           {
-            "end": 1768,
-            "start": 1759
+            "end": 1776,
+            "start": 1767
+          },
+          {
+            "end": 1171,
+            "start": 1158
           }
         ],
         "value": 1448.71
@@ -1324,8 +1451,8 @@
       "shortage_or_surplus_payment": {
         "ranges": [
           {
-            "end": 1692,
-            "start": 1687
+            "end": 1700,
+            "start": 1695
           }
         ],
         "value": 67.86
@@ -1335,12 +1462,8 @@
       "anticipated_lowest_balance": {
         "ranges": [
           {
-            "end": 6759,
-            "start": 6753
-          },
-          {
-            "end": 5503,
-            "start": 4909
+            "end": 6678,
+            "start": 6672
           }
         ],
         "value": 351.38
@@ -1348,12 +1471,8 @@
       "low_point_month": {
         "ranges": [
           {
-            "end": 6691,
-            "start": 6683
-          },
-          {
-            "end": 6779,
-            "start": 6768
+            "end": 6610,
+            "start": 6602
           }
         ],
         "value": "2026-07"
@@ -1361,12 +1480,12 @@
       "low_point_required_balance": {
         "ranges": [
           {
-            "end": 6779,
-            "start": 6768
+            "end": 6698,
+            "start": 6687
           },
           {
-            "end": 5503,
-            "start": 4909
+            "end": 5411,
+            "start": 4817
           }
         ],
         "value": 1165.65
@@ -1376,8 +1495,8 @@
           "anticipated_balance": {
             "ranges": [
               {
-                "end": 5930,
-                "start": 5922
+                "end": 5849,
+                "start": 5841
               }
             ],
             "value": 2682.64
@@ -1393,8 +1512,8 @@
           "paid_in": {
             "ranges": [
               {
-                "end": 5900,
-                "start": 5894
+                "end": 5819,
+                "start": 5813
               }
             ],
             "value": 582.83
@@ -1402,8 +1521,8 @@
           "paid_out": {
             "ranges": [
               {
-                "end": 5912,
-                "start": 5909
+                "end": 5831,
+                "start": 5828
               }
             ],
             "value": 0.0
@@ -1411,8 +1530,8 @@
           "required_balance": {
             "ranges": [
               {
-                "end": 5947,
-                "start": 5939
+                "end": 5866,
+                "start": 5858
               }
             ],
             "value": 3496.91
@@ -1422,8 +1541,8 @@
           "anticipated_balance": {
             "ranges": [
               {
-                "end": 6028,
-                "start": 6020
+                "end": 5947,
+                "start": 5939
               }
             ],
             "value": 3265.47
@@ -1439,8 +1558,8 @@
           "paid_in": {
             "ranges": [
               {
-                "end": 5998,
-                "start": 5992
+                "end": 5917,
+                "start": 5911
               }
             ],
             "value": 582.83
@@ -1448,8 +1567,8 @@
           "paid_out": {
             "ranges": [
               {
-                "end": 6010,
-                "start": 6007
+                "end": 5929,
+                "start": 5926
               }
             ],
             "value": 0.0
@@ -1457,8 +1576,8 @@
           "required_balance": {
             "ranges": [
               {
-                "end": 6045,
-                "start": 6037
+                "end": 5964,
+                "start": 5956
               }
             ],
             "value": 4079.74
@@ -1468,8 +1587,8 @@
           "anticipated_balance": {
             "ranges": [
               {
-                "end": 6142,
-                "start": 6134
+                "end": 6061,
+                "start": 6053
               }
             ],
             "value": 1201.35
@@ -1477,8 +1596,8 @@
           "description": {
             "ranges": [
               {
-                "end": 6093,
-                "start": 6081
+                "end": 6012,
+                "start": 6000
               }
             ],
             "value": "CITY/TWN TAX"
@@ -1490,8 +1609,8 @@
           "paid_in": {
             "ranges": [
               {
-                "end": 6108,
-                "start": 6102
+                "end": 6027,
+                "start": 6021
               }
             ],
             "value": 582.83
@@ -1499,8 +1618,8 @@
           "paid_out": {
             "ranges": [
               {
-                "end": 6125,
-                "start": 6117
+                "end": 6044,
+                "start": 6036
               }
             ],
             "value": 2646.95
@@ -1508,8 +1627,8 @@
           "required_balance": {
             "ranges": [
               {
-                "end": 6159,
-                "start": 6151
+                "end": 6078,
+                "start": 6070
               }
             ],
             "value": 2015.62
@@ -1519,8 +1638,8 @@
           "anticipated_balance": {
             "ranges": [
               {
-                "end": 6240,
-                "start": 6232
+                "end": 6159,
+                "start": 6151
               }
             ],
             "value": 1784.18
@@ -1536,8 +1655,8 @@
           "paid_in": {
             "ranges": [
               {
-                "end": 6210,
-                "start": 6204
+                "end": 6129,
+                "start": 6123
               }
             ],
             "value": 582.83
@@ -1545,8 +1664,8 @@
           "paid_out": {
             "ranges": [
               {
-                "end": 6222,
-                "start": 6219
+                "end": 6141,
+                "start": 6138
               }
             ],
             "value": 0.0
@@ -1554,8 +1673,8 @@
           "required_balance": {
             "ranges": [
               {
-                "end": 6257,
-                "start": 6249
+                "end": 6176,
+                "start": 6168
               }
             ],
             "value": 2598.45
@@ -1565,8 +1684,8 @@
           "anticipated_balance": {
             "ranges": [
               {
-                "end": 6338,
-                "start": 6330
+                "end": 6257,
+                "start": 6249
               }
             ],
             "value": 2367.01
@@ -1582,8 +1701,8 @@
           "paid_in": {
             "ranges": [
               {
-                "end": 6308,
-                "start": 6302
+                "end": 6227,
+                "start": 6221
               }
             ],
             "value": 582.83
@@ -1591,8 +1710,8 @@
           "paid_out": {
             "ranges": [
               {
-                "end": 6320,
-                "start": 6317
+                "end": 6239,
+                "start": 6236
               }
             ],
             "value": 0.0
@@ -1600,8 +1719,8 @@
           "required_balance": {
             "ranges": [
               {
-                "end": 6355,
-                "start": 6347
+                "end": 6274,
+                "start": 6266
               }
             ],
             "value": 3181.28
@@ -1611,8 +1730,8 @@
           "anticipated_balance": {
             "ranges": [
               {
-                "end": 6451,
-                "start": 6443
+                "end": 6370,
+                "start": 6362
               }
             ],
             "value": 1249.84
@@ -1620,8 +1739,8 @@
           "description": {
             "ranges": [
               {
-                "end": 6402,
-                "start": 6391
+                "end": 6321,
+                "start": 6310
               }
             ],
             "value": "HAZARD INS."
@@ -1633,8 +1752,8 @@
           "paid_in": {
             "ranges": [
               {
-                "end": 6417,
-                "start": 6411
+                "end": 6336,
+                "start": 6330
               }
             ],
             "value": 582.83
@@ -1642,8 +1761,8 @@
           "paid_out": {
             "ranges": [
               {
-                "end": 6434,
-                "start": 6426
+                "end": 6353,
+                "start": 6345
               }
             ],
             "value": 1700.0
@@ -1651,8 +1770,8 @@
           "required_balance": {
             "ranges": [
               {
-                "end": 6468,
-                "start": 6460
+                "end": 6387,
+                "start": 6379
               }
             ],
             "value": 2064.11
@@ -1662,8 +1781,8 @@
           "anticipated_balance": {
             "ranges": [
               {
-                "end": 6549,
-                "start": 6541
+                "end": 6468,
+                "start": 6460
               }
             ],
             "value": 1832.67
@@ -1679,8 +1798,8 @@
           "paid_in": {
             "ranges": [
               {
-                "end": 6519,
-                "start": 6513
+                "end": 6438,
+                "start": 6432
               }
             ],
             "value": 582.83
@@ -1688,8 +1807,8 @@
           "paid_out": {
             "ranges": [
               {
-                "end": 6531,
-                "start": 6528
+                "end": 6450,
+                "start": 6447
               }
             ],
             "value": 0.0
@@ -1697,8 +1816,8 @@
           "required_balance": {
             "ranges": [
               {
-                "end": 6566,
-                "start": 6558
+                "end": 6485,
+                "start": 6477
               }
             ],
             "value": 2646.94
@@ -1708,8 +1827,8 @@
           "anticipated_balance": {
             "ranges": [
               {
-                "end": 6647,
-                "start": 6639
+                "end": 6566,
+                "start": 6558
               }
             ],
             "value": 2415.5
@@ -1725,8 +1844,8 @@
           "paid_in": {
             "ranges": [
               {
-                "end": 6617,
-                "start": 6611
+                "end": 6536,
+                "start": 6530
               }
             ],
             "value": 582.83
@@ -1734,8 +1853,8 @@
           "paid_out": {
             "ranges": [
               {
-                "end": 6629,
-                "start": 6626
+                "end": 6548,
+                "start": 6545
               }
             ],
             "value": 0.0
@@ -1743,8 +1862,8 @@
           "required_balance": {
             "ranges": [
               {
-                "end": 6664,
-                "start": 6656
+                "end": 6583,
+                "start": 6575
               }
             ],
             "value": 3229.77
@@ -1754,8 +1873,8 @@
           "anticipated_balance": {
             "ranges": [
               {
-                "end": 6759,
-                "start": 6753
+                "end": 6678,
+                "start": 6672
               }
             ],
             "value": 351.38
@@ -1763,8 +1882,8 @@
           "description": {
             "ranges": [
               {
-                "end": 6712,
-                "start": 6700
+                "end": 6631,
+                "start": 6619
               }
             ],
             "value": "CITY/TWN TAX"
@@ -1776,8 +1895,8 @@
           "paid_in": {
             "ranges": [
               {
-                "end": 6727,
-                "start": 6721
+                "end": 6646,
+                "start": 6640
               }
             ],
             "value": 582.83
@@ -1785,8 +1904,8 @@
           "paid_out": {
             "ranges": [
               {
-                "end": 6744,
-                "start": 6736
+                "end": 6663,
+                "start": 6655
               }
             ],
             "value": 2646.95
@@ -1794,8 +1913,8 @@
           "required_balance": {
             "ranges": [
               {
-                "end": 6779,
-                "start": 6768
+                "end": 6698,
+                "start": 6687
               }
             ],
             "value": 1165.65
@@ -1805,8 +1924,8 @@
           "anticipated_balance": {
             "ranges": [
               {
-                "end": 6858,
-                "start": 6852
+                "end": 6777,
+                "start": 6771
               }
             ],
             "value": 934.21
@@ -1822,8 +1941,8 @@
           "paid_in": {
             "ranges": [
               {
-                "end": 6830,
-                "start": 6824
+                "end": 6749,
+                "start": 6743
               }
             ],
             "value": 582.83
@@ -1831,8 +1950,8 @@
           "paid_out": {
             "ranges": [
               {
-                "end": 6842,
-                "start": 6839
+                "end": 6761,
+                "start": 6758
               }
             ],
             "value": 0.0
@@ -1840,8 +1959,8 @@
           "required_balance": {
             "ranges": [
               {
-                "end": 6875,
-                "start": 6867
+                "end": 6794,
+                "start": 6786
               }
             ],
             "value": 1748.48
@@ -1851,8 +1970,8 @@
           "anticipated_balance": {
             "ranges": [
               {
-                "end": 6956,
-                "start": 6948
+                "end": 6875,
+                "start": 6867
               }
             ],
             "value": 1517.04
@@ -1868,8 +1987,8 @@
           "paid_in": {
             "ranges": [
               {
-                "end": 6926,
-                "start": 6920
+                "end": 6845,
+                "start": 6839
               }
             ],
             "value": 582.83
@@ -1877,8 +1996,8 @@
           "paid_out": {
             "ranges": [
               {
-                "end": 6938,
-                "start": 6935
+                "end": 6857,
+                "start": 6854
               }
             ],
             "value": 0.0
@@ -1886,8 +2005,8 @@
           "required_balance": {
             "ranges": [
               {
-                "end": 6973,
-                "start": 6965
+                "end": 6892,
+                "start": 6884
               }
             ],
             "value": 2331.31
@@ -1897,8 +2016,8 @@
           "anticipated_balance": {
             "ranges": [
               {
-                "end": 7054,
-                "start": 7046
+                "end": 6973,
+                "start": 6965
               }
             ],
             "value": 2099.87
@@ -1914,8 +2033,8 @@
           "paid_in": {
             "ranges": [
               {
-                "end": 7024,
-                "start": 7018
+                "end": 6943,
+                "start": 6937
               }
             ],
             "value": 582.83
@@ -1923,8 +2042,8 @@
           "paid_out": {
             "ranges": [
               {
-                "end": 7036,
-                "start": 7033
+                "end": 6955,
+                "start": 6952
               }
             ],
             "value": 0.0
@@ -1932,8 +2051,8 @@
           "required_balance": {
             "ranges": [
               {
-                "end": 7071,
-                "start": 7063
+                "end": 6990,
+                "start": 6982
               }
             ],
             "value": 2914.14
@@ -1942,7 +2061,16 @@
       ]
     },
     "property_address": {
-      "ranges": null,
+      "ranges": [
+        {
+          "end": 214,
+          "start": 202
+        },
+        {
+          "end": 235,
+          "start": 215
+        }
+      ],
       "value": "123 YOUR ST. CITY, ST 12345-6789"
     },
     "servicer_name": {
@@ -1959,13 +2087,13 @@
       "value": "2026-03-23"
     }
   },
-  "markdown": "[logo: ONITY®]\n\nOnity Mortgage | PO BOX 24738\nWest Palm Beach FL 33416\n\n- **Questions**: Visit us at<br>www.MortgageQuestions.com\n- **Call toll Free**: 1-800-449-8767\n- **Fax**: 1-856-917-8300\n\nJOHN SMITH\n123 YOUR ST.\nCITY, ST  12345-6789\n\n- **Statement Date**: March 23, 2026<br>- **Account Number**: 1234567890\n\n- **Property Address**: 123 YOUR ST.<br>CITY, ST 12345-6789\n\n# Escrow Analysis Statement\n\nDear: JOHN SMITH\n\nAs your servicer, we have safeguards in place to make sure there's enough money to make the tax and insurance payments. These safeguards protect you from unexpected payment changes. **Based on our review, the escrow account has a shortage. See below for details of what changed as well as when the new monthly payment will take effect.**\n\n## 1. Your New Monthly Mortgage Payment\n\nThe new monthly mortgage payment includes 1) changes to the escrow payment amount to help prevent a shortage next year, and 2) a payment towards the existing shortage amount. See Section 2 for what's changed in the escrow account and Section 3 for shortage details. **WE'LL AUTOMATICALLY SPREAD THE SHORTAGE OVER 12 MONTHS.**\n\nNew monthly mortgage payment\n$1,448.71\nEffective Date: November 2025\n\n**PLEASE NOTE:** If you use a bill pay service to make the payments, YOU must adjust the amount with your provider. If you're enrolled in Autopay, WE'LL automatically adjust the payment.\n\n<table>\n<tr><td colspan=\"3\">New Monthly Payment</td></tr>\n<tr><td></td><td>Current</td><td>New</td></tr>\n<tr><td>Principal and Interest Amount</td><td>$798.02</td><td>$798.02</td></tr>\n<tr><td>Escrow Payment</td><td>$550.04</td><td>$582.83</td></tr>\n<tr><td>Surplus/Shortage Amount</td><td></td><td>$67.86</td></tr>\n<tr><td>Total Monthly Payment</td><td>$1,348.06</td><td>$1,448.71</td></tr>\n<tr><td colspan=\"3\">**Difference in Monthly Payment: $100.65**</td></tr>\n</table>\n\n## 2. What Changed?\n\nThe new escrow payment includes changes to the tax and insurance amounts. The chart below shows what has changed in the escrow account. The anticipated annual escrow amounts include changes in taxes and Insurance.\n\n<table>\n<tr><td colspan=\"3\">HERE’S HOW TO CALCULATE YOUR NEW MONTHLY ESCROW PAYMENT</td></tr>\n<tr><td>Total [Taxes and Insurance]</td><td>Divide by 12 Months</td><td>New Monthly Escrow Payment</td></tr>\n<tr><td colspan=\"2\">$6,993.90 /12 = $582.83</td><td></td></tr>\n</table>\n\n<table>\n<tr><td>Tax Insurance Type</td><td>CURRENT Annual Amount</td><td>NEW Annual Amount</td></tr>\n<tr><td>City Tax</td><td>$4,980.16</td><td>$5,293.90</td></tr>\n<tr><td>Hazard Insurance</td><td>$1,319.00</td><td>$1,700.00</td></tr>\n<tr><td>Annual Amount</td><td>$6,299.16</td><td>$6,993.90</td></tr>\n</table>\n\n**Other taxes/other insurance may include school district, village tax, water & sewer, irrigation, agency fees, ground rent and windstorm insurance.\n\n### 3. Your Escrow Details\n\n<table>\n<tr><td rowspan=\"2\">A shortage occurs when the anticipated escrow balance is less than the required minimum escrow balance. The **required minimum escrow balance** is the lowest positive balance allowed in the escrow account at any given time.</td><td>Required Minimum Escrow Balance</td><td>$2,914.08</td></tr>\n<tr><td>Anticipated Escrow Balance</td><td>$2,099.81</td></tr>\n<tr><td>We require the escrow account to always maintain 2 month(s) of monthly escrow payment. This</td><td>Shortage Amount</td><td>$814.27</td></tr>\n</table>\n\nWe require the escrow account to always maintain 2 month(s) of monthly escrow payment. This helps us minimize the impact to the monthly mortgage payment when property tax and insurance rates increase See Section 4 for details.\n\nWe determine the **anticipated escrow balance** using the current tax and insurance expenses and the anticipated escrow payments for the upcoming year. See Section 2 for details. To balance the account, we compare the estimated lowest account balance to the new anticipated escrow balance. See Section 4 for details.\n\nThe difference between the required minimum escrow balance and the anticipated escrow balance can leave a shortage or overage. Based on our review, there is a shortage of $814.27.\n\n## 4. Anticipated Escrow Amounts\n\nNMLS: 2726 www.MortgageQuestions.com EA200 This communication is from a debt collector attempting to collect a debt; any information obtained will be used for that purpose. However, if the debt is in active bankruptcy or has been discharged through bankruptcy, this communication is provided purely for informational purposes only with regard to our secured lien on the above referenced property. It is not intended as an attempt to collect a debt from you personally. As may be required by state law, you are hereby notified that a negative credit report reflecting on an accountholder's credit record may be submitted to a credit reporting agency if credit obligation terms are not fulfilled.\n\nPage 1\n\n<!-- PAGE BREAK -->\n\n[logo: ONITY]\n\nOver this period, an additional $13.08 was deposited into the escrow account for interest on escrow. Over the next 12 months, we project the following activity will occur in the escrow account. The required minimum escrow balance in the account should be no less than $1,165.65 for the upcoming year. This is known as the low point and is indicated as LP below. The anticipated lowest account balance of $351.38 will be reached in July 2026. The difference between the required balance of $1,165.65 and the anticipated balance of $351.38 resulted in an escrow shortage in the amount of $814.27.\n\n<table>\n<tr><td>Date</td><td>Description</td><td>ANTICIPATED AMOUNTS PAID INTO THE ESCROW ACCOUNT ($)</td><td>ANTICIPATED AMOUNTS PAID OUT OF THE ESCROW ACCOUNT ($)</td><td>ANTICIPATED ESCROW BALANCE ($)</td><td>REQUIRED ESCROW ACCOUNT BALANCE ($)</td></tr>\n<tr><td></td><td>Opening Balance</td><td></td><td></td><td>$2,099.81</td><td>$2,914.08</td></tr>\n<tr><td>Nov 2025</td><td></td><td>582.83</td><td>0.00</td><td>2,682.64</td><td>3,496.91</td></tr>\n<tr><td>Dec 2025</td><td></td><td>582.83</td><td>0.00</td><td>3,265.47</td><td>4,079.74</td></tr>\n<tr><td>Jan 2026</td><td>CITY/TWN TAX</td><td>582.83</td><td>2,646.95</td><td>1,201.35</td><td>2,015.62</td></tr>\n<tr><td>Feb 2026</td><td></td><td>582.83</td><td>0.00</td><td>1,784.18</td><td>2,598.45</td></tr>\n<tr><td>Mar 2026</td><td></td><td>582.83</td><td>0.00</td><td>2,367.01</td><td>3,181.28</td></tr>\n<tr><td>Apr 2026</td><td>HAZARD INS.</td><td>582.83</td><td>1,700.00</td><td>1,249.84</td><td>2,064.11</td></tr>\n<tr><td>May 2026</td><td></td><td>582.83</td><td>0.00</td><td>1,832.67</td><td>2,646.94</td></tr>\n<tr><td>Jun 2026</td><td></td><td>582.83</td><td>0.00</td><td>2,415.50</td><td>3,229.77</td></tr>\n<tr><td>Jul 2026</td><td>CITY/TWN TAX</td><td>582.83</td><td>2,646.95</td><td>351.38</td><td>1,165.65 LP</td></tr>\n<tr><td>Aug 2026</td><td></td><td>582.83</td><td>0.00</td><td>934.21</td><td>1,748.48</td></tr>\n<tr><td>Sep 2026</td><td></td><td>582.83</td><td>0.00</td><td>1,517.04</td><td>2,331.31</td></tr>\n<tr><td>Oct 2026</td><td></td><td>582.83</td><td>0.00</td><td>2,099.87</td><td>2,914.14</td></tr>\n<tr><td>Total</td><td></td><td>$6,993.96</td><td>$6,993.90</td><td></td><td></td></tr>\n</table>\n\n### 5. Escrow Account History\n\n<table>\n<tr><td></td><td></td><td colspan=\"2\">AMOUNT PAID TO ESCROW</td><td colspan=\"2\">AMOUNT WE PAID FROM ESCROW</td><td colspan=\"2\">ESCROW BALANCE</td></tr>\n<tr><td>Date</td><td>Description</td><td>Estimated ($)</td><td>Actual ($)</td><td>Estimated ($)</td><td>Actual ($)</td><td>Estimated ($)</td><td>Actual ($)</td></tr>\n<tr><td></td><td>Opening balance</td><td></td><td></td><td></td><td></td><td>$2,624.65</td><td>$2,323.28</td></tr>\n<tr><td>Nov 2024</td><td></td><td>524.93</td><td>550.04 *</td><td></td><td></td><td>3,149.58</td><td>2,873.32</td></tr>\n<tr><td>Dec 2024</td><td></td><td>524.93</td><td>563.12 *</td><td></td><td></td><td>3,674.51</td><td>3,436.44</td></tr>\n<tr><td>Jan 2025</td><td>CITY/TWN TAX</td><td>524.93</td><td>550.04 *</td><td>2,490.08</td><td>2490.08</td><td>1,709.36</td><td>1,496.40</td></tr>\n<tr><td>Feb 2025</td><td></td><td>524.93</td><td>550.04 *</td><td></td><td></td><td>2,234.29</td><td>2,046.44</td></tr>\n<tr><td>Mar 2025</td><td></td><td>524.93</td><td>550.04 *</td><td></td><td></td><td>2,759.22</td><td>2,596.48</td></tr>\n<tr><td>Apr 2025</td><td>HAZARD INS.</td><td>524.93</td><td>550.04 *</td><td>1,319.00</td><td>1700.00 *</td><td>1,965.15</td><td>1,446.52</td></tr>\n<tr><td>May 2025</td><td></td><td>524.93</td><td>550.04 *</td><td></td><td></td><td>2,490.08</td><td>1,996.56</td></tr>\n<tr><td>Jun 2025</td><td></td><td>524.93</td><td>550.04 *</td><td></td><td></td><td>3,015.01</td><td>2,546.60</td></tr>\n<tr><td>Jul 2025</td><td>CITY/TWN TAX</td><td>524.93</td><td>550.04 *</td><td>2,490.08</td><td>2646.95 *</td><td>1,049.86</td><td>449.69</td></tr>\n<tr><td>Aug 2025</td><td></td><td>524.93</td><td>550.04 *</td><td></td><td></td><td>1,574.79</td><td>999.73</td></tr>\n<tr><td>Sep 2025</td><td></td><td>524.93</td><td>550.04 *</td><td></td><td></td><td>2,099.72</td><td>1,549.77</td></tr>\n<tr><td>Oct 2025</td><td></td><td>524.93</td><td>550.04 * E</td><td></td><td>E</td><td>2,624.65</td><td>2,099.81</td></tr>\n<tr><td>Totals</td><td></td><td>$6,299.16</td><td>$6,613.56</td><td>$6,299.16</td><td>$6,837.03</td><td></td><td></td></tr>\n</table>\n\nThe letter E in the table above indicates that all or a portion of a payment has not happened but is estimated to happen. An asterisk (*) indicates a difference from projected activity either in the amount or date.\n\nNMLS: 2726 www.MortgageQuestions.com EA200\n\nThis communication is from a debt collector attempting to collect a debt; any information obtained will be used for that purpose. However, if the debt is in active bankruptcy or has been discharged through bankruptcy, this communication is provided purely for informational purposes only with regard to our secured lien on the above referenced property. It is not intended as an attempt to collect a debt from you personally. As may be required by state law, you are hereby notified that a negative credit report reflecting on an accountholder's credit record may be submitted to a credit reporting agency if credit obligation terms are not fulfilled.\n\nPage 2\n\n<!-- doc_id=parse-01m7rw1c3r8cy1wwyvy3kkh8d3 -->",
+  "markdown": "[logo: ONITY®]\n\nOnity Mortgage | PO BOX 24738\nWest Palm Beach FL 33416\n\n- **Questions**: Visit us at www.MortgageQuestions.com\n- **Call toll Free**: 1-800-449-8767\n- **Fax**: 1-856-917-8300\n\nJOHN SMITH\n123 YOUR ST.\nCITY, ST  12345-6789\n\n- **Statement Date**: March 23, 2026<br>**Account Number**: 1234567890\n\n- **Property Address**: 123 YOUR ST.<br>CITY, ST 12345-6789\n\n# Escrow Analysis Statement\n\nDear: JOHN SMITH\n\nAs your servicer, we have safeguards in place to make sure there's enough money to make the tax and insurance payments. These safeguards protect you from unexpected payment changes. **Based on our review, the escrow account has a shortage. See below for details of what changed as well as when the new monthly payment will take effect.**\n\n**1. Your New Monthly Mortgage Payment**\n\nThe new monthly mortgage payment includes 1) changes to the escrow payment amount to help prevent a shortage next year, and 2) a payment towards the existing shortage amount. See Section 2 for what's changed in the escrow account and Section 3 for shortage details. **WE'LL AUTOMATICALLY SPREAD THE SHORTAGE OVER 12 MONTHS.**\n\n**New monthly mortgage payment**\n**$1,448.71**\n**Effective Date: November 2025**\n\n**PLEASE NOTE:** If you use a bill pay service to make the payments, YOU must adjust the amount with your provider. If you're enrolled in Autopay, WE'LL automatically adjust the payment.\n\n<table>\n<tr><td colspan=\"3\">New Monthly Payment</td></tr>\n<tr><td></td><td>Current</td><td>New</td></tr>\n<tr><td>Principal and Interest Amount</td><td>$798.02</td><td>$798.02</td></tr>\n<tr><td>Escrow Payment</td><td>$550.04</td><td>$582.83</td></tr>\n<tr><td>Surplus/Shortage Amount</td><td></td><td>$67.86</td></tr>\n<tr><td>Total Monthly Payment</td><td>$1,348.06</td><td>$1,448.71</td></tr>\n<tr><td colspan=\"3\">**Difference in Monthly Payment: $100.65**</td></tr>\n</table>\n\n## 2. What Changed?\n\nThe new escrow payment includes changes to the tax and insurance amounts. The chart below shows what has changed in the escrow account. The anticipated annual escrow amounts include changes in taxes and Insurance.\n\n<table>\n<tr><td colspan=\"3\">HERE'S HOW TO CALCULATE YOUR NEW MONTHLY ESCROW PAYMENT</td></tr>\n<tr><td>Total [Taxes and Insurance]</td><td>Divide by 12 Months</td><td>New Monthly Escrow Payment</td></tr>\n<tr><td colspan=\"2\">$6,993.90 /12 = $582.83</td><td></td></tr>\n</table>\n\n<table>\n<tr><td>Tax Insurance Type</td><td>CURRENT Annual Amount</td><td>NEW Annual Amount</td></tr>\n<tr><td>City Tax</td><td>$4,980.16</td><td>$5,293.90</td></tr>\n<tr><td>Hazard Insurance</td><td>$1,319.00</td><td>$1,700.00</td></tr>\n<tr><td>Annual Amount</td><td>$6,299.16</td><td>$6,993.90</td></tr>\n</table>\n\n**Other taxes/other insurance may include school district, village tax, water & sewer, irrigation, agency fees, ground rent and windstorm insurance.\n\n### 3. Your Escrow Details\n\nA shortage occurs when the anticipated escrow balance is less than the required minimum escrow balance. The **required minimum escrow balance** is the lowest positive balance allowed in the escrow account at any given time.\n\nWe require the escrow account to always maintain 2 month(s) of monthly escrow payment. This\n\n- **Required Minimum Escrow Balance**: $2,914.08\n- **Anticipated Escrow Balance**: $2,099.81\n- **Shortage Amount**: $814.27\n\nWe require the escrow account to always maintain 2 month(s) of monthly escrow payment. This helps us minimize the impact to the monthly mortgage payment when property tax and insurance rates increase See Section 4 for details.\n\nWe determine the **anticipated escrow balance** using the current tax and insurance expenses and the anticipated escrow payments for the upcoming year. See Section 2 for details. To balance the account, we compare the estimated lowest account balance to the new anticipated escrow balance. See Section 4 for details.\n\nThe difference between the required minimum escrow balance and the anticipated escrow balance can leave a shortage or overage. Based on our review, there is a shortage of $814.27.\n\n## 4. Anticipated Escrow Amounts\n\nNMLS: 2726 www.MortgageQuestions.com EA200 This communication is from a debt collector attempting to collect a debt; any information obtained will be used for that purpose. However, if the debt is in active bankruptcy or has been discharged through bankruptcy, this communication is provided purely for informational purposes only with regard to our secured lien on the above referenced property. It is not intended as an attempt to collect a debt from you personally. As may be required by state law, you are hereby notified that a negative credit report reflecting on an accountholder's credit record may be submitted to a credit reporting agency if credit obligation terms are not fulfilled.\n\nPage 1\n\n<!-- PAGE BREAK -->\n\n[logo: ONITY]\n\nOver this period, an additional $13.08 was deposited into the escrow account for interest on escrow. Over the next 12 months, we project the following activity will occur in the escrow account. The required minimum escrow balance in the account should be no less than $1,165.65 for the upcoming year. This is known as the low point and is indicated as LP below. The anticipated lowest account balance of $351.38 will be reached in July 2026. The difference between the required balance of $1,165.65 and the anticipated balance of $351.38 resulted in an escrow shortage in the amount of $814.27.\n\n<table>\n<tr><td>Date</td><td>Description</td><td>ANTICIPATED AMOUNTS PAID INTO THE ESCROW ACCOUNT ($)</td><td>ANTICIPATED AMOUNTS PAID OUT OF THE ESCROW ACCOUNT ($)</td><td>ANTICIPATED ESCROW BALANCE ($)</td><td>REQUIRED ESCROW ACCOUNT BALANCE ($)</td></tr>\n<tr><td></td><td>Opening Balance</td><td></td><td></td><td><sup></sup>$2,099.81</td><td>$2,914.08</td></tr>\n<tr><td>Nov 2025</td><td></td><td>582.83</td><td>0.00</td><td>2,682.64</td><td>3,496.91</td></tr>\n<tr><td>Dec 2025</td><td></td><td>582.83</td><td>0.00</td><td>3,265.47</td><td>4,079.74</td></tr>\n<tr><td>Jan 2026</td><td>CITY/TWN TAX</td><td>582.83</td><td>2,646.95</td><td>1,201.35</td><td>2,015.62</td></tr>\n<tr><td>Feb 2026</td><td></td><td>582.83</td><td>0.00</td><td>1,784.18</td><td>2,598.45</td></tr>\n<tr><td>Mar 2026</td><td></td><td>582.83</td><td>0.00</td><td>2,367.01</td><td>3,181.28</td></tr>\n<tr><td>Apr 2026</td><td>HAZARD INS.</td><td>582.83</td><td>1,700.00</td><td>1,249.84</td><td>2,064.11</td></tr>\n<tr><td>May 2026</td><td></td><td>582.83</td><td>0.00</td><td>1,832.67</td><td>2,646.94</td></tr>\n<tr><td>Jun 2026</td><td></td><td>582.83</td><td>0.00</td><td>2,415.50</td><td>3,229.77</td></tr>\n<tr><td>Jul 2026</td><td>CITY/TWN TAX</td><td>582.83</td><td>2,646.95</td><td>351.38</td><td>1,165.65 LP</td></tr>\n<tr><td>Aug 2026</td><td></td><td>582.83</td><td>0.00</td><td>934.21</td><td>1,748.48</td></tr>\n<tr><td>Sep 2026</td><td></td><td>582.83</td><td>0.00</td><td>1,517.04</td><td>2,331.31</td></tr>\n<tr><td>Oct 2026</td><td></td><td>582.83</td><td>0.00</td><td>2,099.87</td><td>2,914.14</td></tr>\n<tr><td>Total</td><td></td><td>$6,993.96</td><td>$6,993.90</td><td></td><td></td></tr>\n</table>\n\n## 5. Escrow Account History\n\n<table>\n<tr><td></td><td></td><td colspan=\"2\">AMOUNT PAID TO ESCROW</td><td colspan=\"2\">AMOUNT WE PAID FROM ESCROW</td><td colspan=\"2\">ESCROW BALANCE</td></tr>\n<tr><td>Date</td><td>Description</td><td>Estimated ($)</td><td>Actual ($)</td><td>Estimated ($)</td><td>Actual ($)</td><td>Estimated ($)</td><td>Actual ($)</td></tr>\n<tr><td></td><td>Opening balance</td><td></td><td></td><td></td><td></td><td>$2,624.65</td><td>$2,323.28</td></tr>\n<tr><td>Nov 2024</td><td></td><td>524.93</td><td>550.04 *</td><td></td><td></td><td>3,149.58</td><td>2,873.32</td></tr>\n<tr><td>Dec 2024</td><td></td><td>524.93</td><td>563.12 *</td><td></td><td></td><td>3,674.51</td><td>3,436.44</td></tr>\n<tr><td>Jan 2025</td><td>CITY/TWN TAX</td><td>524.93</td><td>550.04 *</td><td>2,490.08</td><td>2490.08</td><td>1,709.36</td><td>1,496.40</td></tr>\n<tr><td>Feb 2025</td><td></td><td>524.93</td><td>550.04 *</td><td></td><td></td><td>2,234.29</td><td>2,046.44</td></tr>\n<tr><td>Mar 2025</td><td></td><td>524.93</td><td>550.04 *</td><td></td><td></td><td>2,759.22</td><td>2,596.48</td></tr>\n<tr><td>Apr 2025</td><td>HAZARD INS.</td><td>524.93</td><td>550.04 *</td><td>1,319.00</td><td>1700.00 *</td><td>1,965.15</td><td>1,446.52</td></tr>\n<tr><td>May 2025</td><td></td><td>524.93</td><td>550.04 *</td><td></td><td></td><td>2,490.08</td><td>1,996.56</td></tr>\n<tr><td>Jun 2025</td><td></td><td>524.93</td><td>550.04 *</td><td></td><td></td><td>3,015.01</td><td>2,546.60</td></tr>\n<tr><td>Jul 2025</td><td>CITY/TWN TAX</td><td>524.93</td><td>550.04 *</td><td>2,490.08</td><td>2646.95 *</td><td>1,049.86</td><td>449.69</td></tr>\n<tr><td>Aug 2025</td><td></td><td>524.93</td><td>550.04 *</td><td></td><td></td><td>1,574.79</td><td>999.73</td></tr>\n<tr><td>Sep 2025</td><td></td><td>524.93</td><td>550.04 *</td><td></td><td></td><td>2,099.72</td><td>1,549.77</td></tr>\n<tr><td>Oct 2025</td><td></td><td>524.93</td><td>550.04 * E</td><td></td><td>E</td><td>2,624.65</td><td>2,099.81</td></tr>\n<tr><td>Totals</td><td></td><td>$6,299.16</td><td>$6,613.56</td><td>$6,299.16</td><td>$6,837.03</td><td></td><td></td></tr>\n</table>\n\nThe letter E in the table above indicates that all or a portion of a payment has not happened but is estimated to happen. An asterisk (*) indicates a difference from projected activity either in the amount or date.\n\nNMLS: 2726 www.MortgageQuestions.com EA200\n\nThis communication is from a debt collector attempting to collect a debt; any information obtained will be used for that purpose. However, if the debt is in active bankruptcy or has been discharged through bankruptcy, this communication is provided purely for informational purposes only with regard to our secured lien on the above referenced property. It is not intended as an attempt to collect a debt from you personally. As may be required by state law, you are hereby notified that a negative credit report reflecting on an accountholder's credit record may be submitted to a credit reporting agency if credit obligation terms are not fulfilled.\n\nPage 2\n\n<!-- doc_id=parse-01mad56vc0pd0hfb2rgffkp3d0 -->",
   "metadata": {
-    "job_id": "extract-01m7rw2ea1q61jf5b11nfkdpcs",
+    "job_id": "extract-01mad579nnv2mckpvgmt6aae9h",
     "version": null,
     "model_version": "extract-20261111",
-    "duration_ms": 233045,
-    "doc_id": "parse-01m7rw1c3r8cy1wwyvy3kkh8d3",
+    "duration_ms": 63457,
+    "doc_id": "parse-01mad56vc0pd0hfb2rgffkp3d0",
     "credit_usage": 0.0,
     "billing": {
       "service_tier": "standard",
@@ -1973,7 +2101,7 @@
       "input_markdown_chars": null,
       "output_extraction_chars": null
     },
-    "input_markdown_chars": 10277,
+    "input_markdown_chars": 10195,
     "output_extraction_chars": 6208,
     "range_units": "unicode_codepoints",
     "openapi_spec": "https://api.ade.landing.ai/openapi.json",

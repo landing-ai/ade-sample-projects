@@ -1,0 +1,71 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 11,
+  "preview_pages": [
+    1,
+    4,
+    7,
+    8
+  ],
+  "fields": [
+    {
+      "path": "commitment_number",
+      "label": "Commitment number",
+      "value": "FIN-78796415",
+      "page": 1,
+      "box": {
+        "xmin": 0.44103,
+        "ymin": 0.14035,
+        "xmax": 0.56309,
+        "ymax": 0.15319
+      },
+      "range": {
+        "end": 215,
+        "start": 203
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "commitment_number.png"
+    },
+    {
+      "path": "underwriter.name",
+      "label": "Underwriter",
+      "value": "Westcor Land Title Insurance Company",
+      "page": 1,
+      "box": {
+        "xmin": 0.43833,
+        "ymin": 0.10917,
+        "xmax": 0.80715,
+        "ymax": 0.12433
+      },
+      "range": {
+        "end": 147,
+        "start": 111
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "underwriter-name.png"
+    },
+    {
+      "path": "underwriter.state_of_incorporation",
+      "label": "State of incorporation",
+      "value": "South Carolina",
+      "page": 1,
+      "box": {
+        "xmin": 0.54406,
+        "ymin": 0.43386,
+        "xmax": 0.65179,
+        "ymax": 0.44461
+      },
+      "range": {
+        "end": 1416,
+        "start": 1402
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "underwriter-state_of_incorporation.png"
+    }
+  ]
+}

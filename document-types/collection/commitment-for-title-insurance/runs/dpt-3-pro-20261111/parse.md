@@ -1,12 +1,13 @@
-<table>
-<tr><td rowspan="2">[image: FIN logo with TITLE text]</td><td>ALTA Commitment for Title Insurance</td></tr>
-<tr><td>AS AN AGENT FOR:<br>Westcor Land Title Insurance Company</td></tr>
-<tr><td>COMMITMENT</td><td>COMMITMENT NUMBER:<br>FIN-78796415</td></tr>
-</table>
+[logo: FIN TITLE]
+
+- **ALTA Commitment for Title Insurance**
+- **AS AN AGENT FOR**: **Westcor Land Title Insurance Company**
+- **COMMITMENT**
+- **COMMITMENT NUMBER**: **FIN-78796415**
 
 **NOTICE**
 
-**IMPORTANT—READ CAREFULLY:** THIS COMMITMENT IS AN OFFER TO ISSUE ONE OR MORE TITLE INSURANCE POLICIES. ALL CLAIMS OR REMEDIES SOUGHT AGAINST THE COMPANY INVOLVING THE CONTENT OF THIS COMMITMENT OR THE POLICY MUST BE BASED SOLELY IN CONTRACT.
+**IMPORTANT-READ CAREFULLY:** THIS COMMITMENT IS AN OFFER TO ISSUE ONE OR MORE TITLE INSURANCE POLICIES. ALL CLAIMS OR REMEDIES SOUGHT AGAINST THE COMPANY INVOLVING THE CONTENT OF THIS COMMITMENT OR THE POLICY MUST BE BASED SOLELY IN CONTRACT.
 
 THIS COMMITMENT IS NOT AN ABSTRACT OF TITLE, REPORT OF THE CONDITION OF TITLE, LEGAL OPINION, OPINION OF TITLE, OR OTHER REPRESENTATION OF THE STATUS OF TITLE. THE PROCEDURES USED BY THE COMPANY TO DETERMINE INSURABILITY OF THE TITLE, INCLUDING ANY SEARCH AND EXAMINATION, ARE PROPRIETARY TO THE COMPANY, WERE PERFORMED SOLELY FOR THE BENEFIT OF THE COMPANY, AND CREATE NO EXTRACONTRACTUAL LIABILITY TO ANY PERSON, INCLUDING A PROPOSED INSURED.
 
@@ -14,9 +15,9 @@ THE COMPANY'S OBLIGATION UNDER THIS COMMITMENT IS TO ISSUE A POLICY TO A PROPOSE
 
 ## COMMITMENT TO ISSUE POLICY
 
-Subject to the Notice; Schedule B, Part I—Requirements; Schedule B, Part II—Exceptions; and the Commitment Conditions, WESTCOR LAND TITLE INSURANCE COMPANY, a South Carolina Corporation (the “Company”), commits to issue the Policy according to the terms and provisions of this Commitment. This Commitment is effective as of the Commitment Date shown in Schedule A for each Policy described in Schedule A, only when the Company has entered in Schedule A both the specified dollar amount as the Proposed Policy Amount and the name of the Proposed Insured.
+Subject to the Notice; Schedule B, Part I-Requirements; Schedule B, Part II-Exceptions; and the Commitment Conditions, WESTCOR LAND TITLE INSURANCE COMPANY, a South Carolina Corporation (the "Company"), commits to issue the Policy according to the terms and provisions of this Commitment. This Commitment is effective as of the Commitment Date shown in Schedule A for each Policy described in Schedule A, only when the Company has entered in Schedule A both the specified dollar amount as the Proposed Policy Amount and the name of the Proposed Insured.
 
-If all of the Schedule B, Part I—Requirements have not been met within six (6) months after the Commitment Date, this Commitment terminates and the Company's liability and obligation end.
+If all of the Schedule B, Part I-Requirements have not been met within six (6) months after the Commitment Date, this Commitment terminates and the Company's liability and obligation end.
 
 IN WITNESS WHEREOF, **WESTCOR LAND TITLE INSURANCE COMPANY** has caused its corporate name and seal to be hereunto affixed and by these presents to be signed in facsimile under authority of its by-laws, effective as of the date of Commitment shown in Schedule A.
 
@@ -24,22 +25,18 @@ IN WITNESS WHEREOF, **WESTCOR LAND TITLE INSURANCE COMPANY** has caused its corp
 
 Issued By:
 
-First Integrity Title Company, A California Corporation
+ First Integrity Title Company, A California Corporation
 18201 Von Karman Ave, Suite 330
 Irvine, CA 92612
 888-346-8485
 
-[seal: WESTCOAST LAND TITLE INSURANCE COMPANY SOUTH CAROLINA CORPORATE SEAL 1993]
+[seal]
 
 By: [signature]
-
----
 
 President
 
 Attest: [signature]
-
----
 
 Secretary
 
@@ -51,9 +48,9 @@ AMERICAN LAND TITLE ASSOCIATION
 
 **Copyright 2006-2016 American Land Title Association. All rights reserved.**
 
-[logo: American Land Title Association]
+The use of this Form (or any derivative theref) is restricted to ALTA licensees and ALTA members in good standing as of the date of use. All other uses are prohibited. Reprinted under license from the American Land Title Association.
 
-The use of this Form (or any derivative therof) is restricted to ALTA licensees and ALTA members in good standing as of the date of use. All other uses are prohibited. Reprinted under license from the American Land Title Association.
+[logo: American Land Title Association]
 
 Form CM-26 (WLTIC Edition 04/24/18)
 
@@ -76,15 +73,15 @@ Technical Corrections 04-02-18
    - (g) "Public Records": Records established under state statutes at the Commitment Date for the purpose of imparting constructive notice of matters relating to real property to purchasers for value and without Knowledge.
    - (h) "Title": The estate or interest described in Schedule A.
 
-2. If all of the Schedule B, Part I—Requirements have not been met within the time period specified in the Commitment to Issue Policy, this Commitment terminates and the Company's liability and obligation end.
+2. If all of the Schedule B, Part I-Requirements have not been met within the time period specified in the Commitment to Issue Policy, this Commitment terminates and the Company's liability and obligation end.
 
 3. The Company's liability and obligation is limited by and this Commitment is not valid without:
    - (a) the Notice;
    - (b) the Commitment to Issue Policy;
    - (c) the Commitment Conditions;
    - (d) Schedule A;
-   - (e) Schedule B, Part I—Requirements; and
-   - (f) Schedule B, Part II—Exceptions; and
+   - (e) Schedule B, Part I-Requirements; and
+   - (f) Schedule B, Part II-Exceptions; and
    - (g) signed by the company or its issuing agent that may be in electronic form.
 
 4. **COMPANY'S RIGHT TO AMEND**
@@ -92,8 +89,8 @@ Technical Corrections 04-02-18
 
 5. **LIMITATIONS OF LIABILITY**
    - (a) The Company's liability under Commitment Condition 4 is limited to the Proposed Insured's actual expense incurred in the interval between the Company's delivery to the Proposed Insured of the Commitment and the delivery of the amended Commitment, resulting from the Proposed Insured's good faith reliance to:
-     - (i) comply with the Schedule B, Part I—Requirements;
-     - (ii) eliminate, with the Company's written consent, any Schedule B, Part II—Exceptions; or
+     - (i) comply with the Schedule B, Part I-Requirements;
+     - (ii) eliminate, with the Company's written consent, any Schedule B, Part II-Exceptions; or
      - (iii) acquire the Title or create the Mortgage covered by this Commitment.
    - (b) The Company shall not be liable under Commitment Condition 5(a) if the Proposed Insured requested the amendment or had Knowledge of the matter and did not notify the Company about it in writing.
    - (c) The Company will only have liability under Commitment Condition 4 if the Proposed Insured would not have incurred the expense had the Commitment included the added matter when the Commitment was first delivered to the Proposed Insured.
@@ -101,7 +98,6 @@ Technical Corrections 04-02-18
 *This page is only a part of a 2016 ALTA Commitment for Title Insurance issued by Westcor Land Title Insurance Company. This Commitment is not valid without the Notice; the Commitment to Issue Policy; the Commitment Conditions; Schedule A; Schedule B, Part I-Requirements; and Schedule B, Part II-Exceptions; and signed by the Company or its issuing agent that may be in electronic form.*
 
 [logo: AMERICAN LAND TITLE ASSOCIATION]
-
 **Copyright 2006-2016 American Land Title Association. All rights reserved.**
 The use of this Form (or any derivative therof) is restricted to ALTA licensees and ALTA members in good standing as of the date of use. All other uses are prohibited. Reprinted under license from the American Land Title Association.
 
@@ -118,15 +114,21 @@ Technical Corrections 04-02-18
 
 (d) The Company's liability shall not exceed the lesser of the Proposed Insured's actual expense incurred in good faith and described in Commitment Conditions 5(a)(i) through 5(a)(iii) or the Proposed Policy Amount.
 (e) The Company shall not be liable for the content of the Transaction Identification Data, if any.
-(f) In no event shall the Company be obligated to issue the Policy referred to in this Commitment unless all of the Schedule B, Part I— Requirements have been met to the satisfaction of the Company.
+(f) In no event shall the Company be obligated to issue the Policy referred to in this Commitment unless all of the Schedule B, Part I- Requirements have been met to the satisfaction of the Company.
 (g) In any event, the Company's liability is limited by the terms and provisions of the Policy.
 
-## 6. LIABILITY OF THE COMPANY MUST BE BASED ON THIS COMMITMENT
+**6. LIABILITY OF THE COMPANY MUST BE BASED ON THIS COMMITMENT**
+
 (a) Only a Proposed Insured identified in Schedule A, and no other person, may make a claim under this Commitment.
+
 (b) Any claim must be based in contract and must be restricted solely to the terms and provisions of this Commitment.
+
 (c) Until the Policy is issued, this Commitment, as last revised, is the exclusive and entire agreement between the parties with respect to the subject matter of this Commitment and supersedes all prior commitment negotiations, representations, and proposals of any kind, whether written or oral, express or implied, relating to the subject matter of this Commitment.
-(d) The deletion or modification of any Schedule B, Part II—Exception does not constitute an agreement or obligation to provide coverage beyond the terms and provisions of this Commitment or the Policy.
+
+(d) The deletion or modification of any Schedule B, Part II-Exception does not constitute an agreement or obligation to provide coverage beyond the terms and provisions of this Commitment or the Policy.
+
 (e) Any amendment or endorsement to this Commitment must be in writing.
+
 (f) When the Policy is issued, all liability and obligation under this Commitment will end and the Company's only liability will be under the Policy.
 
 7. **IF THIS COMMITMENT HAS BEEN ISSUED BY AN ISSUING AGENT**
@@ -134,7 +136,6 @@ Technical Corrections 04-02-18
    The issuing agent is the Company's agent only for the limited purpose of issuing title insurance commitments and policies. The issuing agent is not the Company's agent for the purpose of providing closing or settlement services.
 
 8. **PRO-FORMA POLICY**
-
 The Company may provide, at the request of a Proposed Insured, a pro-forma policy illustrating the coverage that the Company may provide. A pro-forma policy neither reflects the status of Title at the time that the pro-forma policy is delivered to a Proposed Insured, nor is it a commitment to insure.
 
 9. **ARBITRATION**
@@ -142,11 +143,11 @@ The Company may provide, at the request of a Proposed Insured, a pro-forma polic
 
 *This page is only a part of a 2016 ALTA Commitment for Title Insurance issued by Westcor Land Title Insurance Company. This Commitment is not valid without the Notice; the Commitment to Issue Policy; the Commitment Conditions; Schedule A; Schedule B, Part I-Requirements; and Schedule B, Part II-Exceptions; and signed by the Company or its issuing agent that may be in electronic form.*
 
-AMERICAN LAND TITLE ASSOCIATION [logo: AMERICAN LAND TITLE ASSOCIATION]
+AMERICAN LAND TITLE ASSOCIATION
 
 **Copyright 2006-2016 American Land Title Association. All rights reserved.**
 
-The use of this Form (or any derivative therof) is restricted to ALTA licensees and ALTA members in good standing as of the date of use. All other uses are prohibited. Reprinted under license from the American Land Title Association.
+The use of this Form (or any derivative theraf) is restricted to ALTA licensees and ALTA members in good standing as of the date of use. All other uses are prohibited. Reprinted under license from the American Land Title Association.
 
 Form CM-26 (WLTIC Edition 04/24/18)
 
@@ -157,11 +158,12 @@ Technical Corrections 04-02-18
 
 <!-- PAGE BREAK -->
 
-<table>
-<tr><td rowspan="2">[image: FIN logo with TITLE text]</td><td>ALTA Commitment for Title Insurance</td></tr>
-<tr><td>AS AN AGENT FOR:<br>Westcor Land Title Insurance Company</td></tr>
-<tr><td>COMMITMENT - Schedule A</td><td>COMMITMENT NUMBER:<br>FIN-78796415</td></tr>
-</table>
+[logo: FIN TITLE]
+
+- **ALTA Commitment for Title Insurance**
+- **AS AN AGENT FOR**: **Westcor Land Title Insurance Company**
+- **COMMITMENT - Schedule A**
+- **COMMITMENT NUMBER**: **FIN-78796415**
 
 Order # FIN-78796415
 
@@ -198,17 +200,14 @@ First Integrity Title Company, A California Corporation
 Andy Fragassi
 Chief Operating Officer
 
-This page is only a part of a 2016 ALTA Commitment for Title Insurance issued by Westcor Land Title Insurance Company. This Commitment is not valid without the Notice; the Commitment to Issue Policy; the Commitment Conditions; Schedule A; Schedule B, Part I-Requirements; and Schedule B, Part II-Exceptions; and signed by the Company or its issuing agent that may be in electronic form.
+*This page is only a part of a 2016 ALTA Commitment for Title Insurance issued by Westcor Land Title Insurance Company. This Commitment is not valid without the Notice; the Commitment to Issue Policy; the Commitment Conditions; Schedule A; Schedule B, Part I-Requirements; and Schedule B, Part II-Exceptions; and signed by the Company or its issuing agent that may be in electronic form.*
 
 [logo: AMERICAN LAND TITLE ASSOCIATION]
+**Copyright 2006-2016 American Land Title Association. All rights reserved.**
+The use of this Form (or any derivative therof) is restricted to ALTA licensees and ALTA members in good standing as of the date of use. All other uses are prohibited. Reprinted under license from the American Land Title Association.
 
-Copyright 2006-2016 American Land Title Association. All rights reserved.
-
-The use of this Form (or any derivative therof) is restricted to ALTA licensees and ALTA members in good standing as of the date of use. All other uses are prohibited.
-
-Reprinted under license from the American Land Title Association.
-
-Form CM-26-A (WLTIC Edition 04/24/18) | Created: 04/01/2026
+| Form CM-26-A (WLTIC Edition 04/24/18) | Created: 04/01/2026 |
+|---|---|
 
 ALTA Commitment for Title Insurance (Adapted 08-1-2016);
 Technical Corrections 04-02-18
@@ -219,10 +218,10 @@ han and Jane Q Sample
 
 <!-- PAGE BREAK -->
 
-**EXHIBIT A**
+# **EXHIBIT A**
 Legal Description
 
-The land hereinafter referred to is situated in the City of Anytown [blank], County of Sample, State of CA, and is described as follows:
+The land hereinafter referred to is situated in the City of Anytown , County of Sample , State of CA, and is described as follows:
 
 Parcel A of Section 14, Township 31 North, Range 6 West Mount Diablo Meridian, as the same is shown on Parcel Map 564 filed in Sample County Recorders Office December 30, 1975 in Book 2 of Parcel Maps at Page 931.
 
@@ -234,20 +233,22 @@ APN: 155-208-743-282
 
 Exhibit A
 
-- **Created**: 04/01/2026
+Created: 04/01/2026
 
 ALTA Commitment for Title Insurance (Adapted 08-1-2016);
 Technical Corrections 04-02-18
 
 <!-- PAGE BREAK -->
 
-<table>
-<tr><td rowspan="2">[image: FIN logo with TITLE text]</td><td>ALTA Commitment for Title Insurance</td></tr>
-<tr><td>AS AN AGENT FOR:<br>Westcor Land Title Insurance Company</td></tr>
-<tr><td>COMMITMENT - Schedule B-I</td><td>COMMITMENT NUMBER:<br>FIN-78796415</td></tr>
-</table>
+[logo: FIN TITLE]
+**ALTA Commitment for Title Insurance**
+AS AN AGENT FOR:
+**Westcor Land Title Insurance Company**
+**COMMITMENT - Schedule B-I**
+COMMITMENT NUMBER:
+**FIN-78796415**
 
-Order # FIN-78796415
+- **Order #**: FIN-78796415
 
 **Requirements**
 
@@ -262,37 +263,34 @@ All of the following Requirements must be met:
 4. Documents satisfactory to the Company that convey the Title or create the Mortgage to be insured, or both, must be properly authorized, executed, delivered, and recorded in the Public Records.
 
 **PRIOR TO THE ISSUANCE OF ANY POLICY, THE COMPANY WILL REQUIRE THE FOLLOWING:**
-
-* **ALL TAXES AFFECTING THE LAND ARE PAID**
-
-* **RECORDED A FULL RELEASE, SATISFACTION OR RECONVEYANCE OF ANY LIENS OR ENCUMBRANCES LISTED HEREIN**
-
-* **ANY DOCUMENTS REQUESTED BE FURNISHED FOR REVIEW**
+  * **ALL TAXES AFFECTING THE LAND ARE PAID**
+  * **RECORDED A FULL RELEASE, SATISFACTION OR RECONVEYANCE OF ANY LIENS OR ENCUMBRANCES LISTED HEREIN**
+  * **ANY DOCUMENTS REQUESTED BE FURNISHED FOR REVIEW**
 
 **THE FOLLOWING DOCUMENTS MUST BE SIGNED, DELIVERED AND/OR RECORDED:**
 Warranty Deed from [blank] to [blank].
 
 *This page is only a part of a 2016 ALTA Commitment for Title Insurance issued by Westcor Land Title Insurance Company. This Commitment is not valid without the Notice; the Commitment to Issue Policy; the Commitment Conditions; Schedule A; Schedule B, Part I-Requirements; and Schedule B, Part II-Exceptions; and signed by the Company or its issuing agent that may be in electronic form.*
 
-AMERICAN LAND TITLE ASSOCIATION
+[logo: AMERICAN LAND TITLE ASSOCIATION]
 
 **Copyright 2006-2016 American Land Title Association. All rights reserved.**
+The use of this Form (or any derivative thereof) is restricted to ALTA licensees and ALTA members in good standing as of the date of use. All other uses are prohibited. Reprinted under license from the American Land Title Association.
 
-The use of this Form (or any derivative therof) is restricted to ALTA licensees and ALTA members in good standing as of the date of use. All other uses are prohibited. Reprinted under license from the American Land Title Association.
-
-- **Form CM-26-BI (WLTIC Edition 04/24/18)**: [blank]
-- **Created**: 04/01/2026
+| Form CM-26-BI (WLTIC Edition 04/24/18) | Created: 04/01/2026 |
+|---|---|
 
 ALTA Commitment for Title Insurance (Adapted 08-1-2016);
 Technical Corrections 04-02-18
 
 <!-- PAGE BREAK -->
 
-<table>
-<tr><td rowspan="2">[image: FIN logo with TITLE text]</td><td>ALTA Commitment for Title Insurance</td></tr>
-<tr><td>AS AN AGENT FOR:<br>Westcor Land Title Insurance Company</td></tr>
-<tr><td>COMMITMENT - Schedule B-II</td><td>COMMITMENT NUMBER:<br>FIN-78796415</td></tr>
-</table>
+[logo: FIN TITLE]
+
+- **ALTA Commitment for Title Insurance**
+- **AS AN AGENT FOR**: **Westcor Land Title Insurance Company**
+- **COMMITMENT - Schedule B-II**
+- **COMMITMENT NUMBER**: **FIN-78796415**
 
 Order # FIN-78796415
 
@@ -300,7 +298,7 @@ THIS COMMITMENT DOES NOT REPUBLISH ANY COVENANT, CONDITION, RESTRICTION, OR LIMI
 
 The Policy will not insure against loss or damage resulting from the terms and provisions of any lease or easement identified in Schedule A, and will include the following Exceptions unless cleared to the satisfaction of the Company:
 
-1. Any defect, lien, encumbrance, adverse claim, or other matter that appears for the first time in the Public Records or is created, attaches, or is disclosed between the Commitment Date and the date on which all of the Schedule B, Part I—Requirements are met.
+1. Any defect, lien, encumbrance, adverse claim, or other matter that appears for the first time in the Public Records or is created, attaches, or is disclosed between the Commitment Date and the date on which all of the Schedule B, Part I-Requirements are met.
 
 2. Rights or Claims of parties in possession not shown by the public records.
 
@@ -326,12 +324,12 @@ The Policy will not insure against loss or damage resulting from the terms and p
 
 *This page is only a part of a 2016 ALTA Commitment for Title Insurance issued by Westcor Land Title Insurance Company. This Commitment is not valid without the Notice; the Commitment to Issue Policy; the Commitment Conditions; Schedule A; Schedule B, Part I-Requirements; and Schedule B, Part II-Exceptions; and signed by the Company or its issuing agent that may be in electronic form.*
 
-AMERICAN LAND TITLE ASSOCIATION [logo: AMERICAN LAND TITLE ASSOCIATION]
+[logo: AMERICAN LAND TITLE ASSOCIATION]
 **Copyright 2006-2016 American Land Title Association. All rights reserved.**
-[logo: ALTA]
-The use of this Form (or any derivative therof) is restricted to ALTA licensees and ALTA members in good standing as of the date of use. All other uses are prohibited. Reprinted under license from the American Land Title Association.
+The use of this Form (or any derivative thereof) is restricted to ALTA licensees and ALTA members in good standing as of the date of use. All other uses are prohibited. Reprinted under license from the American Land Title Association.
 
 | Form CM-26-BII (WLTIC Edition 04/24/18) | Created: 04/01/2026 |
+|---|---|
 
 ALTA Commitment for Title Insurance (Adapted 08-1-2016);
 Technical Corrections 04-02-18
@@ -344,17 +342,17 @@ Technical Corrections 04-02-18
 
 14. Deed of Trust to secure an indebtedness in the amount shown below, and any other obligations secured thereby:
 
-Amount: $265,109.00
-Dated: 11/17/2022
-Trustor: Jonah Q Sample, an unmarried man, and Robert James Q Sample, an unmarried man, and Jane Q Sample, a married woman
-Trustee Fidelity National Title
-Beneficiary: Mortgage Electronic Registration Systems, Inc. MERS is a separate corporation that is acting solely as a nominee for Celebrity Home Loans, LLC, its successors and assigns
-Recorded: 11/18/2022 as Instrument Number 2022136339 of Official Records.
-MIN#: 8797436-8358937348-4
+- **Amount**: $265,109.00
+- **Dated**: 11/17/2022
+- **Trustor**: Jonah Q Sample, an unmarried man, and Robert James Q Sample, an unmarried man, and Jane Q Sample, a married woman
+- **Trustee**: Fidelity National Title
+- **Beneficiary**: Mortgage Electronic Registration Systems, Inc. MERS is a separate corporation that is acting solely as a nominee for Celebrity Home Loans, LLC, its successors and assigns
+- **Recorded**: 11/18/2022 as Instrument Number 2022136339 of Official Records.
+- **MIN#**: 8797436-8358937348-4
 
 a. The beneficial interest under said Deed of Trust was assigned:
 
-To: Newrez LLC D/B/A Shellpoint Mortgage Servicing
+   To: Newrez LLC D/B/A Shellpoint Mortgage Servicing
 Dated: 02/23/2024
 Recorded: 02/26/2024 as Instrument No. 2024330484 of official records.
 
@@ -366,12 +364,12 @@ d. A Notice of Trustee(s) Sale recorded 01/21/2026 as Instrument No. 2026765211 
 
 15. Deed of Trust to secure an indebtedness in the amount shown below, and any other obligations secured thereby:
 
-Amount: $18,888.28
-Dated: 06/28/2024
-Trustor: Jonah Q Sample and Robert James Q Sample; and Jane Q Sample
-Trustee Fidelity National Title
-Beneficiary: Secretary of Housing and Urban Development and its successors and assigns
-Recorded: 07/15/2024 as Instrument Number 2024325770 of Official Records.
+- **Amount**: $18,888.28
+- **Dated**: 06/28/2024
+- **Trustor**: Jonah Q Sample and Robert James Q Sample; and Jane Q Sample
+- **Trustee**: Fidelity National Title
+- **Beneficiary**: Secretary of Housing and Urban Development and its successors and assigns
+- **Recorded**: 07/15/2024 as Instrument Number 2024325770 of Official Records.
 
 16. A Notice of Manufactured Home (Mobile Home) or Commercial Coach, installed on a permanent foundation system.
 Recorded: June 16, 2020 at Instrument Number 2020794631 Official Records.
@@ -385,7 +383,7 @@ Recorded: June 16, 2020 at Instrument Number 2020794631 Official Records.
 ***(Click on the following link to View/Download Recorded Documents)***
 ***http://fin-docs.flueid.com/FIN-78796415***
 
-| Form CM-26-BII (WLTIC Edition 04/24/18) | Created: 04/01/2026 |
+Form CM-26-BII (WLTIC Edition 04/24/18) | Created: 04/01/2026
 
 ALTA Commitment for Title Insurance (Adapted 08-1-2016);
 Technical Corrections 04-02-18
@@ -397,29 +395,26 @@ Technical Corrections 04-02-18
 18201 Von Karman Ave, Suite 330, Irvine, CA 92612
 Main: 888-346-8485 | Direct: (888) 346-8485
 
-- **Borrower**: [blank]
+**Borrower:**
 
 **Lender Informational Notes**
 
 Notes below are being supplied for informational purpose only:
 
-- The improvements on said land are commonly known as:
+* The improvements on said land are commonly known as:
 
   Mobile Home*(Residential)*
 100 SAMPLE RD , Anytown , CA 90000, County of Sample .
 APN: 155-208-743-282
 
 * The only conveyance(s) affecting said land recorded within 24 months of the date of this report are as follows:
-
-  There are NO deeds affecting said land, recorded within twenty-four (24) months of the date of this report.
-
+There are NO deeds affecting said land, recorded within twenty-four (24) months of the date of this report.
 * Tax Note:
+General and Special City and/or County taxes, including any personal property taxes and any assessments collected with taxes, for the fiscal year 2025-2026:
 
-  General and Special City and/or County taxes, including any personal property taxes and any assessments collected with taxes, for the fiscal year 2025-2026:
+- **1st Installment**: $1,456.80 Paid<br>**Due Date**: December 10, 2025
 
-- **1st Installment**: $1,456.80 Paid<br>- **Due Date**: December 10, 2025
-
-- **2nd Installment**: $1,456.80 Open<br>- **Due Date**: April 10, 2026
+- **2nd Installment**: $1,456.80 Open<br>**Due Date**: April 10, 2026
 
 - **Exemption**: N/A
 - **District Number**: N/A
@@ -482,11 +477,11 @@ FIN-78796415
 
 [logo: WESTCOR LAND TITLE INSURANCE COMPANY]
 
-# <u>**Notice of Privacy Policy**</u>
+# **Notice of Privacy Policy**
 
 **of**
 
-## Westcor Land Title Insurance Company
+# Westcor Land Title Insurance Company
 
 Westcor Land Title Insurance Company ("WLTIC") values its customers and is committed to protecting the privacy of personal information. In keeping with that philosophy, we have developed a Privacy Policy, set out below, that will ensure the continued protection of your nonpublic personal information and inform you about the measures WLTIC takes to safeguard that information.
 
@@ -512,4 +507,4 @@ WLTIC, at all times, strives to maintain the confidentiality and integrity of th
 
 *The WLTIC Privacy Policy can also be found on WLTIC's website at [www.wltic.com](http://www.wltic.com).*
 
-<!-- doc_id=parse-01m7rv4zwjeg32xby2qcsc12pp -->
+<!-- doc_id=parse-01mad4tdw1q2khrdddpt9bvzx6 -->

@@ -97,7 +97,8 @@ Michele A. Smith, CFO
 - **Subject**: [blank]
 - **Total Pages**: 2
 
-NOTICE OF CONFIDENTIALITY - The information in this message (and the documents attached to it, if any) is confidential and may be legally privileged. This message is intended solely for the addressee. Access to this message by anyone else is unauthorized. If you are not the intended recipient, any disclosure, copying, distribution, or any action taken, or omitted to be taken in reliance on this message is prohibited and may be unlawful. If you have received this message in error, please delete all copies of this message (and the documents attached to it, if any), destroy any hard copies you may have created, and notify the sender immediately by telephone at (360) 254-6161  Thank you.
+NOTICE OF CONFIDENTIALITY - The information in this message (and the documents attached to it, if any) is confidential and may be legally privileged. This message is intended solely for the addressee. Access to this message by anyone else is unauthorized. If you are not the intended recipient, any disclosure, copying, distribution, or any action taken, or omitted to be taken in reliance on this message is prohibited and may be unlawful. If you have received this message in error, please delete all copies of this message (and the documents attached to it, if any), destroy any hard copies you may have created, and notify the sender
+immediately by telephone at (360) 254-6161  Thank you.
 
 Message:
 
@@ -115,19 +116,13 @@ Physician Assistant:
 
 PAGE 2 OF 2
 
-- **PATIENT NAME**: [redacted]
-- **MRN**: 000162342
-- **DOB**: [redacted]
-- **SEX**: F
+PATIENT NAME: [redacted] MRN: 000162342
+DOB: [redacted] SEX: F
 
 REFERRING DOCTOR: MARK R COLVILLE, MD ACCESSION #: 1001001458014
-
 STUDY DATE: Mar 08, 2019
-
 EXAM DESCRIPTION:
-
 MR UPPER EXT WO CONTRAST SHOULDER RIGHT
-
 HISTORY:
 
 Anterolateral shoulder pain for approximately 1 year of gradual on set and increase.
@@ -151,10 +146,9 @@ IMPRESSION:
 SUPRASPINATUS TENDON VENTRAL INSERTIONAL SMALL LINEAR CALCIFIC TENDINITIS FOCUS CORRESPONDS WITH X-RAY. SUPRASPINATUS TENDON AND OTHER MAJOR TENDONS ARE OTHERWISE INTACT. SUPERIOR LABRAL DEGENERATION.
 
 Dictated by: Rod Belkin, M.D.
-
 Electronically Signed by: Rod Belkin, M.D. on 03/11/2019 11:43 AM
 Reviewed by HIM/mld
 
 *This is an interpretation of an examination performed at Northwest Surgical Specialists, PC - Vancouver.*
 
-<!-- doc_id=parse-01m7ry2gn27v0rbj59m3wdxjmq -->
+<!-- doc_id=parse-01mad60mf6r6rex8jqvzhbfw83 -->

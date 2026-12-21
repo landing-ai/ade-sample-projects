@@ -16,9 +16,9 @@ Steven Alfred Pitassi
 Richard Anthony Ranone
 Kristen Laura Verdeaux
 
-- **<u>Hearing Site</u>**: Providence, Rhode Island
+- <u>**Hearing Site**</u>: Providence, Rhode Island
 
-Awards are rendered by independent arbitrators who are chosen by the parties to issue final, binding decisions. FINRA makes available an arbitration forum—pursuant to rules approved by the SEC—but has no part in deciding the award.
+Awards are rendered by independent arbitrators who are chosen by the parties to issue final, binding decisions. FINRA makes available an arbitration forum-pursuant to rules approved by the SEC-but has no part in deciding the award.
 
 Nature of the Dispute: Customer vs. Member and Associated Persons
 
@@ -35,7 +35,11 @@ For Respondents Janney Montgomery Scott LLC, Steven Alfred Pitassi, Richard Anth
 Statement of Claim filed by Claimant on or about: August 1, 2025.
 Steven Damiani signed the Submission Agreement: July 23, 2025.
 
-Statement of Answer filed by Respondents on or about: October 27, 2025. Steven Alfred Pitassi signed the Submission Agreement: October 23, 2025. Richard Anthony Ranone signed the Submission Agreement: October 23, 2025. Kristen Laura Verdeaux signed the Submission Agreement: October 24, 2025. Janney Montgomery Scott LLC signed the Submission Agreement: October 28, 2025.
+Statement of Answer filed by Respondents on or about: October 27, 2025.
+Steven Alfred Pitassi signed the Submission Agreement: October 23, 2025.
+Richard Anthony Ranone signed the Submission Agreement: October 23, 2025.
+Kristen Laura Verdeaux signed the Submission Agreement: October 24, 2025.
+Janney Montgomery Scott LLC signed the Submission Agreement: October 28, 2025.
 
 <!-- PAGE BREAK -->
 
@@ -82,23 +86,24 @@ Pursuant to the Code of Arbitration Procedure, the following fees are assessed:
 **<u>Filing Fees</u>**
 FINRA Dispute Resolution Services assessed a filing fee\* for each claim:
 
-- **Initial Claim Filing Fee**: =$ 2,000.00
+Initial Claim Filing Fee =$ 2,000.00
 
-*\*The filing fee is made up of a non-refundable and a refundable portion.*
+*The filing fee is made up of a non-refundable and a refundable portion.*
 
 **<u>Member Fees</u>**
 Member fees are assessed to each member firm that is a party in these proceedings or to the member firm that employed the associated persons at the time of the events giving rise to the dispute. Accordingly, as a party, Respondent Janney Montgomery Scott LLC is assessed the following:
 
-- **Member Surcharge**: =$ 2,600.00<br>- **Member Process Fee**: =$ 5,005.00
+- **Member Surcharge**: =$ 2,600.00
+- **Member Process Fee**: =$ 5,005.00
 
-**__Contested Motion for Issuance of Subpoena Fees__**
+**<u>Contested Motion for Issuance of Subpoena Fees</u>**
 Fees apply for each decision on a contested motion for the issuance of a subpoena.
 
-One (1) decision on a contested motion for the issuance of a subpoena with one Arbitrator @ $200.00 =$ 200.00
+- **One (1) decision on a contested motion for the issuance of a subpoena with one Arbitrator @ $200.00**: =$ 200.00
 
 ---
 
-Total Contested Motion for Issuance of Subpoena Fees =$ 200.00
+**Total Contested Motion for Issuance of Subpoena Fees**: =$ 200.00
 
 The Panel has assessed $100.00 of the contested motion for issuance of subpoena fees to Claimant.
 
@@ -107,11 +112,14 @@ The Panel has assessed $100.00 of the contested motion for issuance of subpoena 
 **Hearing Session Fees and Assessments**
 The Panel has assessed hearing session fees for each session conducted. A session is any meeting between the parties and the Arbitrators, including a pre-hearing conference with the Arbitrators, which lasts four (4) hours or less. Fees associated with these proceedings are:
 
-- **One (1) pre-hearing session with a single Arbitrator @ $675.00/session**: =$ 675.00<br>**Pre-Hearing Conference**: April 21, 2026 1 session
+One (1) pre-hearing session with a single Arbitrator @ $675.00/session =$ 675.00
+Pre-Hearing Conference: April 21, 2026 1 session
 
-- **One (1) pre-hearing session with the Panel @ $1,725.00/session**: =$ 1,725.00<br>**Pre-Hearing Conference**: December 17, 2025 1 session
+One (1) pre-hearing session with the Panel @ $1,725.00/session =$ 1,725.00
+Pre-Hearing Conference: December 17, 2025 1 session
 
-- **Four (4) hearing sessions @ $1,725.00/session**: =$ 6,900.00<br>**Hearings**: August 25, 2026 2 sessions
+Four (4) hearing sessions @ $1,725.00/session =$ 6,900.00
+Hearings: August 25, 2026 2 sessions
 
 <!-- PAGE BREAK -->
 
@@ -137,37 +145,38 @@ FINRA Dispute Resolution Services
 Arbitration No. 25-01517
 <u>Award Page 5 of 5</u>
 
-<table>
-<tr><td></td><td colspan="2">**<u>ARBITRATION PANEL</u>**</td></tr>
-<tr><td>Christine R. Fitzgerald</td><td>-</td><td>Public Arbitrator, Presiding Chairperson</td></tr>
-<tr><td>Arthur J. Giacomarra</td><td>-</td><td>Public Arbitrator</td></tr>
-<tr><td>Sean Alan D'Amico</td><td>-</td><td>Public Arbitrator</td></tr>
-</table>
+**ARBITRATION PANEL**
+
+Christine R. Fitzgerald - Public Arbitrator, Presiding Chairperson
+Arthur J. Giacomarra - Public Arbitrator
+Sean Alan D'Amico - Public Arbitrator
 
 I, the undersigned Arbitrator, do hereby affirm that I am the individual described herein and who executed this instrument, which is my award.
 
-**<u>Concurring Arbitrators' Signatures</u>**
+**Concurring Arbitrators' Signatures**
 
 [e-signature]
 Christine R. Fitzgerald
 Public Arbitrator, Presiding Chairperson
-
 09/23/2026
 Signature Date
 
-[e-signature] 09/25/2026
-Arthur J. Giacomarra Signature Date
+[e-signature]
+Arthur J. Giacomarra
 Public Arbitrator
+09/25/2026
+Signature Date
 
 [e-signature]
+
 Sean Alan D'Amico
 Public Arbitrator
 09/23/2026
 Signature Date
 
-Awards are rendered by independent arbitrators who are chosen by the parties to issue final, binding decisions. FINRA makes available an arbitration forum—pursuant to rules approved by the SEC—but has no part in deciding the award.
+Awards are rendered by independent arbitrators who are chosen by the parties to issue final, binding decisions. FINRA makes available an arbitration forum-pursuant to rules approved by the SEC-but has no part in deciding the award.
 
 September 25, 2026
 Date of Service (For FINRA Dispute Resolution Services use only)
 
-<!-- doc_id=parse-01m7rt0yt4vkd9pt9fxthpe7ex -->
+<!-- doc_id=parse-01mad4bspqbev3svb2sa75d3v9 -->

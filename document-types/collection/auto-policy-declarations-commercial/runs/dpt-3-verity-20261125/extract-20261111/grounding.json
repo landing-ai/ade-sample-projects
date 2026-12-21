@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 6,
+  "preview_pages": [
+    1,
+    4,
+    5,
+    6
+  ],
+  "fields": [
+    {
+      "path": "policy_number",
+      "label": "Policy number",
+      "value": "95-342-160-75",
+      "page": 1,
+      "box": {
+        "xmin": 0.8442,
+        "ymin": 0.12577,
+        "xmax": 0.9377,
+        "ymax": 0.13491
+      },
+      "range": {
+        "end": 310,
+        "start": 297
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "policy_number.png"
+    },
+    {
+      "path": "vehicles[0].description",
+      "label": "Scheduled vehicle",
+      "value": "2001 DODG RAM 3500 ST/SLT/SPT",
+      "page": 1,
+      "box": {
+        "xmin": 0.10881,
+        "ymin": 0.27457,
+        "xmax": 0.37711,
+        "ymax": 0.2849
+      },
+      "range": {
+        "end": 815,
+        "start": 786
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "vehicles-0-description.png"
+    },
+    {
+      "path": "vehicles[0].coverages[0].limit",
+      "label": "Combined liability limit",
+      "value": "$1Million ea occ",
+      "page": 1,
+      "box": {
+        "xmin": 0.34306,
+        "ymin": 0.32127,
+        "xmax": 0.44865,
+        "ymax": 0.33181
+      },
+      "range": {
+        "end": 1024,
+        "start": 1008
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "vehicles-0-coverages-0-limit.png"
+    },
+    {
+      "path": "vehicles[0].coverages[0].premium",
+      "label": "Combined liability premium",
+      "value": 718.69,
+      "page": 1,
+      "box": {
+        "xmin": 0.72361,
+        "ymin": 0.32124,
+        "xmax": 0.7767,
+        "ymax": 0.33178
+      },
+      "range": {
+        "end": 1049,
+        "start": 1043
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "vehicles-0-coverages-0-premium.png"
+    },
+    {
+      "path": "vehicles[0].total_premium",
+      "label": "Vehicle total premium",
+      "value": 860.51,
+      "page": 1,
+      "box": {
+        "xmin": 0.7237,
+        "ymin": 0.40706,
+        "xmax": 0.77498,
+        "ymax": 0.41774
+      },
+      "range": {
+        "end": 1662,
+        "start": 1656
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "vehicles-0-total_premium.png"
+    }
+  ]
+}

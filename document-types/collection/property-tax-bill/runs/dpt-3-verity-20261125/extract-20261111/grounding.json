@@ -1,0 +1,106 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 1,
+  "preview_pages": [
+    1
+  ],
+  "fields": [
+    {
+      "path": "value_information[1].assessed_value",
+      "label": "Assessed value",
+      "value": 756979,
+      "page": 1,
+      "box": {
+        "xmin": 0.17977,
+        "ymin": 0.56564,
+        "xmax": 0.24582,
+        "ymax": 0.5764
+      },
+      "range": {
+        "end": 1101,
+        "start": 1093
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "value_information-1-assessed_value.png"
+    },
+    {
+      "path": "value_information[1].levy_rate",
+      "label": "Levy rate",
+      "value": "6.4423487853",
+      "page": 1,
+      "box": {
+        "xmin": 0.37211,
+        "ymin": 0.56536,
+        "xmax": 0.47289,
+        "ymax": 0.57424
+      },
+      "range": {
+        "end": 1136,
+        "start": 1124
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "value_information-1-levy_rate.png"
+    },
+    {
+      "path": "district_taxes[0].tax_amount",
+      "label": "School district tax",
+      "value": 345.47,
+      "page": 1,
+      "box": {
+        "xmin": 0.87855,
+        "ymin": 0.42427,
+        "xmax": 0.93053,
+        "ymax": 0.43449
+      },
+      "range": {
+        "end": 1789,
+        "start": 1783
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "district_taxes-0-tax_amount.png"
+    },
+    {
+      "path": "amounts_due.full_year_due",
+      "label": "Full year due",
+      "value": 5157.93,
+      "page": 1,
+      "box": {
+        "xmin": 0.53212,
+        "ymin": 0.23707,
+        "xmax": 0.92787,
+        "ymax": 0.24849
+      },
+      "range": {
+        "end": 347,
+        "start": 313
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "amounts_due-full_year_due.png"
+    },
+    {
+      "path": "amounts_due.first_half_due",
+      "label": "First half due",
+      "value": 2579.01,
+      "page": 1,
+      "box": {
+        "xmin": 0.5323,
+        "ymin": 0.22343,
+        "xmax": 0.92793,
+        "ymax": 0.23359
+      },
+      "range": {
+        "end": 312,
+        "start": 286
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "amounts_due-first_half_due.png"
+    }
+  ]
+}

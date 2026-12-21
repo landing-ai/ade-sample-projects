@@ -17,14 +17,14 @@ This certificate reflects facts established or disclosed by documents delivered 
 
 I have affixed hereto the Great Seal of the State of Colorado and duly generated, executed, and issued this official certificate at Denver, Colorado on 01/23/2026 @ 15:57:30 in accordance with applicable law. This certificate is assigned Confirmation Number 18120661 .
 
-[seal: State of Colorado 1876 Nil Sine Numine]
+[seal: State of Colorado 1876 Nil sine numine]
 
 [signature]
 
 Secretary of State of the State of Colorado
 
-\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*End of Certificate\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*
+\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*End of Certificate\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*
 
-*<u>Notice: A certificate issued electronically from the Colorado Secretary of State's website is fully and immediately valid and effective. However, as an option, the issuance and validity of a certificate obtained electronically may be established by visiting the Validate a Certificate page of the Secretary of State's website, [https://www.coloradosos.gov/biz/CertificateSearchCriteria.do](https://www.coloradosos.gov/biz/CertificateSearchCriteria.do) entering the certificate's confirmation number displayed on the certificate, and following the instructions displayed. Confirming the issuance of a certificate is merely optional and is not necessary to the valid and effective issuance of a certificate. For more information, visit our website, [https://www.coloradosos.gov](https://www.coloradosos.gov) click "Businesses, trademarks, trade names" and select "Frequently Asked Questions."</u>*
+<u>*Notice: A certificate issued electronically from the Colorado Secretary of State's website is fully and immediately valid and effective.*</u> *However, as an option, the issuance and validity of a certificate obtained electronically may be established by visiting the Validate a Certificate page of the Secretary of State's website, *<u>https://www.coloradosos.gov/biz/CertificateSearchCriteria.do</u>* entering the certificate's confirmation number displayed on the certificate, and following the instructions displayed. <u>Confirming the issuance of a certificate is merely optional and is not necessary to the valid and effective issuance of a certificate.</u> For more information, visit our website, *https://www.coloradosos.gov* click "Businesses, trademarks, trade names" and select "Frequently Asked Questions."*
 
-<!-- doc_id=parse-01m7rtnd3yt12dvrrx7k993bvb -->
+<!-- doc_id=parse-01mad4mma1687zv8na2yc67pz4 -->

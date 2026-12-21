@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 5,
+  "page_count": 32,
+  "preview_pages": [
+    1,
+    2,
+    3,
+    29
+  ],
+  "fields": [
+    {
+      "path": "quotes[1].vehicle.model",
+      "label": "Vehicle model",
+      "value": "F-250",
+      "page": 5,
+      "box": {
+        "xmin": 0.32972,
+        "ymin": 0.12408,
+        "xmax": 0.36379,
+        "ymax": 0.13322
+      },
+      "range": {
+        "end": 13219,
+        "start": 13214
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "quotes-1-vehicle-model.png"
+    },
+    {
+      "path": "quotes[1].term_months",
+      "label": "Lease term (months)",
+      "value": 60.0,
+      "page": 5,
+      "box": {
+        "xmin": 0.02134,
+        "ymin": 0.15462,
+        "xmax": 0.4824,
+        "ymax": 0.16566
+      },
+      "range": {
+        "end": 13361,
+        "start": 13301
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "quotes-1-term_months.png"
+    },
+    {
+      "path": "quotes[1].total_capitalized_amount",
+      "label": "Total capitalized amount",
+      "value": 38000.0,
+      "page": 5,
+      "box": {
+        "xmin": 0.10038,
+        "ymin": 0.34779,
+        "xmax": 0.16968,
+        "ymax": 0.35778
+      },
+      "range": {
+        "end": 14080,
+        "start": 14069
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "quotes-1-total_capitalized_amount.png"
+    },
+    {
+      "path": "quotes[1].total_monthly_rental_including_services",
+      "label": "Total monthly rental",
+      "value": 679.71,
+      "page": 5,
+      "box": {
+        "xmin": 0.12969,
+        "ymin": 0.61427,
+        "xmax": 0.16803,
+        "ymax": 0.62292
+      },
+      "range": {
+        "end": 14954,
+        "start": 14948
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "quotes-1-total_monthly_rental_including_services.png"
+    },
+    {
+      "path": "quotes[1].reduced_book_value_at_term",
+      "label": "Reduced book value at term",
+      "value": 8360.0,
+      "page": 5,
+      "box": {
+        "xmin": 0.10748,
+        "ymin": 0.63391,
+        "xmax": 0.16956,
+        "ymax": 0.64426
+      },
+      "range": {
+        "end": 15041,
+        "start": 15031
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "quotes-1-reduced_book_value_at_term.png"
+    }
+  ]
+}

@@ -5,7 +5,8 @@ Please review, sign where indicated and return
 [logo: PROGRESSIVE AUTO]
 
 - **Policy Number**: 325288425
-- **Policyholder**: JOHN Q SAMPLE
+- **Policyholder**: [blank]
+- JOHN Q SAMPLE
 - October 3, 2025
 - Page 1 of 6
 
@@ -13,30 +14,26 @@ COVERAGE INFORMATION: Massachusetts Law requires that if a company elects to pro
 
 **Policy and premium information for policy number** 325288425
 
-<table>
-<tr><td>Insurance company:</td><td>Progressive Casualty Insurance Co<br>PO Box 6807<br>Cleveland, OH 44101</td></tr>
-<tr><td>Agent:</td><td>PAT EXAMPLE<br>ACME AGENCY<br>200 MAIN ST #100<br>ANYTOWN, MA 01880<br>75S1F<br>1-781-555-0112</td></tr>
-<tr><td>Named Insured:</td><td>JOHN Q SAMPLE<br>100 Main St<br>Mytown, MA 01890</td></tr>
-<tr><td>Policy period:</td><td>Oct 3, 2025 - Oct 3, 2026</td></tr>
-<tr><td>Effective date and time:</td><td>Oct 3, 2025 at 06:20PM ET</td></tr>
-<tr><td>Total policy premium:</td><td>$3,559.00</td></tr>
-<tr><td>Initial payment required:</td><td>$296.47</td></tr>
-<tr><td>Unpaid balance:</td><td>$207.51</td></tr>
-<tr><td>Minimum due:</td><td>$503.98</td></tr>
-<tr><td>Initial payment received:</td><td>$296.47</td></tr>
-<tr><td>Payment plan:</td><td>12 payments</td></tr>
-</table>
+- **Insurance company**: Progressive Casualty Insurance Co<br>PO Box 6807<br>Cleveland, OH 44101
+- **Agent**: PAT EXAMPLE<br>ACME AGENCY<br>200 MAIN ST #100<br>ANYTOWN, MA 01880<br>75S1F<br>1-781-555-0112
+- **Named Insured**: JOHN Q SAMPLE<br>100 Main St<br>Mytown, MA 01890
+- **Policy period**: Oct 3, 2025 - Oct 3, 2026
+- **Effective date and time**: Oct 3, 2025 at 06:20PM ET
+- **Total policy premium**: $3,559.00
+- **Initial payment required**: $296.47
+- **Unpaid balance**: $207.51
+- **Minimum due**: $503.98
+- **Initial payment received**: $296.47
+- **Payment plan**: 12 payments
 
-[icon: stacked pages] 
+[icon: stacked pages]
 Continued
 
 <!-- PAGE BREAK -->
 
-- **Policy Number**: 325288425
-
-- **JOHN Q SAMPLE**: [blank]
-
-- **Page 2 of 6**: [blank]
+Policy Number: 325288425
+JOHN Q SAMPLE
+Page 2 of 6
 
 ## **Drivers and household members**
 
@@ -51,14 +48,12 @@ The following are listed below:
 Your total policy premium can be affected by all persons of driving age. While designating drivers as List Only or Excluded may increase policy premium, the violation and accident history of Excluded and List Only drivers does not affect premium.
 
 **JOHN Q SAMPLE**
-
 - **Date of birth**: Jun 14, 1990
 - **Marital status**: Single
 - **Driver status**: Rated
 - **License type**: Operator - Personal Auto
 
-- **Gender**: Male
-- **Relationship**: Insured
+- **Gender**: Male<br>- **Relationship**: Insured
 
 ## **Household residents**
 
@@ -66,22 +61,22 @@ Total residents: 1
 
 The total number of residents currently residing in your household, including listed drivers, young children, roommates or anyone else living in the home for 60 days or more during the next 12 months.
 
-NOTICE: If you or someone else on your behalf knowingly gives us false, deceptive, misleading or incomplete information in this application and if such false, deceptive, misleading or incomplete information increases our risk of loss, we may refuse to pay claims under any or all of the Optional Insurance Parts and we may cancel your policy. Such information includes the description and the place of garaging of the vehicle(s) to be insured, the names of all household members and customary operators required to be listed and the answers given above for all listed operators. We may also limit our payments under Part 3 and Part 4.
+NOTICE:  If you or someone else on your behalf knowingly gives us false, deceptive, misleading or incomplete information in this application and if such false, deceptive, misleading or incomplete information increases our risk of loss, we may refuse to pay claims under any or all of the Optional Insurance Parts and we may cancel your policy.  Such information includes the description and the place of garaging of the vehicle(s) to be insured, the names of all household members and customary operators required to be listed and the answers given above for all listed operators.  We may also limit our payments under Part 3 and Part 4.
 
 We will not pay for a collision or limited collision loss for an accident which occurs while your auto is being operated by a household member who is not listed as an operator on your policy. Payment is withheld when the household member, if listed, would require the payment of additional premium on your policy because the household member would be classified as an inexperienced operator or would require payment of additional premium on your policy under our rates.
 
-## License information
+**License information**
 
 Once you or the principal operator listed on this application become a resident of Massachusetts, you or the principal operator must obtain a Massachusetts driver's license. A resident of another state may drive in Massachusetts with a currently valid license issued by the individual's state of residence. A visitor from another country who is at least 18 years old and has a valid license issued by a country accepted by the Registrar of Motor Vehicles (in accordance with the 1949 Road Traffic Convention or the 1943 Inter-American Automotive Traffic Convention) may legally drive in Massachusetts for up to one year from the date of arrival in the United States. The failure by you or the principal operator to be properly licensed to operate a motor vehicle in Massachusetts may result in the non-renewal of the automobile insurance policy. For information about the Massachusetts requirements for driver's licenses, please consult the Registry of Motor Vehicle's website at www.massrmv.com.
 
-[icon: stack of pages]
+[icon: stacked pages]
 Continued
 
 <!-- PAGE BREAK -->
 
-Policy Number: 325288425
+Policy Number:  325288425
 JOHN Q SAMPLE
-Page 3 of 6
+Page 3   of 6
 
 Outline of coverage
 
@@ -97,7 +92,7 @@ Outline of coverage
 **Coverages Parts 1-12**
 
 <table>
-<tr><td>Compulsory insurance</td><td>Limits</td><td>Deductible</td><td>Premium</td></tr>
+<tr><td><b>Compulsory insurance</b></td><td>Limits</td><td>Deductible</td><td>Premium</td></tr>
 <tr><td>Bodily Injury to Others (Part 1)</td><td>$25,000 each person/$50,000 each accident</td><td></td><td>$1,703</td></tr>
 <tr><td>Personal Injury Protection (Part 2)</td><td>$8,000 each person</td><td>$8,000</td><td>129</td></tr>
 <tr><td>Deductible applies to You and household members</td><td></td><td></td><td></td></tr>
@@ -112,28 +107,25 @@ Outline of coverage
 <tr><td>Total 12 month policy premium</td><td></td><td></td><td>$3,559.00</td></tr>
 </table>
 
-# Vehicle information
+## Vehicle information
 
 **Auto 1**
 **2015 FORD FUSION 4 DOOR SEDAN**
+VIN: 3FA6P0HD2FR401300
+Principal garaging address: 01890
+Primary use of the vehicle: Pleasure
 
-- **VIN**: 3FA6P0HD2FR401300
-- **Principal garaging address**: 01890
-- **Primary use of the vehicle**: Pleasure
-
-| Registration plate number | Miles auto was driven in past 12 mos. | Leased auto (Yes/No) |
-|---|---|---|
-| [blank] | [blank] | [blank] |
+Registration plate number | Miles auto was driven in past 12 mos. | Leased auto (Yes/No)
+--- | --- | ---
+[blank] | [blank] | [blank]
 
 <table>
 <tr><td>2FSM98</td><td>0 - 3,999</td><td>No</td><td></td></tr>
 </table>
 
 **Premium discount**
-
 - **Policy**: 325288425
-
-- **Electronic Funds Transfer (EFT)**: [blank]
+Electronic Funds Transfer (EFT)
 
 ## Driving history
 
@@ -154,10 +146,8 @@ Continued
 <!-- PAGE BREAK -->
 
 - **Policy Number**: 325288425
-
-JOHN Q SAMPLE
-
-Page 4 of 6
+- JOHN Q SAMPLE
+- Page 4 of 6
 
 <table>
 <tr><td colspan="2">**Driving history** (continued)</td><td></td><td></td></tr>
@@ -180,7 +170,7 @@ Policy Number: 325288425
 JOHN Q SAMPLE
 Page 5 of 6
 
-# Application agreement
+## Application agreement
 
 **Verification of content**
 I declare that the statements contained herein are true to the best of my knowledge and belief. I declare that I have disclosed all persons required to be disclosed in the "Drivers and household members" section of this application. I declare that none of the vehicles listed in this application will be used to carry persons or property for compensation or a fee, or for retail or wholesale delivery, including, but not limited to, the pickup, transport, or delivery of magazines, newspapers, mail, or food, except for rideshare use of any such vehicle for which Progressive Rideshare Insurance has been purchased. I understand that this policy may be rescinded and declared void if this application contains any false information or if any information that would alter the Company's exposure is omitted or misrepresented. If the policy is not rescinded and declared void, I agree to pay any surcharges applicable under the Company rules, which are necessitated by corrections to the policy due to my inaccurate statements.
@@ -204,16 +194,14 @@ I understand that I will be charged a $50.00 fee if, during the initial policy p
 
 I agree to pay the installment fees shown on my billing statement that become due during the policy term and each renewal policy term in accordance with the payment plan I have selected. I understand that the amount of these fees may change upon policy renewal or if I change my payment plan. Any change in the amount of installment fees will be reflected on my payment schedule.
 
-[icon: pages with text lines]
+[icon: stacked pages]
 Continued
 
 <!-- PAGE BREAK -->
 
 - **Policy Number**: 325288425
-
-JOHN Q SAMPLE
-
-Page 6 of 6
+- JOHN Q SAMPLE
+- **Page**: 6 of 6
 
 I understand that a returned payment fee of $25.00 will be assessed to the balance due on my policy if any check offered in payment is not honored by my bank or other financial institution. Imposition of such charge shall not deem the Company to have accepted the check unconditionally.
 
@@ -223,10 +211,10 @@ I understand that a filing fee of $25.00 will be charged to the policy if any dr
 
 I understand that Massachusetts law requires that every insurer offer twelve-month term private passenger motor vehicle insurance policies at the customer's option. A six-month term policy is shorter than a twelve-month term policy. If this policy is for a six-month term, the premium shown above is half as much as the premium for a twelve-month term policy that starts on the same initial effective date. The renewal premium for each additional six-month term will be based on the rates in effect for the insurance company on the renewal effective date.
 
-Signature of named insured    Date
+**Signature of named insured**    **Date**
 
-X ........................................................................................
+X ........................................................................................................................................................
 
 Form 7982 MA (12/24)
 
-<!-- doc_id=parse-01m7rt33mdr69qgzcx8me4ykex -->
+<!-- doc_id=parse-01mad4dmhhcs5rt816yc6hns55 -->

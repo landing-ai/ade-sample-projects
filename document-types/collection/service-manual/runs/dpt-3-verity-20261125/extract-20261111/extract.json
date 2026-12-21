@@ -1,0 +1,6017 @@
+{
+  "extraction": {
+    "checking_voltage_procedure": {
+      "max_voltage_imbalance_percent": 3,
+      "unit_supply_voltage_limits": [
+        {
+          "max_volts": 506.0,
+          "min_volts": 437.0,
+          "nominal_voltage": "460"
+        },
+        {
+          "max_volts": 253.0,
+          "min_volts": 198.0,
+          "nominal_voltage": "208/230"
+        }
+      ]
+    },
+    "cooling_analysis_chart": {
+      "chart_title": "COOLING ANALYSIS CHART",
+      "rows": [
+        {
+          "possible_cause": "Pow er Failure",
+          "service_procedure_ref": "S-1",
+          "symptoms": [
+            "System willnot start"
+          ],
+          "test_method_remedy": "Test Voltage"
+        },
+        {
+          "possible_cause": "Blow n Fuse",
+          "service_procedure_ref": "S-4",
+          "symptoms": [
+            "System willnot start",
+            "Comp. and Cond. Fan will start not",
+            "fan -11/not start Evaporator W"
+          ],
+          "test_method_remedy": "Inspect Fuse Size & Type"
+        },
+        {
+          "possible_cause": "Loose Connection",
+          "service_procedure_ref": "S-2",
+          "symptoms": [
+            "System willnot start",
+            "fan -11/not start Evaporator W",
+            "runs goes off on - overload Compressor"
+          ],
+          "test_method_remedy": "Inspect Connection - Tighten"
+        },
+        {
+          "possible_cause": "Shorted or Broken Wires",
+          "service_procedure_ref": "S-3",
+          "symptoms": [
+            "System willnot start",
+            "Compressor will start not fan runs",
+            "Comp. and Cond. Fan will start not",
+            "fan -11/not start Evaporator W",
+            "Condenser fan will not start",
+            "runs goes off on - overload Compressor"
+          ],
+          "test_method_remedy": "Test Circuits With Ohmmeter"
+        },
+        {
+          "possible_cause": "Open Overload",
+          "service_procedure_ref": "S-17A",
+          "symptoms": [
+            "Compressor will start not fan runs",
+            "fan -11/not start Evaporator W",
+            "Condenser fan will not start"
+          ],
+          "test_method_remedy": "Test Continuity of Overload"
+        },
+        {
+          "possible_cause": "Faulty Thermostat",
+          "service_procedure_ref": "S-3",
+          "symptoms": [
+            "System willnot start",
+            "fan -11/not start Evaporator W",
+            "cool Too then too Warm and",
+            "Not on cool enough days Warm"
+          ],
+          "test_method_remedy": "Test continuity of Thermostat & Wiring"
+        },
+        {
+          "possible_cause": "Faulty Transformer",
+          "service_procedure_ref": "S-4",
+          "symptoms": [
+            "System willnot start",
+            "Comp. and Cond. Fan will start not"
+          ],
+          "test_method_remedy": "Check control circuit w ith voltmeter"
+        },
+        {
+          "possible_cause": "Shorted or Open Capacitor",
+          "service_procedure_ref": "S-15",
+          "symptoms": [
+            "Compressor will start not fan runs",
+            "Condenser fan will not start",
+            "runs goes off on - overload Compressor"
+          ],
+          "test_method_remedy": "Test Capacitor"
+        },
+        {
+          "possible_cause": "Shorted or Grounded Compressor",
+          "service_procedure_ref": "S-17B",
+          "symptoms": [
+            "Compressor will start not fan runs",
+            "runs goes off on - overload Compressor"
+          ],
+          "test_method_remedy": "Test Motor Windings"
+        },
+        {
+          "possible_cause": "Compressor Stuck",
+          "service_procedure_ref": "S-17D",
+          "symptoms": [
+            "System willnot start",
+            "runs goes off on - overload Compressor"
+          ],
+          "test_method_remedy": "Use Test Cord"
+        },
+        {
+          "possible_cause": "Faulty Compressor Contactor",
+          "service_procedure_ref": "S-7, S-8",
+          "symptoms": [
+            "System willnot start",
+            "Compressor will start not fan runs",
+            "Condenser fan will not start",
+            "runs goes off on - overload Compressor"
+          ],
+          "test_method_remedy": "Test continuity of Coil & Contacts"
+        },
+        {
+          "possible_cause": "2nd Stage Compressor Not Energized",
+          "service_procedure_ref": "S-17C",
+          "symptoms": [
+            "System runs continuously little cooling",
+            "Not on cool enough days Warm",
+            "Low head pressure",
+            "High suction pressure"
+          ],
+          "test_method_remedy": "Test Unloader Solenoid (2 stage compressor only)"
+        },
+        {
+          "possible_cause": "Faulty Ignition Control",
+          "service_procedure_ref": "S-313",
+          "symptoms": [
+            "fan -11/not start Evaporator W"
+          ],
+          "test_method_remedy": "Test Ignition Control"
+        },
+        {
+          "possible_cause": "Open Control Circuit",
+          "service_procedure_ref": "S-4",
+          "symptoms": [
+            "fan -11/not start Evaporator W"
+          ],
+          "test_method_remedy": "Test Control Circuit w ith Voltmeter"
+        },
+        {
+          "possible_cause": "Low Voltage",
+          "service_procedure_ref": "S-1",
+          "symptoms": [
+            "Compressor will start not fan runs",
+            "runs goes off on - overload Compressor",
+            "Cessorcycles on ove load"
+          ],
+          "test_method_remedy": "Test Voltage"
+        },
+        {
+          "possible_cause": "Faulty Evap. Fan Motor",
+          "service_procedure_ref": "S-16",
+          "symptoms": [
+            "fan -11/not start Evaporator W",
+            "Low suction pressure"
+          ],
+          "test_method_remedy": "Repair or Replace"
+        },
+        {
+          "possible_cause": "Shorted or Grounded Fan Motor",
+          "service_procedure_ref": "S-16",
+          "symptoms": [
+            "Condenser fan will not start",
+            "High head pressure"
+          ],
+          "test_method_remedy": "Test Motor Windings"
+        },
+        {
+          "possible_cause": "Improper Cooling Anticipator",
+          "service_procedure_ref": "S-3",
+          "symptoms": [
+            "Cessorcycles on ove load",
+            "cool Too then too Warm and"
+          ],
+          "test_method_remedy": "Check resistance of Anticipator"
+        },
+        {
+          "possible_cause": "Shortage of Refrigerant",
+          "service_procedure_ref": "S-103",
+          "symptoms": [
+            "Cessorcycles on ove load",
+            "System runs continuously little cooling",
+            "Low suction pressure",
+            "Low head pressure"
+          ],
+          "test_method_remedy": "Test For Leaks, Add Refrigerant"
+        },
+        {
+          "possible_cause": "Restricted Liquid Line",
+          "service_procedure_ref": "S-112",
+          "symptoms": [
+            "Cessorcycles on ove load",
+            "System runs continuously little cooling",
+            "Low suction pressure",
+            "Low head pressure"
+          ],
+          "test_method_remedy": "Replace Restricted Part"
+        },
+        {
+          "possible_cause": "Dirty Air Filter",
+          "service_procedure_ref": null,
+          "symptoms": [
+            "System runs continuously little cooling",
+            "Not on cool enough days Warm",
+            "Certain areas too cool, others too Warm",
+            "Low suction pressure"
+          ],
+          "test_method_remedy": "Inspect Filter-Clean or Replace"
+        },
+        {
+          "possible_cause": "Dirty Indoor Coil",
+          "service_procedure_ref": null,
+          "symptoms": [
+            "System runs continuously little cooling",
+            "Not on cool enough days Warm",
+            "Certain areas too cool, others too Warm",
+            "Low suction pressure"
+          ],
+          "test_method_remedy": "Inspect Coil - Clean"
+        },
+        {
+          "possible_cause": "Not enough air across Indoor Coil",
+          "service_procedure_ref": "S-200",
+          "symptoms": [
+            "System runs continuously little cooling",
+            "Not on cool enough days Warm",
+            "Certain areas too cool, others too Warm",
+            "Low suction pressure"
+          ],
+          "test_method_remedy": "Speed Blow er, Check Duct Static Press"
+        },
+        {
+          "possible_cause": "Too much air across Indoor Coil",
+          "service_procedure_ref": "S-200",
+          "symptoms": [
+            "High suction pressure"
+          ],
+          "test_method_remedy": "Reduce Blow er Speed"
+        },
+        {
+          "possible_cause": "Overcharge of Refrigerant",
+          "service_procedure_ref": "S-113",
+          "symptoms": [
+            "runs goes off on - overload Compressor",
+            "Cessorcycles on ove load",
+            "Compressor is noisy",
+            "High suction pressure",
+            "High head pressure"
+          ],
+          "test_method_remedy": "Recover Part of Charge"
+        },
+        {
+          "possible_cause": "Dirty Outdoor Coil",
+          "service_procedure_ref": null,
+          "symptoms": [
+            "runs goes off on - overload Compressor",
+            "Cessorcycles on ove load",
+            "Not on cool enough days Warm",
+            "High head pressure"
+          ],
+          "test_method_remedy": "Inspect Coil - Clean"
+        },
+        {
+          "possible_cause": "Noncondensibles",
+          "service_procedure_ref": "S-114",
+          "symptoms": [
+            "Cessorcycles on ove load",
+            "Not on cool enough days Warm",
+            "High head pressure"
+          ],
+          "test_method_remedy": "Recover Charge, Evacuate, Recharge"
+        },
+        {
+          "possible_cause": "Recirculation of Condensing Air",
+          "service_procedure_ref": null,
+          "symptoms": [
+            "Cessorcycles on ove load",
+            "Not on cool enough days Warm",
+            "High head pressure"
+          ],
+          "test_method_remedy": "Remove Obstruction to Air Flow"
+        },
+        {
+          "possible_cause": "Infiltration of Outdoor Air",
+          "service_procedure_ref": null,
+          "symptoms": [
+            "System runs continuously little cooling",
+            "Not on cool enough days Warm",
+            "Certain areas too cool, others too Warm"
+          ],
+          "test_method_remedy": "Check Window s, Doors, Vent Fans, Etc."
+        },
+        {
+          "possible_cause": "Improperly Located Thermostat",
+          "service_procedure_ref": null,
+          "symptoms": [
+            "runs goes off on - overload Compressor",
+            "cool Too then too Warm and"
+          ],
+          "test_method_remedy": "Relocate Thermostat"
+        },
+        {
+          "possible_cause": "Air Flow Unbalanced",
+          "service_procedure_ref": null,
+          "symptoms": [
+            "cool Too then too Warm and",
+            "Certain areas too cool, others too Warm"
+          ],
+          "test_method_remedy": "Readjust Air Volume Dampers"
+        },
+        {
+          "possible_cause": "System Undersized",
+          "service_procedure_ref": null,
+          "symptoms": [
+            "System runs continuously little cooling",
+            "Not on cool enough days Warm"
+          ],
+          "test_method_remedy": "Refigure Cooling Load"
+        },
+        {
+          "possible_cause": "Broken Internal Parts",
+          "service_procedure_ref": null,
+          "symptoms": [
+            "Compressor is noisy"
+          ],
+          "test_method_remedy": "Replace Compressor"
+        },
+        {
+          "possible_cause": "Inefficient Compressor",
+          "service_procedure_ref": "S-104",
+          "symptoms": [
+            "System runs continuously little cooling",
+            "Low head pressure",
+            "High suction pressure"
+          ],
+          "test_method_remedy": "Test Compressor Efficiency"
+        },
+        {
+          "possible_cause": "High Pressure Control Open",
+          "service_procedure_ref": "S-12",
+          "symptoms": [
+            "Comp. and Cond. Fan will start not"
+          ],
+          "test_method_remedy": "Reset And Test Control"
+        },
+        {
+          "possible_cause": "Unbalanced Pow er, 3PH",
+          "service_procedure_ref": null,
+          "symptoms": [
+            "Compressor will start not fan runs",
+            "runs goes off on - overload Compressor",
+            "Cessorcycles on ove load"
+          ],
+          "test_method_remedy": "Test Voltage"
+        },
+        {
+          "possible_cause": "Wrong Type Expansion Valve",
+          "service_procedure_ref": null,
+          "symptoms": [
+            "runs goes off on - overload Compressor",
+            "Cessorcycles on ove load",
+            "System runs continuously little cooling",
+            "Not on cool enough days Warm",
+            "Low suction pressure",
+            "Low head pressure"
+          ],
+          "test_method_remedy": "Replace Valve"
+        },
+        {
+          "possible_cause": "Expansion Device Restricted",
+          "service_procedure_ref": null,
+          "symptoms": [
+            "runs goes off on - overload Compressor",
+            "Cessorcycles on ove load",
+            "System runs continuously little cooling",
+            "Not on cool enough days Warm",
+            "Low suction pressure",
+            "Low head pressure"
+          ],
+          "test_method_remedy": "Remove restriction or replace expansion device"
+        },
+        {
+          "possible_cause": "Expansion Valve Bulb Loose",
+          "service_procedure_ref": null,
+          "symptoms": [
+            "Compressor is noisy"
+          ],
+          "test_method_remedy": "Tighten Bulb Bracket"
+        },
+        {
+          "possible_cause": "Inoperative Expansion Valve",
+          "service_procedure_ref": "S-110",
+          "symptoms": [
+            "runs goes off on - overload Compressor",
+            "System runs continuously little cooling",
+            "Low suction pressure"
+          ],
+          "test_method_remedy": "Check Valve Operation"
+        },
+        {
+          "possible_cause": "Loose Hold-dow n Bolts",
+          "service_procedure_ref": null,
+          "symptoms": [
+            "Compressor is noisy"
+          ],
+          "test_method_remedy": "Tighten Bolts"
+        }
+      ]
+    },
+    "gas_heating_analysis_chart": {
+      "chart_title": "GAS HEATING ANALYSIS CHART",
+      "rows": [
+        {
+          "possible_cause": "Pow er Failure",
+          "service_procedure_ref": "S-1",
+          "symptoms": [
+            "Will Not Start System"
+          ],
+          "test_method_remedy": "Test V oltage"
+        },
+        {
+          "possible_cause": "Blow n Fuse",
+          "service_procedure_ref": "S-4",
+          "symptoms": [
+            "Will Not Start System"
+          ],
+          "test_method_remedy": "Test V oltage"
+        },
+        {
+          "possible_cause": "Loose Connection",
+          "service_procedure_ref": "S-2",
+          "symptoms": [
+            "Will Not Start System"
+          ],
+          "test_method_remedy": "Check Wiring"
+        },
+        {
+          "possible_cause": "Shorted or Broken Wires",
+          "service_procedure_ref": "S-3",
+          "symptoms": [
+            "Will Not Start System"
+          ],
+          "test_method_remedy": "Check Wiring"
+        },
+        {
+          "possible_cause": "No Low Voltage",
+          "service_procedure_ref": "S-4",
+          "symptoms": [
+            "Will Not Start System"
+          ],
+          "test_method_remedy": "Check Transformer"
+        },
+        {
+          "possible_cause": "Faulty Thermostat",
+          "service_procedure_ref": "S-3",
+          "symptoms": [
+            "Will Not Start System"
+          ],
+          "test_method_remedy": "Thermostat Check"
+        },
+        {
+          "possible_cause": "Faulty Transformer",
+          "service_procedure_ref": "S-4",
+          "symptoms": [
+            "Will Not Start System"
+          ],
+          "test_method_remedy": "Check Transformer"
+        },
+        {
+          "possible_cause": "Poor or High Resistance Ground",
+          "service_procedure_ref": "S-313",
+          "symptoms": [
+            "Burner lgnites -Locks Out"
+          ],
+          "test_method_remedy": "Measure Ground Resistance"
+        },
+        {
+          "possible_cause": "Improper Heat Anticipator Setting",
+          "service_procedure_ref": "S-3",
+          "symptoms": [],
+          "test_method_remedy": "Adjust Heat Anticipator Setting"
+        },
+        {
+          "possible_cause": "Improper Thermostat Location",
+          "service_procedure_ref": null,
+          "symptoms": [],
+          "test_method_remedy": "Relocate Thermostat"
+        },
+        {
+          "possible_cause": "Faulty Limit or Roll Out Sw itch",
+          "service_procedure_ref": "S-300,S-301,S-302",
+          "symptoms": [],
+          "test_method_remedy": "Test Control"
+        },
+        {
+          "possible_cause": "Faulty Flame Sensor",
+          "service_procedure_ref": "S-314",
+          "symptoms": [],
+          "test_method_remedy": "Test Flame Sensor"
+        },
+        {
+          "possible_cause": "Faulty Ignition Control",
+          "service_procedure_ref": "S-313",
+          "symptoms": [],
+          "test_method_remedy": "Test Control"
+        },
+        {
+          "possible_cause": "Gas Valve or Gas Supply Shut Off",
+          "service_procedure_ref": "S-304",
+          "symptoms": [],
+          "test_method_remedy": "Turn Valves to On Position"
+        },
+        {
+          "possible_cause": "Faulty Induced Draft Blow er",
+          "service_procedure_ref": "S-303",
+          "symptoms": [],
+          "test_method_remedy": "Test Blow er"
+        },
+        {
+          "possible_cause": "Dirty Flame Sensor, Low uA",
+          "service_procedure_ref": "S-314",
+          "symptoms": [],
+          "test_method_remedy": "Clean Flame Sensor"
+        },
+        {
+          "possible_cause": "Flame Sensor not in Flame, Low uA",
+          "service_procedure_ref": "S-314",
+          "symptoms": [],
+          "test_method_remedy": "Test/Adjust Position of Flame Sensor"
+        },
+        {
+          "possible_cause": "Faulty Gas Valve",
+          "service_procedure_ref": "S-304",
+          "symptoms": [],
+          "test_method_remedy": "Replace Gas Valve"
+        },
+        {
+          "possible_cause": "No High Stage Heat (2 Stage Only)",
+          "service_procedure_ref": "S-3,S-313,S-304",
+          "symptoms": [],
+          "test_method_remedy": "Check Thermostat, Control, Gas Valve"
+        },
+        {
+          "possible_cause": "Open Auxillary Limit",
+          "service_procedure_ref": "S-301",
+          "symptoms": [],
+          "test_method_remedy": "Reset Control"
+        },
+        {
+          "possible_cause": "Improper Air Flow or Distribution",
+          "service_procedure_ref": null,
+          "symptoms": [],
+          "test_method_remedy": "Check Duct Static"
+        },
+        {
+          "possible_cause": "Locking out on Main Limit",
+          "service_procedure_ref": "S-300",
+          "symptoms": [],
+          "test_method_remedy": "Check Controls, Gas Press., & Temp. Rise"
+        },
+        {
+          "possible_cause": "Delayed Ignition",
+          "service_procedure_ref": "S-308",
+          "symptoms": [],
+          "test_method_remedy": "Test for Delayed Ignition"
+        },
+        {
+          "possible_cause": "Flashback",
+          "service_procedure_ref": "S-309",
+          "symptoms": [],
+          "test_method_remedy": "Test for Flashback"
+        },
+        {
+          "possible_cause": "Orifice Size",
+          "service_procedure_ref": "S-306",
+          "symptoms": [],
+          "test_method_remedy": "Check Orifices"
+        },
+        {
+          "possible_cause": "Gas Pressure",
+          "service_procedure_ref": "S-307",
+          "symptoms": [],
+          "test_method_remedy": "Check Gas Pressure"
+        },
+        {
+          "possible_cause": "Cracked Heat Exchanger",
+          "service_procedure_ref": "S-302",
+          "symptoms": [],
+          "test_method_remedy": "Check Burner Flames"
+        },
+        {
+          "possible_cause": "Stuck Gas Valve",
+          "service_procedure_ref": "S-304",
+          "symptoms": [],
+          "test_method_remedy": "Replace Gas Valve"
+        },
+        {
+          "possible_cause": "Furnace Undersized",
+          "service_procedure_ref": null,
+          "symptoms": [],
+          "test_method_remedy": "Replace w ith Proper Size Furnace"
+        },
+        {
+          "possible_cause": "Faulty Pressure Sw itch",
+          "service_procedure_ref": "S-310",
+          "symptoms": [],
+          "test_method_remedy": "Test Pressure Sw itch"
+        },
+        {
+          "possible_cause": "Blocked or Restricted Flue",
+          "service_procedure_ref": "S-310",
+          "symptoms": [],
+          "test_method_remedy": "Check Flue/Draw dow n Pressure"
+        },
+        {
+          "possible_cause": "Open Roll Out Sw itch",
+          "service_procedure_ref": "S-302",
+          "symptoms": [],
+          "test_method_remedy": "Test Control"
+        },
+        {
+          "possible_cause": "Bouncing On Pressure Sw itch",
+          "service_procedure_ref": "S-310",
+          "symptoms": [],
+          "test_method_remedy": "Test Negative Pressure"
+        }
+      ]
+    },
+    "manual": {
+      "manufacturer": "Goodman Manufacturing Company, L.P.",
+      "product_description": "Gas Electric Package Units",
+      "product_line": "APG/GPG 14 SEER",
+      "publication_date": "July 2017",
+      "publication_number": "RS6300012r4",
+      "refrigerant": "R-410A",
+      "standards_compliance": "ANSI Z21.47·CSA-2.3 Central Furnaces",
+      "title": "Service Instructions"
+    },
+    "service_procedures": [
+      {
+        "page": 35,
+        "procedure_code": "S-1",
+        "title": "Checking Voltage"
+      },
+      {
+        "page": 45,
+        "procedure_code": "S-105B",
+        "title": "Thermostatic Expansion Valve"
+      },
+      {
+        "page": 36,
+        "procedure_code": "S-2",
+        "title": "Wiring Checking"
+      },
+      {
+        "page": 47,
+        "procedure_code": "S-106",
+        "title": "Overfeeding"
+      },
+      {
+        "page": 36,
+        "procedure_code": "S-3",
+        "title": "Checking Thermostat, Wiring & Anticipator"
+      },
+      {
+        "page": 47,
+        "procedure_code": "S-107",
+        "title": "Underfeeding"
+      },
+      {
+        "page": 36,
+        "procedure_code": "S-3A",
+        "title": "Thermostat & Wiring"
+      },
+      {
+        "page": 47,
+        "procedure_code": "S-108",
+        "title": "Superheat"
+      },
+      {
+        "page": 36,
+        "procedure_code": "S-3B",
+        "title": "Cooling Anticipator"
+      },
+      {
+        "page": 49,
+        "procedure_code": "S-109",
+        "title": "Checking Subcooling"
+      },
+      {
+        "page": 36,
+        "procedure_code": "S-3C",
+        "title": "Heating Anticipator"
+      },
+      {
+        "page": 49,
+        "procedure_code": "S-110",
+        "title": "Checking Expansion Valve Operation"
+      },
+      {
+        "page": 37,
+        "procedure_code": "S-4",
+        "title": "Checking Transformer & Control Circuit"
+      },
+      {
+        "page": 49,
+        "procedure_code": "S-111",
+        "title": "Fixed Orifice Restriction Devices"
+      },
+      {
+        "page": 37,
+        "procedure_code": "S-7",
+        "title": "Checking Contactor and/or Relays"
+      },
+      {
+        "page": 50,
+        "procedure_code": "S-112",
+        "title": "Checking Restricted Liquid Line"
+      },
+      {
+        "page": 37,
+        "procedure_code": "S-8",
+        "title": "Checking Contactor Contacts"
+      },
+      {
+        "page": 50,
+        "procedure_code": "S-113",
+        "title": "Refrigerant Overcharge"
+      },
+      {
+        "page": 38,
+        "procedure_code": "S-9",
+        "title": "Checking Fan Relay Contact"
+      },
+      {
+        "page": 50,
+        "procedure_code": "S-114",
+        "title": "Non-condensables"
+      },
+      {
+        "page": 38,
+        "procedure_code": "S-12",
+        "title": "Checking High Pressure Control"
+      },
+      {
+        "page": 50,
+        "procedure_code": "S-115",
+        "title": "Compressor Burnout"
+      },
+      {
+        "page": 38,
+        "procedure_code": "S-13",
+        "title": "Checking Low Pressure Control"
+      },
+      {
+        "page": 51,
+        "procedure_code": "S-200",
+        "title": "Checking Extedrnal Static Pressure"
+      },
+      {
+        "page": 38,
+        "procedure_code": "S-15",
+        "title": "Checking Capacitor"
+      },
+      {
+        "page": 51,
+        "procedure_code": "S-201",
+        "title": "Checking Temperature Rise"
+      },
+      {
+        "page": 39,
+        "procedure_code": "S-15A",
+        "title": "Resistance Check"
+      },
+      {
+        "page": 52,
+        "procedure_code": "S-300",
+        "title": "Testing Primary Limit"
+      },
+      {
+        "page": 39,
+        "procedure_code": "S-15B",
+        "title": "Capacitance Check"
+      },
+      {
+        "page": 52,
+        "procedure_code": "S-301",
+        "title": "Testing Auxiliary Limit"
+      },
+      {
+        "page": 40,
+        "procedure_code": "S-16C",
+        "title": "Checking ECM Motor Windings"
+      },
+      {
+        "page": 53,
+        "procedure_code": "S-302",
+        "title": "Checking Flame Rollout Switch"
+      },
+      {
+        "page": 40,
+        "procedure_code": "S-16D",
+        "title": "Checking EEM Motors"
+      },
+      {
+        "page": 54,
+        "procedure_code": "S-303",
+        "title": "Testing Inducer Motor"
+      },
+      {
+        "page": 41,
+        "procedure_code": "S-17",
+        "title": "Checking Compressor Windings"
+      },
+      {
+        "page": 54,
+        "procedure_code": "S-304",
+        "title": "Testing Gas Valve"
+      },
+      {
+        "page": 41,
+        "procedure_code": "S-17A",
+        "title": "Resistance Test"
+      },
+      {
+        "page": 55,
+        "procedure_code": "S-305",
+        "title": "Checking Main Burners"
+      },
+      {
+        "page": 42,
+        "procedure_code": "S-17B",
+        "title": "Ground Test"
+      },
+      {
+        "page": 55,
+        "procedure_code": "S-306",
+        "title": "Checking Orifices"
+      },
+      {
+        "page": 42,
+        "procedure_code": "S-17D",
+        "title": "Operation Test"
+      },
+      {
+        "page": 56,
+        "procedure_code": "S-307",
+        "title": "Checking Gas Pressure"
+      },
+      {
+        "page": 43,
+        "procedure_code": "S-18",
+        "title": "Testing Crankcase Heater (optional item)"
+      },
+      {
+        "page": 57,
+        "procedure_code": "S-308",
+        "title": "Checking For Delayed Ignition"
+      },
+      {
+        "page": 43,
+        "procedure_code": "S-100",
+        "title": "Refrigeration Repair Practice"
+      },
+      {
+        "page": 57,
+        "procedure_code": "S-309",
+        "title": "Checking for Flashback"
+      },
+      {
+        "page": 43,
+        "procedure_code": "S-101",
+        "title": "Leak Testing"
+      },
+      {
+        "page": 57,
+        "procedure_code": "S-310",
+        "title": "Checking Pressure Control"
+      },
+      {
+        "page": 43,
+        "procedure_code": "S-102",
+        "title": "Evacuation"
+      },
+      {
+        "page": 58,
+        "procedure_code": "S-311",
+        "title": "High Altitude Application"
+      },
+      {
+        "page": 44,
+        "procedure_code": "S-103",
+        "title": "Charging"
+      },
+      {
+        "page": 58,
+        "procedure_code": "S-313",
+        "title": "Testing Ignition Control Module"
+      },
+      {
+        "page": 45,
+        "procedure_code": "S-104",
+        "title": "Checking Compressor Efficiency"
+      },
+      {
+        "page": 60,
+        "procedure_code": "S-314",
+        "title": "Checking Flame Sensor"
+      }
+    ]
+  },
+  "extraction_metadata": {
+    "checking_voltage_procedure": {
+      "max_voltage_imbalance_percent": {
+        "ranges": [
+          {
+            "end": 24554,
+            "start": 24553
+          },
+          {
+            "end": 24552,
+            "start": 24494
+          }
+        ],
+        "value": 3
+      },
+      "unit_supply_voltage_limits": [
+        {
+          "max_volts": {
+            "ranges": [
+              {
+                "end": 24367,
+                "start": 24364
+              }
+            ],
+            "value": 506.0
+          },
+          "min_volts": {
+            "ranges": [
+              {
+                "end": 24355,
+                "start": 24352
+              }
+            ],
+            "value": 437.0
+          },
+          "nominal_voltage": {
+            "ranges": [
+              {
+                "end": 24343,
+                "start": 24340
+              }
+            ],
+            "value": "460"
+          }
+        },
+        {
+          "max_volts": {
+            "ranges": [
+              {
+                "end": 24416,
+                "start": 24413
+              }
+            ],
+            "value": 253.0
+          },
+          "min_volts": {
+            "ranges": [
+              {
+                "end": 24404,
+                "start": 24401
+              }
+            ],
+            "value": 198.0
+          },
+          "nominal_voltage": {
+            "ranges": [
+              {
+                "end": 24392,
+                "start": 24385
+              }
+            ],
+            "value": "208/230"
+          }
+        }
+      ]
+    },
+    "cooling_analysis_chart": {
+      "chart_title": {
+        "ranges": [
+          {
+            "end": 738,
+            "start": 716
+          }
+        ],
+        "value": "COOLING ANALYSIS CHART"
+      },
+      "rows": [
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 1653,
+                "start": 1639
+              }
+            ],
+            "value": "Pow er Failure"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 1831,
+                "start": 1828
+              }
+            ],
+            "value": "S-1"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1071,
+                  "start": 1051
+                }
+              ],
+              "value": "System willnot start"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 1819,
+                "start": 1807
+              }
+            ],
+            "value": "Test Voltage"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 1860,
+                "start": 1849
+              }
+            ],
+            "value": "Blow n Fuse"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 2056,
+                "start": 2053
+              }
+            ],
+            "value": "S-4"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1071,
+                  "start": 1051
+                }
+              ],
+              "value": "System willnot start"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1157,
+                  "start": 1123
+                }
+              ],
+              "value": "Comp. and Cond. Fan will start not"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1196,
+                  "start": 1166
+                }
+              ],
+              "value": "fan -11/not start Evaporator W"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 2044,
+                "start": 2016
+              }
+            ],
+            "value": "Inspect Fuse Size & Type"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 2090,
+                "start": 2074
+              }
+            ],
+            "value": "Loose Connection"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 2286,
+                "start": 2283
+              }
+            ],
+            "value": "S-2"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1071,
+                  "start": 1051
+                }
+              ],
+              "value": "System willnot start"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1196,
+                  "start": 1166
+                }
+              ],
+              "value": "fan -11/not start Evaporator W"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1280,
+                  "start": 1242
+                }
+              ],
+              "value": "runs goes off on - overload Compressor"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 2274,
+                "start": 2246
+              }
+            ],
+            "value": "Inspect Connection - Tighten"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 2327,
+                "start": 2304
+              }
+            ],
+            "value": "Shorted or Broken Wires"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 2525,
+                "start": 2522
+              }
+            ],
+            "value": "S-3"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1071,
+                  "start": 1051
+                }
+              ],
+              "value": "System willnot start"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1114,
+                  "start": 1080
+                }
+              ],
+              "value": "Compressor will start not fan runs"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1157,
+                  "start": 1123
+                }
+              ],
+              "value": "Comp. and Cond. Fan will start not"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1196,
+                  "start": 1166
+                }
+              ],
+              "value": "fan -11/not start Evaporator W"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1233,
+                  "start": 1205
+                }
+              ],
+              "value": "Condenser fan will not start"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1280,
+                  "start": 1242
+                }
+              ],
+              "value": "runs goes off on - overload Compressor"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 2513,
+                "start": 2486
+              }
+            ],
+            "value": "Test Circuits With Ohmmeter"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 2556,
+                "start": 2543
+              }
+            ],
+            "value": "Open Overload"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 2753,
+                "start": 2748
+              }
+            ],
+            "value": "S-17A"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1114,
+                  "start": 1080
+                }
+              ],
+              "value": "Compressor will start not fan runs"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1196,
+                  "start": 1166
+                }
+              ],
+              "value": "fan -11/not start Evaporator W"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1233,
+                  "start": 1205
+                }
+              ],
+              "value": "Condenser fan will not start"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 2739,
+                "start": 2712
+              }
+            ],
+            "value": "Test Continuity of Overload"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 2788,
+                "start": 2771
+              }
+            ],
+            "value": "Faulty Thermostat"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 2999,
+                "start": 2996
+              }
+            ],
+            "value": "S-3"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1071,
+                  "start": 1051
+                }
+              ],
+              "value": "System willnot start"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1196,
+                  "start": 1166
+                }
+              ],
+              "value": "fan -11/not start Evaporator W"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1396,
+                  "start": 1370
+                }
+              ],
+              "value": "cool Too then too Warm and"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1433,
+                  "start": 1405
+                }
+              ],
+              "value": "Not on cool enough days Warm"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 2987,
+                "start": 2945
+              }
+            ],
+            "value": "Test continuity of Thermostat & Wiring"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 3035,
+                "start": 3017
+              }
+            ],
+            "value": "Faulty Transformer"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 3239,
+                "start": 3236
+              }
+            ],
+            "value": "S-4"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1071,
+                  "start": 1051
+                }
+              ],
+              "value": "System willnot start"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1157,
+                  "start": 1123
+                }
+              ],
+              "value": "Comp. and Cond. Fan will start not"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 3227,
+                "start": 3190
+              }
+            ],
+            "value": "Check control circuit w ith voltmeter"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 3282,
+                "start": 3257
+              }
+            ],
+            "value": "Shorted or Open Capacitor"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 3465,
+                "start": 3461
+              }
+            ],
+            "value": "S-15"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1114,
+                  "start": 1080
+                }
+              ],
+              "value": "Compressor will start not fan runs"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1233,
+                  "start": 1205
+                }
+              ],
+              "value": "Condenser fan will not start"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1280,
+                  "start": 1242
+                }
+              ],
+              "value": "runs goes off on - overload Compressor"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 3452,
+                "start": 3438
+              }
+            ],
+            "value": "Test Capacitor"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 3513,
+                "start": 3483
+              }
+            ],
+            "value": "Shorted or Grounded Compressor"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 3701,
+                "start": 3696
+              }
+            ],
+            "value": "S-17B"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1114,
+                  "start": 1080
+                }
+              ],
+              "value": "Compressor will start not fan runs"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1280,
+                  "start": 1242
+                }
+              ],
+              "value": "runs goes off on - overload Compressor"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 3687,
+                "start": 3668
+              }
+            ],
+            "value": "Test Motor Windings"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 3735,
+                "start": 3719
+              }
+            ],
+            "value": "Compressor Stuck"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 3917,
+                "start": 3912
+              }
+            ],
+            "value": "S-17D"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1071,
+                  "start": 1051
+                }
+              ],
+              "value": "System willnot start"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1280,
+                  "start": 1242
+                }
+              ],
+              "value": "runs goes off on - overload Compressor"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 3903,
+                "start": 3890
+              }
+            ],
+            "value": "Use Test Cord"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 3962,
+                "start": 3935
+              }
+            ],
+            "value": "Faulty Compressor Contactor"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 4174,
+                "start": 4166
+              }
+            ],
+            "value": "S-7, S-8"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1071,
+                  "start": 1051
+                }
+              ],
+              "value": "System willnot start"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1114,
+                  "start": 1080
+                }
+              ],
+              "value": "Compressor will start not fan runs"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1233,
+                  "start": 1205
+                }
+              ],
+              "value": "Condenser fan will not start"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1280,
+                  "start": 1242
+                }
+              ],
+              "value": "runs goes off on - overload Compressor"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 4157,
+                "start": 4119
+              }
+            ],
+            "value": "Test continuity of Coil & Contacts"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 4226,
+                "start": 4192
+              }
+            ],
+            "value": "2nd Stage Compressor Not Energized"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 4445,
+                "start": 4440
+              }
+            ],
+            "value": "S-17C"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1361,
+                  "start": 1322
+                }
+              ],
+              "value": "System runs continuously little cooling"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1433,
+                  "start": 1405
+                }
+              ],
+              "value": "Not on cool enough days Warm"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1564,
+                  "start": 1547
+                }
+              ],
+              "value": "Low head pressure"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1594,
+                  "start": 1573
+                }
+              ],
+              "value": "High suction pressure"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 4431,
+                "start": 4383
+              }
+            ],
+            "value": "Test Unloader Solenoid (2 stage compressor only)"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 4486,
+                "start": 4463
+              }
+            ],
+            "value": "Faulty Ignition Control"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 4675,
+                "start": 4670
+              }
+            ],
+            "value": "S-313"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1196,
+                  "start": 1166
+                }
+              ],
+              "value": "fan -11/not start Evaporator W"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 4661,
+                "start": 4640
+              }
+            ],
+            "value": "Test Ignition Control"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 4713,
+                "start": 4693
+              }
+            ],
+            "value": "Open Control Circuit"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 4915,
+                "start": 4912
+              }
+            ],
+            "value": "S-4"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1196,
+                  "start": 1166
+                }
+              ],
+              "value": "fan -11/not start Evaporator W"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 4903,
+                "start": 4867
+              }
+            ],
+            "value": "Test Control Circuit w ith Voltmeter"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 4944,
+                "start": 4933
+              }
+            ],
+            "value": "Low Voltage"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 5124,
+                "start": 5121
+              }
+            ],
+            "value": "S-1"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1114,
+                  "start": 1080
+                }
+              ],
+              "value": "Compressor will start not fan runs"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1280,
+                  "start": 1242
+                }
+              ],
+              "value": "runs goes off on - overload Compressor"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1313,
+                  "start": 1289
+                }
+              ],
+              "value": "Cessorcycles on ove load"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 5112,
+                "start": 5100
+              }
+            ],
+            "value": "Test Voltage"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 5164,
+                "start": 5142
+              }
+            ],
+            "value": "Faulty Evap. Fan Motor"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 5349,
+                "start": 5345
+              }
+            ],
+            "value": "S-16"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1196,
+                  "start": 1166
+                }
+              ],
+              "value": "fan -11/not start Evaporator W"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1538,
+                  "start": 1518
+                }
+              ],
+              "value": "Low suction pressure"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 5336,
+                "start": 5319
+              }
+            ],
+            "value": "Repair or Replace"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 5396,
+                "start": 5367
+              }
+            ],
+            "value": "Shorted or Grounded Fan Motor"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 5583,
+                "start": 5579
+              }
+            ],
+            "value": "S-16"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1233,
+                  "start": 1205
+                }
+              ],
+              "value": "Condenser fan will not start"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1621,
+                  "start": 1603
+                }
+              ],
+              "value": "High head pressure"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 5570,
+                "start": 5551
+              }
+            ],
+            "value": "Test Motor Windings"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 5629,
+                "start": 5601
+              }
+            ],
+            "value": "Improper Cooling Anticipator"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 5827,
+                "start": 5824
+              }
+            ],
+            "value": "S-3"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1313,
+                  "start": 1289
+                }
+              ],
+              "value": "Cessorcycles on ove load"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1396,
+                  "start": 1370
+                }
+              ],
+              "value": "cool Too then too Warm and"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 5815,
+                "start": 5784
+              }
+            ],
+            "value": "Check resistance of Anticipator"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 5868,
+                "start": 5845
+              }
+            ],
+            "value": "Shortage of Refrigerant"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 6070,
+                "start": 6065
+              }
+            ],
+            "value": "S-103"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1313,
+                  "start": 1289
+                }
+              ],
+              "value": "Cessorcycles on ove load"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1361,
+                  "start": 1322
+                }
+              ],
+              "value": "System runs continuously little cooling"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1538,
+                  "start": 1518
+                }
+              ],
+              "value": "Low suction pressure"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1564,
+                  "start": 1547
+                }
+              ],
+              "value": "Low head pressure"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 6056,
+                "start": 6025
+              }
+            ],
+            "value": "Test For Leaks, Add Refrigerant"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 6110,
+                "start": 6088
+              }
+            ],
+            "value": "Restricted Liquid Line"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 6304,
+                "start": 6299
+              }
+            ],
+            "value": "S-112"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1313,
+                  "start": 1289
+                }
+              ],
+              "value": "Cessorcycles on ove load"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1361,
+                  "start": 1322
+                }
+              ],
+              "value": "System runs continuously little cooling"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1538,
+                  "start": 1518
+                }
+              ],
+              "value": "Low suction pressure"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1564,
+                  "start": 1547
+                }
+              ],
+              "value": "Low head pressure"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 6290,
+                "start": 6267
+              }
+            ],
+            "value": "Replace Restricted Part"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 6338,
+                "start": 6322
+              }
+            ],
+            "value": "Dirty Air Filter"
+          },
+          "service_procedure_ref": {
+            "ranges": null,
+            "value": null
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1361,
+                  "start": 1322
+                }
+              ],
+              "value": "System runs continuously little cooling"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1433,
+                  "start": 1405
+                }
+              ],
+              "value": "Not on cool enough days Warm"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1481,
+                  "start": 1442
+                }
+              ],
+              "value": "Certain areas too cool, others too Warm"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1538,
+                  "start": 1518
+                }
+              ],
+              "value": "Low suction pressure"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 6526,
+                "start": 6495
+              }
+            ],
+            "value": "Inspect Filter-Clean or Replace"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 6570,
+                "start": 6553
+              }
+            ],
+            "value": "Dirty Indoor Coil"
+          },
+          "service_procedure_ref": {
+            "ranges": null,
+            "value": null
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1361,
+                  "start": 1322
+                }
+              ],
+              "value": "System runs continuously little cooling"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1433,
+                  "start": 1405
+                }
+              ],
+              "value": "Not on cool enough days Warm"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1481,
+                  "start": 1442
+                }
+              ],
+              "value": "Certain areas too cool, others too Warm"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1538,
+                  "start": 1518
+                }
+              ],
+              "value": "Low suction pressure"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 6747,
+                "start": 6727
+              }
+            ],
+            "value": "Inspect Coil - Clean"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 6807,
+                "start": 6774
+              }
+            ],
+            "value": "Not enough air across Indoor Coil"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 7016,
+                "start": 7011
+              }
+            ],
+            "value": "S-200"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1361,
+                  "start": 1322
+                }
+              ],
+              "value": "System runs continuously little cooling"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1433,
+                  "start": 1405
+                }
+              ],
+              "value": "Not on cool enough days Warm"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1481,
+                  "start": 1442
+                }
+              ],
+              "value": "Certain areas too cool, others too Warm"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1538,
+                  "start": 1518
+                }
+              ],
+              "value": "Low suction pressure"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 7002,
+                "start": 6964
+              }
+            ],
+            "value": "Speed Blow er, Check Duct Static Press"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 7065,
+                "start": 7034
+              }
+            ],
+            "value": "Too much air across Indoor Coil"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 7253,
+                "start": 7248
+              }
+            ],
+            "value": "S-200"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1594,
+                  "start": 1573
+                }
+              ],
+              "value": "High suction pressure"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 7239,
+                "start": 7219
+              }
+            ],
+            "value": "Reduce Blow er Speed"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 7296,
+                "start": 7271
+              }
+            ],
+            "value": "Overcharge of Refrigerant"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 7490,
+                "start": 7485
+              }
+            ],
+            "value": "S-113"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1280,
+                  "start": 1242
+                }
+              ],
+              "value": "runs goes off on - overload Compressor"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1313,
+                  "start": 1289
+                }
+              ],
+              "value": "Cessorcycles on ove load"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1509,
+                  "start": 1490
+                }
+              ],
+              "value": "Compressor is noisy"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1594,
+                  "start": 1573
+                }
+              ],
+              "value": "High suction pressure"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1621,
+                  "start": 1603
+                }
+              ],
+              "value": "High head pressure"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 7476,
+                "start": 7454
+              }
+            ],
+            "value": "Recover Part of Charge"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 7526,
+                "start": 7508
+              }
+            ],
+            "value": "Dirty Outdoor Coil"
+          },
+          "service_procedure_ref": {
+            "ranges": null,
+            "value": null
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1280,
+                  "start": 1242
+                }
+              ],
+              "value": "runs goes off on - overload Compressor"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1313,
+                  "start": 1289
+                }
+              ],
+              "value": "Cessorcycles on ove load"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1433,
+                  "start": 1405
+                }
+              ],
+              "value": "Not on cool enough days Warm"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1621,
+                  "start": 1603
+                }
+              ],
+              "value": "High head pressure"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 7703,
+                "start": 7683
+              }
+            ],
+            "value": "Inspect Coil - Clean"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 7745,
+                "start": 7730
+              }
+            ],
+            "value": "Noncondensibles"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 7949,
+                "start": 7944
+              }
+            ],
+            "value": "S-114"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1313,
+                  "start": 1289
+                }
+              ],
+              "value": "Cessorcycles on ove load"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1433,
+                  "start": 1405
+                }
+              ],
+              "value": "Not on cool enough days Warm"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1621,
+                  "start": 1603
+                }
+              ],
+              "value": "High head pressure"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 7935,
+                "start": 7901
+              }
+            ],
+            "value": "Recover Charge, Evacuate, Recharge"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 7998,
+                "start": 7967
+              }
+            ],
+            "value": "Recirculation of Condensing Air"
+          },
+          "service_procedure_ref": {
+            "ranges": null,
+            "value": null
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1313,
+                  "start": 1289
+                }
+              ],
+              "value": "Cessorcycles on ove load"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1433,
+                  "start": 1405
+                }
+              ],
+              "value": "Not on cool enough days Warm"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1621,
+                  "start": 1603
+                }
+              ],
+              "value": "High head pressure"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 8184,
+                "start": 8154
+              }
+            ],
+            "value": "Remove Obstruction to Air Flow"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 8238,
+                "start": 8211
+              }
+            ],
+            "value": "Infiltration of Outdoor Air"
+          },
+          "service_procedure_ref": {
+            "ranges": null,
+            "value": null
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1361,
+                  "start": 1322
+                }
+              ],
+              "value": "System runs continuously little cooling"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1433,
+                  "start": 1405
+                }
+              ],
+              "value": "Not on cool enough days Warm"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1481,
+                  "start": 1442
+                }
+              ],
+              "value": "Certain areas too cool, others too Warm"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 8432,
+                "start": 8394
+              }
+            ],
+            "value": "Check Window s, Doors, Vent Fans, Etc."
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 8488,
+                "start": 8459
+              }
+            ],
+            "value": "Improperly Located Thermostat"
+          },
+          "service_procedure_ref": {
+            "ranges": null,
+            "value": null
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1280,
+                  "start": 1242
+                }
+              ],
+              "value": "runs goes off on - overload Compressor"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1396,
+                  "start": 1370
+                }
+              ],
+              "value": "cool Too then too Warm and"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 8662,
+                "start": 8643
+              }
+            ],
+            "value": "Relocate Thermostat"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 8708,
+                "start": 8689
+              }
+            ],
+            "value": "Air Flow Unbalanced"
+          },
+          "service_procedure_ref": {
+            "ranges": null,
+            "value": null
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1396,
+                  "start": 1370
+                }
+              ],
+              "value": "cool Too then too Warm and"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1481,
+                  "start": 1442
+                }
+              ],
+              "value": "Certain areas too cool, others too Warm"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 8890,
+                "start": 8863
+              }
+            ],
+            "value": "Readjust Air Volume Dampers"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 8934,
+                "start": 8917
+              }
+            ],
+            "value": "System Undersized"
+          },
+          "service_procedure_ref": {
+            "ranges": null,
+            "value": null
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1361,
+                  "start": 1322
+                }
+              ],
+              "value": "System runs continuously little cooling"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1433,
+                  "start": 1405
+                }
+              ],
+              "value": "Not on cool enough days Warm"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 9110,
+                "start": 9089
+              }
+            ],
+            "value": "Refigure Cooling Load"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 9158,
+                "start": 9137
+              }
+            ],
+            "value": "Broken Internal Parts"
+          },
+          "service_procedure_ref": {
+            "ranges": null,
+            "value": null
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1509,
+                  "start": 1490
+                }
+              ],
+              "value": "Compressor is noisy"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 9330,
+                "start": 9312
+              }
+            ],
+            "value": "Replace Compressor"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 9379,
+                "start": 9357
+              }
+            ],
+            "value": "Inefficient Compressor"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 9575,
+                "start": 9570
+              }
+            ],
+            "value": "S-104"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1361,
+                  "start": 1322
+                }
+              ],
+              "value": "System runs continuously little cooling"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1564,
+                  "start": 1547
+                }
+              ],
+              "value": "Low head pressure"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1594,
+                  "start": 1573
+                }
+              ],
+              "value": "High suction pressure"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 9561,
+                "start": 9535
+              }
+            ],
+            "value": "Test Compressor Efficiency"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 9619,
+                "start": 9593
+              }
+            ],
+            "value": "High Pressure Control Open"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 9808,
+                "start": 9804
+              }
+            ],
+            "value": "S-12"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1157,
+                  "start": 1123
+                }
+              ],
+              "value": "Comp. and Cond. Fan will start not"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 9795,
+                "start": 9773
+              }
+            ],
+            "value": "Reset And Test Control"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 9848,
+                "start": 9826
+              }
+            ],
+            "value": "Unbalanced Pow er, 3PH"
+          },
+          "service_procedure_ref": {
+            "ranges": null,
+            "value": null
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1114,
+                  "start": 1080
+                }
+              ],
+              "value": "Compressor will start not fan runs"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1280,
+                  "start": 1242
+                }
+              ],
+              "value": "runs goes off on - overload Compressor"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1313,
+                  "start": 1289
+                }
+              ],
+              "value": "Cessorcycles on ove load"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 10016,
+                "start": 10004
+              }
+            ],
+            "value": "Test Voltage"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 10069,
+                "start": 10043
+              }
+            ],
+            "value": "Wrong Type Expansion Valve"
+          },
+          "service_procedure_ref": {
+            "ranges": null,
+            "value": null
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1280,
+                  "start": 1242
+                }
+              ],
+              "value": "runs goes off on - overload Compressor"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1313,
+                  "start": 1289
+                }
+              ],
+              "value": "Cessorcycles on ove load"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1361,
+                  "start": 1322
+                }
+              ],
+              "value": "System runs continuously little cooling"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1433,
+                  "start": 1405
+                }
+              ],
+              "value": "Not on cool enough days Warm"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1538,
+                  "start": 1518
+                }
+              ],
+              "value": "Low suction pressure"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1564,
+                  "start": 1547
+                }
+              ],
+              "value": "Low head pressure"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 10241,
+                "start": 10228
+              }
+            ],
+            "value": "Replace Valve"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 10295,
+                "start": 10268
+              }
+            ],
+            "value": "Expansion Device Restricted"
+          },
+          "service_procedure_ref": {
+            "ranges": null,
+            "value": null
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1280,
+                  "start": 1242
+                }
+              ],
+              "value": "runs goes off on - overload Compressor"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1313,
+                  "start": 1289
+                }
+              ],
+              "value": "Cessorcycles on ove load"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1361,
+                  "start": 1322
+                }
+              ],
+              "value": "System runs continuously little cooling"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1433,
+                  "start": 1405
+                }
+              ],
+              "value": "Not on cool enough days Warm"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1538,
+                  "start": 1518
+                }
+              ],
+              "value": "Low suction pressure"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1564,
+                  "start": 1547
+                }
+              ],
+              "value": "Low head pressure"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 10500,
+                "start": 10454
+              }
+            ],
+            "value": "Remove restriction or replace expansion device"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 10553,
+                "start": 10527
+              }
+            ],
+            "value": "Expansion Valve Bulb Loose"
+          },
+          "service_procedure_ref": {
+            "ranges": null,
+            "value": null
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1509,
+                  "start": 1490
+                }
+              ],
+              "value": "Compressor is noisy"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 10727,
+                "start": 10707
+              }
+            ],
+            "value": "Tighten Bulb Bracket"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 10781,
+                "start": 10754
+              }
+            ],
+            "value": "Inoperative Expansion Valve"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 10972,
+                "start": 10967
+              }
+            ],
+            "value": "S-110"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1280,
+                  "start": 1242
+                }
+              ],
+              "value": "runs goes off on - overload Compressor"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1361,
+                  "start": 1322
+                }
+              ],
+              "value": "System runs continuously little cooling"
+            },
+            {
+              "ranges": [
+                {
+                  "end": 1538,
+                  "start": 1518
+                }
+              ],
+              "value": "Low suction pressure"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 10958,
+                "start": 10937
+              }
+            ],
+            "value": "Check Valve Operation"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 11012,
+                "start": 10990
+              }
+            ],
+            "value": "Loose Hold-dow n Bolts"
+          },
+          "service_procedure_ref": {
+            "ranges": null,
+            "value": null
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 1509,
+                  "start": 1490
+                }
+              ],
+              "value": "Compressor is noisy"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 11179,
+                "start": 11166
+              }
+            ],
+            "value": "Tighten Bolts"
+          }
+        }
+      ]
+    },
+    "gas_heating_analysis_chart": {
+      "chart_title": {
+        "ranges": [
+          {
+            "end": 11270,
+            "start": 11244
+          }
+        ],
+        "value": "GAS HEATING ANALYSIS CHART"
+      },
+      "rows": [
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 11838,
+                "start": 11824
+              }
+            ],
+            "value": "Pow er Failure"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 11954,
+                "start": 11951
+              }
+            ],
+            "value": "S-1"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 11576,
+                  "start": 11555
+                }
+              ],
+              "value": "Will Not Start System"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 11942,
+                "start": 11929
+              }
+            ],
+            "value": "Test V oltage"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 11983,
+                "start": 11972
+              }
+            ],
+            "value": "Blow n Fuse"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 12099,
+                "start": 12096
+              }
+            ],
+            "value": "S-4"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 11576,
+                  "start": 11555
+                }
+              ],
+              "value": "Will Not Start System"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 12087,
+                "start": 12074
+              }
+            ],
+            "value": "Test V oltage"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 12133,
+                "start": 12117
+              }
+            ],
+            "value": "Loose Connection"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 12248,
+                "start": 12245
+              }
+            ],
+            "value": "S-2"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 11576,
+                  "start": 11555
+                }
+              ],
+              "value": "Will Not Start System"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 12236,
+                "start": 12224
+              }
+            ],
+            "value": "Check Wiring"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 12289,
+                "start": 12266
+              }
+            ],
+            "value": "Shorted or Broken Wires"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 12404,
+                "start": 12401
+              }
+            ],
+            "value": "S-3"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 11576,
+                  "start": 11555
+                }
+              ],
+              "value": "Will Not Start System"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 12392,
+                "start": 12380
+              }
+            ],
+            "value": "Check Wiring"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 12436,
+                "start": 12422
+              }
+            ],
+            "value": "No Low Voltage"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 12556,
+                "start": 12553
+              }
+            ],
+            "value": "S-4"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 11576,
+                  "start": 11555
+                }
+              ],
+              "value": "Will Not Start System"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 12544,
+                "start": 12527
+              }
+            ],
+            "value": "Check Transformer"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 12591,
+                "start": 12574
+              }
+            ],
+            "value": "Faulty Thermostat"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 12710,
+                "start": 12707
+              }
+            ],
+            "value": "S-3"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 11576,
+                  "start": 11555
+                }
+              ],
+              "value": "Will Not Start System"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 12698,
+                "start": 12682
+              }
+            ],
+            "value": "Thermostat Check"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 12746,
+                "start": 12728
+              }
+            ],
+            "value": "Faulty Transformer"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 12866,
+                "start": 12863
+              }
+            ],
+            "value": "S-4"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 11576,
+                  "start": 11555
+                }
+              ],
+              "value": "Will Not Start System"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 12854,
+                "start": 12837
+              }
+            ],
+            "value": "Check Transformer"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 12914,
+                "start": 12884
+              }
+            ],
+            "value": "Poor or High Resistance Ground"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 13044,
+                "start": 13039
+              }
+            ],
+            "value": "S-313"
+          },
+          "symptoms": [
+            {
+              "ranges": [
+                {
+                  "end": 11637,
+                  "start": 11612
+                }
+              ],
+              "value": "Burner lgnites -Locks Out"
+            }
+          ],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 13030,
+                "start": 13005
+              }
+            ],
+            "value": "Measure Ground Resistance"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 13095,
+                "start": 13062
+              }
+            ],
+            "value": "Improper Heat Anticipator Setting"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 13228,
+                "start": 13225
+              }
+            ],
+            "value": "S-3"
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 13216,
+                "start": 13185
+              }
+            ],
+            "value": "Adjust Heat Anticipator Setting"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 13274,
+                "start": 13246
+              }
+            ],
+            "value": "Improper Thermostat Location"
+          },
+          "service_procedure_ref": {
+            "ranges": null,
+            "value": null
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 13383,
+                "start": 13364
+              }
+            ],
+            "value": "Relocate Thermostat"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 13442,
+                "start": 13410
+              }
+            ],
+            "value": "Faulty Limit or Roll Out Sw itch"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 13570,
+                "start": 13553
+              }
+            ],
+            "value": "S-300,S-301,S-302"
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 13544,
+                "start": 13532
+              }
+            ],
+            "value": "Test Control"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 13607,
+                "start": 13588
+              }
+            ],
+            "value": "Faulty Flame Sensor"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 13728,
+                "start": 13723
+              }
+            ],
+            "value": "S-314"
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 13714,
+                "start": 13697
+              }
+            ],
+            "value": "Test Flame Sensor"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 13769,
+                "start": 13746
+              }
+            ],
+            "value": "Faulty Ignition Control"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 13885,
+                "start": 13880
+              }
+            ],
+            "value": "S-313"
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 13871,
+                "start": 13859
+              }
+            ],
+            "value": "Test Control"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 13935,
+                "start": 13903
+              }
+            ],
+            "value": "Gas Valve or Gas Supply Shut Off"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 14065,
+                "start": 14060
+              }
+            ],
+            "value": "S-304"
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 14051,
+                "start": 14025
+              }
+            ],
+            "value": "Turn Valves to On Position"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 14111,
+                "start": 14083
+              }
+            ],
+            "value": "Faulty Induced Draft Blow er"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 14227,
+                "start": 14222
+              }
+            ],
+            "value": "S-303"
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 14213,
+                "start": 14201
+              }
+            ],
+            "value": "Test Blow er"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 14271,
+                "start": 14245
+              }
+            ],
+            "value": "Dirty Flame Sensor, Low uA"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 14393,
+                "start": 14388
+              }
+            ],
+            "value": "S-314"
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 14379,
+                "start": 14361
+              }
+            ],
+            "value": "Clean Flame Sensor"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 14444,
+                "start": 14411
+              }
+            ],
+            "value": "Flame Sensor not in Flame, Low uA"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 14584,
+                "start": 14579
+              }
+            ],
+            "value": "S-314"
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 14570,
+                "start": 14534
+              }
+            ],
+            "value": "Test/Adjust Position of Flame Sensor"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 14618,
+                "start": 14602
+              }
+            ],
+            "value": "Faulty Gas Valve"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 14739,
+                "start": 14734
+              }
+            ],
+            "value": "S-304"
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 14725,
+                "start": 14708
+              }
+            ],
+            "value": "Replace Gas Valve"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 14790,
+                "start": 14757
+              }
+            ],
+            "value": "No High Stage Heat (2 Stage Only)"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 14940,
+                "start": 14925
+              }
+            ],
+            "value": "S-3,S-313,S-304"
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 14916,
+                "start": 14880
+              }
+            ],
+            "value": "Check Thermostat, Control, Gas Valve"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 14978,
+                "start": 14958
+              }
+            ],
+            "value": "Open Auxillary Limit"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 15095,
+                "start": 15090
+              }
+            ],
+            "value": "S-301"
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 15081,
+                "start": 15068
+              }
+            ],
+            "value": "Reset Control"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 15146,
+                "start": 15113
+              }
+            ],
+            "value": "Improper Air Flow or Distribution"
+          },
+          "service_procedure_ref": {
+            "ranges": null,
+            "value": null
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 15253,
+                "start": 15236
+              }
+            ],
+            "value": "Check Duct Static"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 15305,
+                "start": 15280
+              }
+            ],
+            "value": "Locking out on Main Limit"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 15453,
+                "start": 15448
+              }
+            ],
+            "value": "S-300"
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 15439,
+                "start": 15395
+              }
+            ],
+            "value": "Check Controls, Gas Press., & Temp. Rise"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 15487,
+                "start": 15471
+              }
+            ],
+            "value": "Delayed Ignition"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 15616,
+                "start": 15611
+              }
+            ],
+            "value": "S-308"
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 15602,
+                "start": 15577
+              }
+            ],
+            "value": "Test for Delayed Ignition"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 15643,
+                "start": 15634
+              }
+            ],
+            "value": "Flashback"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 15765,
+                "start": 15760
+              }
+            ],
+            "value": "S-309"
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 15751,
+                "start": 15733
+              }
+            ],
+            "value": "Test for Flashback"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 15795,
+                "start": 15783
+              }
+            ],
+            "value": "Orifice Size"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 15913,
+                "start": 15908
+              }
+            ],
+            "value": "S-306"
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 15899,
+                "start": 15885
+              }
+            ],
+            "value": "Check Orifices"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 15943,
+                "start": 15931
+              }
+            ],
+            "value": "Gas Pressure"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 16065,
+                "start": 16060
+              }
+            ],
+            "value": "S-307"
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 16051,
+                "start": 16033
+              }
+            ],
+            "value": "Check Gas Pressure"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 16105,
+                "start": 16083
+              }
+            ],
+            "value": "Cracked Heat Exchanger"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 16228,
+                "start": 16223
+              }
+            ],
+            "value": "S-302"
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 16214,
+                "start": 16195
+              }
+            ],
+            "value": "Check Burner Flames"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 16261,
+                "start": 16246
+              }
+            ],
+            "value": "Stuck Gas Valve"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 16382,
+                "start": 16377
+              }
+            ],
+            "value": "S-304"
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 16368,
+                "start": 16351
+              }
+            ],
+            "value": "Replace Gas Valve"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 16418,
+                "start": 16400
+              }
+            ],
+            "value": "Furnace Undersized"
+          },
+          "service_procedure_ref": {
+            "ranges": null,
+            "value": null
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 16541,
+                "start": 16508
+              }
+            ],
+            "value": "Replace w ith Proper Size Furnace"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 16591,
+                "start": 16568
+              }
+            ],
+            "value": "Faulty Pressure Sw itch"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 16716,
+                "start": 16711
+              }
+            ],
+            "value": "S-310"
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 16702,
+                "start": 16681
+              }
+            ],
+            "value": "Test Pressure Sw itch"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 16760,
+                "start": 16734
+              }
+            ],
+            "value": "Blocked or Restricted Flue"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 16894,
+                "start": 16889
+              }
+            ],
+            "value": "S-310"
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 16880,
+                "start": 16850
+              }
+            ],
+            "value": "Check Flue/Draw dow n Pressure"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 16933,
+                "start": 16912
+              }
+            ],
+            "value": "Open Roll Out Sw itch"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 17049,
+                "start": 17044
+              }
+            ],
+            "value": "S-302"
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 17035,
+                "start": 17023
+              }
+            ],
+            "value": "Test Control"
+          }
+        },
+        {
+          "possible_cause": {
+            "ranges": [
+              {
+                "end": 17095,
+                "start": 17067
+              }
+            ],
+            "value": "Bouncing On Pressure Sw itch"
+          },
+          "service_procedure_ref": {
+            "ranges": [
+              {
+                "end": 17221,
+                "start": 17216
+              }
+            ],
+            "value": "S-310"
+          },
+          "symptoms": [],
+          "test_method_remedy": {
+            "ranges": [
+              {
+                "end": 17207,
+                "start": 17185
+              }
+            ],
+            "value": "Test Negative Pressure"
+          }
+        }
+      ]
+    },
+    "manual": {
+      "manufacturer": {
+        "ranges": [
+          {
+            "end": 659,
+            "start": 624
+          }
+        ],
+        "value": "Goodman Manufacturing Company, L.P."
+      },
+      "product_description": {
+        "ranges": [
+          {
+            "end": 64,
+            "start": 38
+          }
+        ],
+        "value": "Gas Electric Package Units"
+      },
+      "product_line": {
+        "ranges": [
+          {
+            "end": 37,
+            "start": 22
+          }
+        ],
+        "value": "APG/GPG 14 SEER"
+      },
+      "publication_date": {
+        "ranges": [
+          {
+            "end": 682,
+            "start": 673
+          }
+        ],
+        "value": "July 2017"
+      },
+      "publication_number": {
+        "ranges": [
+          {
+            "end": 672,
+            "start": 661
+          }
+        ],
+        "value": "RS6300012r4"
+      },
+      "refrigerant": {
+        "ranges": [
+          {
+            "end": 76,
+            "start": 70
+          }
+        ],
+        "value": "R-410A"
+      },
+      "standards_compliance": {
+        "ranges": [
+          {
+            "end": 348,
+            "start": 312
+          }
+        ],
+        "value": "ANSI Z21.47·CSA-2.3 Central Furnaces"
+      },
+      "title": {
+        "ranges": [
+          {
+            "end": 20,
+            "start": 0
+          }
+        ],
+        "value": "Service Instructions"
+      }
+    },
+    "service_procedures": [
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 17393,
+              "start": 17391
+            }
+          ],
+          "value": 35
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 17314,
+              "start": 17311
+            }
+          ],
+          "value": "S-1"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 17339,
+              "start": 17323
+            }
+          ],
+          "value": "Checking Voltage"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 17479,
+              "start": 17477
+            }
+          ],
+          "value": 45
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 17408,
+              "start": 17402
+            }
+          ],
+          "value": "S-105B"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 17445,
+              "start": 17417
+            }
+          ],
+          "value": "Thermostatic Expansion Valve"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 17580,
+              "start": 17578
+            }
+          ],
+          "value": 36
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 17500,
+              "start": 17497
+            }
+          ],
+          "value": "S-2"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 17524,
+              "start": 17509
+            }
+          ],
+          "value": "Wiring Checking"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 17677,
+              "start": 17675
+            }
+          ],
+          "value": 47
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 17594,
+              "start": 17589
+            }
+          ],
+          "value": "S-106"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 17614,
+              "start": 17603
+            }
+          ],
+          "value": "Overfeeding"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 17766,
+              "start": 17764
+            }
+          ],
+          "value": 36
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 17698,
+              "start": 17695
+            }
+          ],
+          "value": "S-3"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 17755,
+              "start": 17707
+            }
+          ],
+          "value": "Checking Thermostat, Wiring & Anticipator"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 17862,
+              "start": 17860
+            }
+          ],
+          "value": 47
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 17780,
+              "start": 17775
+            }
+          ],
+          "value": "S-107"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 17801,
+              "start": 17789
+            }
+          ],
+          "value": "Underfeeding"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 17965,
+              "start": 17963
+            }
+          ],
+          "value": 36
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 17884,
+              "start": 17880
+            }
+          ],
+          "value": "S-3A"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 17954,
+              "start": 17893
+            }
+          ],
+          "value": "Thermostat & Wiring"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 18062,
+              "start": 18060
+            }
+          ],
+          "value": 47
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 17979,
+              "start": 17974
+            }
+          ],
+          "value": "S-108"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 17997,
+              "start": 17988
+            }
+          ],
+          "value": "Superheat"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 18164,
+              "start": 18162
+            }
+          ],
+          "value": 36
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 18084,
+              "start": 18080
+            }
+          ],
+          "value": "S-3B"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 18112,
+              "start": 18093
+            }
+          ],
+          "value": "Cooling Anticipator"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 18254,
+              "start": 18252
+            }
+          ],
+          "value": 49
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 18178,
+              "start": 18173
+            }
+          ],
+          "value": "S-109"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 18206,
+              "start": 18187
+            }
+          ],
+          "value": "Checking Subcooling"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 18356,
+              "start": 18354
+            }
+          ],
+          "value": 36
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 18276,
+              "start": 18272
+            }
+          ],
+          "value": "S-3C"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 18304,
+              "start": 18285
+            }
+          ],
+          "value": "Heating Anticipator"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 18436,
+              "start": 18434
+            }
+          ],
+          "value": 49
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 18370,
+              "start": 18365
+            }
+          ],
+          "value": "S-110"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 18413,
+              "start": 18379
+            }
+          ],
+          "value": "Checking Expansion Valve Operation"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 18527,
+              "start": 18525
+            }
+          ],
+          "value": 37
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 18457,
+              "start": 18454
+            }
+          ],
+          "value": "S-4"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 18516,
+              "start": 18466
+            }
+          ],
+          "value": "Checking Transformer & Control Circuit"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 18613,
+              "start": 18611
+            }
+          ],
+          "value": 49
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 18541,
+              "start": 18536
+            }
+          ],
+          "value": "S-111"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 18583,
+              "start": 18550
+            }
+          ],
+          "value": "Fixed Orifice Restriction Devices"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 18703,
+              "start": 18701
+            }
+          ],
+          "value": 37
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 18634,
+              "start": 18631
+            }
+          ],
+          "value": "S-7"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 18675,
+              "start": 18643
+            }
+          ],
+          "value": "Checking Contactor and/or Relays"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 18789,
+              "start": 18787
+            }
+          ],
+          "value": 50
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 18717,
+              "start": 18712
+            }
+          ],
+          "value": "S-112"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 18757,
+              "start": 18726
+            }
+          ],
+          "value": "Checking Restricted Liquid Line"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 18881,
+              "start": 18879
+            }
+          ],
+          "value": 37
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 18810,
+              "start": 18807
+            }
+          ],
+          "value": "S-8"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 18846,
+              "start": 18819
+            }
+          ],
+          "value": "Checking Contactor Contacts"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 18972,
+              "start": 18970
+            }
+          ],
+          "value": 50
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 18895,
+              "start": 18890
+            }
+          ],
+          "value": "S-113"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 18926,
+              "start": 18904
+            }
+          ],
+          "value": "Refrigerant Overcharge"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 19064,
+              "start": 19062
+            }
+          ],
+          "value": 38
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 18993,
+              "start": 18990
+            }
+          ],
+          "value": "S-9"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 19028,
+              "start": 19002
+            }
+          ],
+          "value": "Checking Fan Relay Contact"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 19155,
+              "start": 19153
+            }
+          ],
+          "value": 50
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 19078,
+              "start": 19073
+            }
+          ],
+          "value": "S-114"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 19103,
+              "start": 19087
+            }
+          ],
+          "value": "Non-condensables"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 19247,
+              "start": 19245
+            }
+          ],
+          "value": 38
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 19177,
+              "start": 19173
+            }
+          ],
+          "value": "S-12"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 19216,
+              "start": 19186
+            }
+          ],
+          "value": "Checking High Pressure Control"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 19337,
+              "start": 19335
+            }
+          ],
+          "value": 50
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 19261,
+              "start": 19256
+            }
+          ],
+          "value": "S-115"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 19288,
+              "start": 19270
+            }
+          ],
+          "value": "Compressor Burnout"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 19429,
+              "start": 19427
+            }
+          ],
+          "value": 38
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 19359,
+              "start": 19355
+            }
+          ],
+          "value": "S-13"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 19397,
+              "start": 19368
+            }
+          ],
+          "value": "Checking Low Pressure Control"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 19511,
+              "start": 19509
+            }
+          ],
+          "value": 51
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 19443,
+              "start": 19438
+            }
+          ],
+          "value": "S-200"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 19486,
+              "start": 19452
+            }
+          ],
+          "value": "Checking Extedrnal Static Pressure"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 19611,
+              "start": 19609
+            }
+          ],
+          "value": 38
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 19533,
+              "start": 19529
+            }
+          ],
+          "value": "S-15"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 19560,
+              "start": 19542
+            }
+          ],
+          "value": "Checking Capacitor"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 19697,
+              "start": 19695
+            }
+          ],
+          "value": 51
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 19625,
+              "start": 19620
+            }
+          ],
+          "value": "S-201"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 19659,
+              "start": 19634
+            }
+          ],
+          "value": "Checking Temperature Rise"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 19798,
+              "start": 19796
+            }
+          ],
+          "value": 39
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 19720,
+              "start": 19715
+            }
+          ],
+          "value": "S-15A"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 19745,
+              "start": 19729
+            }
+          ],
+          "value": "Resistance Check"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 19890,
+              "start": 19888
+            }
+          ],
+          "value": 52
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 19812,
+              "start": 19807
+            }
+          ],
+          "value": "S-300"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 19842,
+              "start": 19821
+            }
+          ],
+          "value": "Testing Primary Limit"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 19990,
+              "start": 19988
+            }
+          ],
+          "value": 39
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 19913,
+              "start": 19908
+            }
+          ],
+          "value": "S-15B"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 19939,
+              "start": 19922
+            }
+          ],
+          "value": "Capacitance Check"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 20083,
+              "start": 20081
+            }
+          ],
+          "value": 52
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 20004,
+              "start": 19999
+            }
+          ],
+          "value": "S-301"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 20036,
+              "start": 20013
+            }
+          ],
+          "value": "Testing Auxiliary Limit"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 20174,
+              "start": 20172
+            }
+          ],
+          "value": 40
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 20106,
+              "start": 20101
+            }
+          ],
+          "value": "S-16C"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 20142,
+              "start": 20115
+            }
+          ],
+          "value": "Checking ECM Motor Windings"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 20258,
+              "start": 20256
+            }
+          ],
+          "value": 53
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 20188,
+              "start": 20183
+            }
+          ],
+          "value": "S-302"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 20226,
+              "start": 20197
+            }
+          ],
+          "value": "Checking Flame Rollout Switch"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 20355,
+              "start": 20353
+            }
+          ],
+          "value": 40
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 20281,
+              "start": 20276
+            }
+          ],
+          "value": "S-16D"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 20309,
+              "start": 20290
+            }
+          ],
+          "value": "Checking EEM Motors"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 20447,
+              "start": 20445
+            }
+          ],
+          "value": 54
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 20369,
+              "start": 20364
+            }
+          ],
+          "value": "S-303"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 20399,
+              "start": 20378
+            }
+          ],
+          "value": "Testing Inducer Motor"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 20537,
+              "start": 20535
+            }
+          ],
+          "value": 41
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 20469,
+              "start": 20465
+            }
+          ],
+          "value": "S-17"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 20506,
+              "start": 20478
+            }
+          ],
+          "value": "Checking Compressor Windings"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 20630,
+              "start": 20628
+            }
+          ],
+          "value": 54
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 20551,
+              "start": 20546
+            }
+          ],
+          "value": "S-304"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 20577,
+              "start": 20560
+            }
+          ],
+          "value": "Testing Gas Valve"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 20733,
+              "start": 20731
+            }
+          ],
+          "value": 41
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 20653,
+              "start": 20648
+            }
+          ],
+          "value": "S-17A"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 20677,
+              "start": 20662
+            }
+          ],
+          "value": "Resistance Test"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 20822,
+              "start": 20820
+            }
+          ],
+          "value": 55
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 20747,
+              "start": 20742
+            }
+          ],
+          "value": "S-305"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 20777,
+              "start": 20756
+            }
+          ],
+          "value": "Checking Main Burners"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 20927,
+              "start": 20925
+            }
+          ],
+          "value": 42
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 20845,
+              "start": 20840
+            }
+          ],
+          "value": "S-17B"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 20865,
+              "start": 20854
+            }
+          ],
+          "value": "Ground Test"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 21021,
+              "start": 21019
+            }
+          ],
+          "value": 55
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 20941,
+              "start": 20936
+            }
+          ],
+          "value": "S-306"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 20967,
+              "start": 20950
+            }
+          ],
+          "value": "Checking Orifices"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 21125,
+              "start": 21123
+            }
+          ],
+          "value": 42
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 21044,
+              "start": 21039
+            }
+          ],
+          "value": "S-17D"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 21067,
+              "start": 21053
+            }
+          ],
+          "value": "Operation Test"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 21213,
+              "start": 21211
+            }
+          ],
+          "value": 56
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 21139,
+              "start": 21134
+            }
+          ],
+          "value": "S-307"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 21169,
+              "start": 21148
+            }
+          ],
+          "value": "Checking Gas Pressure"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 21301,
+              "start": 21299
+            }
+          ],
+          "value": 43
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 21235,
+              "start": 21231
+            }
+          ],
+          "value": "S-18"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 21284,
+              "start": 21244
+            }
+          ],
+          "value": "Testing Crankcase Heater (optional item)"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 21387,
+              "start": 21385
+            }
+          ],
+          "value": 57
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 21315,
+              "start": 21310
+            }
+          ],
+          "value": "S-308"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 21353,
+              "start": 21324
+            }
+          ],
+          "value": "Checking For Delayed Ignition"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 21485,
+              "start": 21483
+            }
+          ],
+          "value": 43
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 21410,
+              "start": 21405
+            }
+          ],
+          "value": "S-100"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 21448,
+              "start": 21419
+            }
+          ],
+          "value": "Refrigeration Repair Practice"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 21575,
+              "start": 21573
+            }
+          ],
+          "value": 57
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 21499,
+              "start": 21494
+            }
+          ],
+          "value": "S-309"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 21530,
+              "start": 21508
+            }
+          ],
+          "value": "Checking for Flashback"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 21680,
+              "start": 21678
+            }
+          ],
+          "value": 43
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 21598,
+              "start": 21593
+            }
+          ],
+          "value": "S-101"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 21619,
+              "start": 21607
+            }
+          ],
+          "value": "Leak Testing"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 21767,
+              "start": 21765
+            }
+          ],
+          "value": 57
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 21694,
+              "start": 21689
+            }
+          ],
+          "value": "S-310"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 21728,
+              "start": 21703
+            }
+          ],
+          "value": "Checking Pressure Control"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 21873,
+              "start": 21871
+            }
+          ],
+          "value": 43
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 21790,
+              "start": 21785
+            }
+          ],
+          "value": "S-102"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 21809,
+              "start": 21799
+            }
+          ],
+          "value": "Evacuation"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 21964,
+              "start": 21962
+            }
+          ],
+          "value": 58
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 21887,
+              "start": 21882
+            }
+          ],
+          "value": "S-311"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 21921,
+              "start": 21896
+            }
+          ],
+          "value": "High Altitude Application"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 22072,
+              "start": 22070
+            }
+          ],
+          "value": 44
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 21987,
+              "start": 21982
+            }
+          ],
+          "value": "S-103"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 22004,
+              "start": 21996
+            }
+          ],
+          "value": "Charging"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 22159,
+              "start": 22157
+            }
+          ],
+          "value": 58
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 22086,
+              "start": 22081
+            }
+          ],
+          "value": "S-313"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 22126,
+              "start": 22095
+            }
+          ],
+          "value": "Testing Ignition Control Module"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 22251,
+              "start": 22249
+            }
+          ],
+          "value": 45
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 22182,
+              "start": 22177
+            }
+          ],
+          "value": "S-104"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 22221,
+              "start": 22191
+            }
+          ],
+          "value": "Checking Compressor Efficiency"
+        }
+      },
+      {
+        "page": {
+          "ranges": [
+            {
+              "end": 22339,
+              "start": 22337
+            }
+          ],
+          "value": 60
+        },
+        "procedure_code": {
+          "ranges": [
+            {
+              "end": 22265,
+              "start": 22260
+            }
+          ],
+          "value": "S-314"
+        },
+        "title": {
+          "ranges": [
+            {
+              "end": 22295,
+              "start": 22274
+            }
+          ],
+          "value": "Checking Flame Sensor"
+        }
+      }
+    ]
+  },
+  "markdown": "Service Instructions\n\nAPG/GPG 14 SEER\nGas Electric Package Units\nwith R-410A Refrigerant\n& Accessories\n\n<figure type=\"ILLUSTRATION\">C\nUS\nLISTED\nIntertek</figure>\n\nThis Forced Air Central Unit Design Complies With\nRequirements Embodied in The American National\nStandard / National Standard of Canada Shown Below.\nANSI Z21.47·CSA-2.3 Central Furnaces\n\nThis manual is to be used by qualified, professionally trained HVAC technicians\nonly. Goodman does not assume any responsibility for property damage or\npersonal injury due to improper service procedures or services performed by\nan unqualified person.\n\nCopyright © 2014-2017 Goodman Manufacturing Company, L.P.\n\nRS6300012r4\nJuly 2017\n\n<!-- PAGE BREAK -->\n\nSERVICING\n\nCOOLING ANALYSIS CHART\n\n<table><tr><td>Com plaint</td><td colspan=\"7\">No Cooling</td><td colspan=\"9\">Unsatis factory Cooling System Operating Pressures</td><td rowspan=\"2\">Test Method Remedy</td><td rowspan=\"2\">Procedure See Ref. Service</td></tr><tr><td>POSSIBLE CAUSE DOTS IN ANALYSIS GUIDE INDICATE \"POSSIBLE CAUSE\" SYMPTOM</td><td>System willnot start</td><td>Compressor will start not fan runs</td><td>Comp. and Cond. Fan will start not</td><td>fan -11/not start Evaporator W</td><td>Condenser fan will not start</td><td>runs goes off on - overload Compressor</td><td>Cessorcycles on ove load</td><td>System runs continuously little cooling</td><td>cool Too then too Warm and</td><td>Not on cool enough days Warm</td><td>Certain areas too cool, others too Warm</td><td>Compressor is noisy</td><td>Low suction pressure</td><td>Low head pressure</td><td>High suction pressure</td><td>High head pressure</td></tr><tr><td>Pow er Failure</td><td>-</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Voltage</td><td>S-1</td></tr><tr><td>Blow n Fuse</td><td>-</td><td></td><td>-</td><td>-</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Inspect Fuse Size &amp; Type</td><td>S-4</td></tr><tr><td>Loose Connection</td><td>-</td><td></td><td></td><td>-</td><td></td><td>-</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Inspect Connection - Tighten</td><td>S-2</td></tr><tr><td>Shorted or Broken Wires</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Circuits With Ohmmeter</td><td>S-3</td></tr><tr><td>Open Overload</td><td></td><td>-</td><td></td><td>-</td><td>-</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Continuity of Overload</td><td>S-17A</td></tr><tr><td>Faulty Thermostat</td><td>-</td><td></td><td></td><td>-</td><td></td><td></td><td></td><td></td><td>-</td><td>-</td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test continuity of Thermostat &amp; Wiring</td><td>S-3</td></tr><tr><td>Faulty Transformer</td><td>-</td><td></td><td>-</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Check control circuit w ith voltmeter</td><td>S-4</td></tr><tr><td>Shorted or Open Capacitor</td><td></td><td>-</td><td></td><td></td><td>-</td><td>-</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Capacitor</td><td>S-15</td></tr><tr><td>Shorted or Grounded Compressor</td><td></td><td>-</td><td></td><td></td><td></td><td>-</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Motor Windings</td><td>S-17B</td></tr><tr><td>Compressor Stuck</td><td>-</td><td></td><td></td><td></td><td></td><td>-</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Use Test Cord</td><td>S-17D</td></tr><tr><td>Faulty Compressor Contactor</td><td>-</td><td>-</td><td></td><td></td><td>-</td><td>-</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test continuity of Coil &amp; Contacts</td><td>S-7, S-8</td></tr><tr><td>2nd Stage Compressor Not Energized</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>-</td><td></td><td>-</td><td></td><td></td><td></td><td>-</td><td>-</td><td></td><td>Test Unloader Solenoid (2 stage compressor only)</td><td>S-17C</td></tr><tr><td>Faulty Ignition Control</td><td></td><td></td><td></td><td>-</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Ignition Control</td><td>S-313</td></tr><tr><td>Open Control Circuit</td><td></td><td></td><td></td><td>-</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Control Circuit w ith Voltmeter</td><td>S-4</td></tr><tr><td>Low Voltage</td><td></td><td>-</td><td></td><td></td><td></td><td>-</td><td>-</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Voltage</td><td>S-1</td></tr><tr><td>Faulty Evap. Fan Motor</td><td></td><td></td><td></td><td>-</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>-</td><td></td><td></td><td></td><td>Repair or Replace</td><td>S-16</td></tr><tr><td>Shorted or Grounded Fan Motor</td><td></td><td></td><td></td><td></td><td>-</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>-</td><td>Test Motor Windings</td><td>S-16</td></tr><tr><td>Improper Cooling Anticipator</td><td></td><td></td><td></td><td></td><td></td><td></td><td>-</td><td></td><td>-</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Check resistance of Anticipator</td><td>S-3</td></tr><tr><td>Shortage of Refrigerant</td><td></td><td></td><td></td><td></td><td></td><td></td><td>-</td><td>-</td><td></td><td></td><td></td><td></td><td>-</td><td>-</td><td></td><td></td><td>Test For Leaks, Add Refrigerant</td><td>S-103</td></tr><tr><td>Restricted Liquid Line</td><td></td><td></td><td></td><td></td><td></td><td></td><td>-</td><td>-</td><td></td><td></td><td></td><td></td><td>-</td><td>-</td><td></td><td></td><td>Replace Restricted Part</td><td>S-112</td></tr><tr><td>Dirty Air Filter</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>-</td><td></td><td>-</td><td>-</td><td></td><td>-</td><td></td><td></td><td></td><td>Inspect Filter-Clean or Replace</td><td></td></tr><tr><td>Dirty Indoor Coil</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>-</td><td></td><td>-</td><td>-</td><td></td><td>-</td><td></td><td></td><td></td><td>Inspect Coil - Clean</td><td></td></tr><tr><td>Not enough air across Indoor Coil</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>-</td><td></td><td>-</td><td>-</td><td></td><td>-</td><td></td><td></td><td></td><td>Speed Blow er, Check Duct Static Press</td><td>S-200</td></tr><tr><td>Too much air across Indoor Coil</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>-</td><td></td><td>Reduce Blow er Speed</td><td>S-200</td></tr><tr><td>Overcharge of Refrigerant</td><td></td><td></td><td></td><td></td><td></td><td>-</td><td>-</td><td></td><td></td><td></td><td></td><td>-</td><td></td><td></td><td>-</td><td>-</td><td>Recover Part of Charge</td><td>S-113</td></tr><tr><td>Dirty Outdoor Coil</td><td></td><td></td><td></td><td></td><td></td><td>-</td><td>-</td><td></td><td></td><td>-</td><td></td><td></td><td></td><td></td><td></td><td>-</td><td>Inspect Coil - Clean</td><td></td></tr><tr><td>Noncondensibles</td><td></td><td></td><td></td><td></td><td></td><td></td><td>-</td><td></td><td></td><td>-</td><td></td><td></td><td></td><td></td><td></td><td>-</td><td>Recover Charge, Evacuate, Recharge</td><td>S-114</td></tr><tr><td>Recirculation of Condensing Air</td><td></td><td></td><td></td><td></td><td></td><td></td><td>-</td><td></td><td></td><td>-</td><td></td><td></td><td></td><td></td><td></td><td>-</td><td>Remove Obstruction to Air Flow</td><td></td></tr><tr><td>Infiltration of Outdoor Air</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>-</td><td></td><td>-</td><td>-</td><td></td><td></td><td></td><td></td><td></td><td>Check Window s, Doors, Vent Fans, Etc.</td><td></td></tr><tr><td>Improperly Located Thermostat</td><td></td><td></td><td></td><td></td><td></td><td>-</td><td></td><td></td><td>-</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Relocate Thermostat</td><td></td></tr><tr><td>Air Flow Unbalanced</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>-</td><td></td><td>-</td><td></td><td></td><td></td><td></td><td></td><td>Readjust Air Volume Dampers</td><td></td></tr><tr><td>System Undersized</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>-</td><td></td><td>-</td><td></td><td></td><td></td><td></td><td></td><td></td><td>Refigure Cooling Load</td><td></td></tr><tr><td>Broken Internal Parts</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>-</td><td></td><td></td><td></td><td></td><td>Replace Compressor</td><td></td></tr><tr><td>Inefficient Compressor</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>-</td><td></td><td></td><td></td><td></td><td></td><td>-</td><td>-</td><td></td><td>Test Compressor Efficiency</td><td>S-104</td></tr><tr><td>High Pressure Control Open</td><td></td><td></td><td>-</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Reset And Test Control</td><td>S-12</td></tr><tr><td>Unbalanced Pow er, 3PH</td><td></td><td>-</td><td></td><td></td><td></td><td>-</td><td>-</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Voltage</td><td></td></tr><tr><td>Wrong Type Expansion Valve</td><td></td><td></td><td></td><td></td><td></td><td>-</td><td>-</td><td>-</td><td></td><td>-</td><td></td><td></td><td>-</td><td>-</td><td></td><td></td><td>Replace Valve</td><td></td></tr><tr><td>Expansion Device Restricted</td><td></td><td></td><td></td><td></td><td></td><td>-</td><td>-</td><td>-</td><td></td><td>-</td><td></td><td></td><td>-</td><td>-</td><td></td><td></td><td>Remove restriction or replace expansion device</td><td></td></tr><tr><td>Expansion Valve Bulb Loose</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>-</td><td></td><td></td><td></td><td></td><td>Tighten Bulb Bracket</td><td></td></tr><tr><td>Inoperative Expansion Valve</td><td></td><td></td><td></td><td></td><td></td><td>-</td><td></td><td>-</td><td></td><td></td><td></td><td></td><td>-</td><td></td><td></td><td></td><td>Check Valve Operation</td><td>S-110</td></tr><tr><td>Loose Hold-dow n Bolts</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>-</td><td></td><td></td><td></td><td></td><td>Tighten Bolts</td><td></td></tr></table>\n\n32\n\n<!-- PAGE BREAK -->\n\nSERVICING\n\nGAS HEATING ANALYSIS CHART\n\n<table><tr><td>Com plaint</td><td colspan=\"3\">No Heat</td><td colspan=\"6\">Unsatis factory Heat</td><td rowspan=\"2\">Test Method Remedy</td><td rowspan=\"2\">See Service Procedure Reference</td></tr><tr><td>POSSIBLE CAUSE DOTS IN ANALYSIS GUIDE INDICATE \"POSSIBLE CAUSE\" SYMPTOM</td><td>Will Not Start System</td><td>Burner Wont lgnite</td><td>Burner lgnites -Locks Out</td><td>Burner Shuts Off prior to T'Stat being Satasfie</td><td>Short Cycles</td><td>Long Cycles</td><td>Soot and /or Fumes</td><td>To Much Heat</td><td>Not Enough Heat</td></tr><tr><td>Pow er Failure</td><td>0</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test V oltage</td><td>S-1</td></tr><tr><td>Blow n Fuse</td><td>0</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test V oltage</td><td>S-4</td></tr><tr><td>Loose Connection</td><td>0</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Check Wiring</td><td>S-2</td></tr><tr><td>Shorted or Broken Wires</td><td>0</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Check Wiring</td><td>S-3</td></tr><tr><td>No Low Voltage</td><td>O</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Check Transformer</td><td>S-4</td></tr><tr><td>Faulty Thermostat</td><td>M</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Thermostat Check</td><td>S-3</td></tr><tr><td>Faulty Transformer</td><td>0</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Check Transformer</td><td>S-4</td></tr><tr><td>Poor or High Resistance Ground</td><td></td><td></td><td>0</td><td></td><td></td><td></td><td></td><td></td><td></td><td>Measure Ground Resistance</td><td>S-313</td></tr><tr><td>Improper Heat Anticipator Setting</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Adjust Heat Anticipator Setting</td><td>S-3</td></tr><tr><td>Improper Thermostat Location</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Relocate Thermostat</td><td></td></tr><tr><td>Faulty Limit or Roll Out Sw itch</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Control</td><td>S-300,S-301,S-302</td></tr><tr><td>Faulty Flame Sensor</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Flame Sensor</td><td>S-314</td></tr><tr><td>Faulty Ignition Control</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Control</td><td>S-313</td></tr><tr><td>Gas Valve or Gas Supply Shut Off</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Turn Valves to On Position</td><td>S-304</td></tr><tr><td>Faulty Induced Draft Blow er</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Blow er</td><td>S-303</td></tr><tr><td>Dirty Flame Sensor, Low uA</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Clean Flame Sensor</td><td>S-314</td></tr><tr><td>Flame Sensor not in Flame, Low uA</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test/Adjust Position of Flame Sensor</td><td>S-314</td></tr><tr><td>Faulty Gas Valve</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Replace Gas Valve</td><td>S-304</td></tr><tr><td>No High Stage Heat (2 Stage Only)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Check Thermostat, Control, Gas Valve</td><td>S-3,S-313,S-304</td></tr><tr><td>Open Auxillary Limit</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Reset Control</td><td>S-301</td></tr><tr><td>Improper Air Flow or Distribution</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Check Duct Static</td><td></td></tr><tr><td>Locking out on Main Limit</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Check Controls, Gas Press., &amp; Temp. Rise</td><td>S-300</td></tr><tr><td>Delayed Ignition</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test for Delayed Ignition</td><td>S-308</td></tr><tr><td>Flashback</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test for Flashback</td><td>S-309</td></tr><tr><td>Orifice Size</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Check Orifices</td><td>S-306</td></tr><tr><td>Gas Pressure</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Check Gas Pressure</td><td>S-307</td></tr><tr><td>Cracked Heat Exchanger</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Check Burner Flames</td><td>S-302</td></tr><tr><td>Stuck Gas Valve</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Replace Gas Valve</td><td>S-304</td></tr><tr><td>Furnace Undersized</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Replace w ith Proper Size Furnace</td><td></td></tr><tr><td>Faulty Pressure Sw itch</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Pressure Sw itch</td><td>S-310</td></tr><tr><td>Blocked or Restricted Flue</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Check Flue/Draw dow n Pressure</td><td>S-310</td></tr><tr><td>Open Roll Out Sw itch</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Control</td><td>S-302</td></tr><tr><td>Bouncing On Pressure Sw itch</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Test Negative Pressure</td><td>S-310</td></tr></table>\n\n33\n\n<!-- PAGE BREAK -->\n\nSERVICING\n\nTable of Contents\n\n<table><tr><td>S-1</td><td>Checking Voltage ..........................................</td><td>35</td><td>S-105B</td><td>Thermostatic Expansion Valve ......................</td><td>45</td></tr><tr><td>S-2</td><td>Wiring Checking ............................................</td><td>36</td><td>S-106</td><td>Overfeeding ...................................................</td><td>47</td></tr><tr><td>S-3</td><td>Checking Thermostat, Wiring &amp; Anticipator ..</td><td>36</td><td>S-107</td><td>Underfeeding .................................................</td><td>47</td></tr><tr><td>S-3A</td><td>Thermostat &amp; Wiring .....................................</td><td>36</td><td>S-108</td><td>Superheat .....................................................</td><td>47</td></tr><tr><td>S-3B</td><td>Cooling Anticipator ........................................</td><td>36</td><td>S-109</td><td>Checking Subcooling ....................................</td><td>49</td></tr><tr><td>S-3C</td><td>Heating Anticipator ........................................</td><td>36</td><td>S-110</td><td>Checking Expansion Valve Operation ...........</td><td>49</td></tr><tr><td>S-4</td><td>Checking Transformer &amp; Control Circuit .......</td><td>37</td><td>S-111</td><td>Fixed Orifice Restriction Devices ..................</td><td>49</td></tr><tr><td>S-7</td><td>Checking Contactor and/or Relays ................</td><td>37</td><td>S-112</td><td>Checking Restricted Liquid Line ....................</td><td>50</td></tr><tr><td>S-8</td><td>Checking Contactor Contacts .......................</td><td>37</td><td>S-113</td><td>Refrigerant Overcharge ..................................</td><td>50</td></tr><tr><td>S-9</td><td>Checking Fan Relay Contact ........................</td><td>38</td><td>S-114</td><td>Non-condensables ........................................</td><td>50</td></tr><tr><td>S-12</td><td>Checking High Pressure Control ...................</td><td>38</td><td>S-115</td><td>Compressor Burnout .....................................</td><td>50</td></tr><tr><td>S-13</td><td>Checking Low Pressure Control ....................</td><td>38</td><td>S-200</td><td>Checking Extedrnal Static Pressure .............</td><td>51</td></tr><tr><td>S-15</td><td>Checking Capacitor .......................................</td><td>38</td><td>S-201</td><td>Checking Temperature Rise ..........................</td><td>51</td></tr><tr><td>S-15A</td><td>Resistance Check .........................................</td><td>39</td><td>S-300</td><td>Testing Primary Limit ....................................</td><td>52</td></tr><tr><td>S-15B</td><td>Capacitance Check .......................................</td><td>39</td><td>S-301</td><td>Testing Auxiliary Limit ...................................</td><td>52</td></tr><tr><td>S-16C</td><td>Checking ECM Motor Windings ....................</td><td>40</td><td>S-302</td><td>Checking Flame Rollout Switch ....................</td><td>53</td></tr><tr><td>S-16D</td><td>Checking EEM Motors ..................................</td><td>40</td><td>S-303</td><td>Testing Inducer Motor ....................................</td><td>54</td></tr><tr><td>S-17</td><td>Checking Compressor Windings ...................</td><td>41</td><td>S-304</td><td>Testing Gas Valve .........................................</td><td>54</td></tr><tr><td>S-17A</td><td>Resistance Test ............................................</td><td>41</td><td>S-305</td><td>Checking Main Burners .................................</td><td>55</td></tr><tr><td>S-17B</td><td>Ground Test ..................................................</td><td>42</td><td>S-306</td><td>Checking Orifices ..........................................</td><td>55</td></tr><tr><td>S-17D</td><td>Operation Test ..............................................</td><td>42</td><td>S-307</td><td>Checking Gas Pressure ................................</td><td>56</td></tr><tr><td>S-18</td><td>Testing Crankcase Heater (optional item) .....</td><td>43</td><td>S-308</td><td>Checking For Delayed Ignition ......................</td><td>57</td></tr><tr><td>S-100</td><td>Refrigeration Repair Practice .........................</td><td>43</td><td>S-309</td><td>Checking for Flashback .................................</td><td>57</td></tr><tr><td>S-101</td><td>Leak Testing .................................................</td><td>43</td><td>S-310</td><td>Checking Pressure Control ...........................</td><td>57</td></tr><tr><td>S-102</td><td>Evacuation ....................................................</td><td>43</td><td>S-311</td><td>High Altitude Application ...............................</td><td>58</td></tr><tr><td>S-103</td><td>Charging ........................................................</td><td>44</td><td>S-313</td><td>Testing Ignition Control Module .....................</td><td>58</td></tr><tr><td>S-104</td><td>Checking Compressor Efficiency ..................</td><td>45</td><td>S-314</td><td>Checking Flame Sensor ................................</td><td>60</td></tr></table>\n\nWARNING\n\nHIGH VOLTAGE!\nDisconnect ALL power before servicing or installing this unit. Multiple power sources\nmay be present. Failure to do so may cause property damage, personal injury or death.\n\n[logo: h.]\n\n3\n\n<!-- PAGE BREAK -->\n\nSERVICING\nS-1 CHECKING VOLTAGE\n\n[logo: WARNING HIGH VOLTAGE! Disconnect ALL power before servicing or installing this unit. Multiple power sources may be present. Failure to do so may cause property damage, personal injury or death.]\n\n1. Remove doors, control panel cover, etc. from unit being\ntested.\nWith power ON:\n\nWARNING\n\nLine Voltage now present.\n\n2. Using a voltmeter, measure the voltage across terminals\nL1 and L2 of the contactor for single phase units, and L3,\nfor 3 phase units.\n\n3. No reading - indicates open wiring, open fuse(s) no power\nor etc. from unit to fused disconnect service. Repair as\nneeded.\n\n4. With ample voltage at line voltage connectors, energize\nthe unit.\n\n5. Measure the voltage with the unit starting and operating,\nand determine the unit Locked Rotor Voltage.\n\nLocked Rotor Voltage is the actual voltage available at\nthe compressor during starting, locked rotor, or a stalled\ncondition. Measured voltage should be above minimum\nlisted in chart below.\n\nTo measure Locked Rotor Voltage attach a voltmeter to\nthe run \"R\" and common \"C\" terminals of the compressor,\nor to the T<sub>1</sub> and T<sub>2</sub> terminals of the contactor. Start the unit\nand allow the compressor to run for several seconds, then\nshut down the unit. Immediately attempt to restart the\nunit while measuring the Locked Rotor Voltage.\n\n6. Voltmeter should read within the voltage tabulation as\nshown. If the voltage falls below the minimum voltage,\ncheck the line wire size. Long runs of undersized wire can\ncause low voltage. If wire size is adequate, notify the local\npower company in regards to either low or high voltage.\n\n<table><tr><td colspan=\"3\">Unit Supply Voltage</td></tr><tr><td>Voltage</td><td>Min.</td><td>Max.</td></tr><tr><td>460</td><td>437</td><td>506</td></tr><tr><td>208/230</td><td>198</td><td>253</td></tr></table>\n\nThree phase units require a balanced 3 phase power supply\nto operate. If the percentage of voltage imbalance exceeds\n3% the unit must not be operated until the voltage condition\nis corrected.\n\n% Voltage =\nImbalance\n\nMax. Voltage Deviation\nFrom Average Voltage X Average Voltage\n\n100\n\nTo find the percentage of imbalance, measure the incoming\npower supply.\n\nL1 - L2 = 240V\n\nL1 - L3 = 232V\n\nAvg. V = 710 = 236.7\n\nL2 - L3 = 238V\n\n3\n\nTotal\n\n710V\n\nTo find Max. deviation:\n\n240 - 236.7 = +3.3\n\n232 - 236.7 = -4.7\n\n238 - 236.7 = +1.3\n\nMax deviation was 4.7V\n\n% Voltage Imbalance =\n\n4.7\n\n= 1.99%\n236.7\n\nIf the percentage of imbalance had exceeded 3%, it must be\ndetermined if the imbalance is in the incoming power supply\nor the equipment. To do this rotate the legs of the incoming\npower and retest voltage as shown below.\n\n<figure type=\"DIAGRAM\">L1 - L2 = 240V\nL1 - L3 = 227V\nL2 - L3 = 238V\nRotate all 3 incoming legs as shown.\nL1 (×2)\nL2 (×2)\nL3 (×2)\nL1 - L2 = 227V\nL1 - L3 = 238V\nL2 - L3 = 240V</figure>\n\nBy the voltage readings we see that the imbalance rotated or\ntraveled with the switching of the incoming legs. Therefore the\nimbalance lies within the incoming power supply.\n\n35\n\n<!-- doc_id=parse-01mad8nvackffgb19yp7dgy59n -->",
+  "metadata": {
+    "job_id": "extract-01mad8p9tmwpfefzw4xbrqg8b4",
+    "version": null,
+    "model_version": "extract-20261111",
+    "duration_ms": 82674,
+    "doc_id": "parse-01mad8nvackffgb19yp7dgy59n",
+    "credit_usage": 0.0,
+    "billing": {
+      "service_tier": "standard",
+      "total_credits": 23.6,
+      "input_markdown_chars": null,
+      "output_extraction_chars": null
+    },
+    "input_markdown_chars": 25664,
+    "output_extraction_chars": 18444,
+    "range_units": "unicode_codepoints",
+    "openapi_spec": "https://api.ade.landing.ai/openapi.json",
+    "filename": "inline_markdown.md",
+    "org_id": "u3z0u1hn4acl"
+  },
+  "output_ref": null,
+  "schema_violation_error": null,
+  "warnings": []
+}

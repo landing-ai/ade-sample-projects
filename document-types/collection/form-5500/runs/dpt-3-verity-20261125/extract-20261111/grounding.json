@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 2,
+  "page_count": 24,
+  "preview_pages": [
+    1,
+    2,
+    10,
+    18
+  ],
+  "fields": [
+    {
+      "path": "participants.total_beginning_of_year",
+      "label": "Participants at start of year (line 5)",
+      "value": 2080,
+      "page": 2,
+      "box": {
+        "xmin": 0.94139,
+        "ymin": 0.25308,
+        "xmax": 0.97044,
+        "ymax": 0.26161
+      },
+      "range": {
+        "end": 5054,
+        "start": 5050
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "participants-total_beginning_of_year.png"
+    },
+    {
+      "path": "participants.active_end_of_year",
+      "label": "Active participants at year end (6a(2))",
+      "value": 798,
+      "page": 2,
+      "box": {
+        "xmin": 0.94887,
+        "ymin": 0.32285,
+        "xmax": 0.97033,
+        "ymax": 0.33119
+      },
+      "range": {
+        "end": 5665,
+        "start": 5662
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "participants-active_end_of_year.png"
+    },
+    {
+      "path": "participants.total_end_of_year",
+      "label": "Total participants (6f)",
+      "value": 2096,
+      "page": 2,
+      "box": {
+        "xmin": 0.94157,
+        "ymin": 0.4144,
+        "xmax": 0.97052,
+        "ymax": 0.42307
+      },
+      "range": {
+        "end": 6618,
+        "start": 6614
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "participants-total_end_of_year.png"
+    },
+    {
+      "path": "participants.with_account_balances_end_of_year",
+      "label": "Participants with account balances (6g(2))",
+      "value": 2094,
+      "page": 2,
+      "box": {
+        "xmin": 0.94154,
+        "ymin": 0.46833,
+        "xmax": 0.97063,
+        "ymax": 0.47693
+      },
+      "range": {
+        "end": 7178,
+        "start": 7174
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "participants-with_account_balances_end_of_year.png"
+    },
+    {
+      "path": "schedules_attached[1]",
+      "label": "Schedule H attached (10b)",
+      "value": "H",
+      "page": 2,
+      "box": {
+        "xmin": 0.63209,
+        "ymin": 0.72649,
+        "xmax": 0.64134,
+        "ymax": 0.73521
+      },
+      "range": {
+        "end": 8829,
+        "start": 8828
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "schedules_attached-1.png"
+    }
+  ]
+}

@@ -1,33 +1,48 @@
-**COPY**
+COPY
 
-- **TLX**: 33057 COSCO CN<br>- **FAX**: +86(21) 65458984
+- **TLX**: 33057 COSCO CN<br>**FAX**: +86(21) 65458984
 
 PORT TO PORT OR COMBINED TRANSPORT BILL OF LADING
 
-<table>
-<tr><td rowspan="2">1. Shipper Insert Name Address and Phone/Fax<br>LET(HK) LIMITED</td><td>Booking No.</td><td>Bill of Lading No. COSU6030603280</td></tr>
-<tr><td colspan="2">Export References<br>SHE11328</td></tr>
-<tr><td rowspan="2">2. Consignee Insert Name Address and Phone/Fax<br>PHILIPS &amp; LITE-ON DIGITAL SOLUTIONS CORP<br>42000 CHRISTY STREET, FREMONT<br>CA 94539, USA<br>TEL: (510) 687-1800 FAX: (510) 687-1900</td><td colspan="2">Forwarding Agent and References<br>FMC/CHB No.</td></tr>
-<tr><td colspan="2">Point and Country of Origin</td></tr>
-<tr><td>3. Notify Party Insert Name Address and Phone/Fax<br>ULTRA AIR CARGO INC.<br>20900 NORMANDIE AVE.,UNIT B,<br>TORRANCE,CA 90502<br>TEL:(310) 961 9060<br>FAX:(310) 961 9015</td><td colspan="2">Also Notify Party-routing &amp; Instructions</td></tr>
-</table>
-
-<table>
-<tr><td>4. Combined Transport* Pre-Carriage by</td><td>5. Combined Transport* Place of Receipt<br>BEIHAI, CHINA</td><td colspan="2"></td></tr>
-<tr><td>6. Ocean Vessel Voy. No.<br>HUI JIN QIAO 181 008S</td><td>7. Port of Loading<br>BEIHAI, CHINA</td><td>Service Contract No.<br>SHE11328</td><td>Commodity Code</td></tr>
-<tr><td>8. Port of Discharge<br>NEW YORK, NY</td><td>9. Combined Transport* Place of Delivery<br>BUFFALO, NY</td><td colspan="2">Type of Movement FCL / FCL CY-DR</td></tr>
-</table>
+- **1. Shipper** Insert Name Address and Phone/Fax: LET(HK) LIMITED
+- **Booking No.**: [blank]
+- **Bill of Lading No.**: COSU6030603280
+- **Export References**: SHE11328
+- **2. Consignee** Insert Name Address and Phone/Fax: PHILIPS & LITE-ON DIGITAL
+SOLUTIONS CORP
+42000 CHRISTY STREET, FREMONT
+CA 94539, USA
+TEL: (510) 687-1800 FAX: (510) 687-1900
+- **Forwarding Agent and References** FMC/CHB No.: [blank]
+- **Point and Country of Origin**: [blank]
+- **3. Notify Party** Insert Name Address and Phone/Fax: ULTRA AIR CARGO INC.
+20900 NORMANDIE AVE., UNIT B,
+TORRANCE, CA 90502
+TEL: (310) 961 9060
+FAX: (310) 961 9015
+- **Also Notify Party-routing & Instructions**: [blank]
+- **4. Combined Transport* Pre-Carriage by**: [blank]
+- **5. Combined Transport* Place of Receipt**: BEIHAI, CHINA
+- **6. Ocean Vessel Voy. No.**: HUI JIN QIAO 181 008S
+- **7. Port of Loading**: BEIHAI, CHINA
+- **Service Contract No.**: SHE11328
+- **Commodity Code**: [blank]
+- **8. Port of Discharge**: NEW YORK, NY
+- **9. Combined Transport* Place of Delivery**: BUFFALO, NY
+- **Type of Movement**: FCL / FCL     CY-DR
 
 <table>
 <tr><td>Marks &amp; Nos. Container / Seal No.</td><td>No. of Container or Packages</td><td>Description of Goods (If Dangerous Goods, See Clause 20)</td><td>Gross Weight</td><td>Measurement</td></tr>
 <tr><td>CBHU1842324 / W93005</td><td>/</td><td>802 CARTONS /FCL / FCL</td><td>/40GP/</td><td></td></tr>
-<tr><td>LUII (IN DIA) DRIVERS S/N.NO.:SIN1000 031 42/3139/3140/22 00/ 2632/2833/3156/ 3158 P/NO.:1-3/1-1/1 -4/ 1-4/1-1/1-2/1-4 /1-2 MADE IN CHINA P.R.C</td><td>802 CARTONS</td><td>OPTICAL DRIVES(HTS #8471.70.6000) THIS SHIPMENT CONTAINS NO REGULATED WOOD PACKING MATERIALS.</td><td>7304.590KGS</td><td>39.2100CBM</td></tr>
+<tr><td>LUII<br>(IN DIA)<br>DRIVERS<br>S/N.NO.:SIN1000031<br>42/3139/3140/2200/<br>2632/2833/3156/3158<br>P/NO.:1-3/1-1/1-4/<br>1-4/1-1/1-2/1-4/1-2<br>MADE IN CHINA<br>P.R.C</td><td>802<br>CARTONS</td><td>OPTICAL DRIVES (HTS #8471.70.6000)<br>THIS SHIPMENT CONTAINS NO REGULATED WOOD PACKING MATERIALS.</td><td>7304.590KGS</td><td>39.2100CBM</td></tr>
 <tr><td></td><td colspan="2">** TO BE CONTINUED ON ATTACHED LIST **</td><td></td><td></td></tr>
 </table>
 
-Declared Cargo Value US$ | Description of Contents for Shipper's Use Only (Not part of This B/L Contract)
+- **Declared Cargo Value US$**: [blank]
 
-10. Total Number of Containers and/or Packages (in words) Subject to Clause 7 Limitation | SAY ONE CONTAINER TOTAL
+- **Description of Contents for Shipper's Use Only (Not part of This B/L Contract)**: [blank]
+
+- **10. Total Number of Containers and/or Packages (in words) Subject to Clause 7 Limitation**: SAY ONE CONTAINER TOTAL
 
 <table>
 <tr><td>11. Freight &amp; Charges</td><td>Revenue Tons</td><td>Rate</td><td>Per</td><td>Amount</td><td>Prepaid</td><td>Collect</td><td>Freight &amp; Charges Payable at / by</td></tr>
@@ -38,7 +53,7 @@ Declared Cargo Value US$ | Description of Contents for Shipper's Use Only (Not p
 
 9805 Date of Issue 23 MAY 2011 Place of Issue BEIHAI
 
-Signed for the Carrier, COSCO CONTAINER LINES CO., LTD.
+Signed for the Carrier, COSCO CONTAINER LINES CO., LTD.®
 
 <!-- PAGE BREAK -->
 
@@ -53,10 +68,10 @@ Voyage: 008S
 PAGE: 2 OF 2
 
 <table>
-<tr><td>Marks &amp; Nos. Container / Seal No.</td><td>No. of Container or Packages</td><td>Description Of Goods  (If Dangerous Goods, See Clause 20)</td><td>Gross Weight</td><td>Measurement</td></tr>
-<tr><td>TOTAL:</td><td>802<br>CARTONS</td><td></td><td>7304.590KGS</td><td>39.2100CBM</td></tr>
+<tr><td>Marks &amp; Nos.<br>Container / Seal No.</td><td>No. of Container<br>or Packages</td><td>Description Of Goods  (If Dangerous Goods, See Clause 20)</td><td>Gross Weight</td><td>Measurement</td></tr>
+<tr><td>TOTAL:</td><td>802 <br>CARTONS</td><td></td><td>7304.590KGS</td><td>39.2100CBM</td></tr>
 <tr><td colspan="2">ON CY-DR TERM<br>OCEAN FREIGHT PREPAID<br>SHIPPER'S LOAD, COUNT AND SEAL</td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
 </table>
 
-<!-- doc_id=parse-01m7rtdymj7kbk2ty17r6qrg2b -->
+<!-- doc_id=parse-01mad4jjtvkeen81242h23w2he -->

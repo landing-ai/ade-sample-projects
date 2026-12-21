@@ -81,7 +81,12 @@
         "value": "123 Fourth St"
       },
       "mailing_address": {
-        "ranges": null,
+        "ranges": [
+          {
+            "end": 1789,
+            "start": 1706
+          }
+        ],
         "value": "Generic Business LLC\n123 Fourth St\nFORT LAUDERDALE, FL"
       },
       "name": {
@@ -120,8 +125,8 @@
       "employees": {
         "ranges": [
           {
-            "end": 608,
-            "start": 607
+            "end": 631,
+            "start": 630
           }
         ],
         "value": 2
@@ -156,8 +161,12 @@
       "collection_cost": {
         "ranges": [
           {
-            "end": 982,
-            "start": 979
+            "end": 1032,
+            "start": 1029
+          },
+          {
+            "end": 925,
+            "start": 910
           }
         ],
         "value": 0.0
@@ -165,8 +174,12 @@
       "nsf_fee": {
         "ranges": [
           {
-            "end": 943,
-            "start": 940
+            "end": 993,
+            "start": 990
+          },
+          {
+            "end": 865,
+            "start": 858
           }
         ],
         "value": 0.0
@@ -174,8 +187,12 @@
       "penalty": {
         "ranges": [
           {
-            "end": 956,
-            "start": 953
+            "end": 1006,
+            "start": 1003
+          },
+          {
+            "end": 881,
+            "start": 874
           }
         ],
         "value": 0.0
@@ -183,8 +200,12 @@
       "prior_years": {
         "ranges": [
           {
-            "end": 969,
-            "start": 966
+            "end": 1019,
+            "start": 1016
+          },
+          {
+            "end": 901,
+            "start": 890
           }
         ],
         "value": 0.0
@@ -192,8 +213,12 @@
       "tax_amount": {
         "ranges": [
           {
-            "end": 917,
-            "start": 913
+            "end": 967,
+            "start": 963
+          },
+          {
+            "end": 828,
+            "start": 818
           }
         ],
         "value": 16.5
@@ -201,8 +226,12 @@
       "total_paid": {
         "ranges": [
           {
-            "end": 996,
-            "start": 992
+            "end": 1046,
+            "start": 1042
+          },
+          {
+            "end": 944,
+            "start": 934
           }
         ],
         "value": 16.5
@@ -210,15 +239,24 @@
       "transfer_fee": {
         "ranges": [
           {
-            "end": 930,
-            "start": 927
+            "end": 980,
+            "start": 977
+          },
+          {
+            "end": 849,
+            "start": 837
           }
         ],
         "value": 0.0
       }
     },
     "is_regulatory_license": {
-      "ranges": null,
+      "ranges": [
+        {
+          "end": 1704,
+          "start": 1248
+        }
+      ],
       "value": false
     },
     "issuing_authority": {
@@ -254,8 +292,8 @@
       "amount_paid": {
         "ranges": [
           {
-            "end": 1796,
-            "start": 1792
+            "end": 1853,
+            "start": 1849
           }
         ],
         "value": 16.5
@@ -263,8 +301,8 @@
       "paid_date": {
         "ranges": [
           {
-            "end": 1797,
-            "start": 1739
+            "end": 1854,
+            "start": 1825
           }
         ],
         "value": "2020-06-04"
@@ -272,8 +310,8 @@
       "validation_number": {
         "ranges": [
           {
-            "end": 1772,
-            "start": 1756
+            "end": 1824,
+            "start": 1808
           }
         ],
         "value": "WWW-19-123456789"
@@ -298,17 +336,22 @@
       "value": "2019-10-01"
     },
     "valid_through": {
-      "ranges": null,
+      "ranges": [
+        {
+          "end": 175,
+          "start": 123
+        }
+      ],
       "value": "2020-09-30"
     }
   },
-  "markdown": "**BROWARD COUNTY LOCAL BUSINESS TAX RECEIPT**\n115 S. Andrews Ave., Rm. A-100, Ft. Lauderdale, FL 33301-1895 – 954-831-4000\n**VALID OCTOBER 1, 2019 THROUGH SEPTEMBER 30, 2020**\n\n- **DBA**: [blank]\n- **Business Name**: Generic Business LLC\n\n- **Receipt #**: 327-123456<br>BUSINESS/FINANCIAL/CONSULTANT\n- **Business Type**: (CONSULTING/MANAGEMENT)\n\n- **Owner Name**: Juan B Generic\n- **Business Location**: 123 Fourth St<br>123 Fourth St\n- **Business Phone**: 305-867-5309\n\n- **Business Opened**: 03/27/2020\n- **State/County/Cert/Reg**: [blank]\n- **Exemption Code**: [blank]\n\n**Rooms** **Seats** **Employees** 2 **Machines** **Professionals**\n\n<table>\n<tr><td></td><td colspan=\"5\">For Vending Business Only<br>Number of Machines: Vending Type:</td><td></td></tr>\n<tr><td>Tax Amount</td><td>Transfer Fee</td><td>NSF Fee</td><td>Penalty</td><td>Prior Years</td><td>Collection Cost</td><td>Total Paid</td></tr>\n<tr><td>16.50</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>16.50</td></tr>\n</table>\n\n**This is a sample of a local business tax receipt**\n\n**THIS RECEIPT MUST BE POSTED CONSPICUOUSLY IN YOUR PLACE OF BUSINESS**\n\n**THIS BECOMES A TAX RECEIPT**\n**WHEN VALIDATED**\n\nThis tax is levied for the privilege of doing business within Broward County and is non-regulatory in nature. You must meet all County and/or Municipality planning and zoning requirements. This Business Tax Receipt must be transferred when the business is sold, business name has changed or you have moved the business location. This receipt does not indicate that the business is legal or that it is in compliance with State or local laws and regulations.\n\n- **Mailing Address**: Generic Business LLC<br>123 Fourth St<br>FORT LAUDERDALE, FL\n\n- **Receipt #**: WWW-19-123456789<br>Paid 06/04/2020 16.50\n\n<!-- doc_id=parse-01m7rtfj2v891m3v6xtgk6pgm2 -->",
+  "markdown": "**BROWARD COUNTY LOCAL BUSINESS TAX RECEIPT**\n115 S. Andrews Ave., Rm. A-100, Ft. Lauderdale, FL 33301-1895 - 954-831-4000\n**VALID OCTOBER 1, 2019 THROUGH SEPTEMBER 30, 2020**\n\n- **DBA**: [blank]\n- **Business Name**: Generic Business LLC\n\n- **Receipt #**: 327-123456<br>BUSINESS/FINANCIAL/CONSULTANT\n- **Business Type**: (CONSULTING/MANAGEMENT)\n\n- **Owner Name**: Juan B Generic\n- **Business Location**: 123 Fourth St<br>123 Fourth St\n- **Business Phone**: 305-867-5309\n\n- **Business Opened**: 03/27/2020\n- **State/County/Cert/Reg**: [blank]\n- **Exemption Code**: [blank]\n\n<table>\n<tr><td>Rooms</td><td>Seats</td><td>Employees<br>2</td><td>Machines</td><td>Professionals</td></tr>\n</table>\n\n<table>\n<tr><td></td><td colspan=\"5\">For Vending Business Only<br>Number of Machines: Vending Type:</td><td></td></tr>\n<tr><td>Tax Amount</td><td>Transfer Fee</td><td>NSF Fee</td><td>Penalty</td><td>Prior Years</td><td>Collection Cost</td><td>Total Paid</td></tr>\n<tr><td>16.50</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>16.50</td></tr>\n</table>\n\n# **This is a sample of a local business tax receipt**\n\n**THIS RECEIPT MUST BE POSTED CONSPICUOUSLY IN YOUR PLACE OF BUSINESS**\n\n**THIS BECOMES A TAX RECEIPT**\n**WHEN VALIDATED**\n\nThis tax is levied for the privilege of doing business within Broward County and is non-regulatory in nature. You must meet all County and/or Municipality planning and zoning requirements. This Business Tax Receipt must be transferred when the business is sold, business name has changed or you have moved the business location. This receipt does not indicate that the business is legal or that it is in compliance with State or local laws and regulations.\n\n- **Mailing Address**: Generic Business LLC<br>123 Fourth St<br>FORT LAUDERDALE, FL\n\n- **Receipt #**: WWW-19-123456789\n- **Paid**: 06/04/2020  16.50\n\n<!-- doc_id=parse-01mad4jjgx7rhekrpn0tw77rfz -->",
   "metadata": {
-    "job_id": "extract-01m7rtfv7vx239sasmddpaj6ee",
+    "job_id": "extract-01mad4jvczppzwzyezg5ygp57v",
     "version": null,
     "model_version": "extract-20261111",
-    "duration_ms": 309538,
-    "doc_id": "parse-01m7rtfj2v891m3v6xtgk6pgm2",
+    "duration_ms": 35654,
+    "doc_id": "parse-01mad4jjgx7rhekrpn0tw77rfz",
     "credit_usage": 0.0,
     "billing": {
       "service_tier": "standard",
@@ -316,7 +359,7 @@
       "input_markdown_chars": null,
       "output_extraction_chars": null
     },
-    "input_markdown_chars": 1847,
+    "input_markdown_chars": 1904,
     "output_extraction_chars": 1003,
     "range_units": "unicode_codepoints",
     "openapi_spec": "https://api.ade.landing.ai/openapi.json",

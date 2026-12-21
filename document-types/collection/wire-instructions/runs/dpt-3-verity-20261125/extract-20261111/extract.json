@@ -1,0 +1,198 @@
+{
+  "extraction": {
+    "aba_routing_number": "796630226",
+    "account_name": "First Integrity Title Company, a California Corporation - California IOLTA Account",
+    "account_number": "6677087",
+    "account_type": "IOLTA",
+    "ach_accepted": false,
+    "attention": "REO Title Unit",
+    "issuer": {
+      "address": "18201 Von Karman Ave, Suite 330, Irvine, CA 92612",
+      "name": "First Integrity Title Company, a California Corporation",
+      "phone": "888-346-8485"
+    },
+    "property_address": "100 SAMPLE RD, Anytown, CA 90000",
+    "receiving_bank": {
+      "address": "1900 16TH Street, Suite 1200, Denver, CO 80202",
+      "attention": "Wire Department",
+      "name": "First Western Trust Bank"
+    },
+    "reference_number": "FIN-78796415",
+    "wire_only": true
+  },
+  "extraction_metadata": {
+    "aba_routing_number": {
+      "ranges": [
+        {
+          "end": 676,
+          "start": 667
+        }
+      ],
+      "value": "796630226"
+    },
+    "account_name": {
+      "ranges": [
+        {
+          "end": 781,
+          "start": 699
+        },
+        {
+          "end": 795,
+          "start": 782
+        }
+      ],
+      "value": "First Integrity Title Company, a California Corporation - California IOLTA Account"
+    },
+    "account_number": {
+      "ranges": [
+        {
+          "end": 698,
+          "start": 691
+        }
+      ],
+      "value": "6677087"
+    },
+    "account_type": {
+      "ranges": [
+        {
+          "end": 787,
+          "start": 782
+        },
+        {
+          "end": 781,
+          "start": 699
+        }
+      ],
+      "value": "IOLTA"
+    },
+    "ach_accepted": {
+      "ranges": null,
+      "value": false
+    },
+    "attention": {
+      "ranges": [
+        {
+          "end": 906,
+          "start": 892
+        }
+      ],
+      "value": "REO Title Unit"
+    },
+    "issuer": {
+      "address": {
+        "ranges": [
+          {
+            "end": 70,
+            "start": 21
+          }
+        ],
+        "value": "18201 Von Karman Ave, Suite 330, Irvine, CA 92612"
+      },
+      "name": {
+        "ranges": [
+          {
+            "end": 251,
+            "start": 135
+          },
+          {
+            "end": 285,
+            "start": 252
+          }
+        ],
+        "value": "First Integrity Title Company, a California Corporation"
+      },
+      "phone": {
+        "ranges": [
+          {
+            "end": 89,
+            "start": 77
+          }
+        ],
+        "value": "888-346-8485"
+      }
+    },
+    "property_address": {
+      "ranges": [
+        {
+          "end": 861,
+          "start": 830
+        },
+        {
+          "end": 880,
+          "start": 862
+        }
+      ],
+      "value": "100 SAMPLE RD, Anytown, CA 90000"
+    },
+    "receiving_bank": {
+      "address": {
+        "ranges": [
+          {
+            "end": 609,
+            "start": 581
+          },
+          {
+            "end": 626,
+            "start": 610
+          }
+        ],
+        "value": "1900 16TH Street, Suite 1200, Denver, CO 80202"
+      },
+      "attention": {
+        "ranges": [
+          {
+            "end": 648,
+            "start": 633
+          }
+        ],
+        "value": "Wire Department"
+      },
+      "name": {
+        "ranges": [
+          {
+            "end": 580,
+            "start": 556
+          }
+        ],
+        "value": "First Western Trust Bank"
+      }
+    },
+    "reference_number": {
+      "ranges": [
+        {
+          "end": 829,
+          "start": 817
+        }
+      ],
+      "value": "FIN-78796415"
+    },
+    "wire_only": {
+      "ranges": null,
+      "value": true
+    }
+  },
+  "markdown": "[logo: T T L E FIN]\n\n18201 Von Karman Ave, Suite 330, Irvine, CA 92612\nMain: 888-346-8485 | Direct: (888) 346-8485\n\nWIRE INSTRUCTIONS\n\nFor incoming wire transfers please use the following information for the transfer of funds to: First Integrity Title\nCompany, a California Corporation\n\nAll closing funds MUST be deposited by wire transfer.\n\nPLEASE NOTE: ACH transfers are not accepted and will be rejected.\n\nIf you have any questions regarding this matter, please call our escrow closing team using the toll-free number\nlisted above. Thank you!\n\nWire To:\nFirst Western Trust Bank\n1900 16TH Street, Suite 1200\nDenver, CO 80202\nAttn: Wire Department\n\nABA/Routing No.: 796630226\nBank Account: 6677087\nAccount Name: First Integrity Title Company, a California Corporation - California\nIOLTA Account\nReference Order No.: FIN-78796415\nProperty Address: 100 SAMPLE RD\nAnytown , CA 90000\nAttention: REO Title Unit\n\n<!-- doc_id=parse-01mad8vz15m89ktq3q8nt1e0jb -->",
+  "metadata": {
+    "job_id": "extract-01mad8w4g0rw02sadq0d1215ws",
+    "version": null,
+    "model_version": "extract-20261111",
+    "duration_ms": 34851,
+    "doc_id": "parse-01mad8vz15m89ktq3q8nt1e0jb",
+    "credit_usage": 0.0,
+    "billing": {
+      "service_tier": "standard",
+      "total_credits": 0.9,
+      "input_markdown_chars": null,
+      "output_extraction_chars": null
+    },
+    "input_markdown_chars": 956,
+    "output_extraction_chars": 642,
+    "range_units": "unicode_codepoints",
+    "openapi_spec": "https://api.ade.landing.ai/openapi.json",
+    "filename": "inline_markdown.md",
+    "org_id": "u3z0u1hn4acl"
+  },
+  "output_ref": null,
+  "schema_violation_error": null,
+  "warnings": []
+}

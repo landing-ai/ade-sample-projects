@@ -1,4 +1,4 @@
-[seal: County of Louisa Virginia]
+[seal: COUNTY of LOUISA VIRGINIA]
 
 **COUNTY OF LOUISA**
 
@@ -7,7 +7,8 @@
 REQUEST FOR PROPOSAL # ES-21-04
 ADDENDUM # 1
 
-- **Date**: April 29, 2021<br>- **Title**: Property and Casualty Insurance Services for Louisa County Fire and EMS
+- **Date**: April 29, 2021
+- **Title**: Property and Casualty Insurance Services for Louisa County Fire and EMS
 
 NOTICE: Due to difficulty retrieving information, an additional addendum will be issued next week.
 
@@ -32,15 +33,17 @@ Attached is an updated vehicle list as of April 2021.
 <tr><td><b>Total:</b></td><td>$114,485.00</td></tr>
 </table>
 
-- **Question**: Please provide the year built, approximate square footage & construction type for the following buildings:<br>Loc. 3/3 MVFD (628 Louisa Avenue) - Stage ($40,000 requested building limit)<br>Loc. 3/4 MVFD (628 Louisa Avenue) – Pavilion ($15,000 requested building limit)
+- **Question**: Please provide the year built, approximate square footage & construction type for the following buildings:<br>Loc. 3/3 MVFD (628 Louisa Avenue) - Stage ($40,000 requested building limit)<br>Loc. 3/4 MVFD (628 Louisa Avenue) - Pavilion ($15,000 requested building limit)
 
-- **Answer**: **The stage is 40' x 24' and made of wood. The pavilion is 80' x 20' and made of wood.**
+**Answer:** **The stage is 40' x 24' and made of wood. The pavilion is 80' x 20' and made of wood.**
 
 <!-- PAGE BREAK -->
 
-- **Question**: Is the General Liability policy in this RFP designed to cover the volunteer exposure only?<br>- **Answer**: **Yes.**
+- **Question**: Is the General Liability policy in this RFP designed to cover the volunteer exposure only?
+- **Answer**: **Yes.**
 
-- **Question**: Please confirm if 1 hard copy & 1 electronic copy is requested for the submission.<br>- **Answer**: **Please submit one (1) electronic copy and four (4) paper copies.**
+- **Question**: Please confirm if 1 hard copy & 1 electronic copy is requested for the submission.
+- **Answer**: **Please submit one (1) electronic copy and four (4) paper copies.**
 
 ATTACHMENTS: 1
 
@@ -51,7 +54,7 @@ END OF ADDENDUM
 <table>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Veh #</td><td>Year</td><td>Make</td><td>Model</td><td>Body Type</td><td>VIN</td><td>Agreed Value</td><td>Unique Id</td><td>Loc</td></tr>
-<tr><td colspan="9">Louisa Vol. Fire Dept.</td></tr>
+<tr><td colspan="9">**Louisa Vol. Fire Dept.**</td></tr>
 <tr><td>1</td><td>2011</td><td>Pierce</td><td></td><td>Pumper</td><td>4PICV01E5BA011783</td><td>580,000</td><td>FS1</td><td>1</td></tr>
 <tr><td>2</td><td>2011</td><td>Pierce</td><td>Velocity</td><td>Pumper</td><td>4PICC0102BA012323</td><td>500,000</td><td>FS1</td><td>1</td></tr>
 <tr><td>3</td><td>2002</td><td>Freightliner</td><td></td><td>Tanker</td><td>1FVAB18862HJ60285</td><td>250,000</td><td>FS1</td><td>1</td></tr>
@@ -88,7 +91,7 @@ END OF ADDENDUM
 <tr><td>25</td><td>2000</td><td>Ford</td><td></td><td>First Responder</td><td>1FMSU43F2YEC60561</td><td>50,000</td><td>FS4</td><td>4</td></tr>
 <tr><td>26</td><td>1994</td><td>Mack</td><td></td><td>Tractor</td><td>1M2AA12Y2RW044887</td><td>150,000</td><td>FS4</td><td>4</td></tr>
 <tr><td>27</td><td>1975</td><td>Penn</td><td></td><td>Tanker</td><td>10979A</td><td>85,000</td><td>FS4</td><td>4</td></tr>
-<tr><td>28<sup>*</sup></td><td>1996</td><td>Spartan</td><td></td><td>Heavy Rescue</td><td>4S7AT9G04TC018573</td><td>480,000</td><td>FS4</td><td>4</td></tr>
+<tr><td>28*</td><td>1996</td><td>Spartan</td><td></td><td>Heavy Rescue</td><td>4S7AT9G04TC018573</td><td>480,000</td><td>FS4</td><td>4</td></tr>
 <tr><td>94</td><td>2003</td><td>Ford</td><td>Excursion</td><td></td><td>1FMSU43P53EB44806</td><td>45,000</td><td>FS4</td><td>4</td></tr>
 <tr><td>95</td><td>2020</td><td>Ford</td><td>F350</td><td>Attack-4 Brush Truck</td><td>1FT8W3B62LED08184</td><td>68,000</td><td>FS4</td><td>4</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
@@ -131,7 +134,7 @@ END OF ADDENDUM
 <tr><td>67*</td><td>2003</td><td>Pierce</td><td>Saber</td><td>Pumper</td><td>4P1CT02UX3A003465</td><td>650,000</td><td>FS7</td><td>7</td></tr>
 <tr><td>93</td><td>2019</td><td>Ford</td><td>F550</td><td>Road Rescue Ambulance</td><td>1FDUF5HTXKEE93070</td><td>243,000</td><td>FS7</td><td>7</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td colspan="9">**Lake Anna Rescue**</td></tr>
+<tr><td colspan="9">Lake Anna Rescue</td></tr>
 <tr><td>43</td><td>1994</td><td>GMC</td><td></td><td>First Responder</td><td>1GKGK26K2RJ770581</td><td>20,000</td><td>RS3</td><td>8</td></tr>
 <tr><td>45</td><td>2009</td><td>Chev</td><td></td><td>Ambulance</td><td>1GBE4V1909F412566</td><td>225,000</td><td>RS3</td><td>8</td></tr>
 <tr><td>46</td><td>2013</td><td>Ford</td><td></td><td>First Responder</td><td>1FM5K8B86DGA13426</td><td>60,000</td><td>RS3</td><td>8</td></tr>
@@ -155,7 +158,7 @@ END OF ADDENDUM
 <tr><td>70</td><td>2017</td><td>Ford</td><td>F-550</td><td>Ambulance</td><td>1FDUF58T8HEB93732</td><td>275,088</td><td>RS1</td><td>10</td></tr>
 <tr><td>87</td><td>2018</td><td>Ford</td><td>F-550</td><td>Ambulance</td><td>1FDUF5HTXJEC27434</td><td>230,000</td><td>RS1</td><td>10</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td colspan="9">Mineral Rescue Squad</td></tr>
+<tr><td colspan="9">**Mineral Rescue Squad**</td></tr>
 <tr><td>56</td><td>2007</td><td>Ford</td><td>E-450</td><td>Ambulance</td><td>1FDXE45P37DA45851</td><td>150,000</td><td>RS2</td><td>11</td></tr>
 <tr><td>71</td><td>2016</td><td>Ford</td><td></td><td>Ambulance</td><td>1FDUF5HT4GED30440</td><td>200,000</td><td>RS2</td><td>11</td></tr>
 <tr><td>72</td><td>2018</td><td>Aluma</td><td></td><td>Trailer</td><td>1YGUS1413JB67092</td><td>Portable Equip</td><td>RS2</td><td>11</td></tr>
@@ -173,4 +176,4 @@ END OF ADDENDUM
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 </table>
 
-<!-- doc_id=parse-01m7rz9x1bmzbe8em9h4vxqbtz -->
+<!-- doc_id=parse-01mad6q7wmfj33e7jkcncqcqqw -->

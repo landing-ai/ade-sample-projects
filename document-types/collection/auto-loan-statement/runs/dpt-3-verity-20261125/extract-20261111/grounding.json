@@ -1,0 +1,107 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 2,
+  "preview_pages": [
+    1,
+    2
+  ],
+  "fields": [
+    {
+      "path": "vehicle.year",
+      "label": "Model year",
+      "value": 2021,
+      "page": 1,
+      "box": {
+        "xmin": 0.05923,
+        "ymin": 0.11842,
+        "xmax": 0.09762,
+        "ymax": 0.12742
+      },
+      "range": {
+        "end": 77,
+        "start": 73
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "vehicle-year.png"
+    },
+    {
+      "path": "vehicle.make_model",
+      "label": "Vehicle",
+      "value": "GMC ACADIA DENALI",
+      "page": 1,
+      "box": {
+        "xmin": 0.05887,
+        "ymin": 0.13158,
+        "xmax": 0.24195,
+        "ymax": 0.14066
+      },
+      "range": {
+        "end": 95,
+        "start": 78
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "vehicle-make_model.png"
+    },
+    {
+      "path": "total_amount_due",
+      "label": "Total amount due",
+      "value": 496.31,
+      "page": 1,
+      "box": {
+        "xmin": 0.05939,
+        "ymin": 0.20358,
+        "xmax": 0.20004,
+        "ymax": 0.22688
+      },
+      "range": {
+        "end": 121,
+        "start": 115
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "total_amount_due.png"
+    },
+    {
+      "path": "current_due[0].amount",
+      "label": "Current payment",
+      "value": 496.31,
+      "page": 1,
+      "box": {
+        "xmin": 0.43099,
+        "ymin": 0.30612,
+        "xmax": 0.47893,
+        "ymax": 0.31407
+      },
+      "range": {
+        "end": 326,
+        "start": 320
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "current_due-0-amount.png"
+    },
+    {
+      "path": "payments_received[0].amount",
+      "label": "Last payment received",
+      "value": 496.31,
+      "page": 1,
+      "box": {
+        "xmin": 0.43101,
+        "ymin": 0.35645,
+        "xmax": 0.47898,
+        "ymax": 0.36444
+      },
+      "range": {
+        "end": 511,
+        "start": 505
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "payments_received-0-amount.png"
+    }
+  ]
+}

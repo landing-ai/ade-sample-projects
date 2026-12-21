@@ -85,11 +85,6 @@
       "path": "electric_charges.monthly_service_charge",
       "label": "Service charges",
       "occurrence": 0
-    },
-    {
-      "path": "electric_charges.total_electric_charges",
-      "label": "Total electric charges",
-      "occurrence": 1
     }
   ],
   "notes": "The request named page 4 and five fields: account number, meter number, delivery charges, service charges and total electric charges. All five ship. The supplied schema (Use_Cases/Utility_Bills/utility_bill.json) had no field for delivery or service charges, so at the document owner's decision this copy adds electric_charges.monthly_service_charge and electric_charges.total_delivery_charges and nothing else; extraction was re-run on the same parse. total_electric_charges extracts correctly but the parse folds the 'Total electric charges $46.42' bar into the usage chart figure below it, so its box covers the bar and the whole chart. account_number is pinned to occurrence 4, the page 4 header, and total_electric_charges to occurrence 1, the page 4 bar (occurrence 0 is page 2's summary). The account, invoice, PoD and meter numbers shown are plausible random stand-ins, not the originals.",
@@ -109,8 +104,8 @@
       "path": "runs/dpt-3-pro-20261111/extract-20261111",
       "pages": 4,
       "service_tier": "standard",
-      "parse_credits": 5.1,
-      "extract_credits": 3.3
+      "parse_credits": 5.2,
+      "extract_credits": 3.4
     },
     {
       "parse_model": "dpt-3-verity-20261111",
@@ -120,6 +115,15 @@
       "service_tier": "standard",
       "parse_credits": 2.0,
       "extract_credits": 3.5
+    },
+    {
+      "parse_model": "dpt-3-verity-20261125",
+      "extract_model": "extract-20261111",
+      "path": "runs/dpt-3-verity-20261125/extract-20261111",
+      "pages": 4,
+      "service_tier": "standard",
+      "parse_credits": 1.6,
+      "extract_credits": 2.8
     }
   ]
 }

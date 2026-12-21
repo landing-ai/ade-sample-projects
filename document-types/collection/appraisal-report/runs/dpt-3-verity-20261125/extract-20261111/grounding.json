@@ -1,0 +1,90 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 15,
+  "page_count": 21,
+  "preview_pages": [
+    1,
+    7,
+    14,
+    15
+  ],
+  "fields": [
+    {
+      "path": "comparables[0].sale_price",
+      "label": "Comp 1 sale price",
+      "value": 460000,
+      "page": 15,
+      "box": {
+        "xmin": 0.52927,
+        "ymin": 0.32848,
+        "xmax": 0.58,
+        "ymax": 0.33642
+      },
+      "range": {
+        "end": 39755,
+        "start": 39747
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "comparables-0-sale_price.png"
+    },
+    {
+      "path": "comparables[0].net_adjustment_total",
+      "label": "Comp 1 net adjustment",
+      "value": 30760,
+      "page": 15,
+      "box": {
+        "xmin": 0.53791,
+        "ymin": 0.34122,
+        "xmax": 0.57991,
+        "ymax": 0.34918
+      },
+      "range": {
+        "end": 39852,
+        "start": 39845
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "comparables-0-net_adjustment_total.png"
+    },
+    {
+      "path": "comparables[0].adjusted_price",
+      "label": "Comp 1 adjusted price",
+      "value": 490760,
+      "page": 15,
+      "box": {
+        "xmin": 0.53089,
+        "ymin": 0.37619,
+        "xmax": 0.57988,
+        "ymax": 0.38394
+      },
+      "range": {
+        "end": 40043,
+        "start": 40035
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "comparables-0-adjusted_price.png"
+    },
+    {
+      "path": "comparables[0].comparable_weight",
+      "label": "Comp 1 weight",
+      "value": "Most",
+      "page": 15,
+      "box": {
+        "xmin": 0.55218,
+        "ymin": 0.3895,
+        "xmax": 0.58034,
+        "ymax": 0.39614
+      },
+      "range": {
+        "end": 40134,
+        "start": 40130
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "comparables-0-comparable_weight.png"
+    }
+  ]
+}

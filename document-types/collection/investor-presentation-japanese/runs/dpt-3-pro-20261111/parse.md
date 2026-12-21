@@ -40,7 +40,7 @@ Nintendo Co., Ltd.
 
 3
 
-* 当中間期の売上高は前年同期比12.1%減の9,660億円、営業利益は49.1%増の2,165億円、経常利益は27.4%増の3,006億円、親会社株主に帰属する中間純利益は11.0%増の2,209億円となりました。
+* 当中間期の売上高は前年同期比12.1％減の9,660億円、営業利益は49.1％増の2,165億円、経常利益は27.4％増の3,006億円、親会社株主に帰属する中間純利益は11.0％増の2,209億円となりました。
 
 * IEEPA関税の還付に伴い、当第1四半期に約3億USドルを売上原価の減額として計上しています。還付対象となった関税は、主として販売価格に転嫁せず当社が負担していたものです。
 
@@ -50,18 +50,34 @@ Nintendo Co., Ltd.
 
 <!-- PAGE BREAK -->
 
-<figure type="CHART">連結売上高
+<figure type="CHART">
+連結売上高
 
+<table>
+<tr><td></td><td>FY26/Q1-Q2</td><td>FY27/Q1-Q2</td><td>増減</td></tr>
+<tr><td>売上高</td><td>10,995 億円</td><td>9,660 億円</td><td>-12.1 %</td></tr>
+<tr><td>ゲーム専用機※1</td><td>10,661 億円</td><td>9,033 億円</td><td>-15.3 %</td></tr>
+<tr><td>IP関連収入等※2</td><td>333 億円</td><td>627 億円</td><td>+87.9 %</td></tr>
+</table>
 
-<description><table><tr><th></th><th>FY26/Q1-Q2</th><th>FY27/Q1-Q2</th><th>増減</th></tr><tr><td>売上高</td><td>10,995 億円</td><td>9,660 億円</td><td>-12.1 %</td></tr><tr><td>ゲーム専用機※1</td><td>10,661 億円</td><td>9,033 億円</td><td>-15.3 %</td></tr><tr><td>IP関連収入等※2</td><td>333 億円</td><td>627 億円</td><td>+87.9 %</td></tr></table></description>
 ※1 ハードウェア（アクセサリ、amiibo含む）およびソフトウェア（パッケージ併売ダウンロードソフト、ダウンロード専用ソフト、追加コンテンツ、Nintendo Switch Online含む）の売上高です。
 ※2 映像コンテンツ収入、スマートデバイス向け課金収入、ロイヤリティ収入、オフィシャルストアにおけるグッズ販売等の売上高です。
 売上高段階での為替の影響額： +631億円
+
 FY27/Q1-Q2 地域別売上高割合
+
+<table>
+<tr><td></td><td>FY27/Q1-Q2 地域別売上高割合</td></tr>
+<tr><td>国内</td><td>21.1%</td></tr>
+<tr><td>米大陸</td><td>43.4%</td></tr>
+<tr><td>欧州</td><td>21.5%</td></tr>
+<tr><td>その他</td><td>14.0%</td></tr>
+</table>
+
 海外売上高比率 78.9%
 
-
-<description><table><tr><th>地域</th><th>FY27/Q1-Q2 売上高割合</th></tr><tr><td>国内（青）</td><td>21.1%</td></tr><tr><td>米大陸（黄）</td><td>43.4%</td></tr><tr><td>欧州（赤）</td><td>21.5%</td></tr><tr><td>その他（緑）</td><td>14.0%</td></tr></table></description></figure>
+<description>Chart and table slide. Financial table with FY26 and FY27 columns in orange figures, FY27 column shaded pale yellow. Pie chart of regional sales share, clockwise from top: 国内 blue, 米大陸 yellow, 欧州 red, その他 green. Slide number 4 sits at bottom right.</description>
+</figure>
 
 * 当中間期はソフトウェア販売本数の増加や円安の進行があったものの、主にハードウェアの販売台数が減少したことにより、ゲーム専用機ビジネスの売上高は前年同期比15.3%減の9,033億円となりました。
 
@@ -85,15 +101,46 @@ Nintendo Co., Ltd.
 <tr><td>Nintendo Switch</td><td>6,156</td><td>万本</td><td>6,573 万本</td><td>+6.8 %</td></tr>
 </table>
 
-<figure type="ILLUSTRATION">881万本 289万本 242万本 178万本 
+<figure type="ILLUSTRATION">
+トモダチコレクション わくわく生活
+881万本
+リズム天国 ミラクルスターズ
+289万本
+Splatoon RAIDERS
+242万本
+MARIO KART 8 DELUXE
+178万本
 
-<description>Four Nintendo Switch game cover panels arranged in a 2x2 grid, each with a bold orange sales figure centered beneath it. Top-left: a cheerful cover for トモダチコレクション 新生活 with cartoon Mii-style characters in a pastel green and blue scene, sales 881万本. Top-right: a yellow-and-black cover for リズム天国 ミラクルスターズ with cartoon characters on a colorful backdrop, sales 289万本. Bottom-left: a green and orange action-style cover for Splatoon Raiders with two characters in battle poses under a red Switch logo band, sales 242万本. Bottom-right: a bright cover for Mario Kart 8 Deluxe with Mario and friends racing on colorful karts across a vivid landscape under a red Switch logo band, sales 178万本. Each panel has a red Nintendo Switch logo strip at the top edge of some covers.</description></figure>
+<description>Illustration of four game cover images in a 2x2 grid, each with its sales figure in bold orange below it. Red Nintendo Switch logo bands appear on the two lower covers. The top-left and top-right covers have no Switch band.</description>
+</figure>
 
-<figure type="CHART">ハードウェア　四半期推移（万台）
+<figure type="CHART">
+ハードウェア　四半期推移（万台）
+
+<table>
+<tr><td></td><td>Nintendo Switch</td><td>Nintendo Switch 2</td></tr>
+<tr><td>FY26/Q2</td><td>91</td><td>454</td></tr>
+<tr><td>FY26/Q3</td><td>136</td><td>701</td></tr>
+<tr><td>FY26/Q4</td><td>56</td><td>249</td></tr>
+<tr><td>FY27/Q1</td><td>66</td><td>382</td></tr>
+<tr><td>FY27/Q2</td><td>61</td><td>267</td></tr>
+</table>
+
 ソフトウェア　四半期推移（万本）
 
+<table>
+<tr><td></td><td>Nintendo Switch</td><td>Nintendo Switch 2</td></tr>
+<tr><td>FY26/Q2</td><td>3,717</td><td>1,195</td></tr>
+<tr><td>FY26/Q3</td><td>4,737</td><td>1,731</td></tr>
+<tr><td>FY26/Q4</td><td>2,798</td><td>1,079</td></tr>
+<tr><td>FY27/Q1</td><td>3,381</td><td>946</td></tr>
+<tr><td>FY27/Q2</td><td>3,192</td><td>1,503</td></tr>
+</table>
 
-<description>Two side-by-side grouped bar charts compare quarterly unit sales of Nintendo Switch (light green bars) and Nintendo Switch 2 (orange bars). The left chart, titled ハードウェア　四半期推移（万台）, has a y-axis from 0 to 800 in steps of 200. The right chart, titled ソフトウェア　四半期推移（万本）, has a y-axis from 0 to 6,000 in steps of 2,000. Both charts share the x-axis categories FY26/Q2, FY26/Q3, FY26/Q4, FY27/Q1, FY27/Q2, with a legend below each chart. Data as table:<table><thead><tr><th>Period</th><th>Nintendo Switch (万台)</th><th>Nintendo Switch 2 (万台)</th></tr></thead><tbody><tr><td>FY26/Q2</td><td>91</td><td>454</td></tr><tr><td>FY26/Q3</td><td>136</td><td>701</td></tr><tr><td>FY26/Q4</td><td>56</td><td>249</td></tr><tr><td>FY27/Q1</td><td>66</td><td>382</td></tr><tr><td>FY27/Q2</td><td>61</td><td>267</td></tr></tbody></table><table><thead><tr><th>Period</th><th>Nintendo Switch (万本)</th><th>Nintendo Switch 2 (万本)</th></tr></thead><tbody><tr><td>FY26/Q2</td><td>3,717</td><td>1,195</td></tr><tr><td>FY26/Q3</td><td>4,737</td><td>1,731</td></tr><tr><td>FY26/Q4</td><td>2,798</td><td>1,079</td></tr><tr><td>FY27/Q1</td><td>3,381</td><td>946</td></tr><tr><td>FY27/Q2</td><td>3,192</td><td>1,503</td></tr></tbody></table></description></figure>
+5
+
+<description>Grouped bar chart pair, two side-by-side panels: hardware on the left and software on the right. Green bars are Nintendo Switch and orange bars are Nintendo Switch 2, with values printed above each bar.</description>
+</figure>
 
 * ゲーム専用機ビジネスにおける、ハードウェアおよびソフトウェアのセルイン状況についてご説明します。
 
@@ -109,16 +156,34 @@ Nintendo Co., Ltd.
 
 <!-- PAGE BREAK -->
 
-<figure type="CHART">デジタル売上高
+<figure type="CHART">
+デジタル売上高
 
-<table><tr><th></th><th>FY26/Q1-Q2</th><th>FY27/Q1-Q2</th><th>増減</th></tr><tr><td>デジタル売上高 ※1</td><td>1,555 億円</td><td>2,496 億円</td><td>+60.5 %</td></tr><tr><td>デジタル売上高比率 ※2</td><td>54.5 %</td><td>60.7 %</td><td>+6.2 pt.</td></tr></table>
+<table>
+<tr><td></td><td>FY26/Q1-Q2</td><td>FY27/Q1-Q2</td><td>増減</td></tr>
+<tr><td>デジタル売上高 ※1</td><td>1,555 億円</td><td>2,496 億円</td><td>+60.5 %</td></tr>
+<tr><td>デジタル売上高比率 ※2</td><td>54.5 %</td><td>60.7 %</td><td>+6.2 pt.</td></tr>
+</table>
 
 ※1 パッケージ併売ダウンロードソフト、ダウンロード専用ソフト、追加コンテンツ、Nintendo Switch Online等の売上高
 ※2 ゲーム専用機のソフト売上高に占めるデジタル売上高の割合
 
+デジタル売上高の四半期推移
 
+<table>
+<tr><td></td><td>ダウンロード専用ソフト、追加コンテンツ、Nintendo Switch Online等</td><td>パッケージ併売ダウンロードソフト</td><td>デジタル売上高比率</td><td></td></tr>
+<tr><td>FY26/Q2</td><td>432</td><td>424</td><td>51.2%</td><td>856億円</td></tr>
+<tr><td>FY26/Q3</td><td>522</td><td>743</td><td>46.1%</td><td>1,265億円</td></tr>
+<tr><td>FY26/Q4</td><td>592</td><td>664</td><td>67.2%</td><td>1,256億円</td></tr>
+<tr><td>FY27/Q1</td><td>486</td><td>840</td><td>61.5%</td><td>1,327億円</td></tr>
+<tr><td>FY27/Q2</td><td>531</td><td>637</td><td>59.8%</td><td>1,169億円</td></tr>
+</table>
 
-<description>A stacked bar and line chart titled デジタル売上高の四半期推移 (unit 億円, y-axis 0 to 1,500). Stacked bars show package-linked download software (blue, bottom) and download-only software, additional content, Nintendo Switch Online etc. (yellow, top). Totals: FY26/Q2 856億円 (blue 424, yellow 432), FY26/Q3 1,265億円 (blue 743, yellow 522), FY26/Q4 1,256億円 (blue 664, yellow 592), FY27/Q1 1,327億円 (blue 840, yellow 486), FY27/Q2 1,169億円 (blue 637, yellow 531). A red line on a 0% to 100% right axis shows digital sales ratio: 51.2%, 46.1%, 67.2%, 61.5%, 59.8%. Legend at bottom. On the right, a yellow-bordered box shows download-only products (Nintendo Switch cards, additional content packs, Nintendo Switch Online logo) linked to the yellow segment, and a blue-bordered box shows package-linked game cases (Switch 2 game packs including Splatoon-style and Tomodachi Collection) linked to the blue segment. Page number 6 in bottom right.</figure>
+(億円)
+6
+
+<description>Stacked column chart with a red line on a 0-100% right axis. Yellow segments sit above blue segments in each quarter; the red line is the digital sales ratio. Yellow boxed product images (game cards, add-on content, Nintendo Switch Online) connect to the 100% level, and blue boxed images (package games) connect to the 0% level.</description>
+</figure>
 
 * 次にソフトウェアにおけるデジタルビジネスについてご説明します。
 
@@ -136,8 +201,6 @@ Nintendo Co., Ltd.
 
 <!-- PAGE BREAK -->
 
-# 売上総利益
-
 <table>
 <tr><td></td><td>FY26/Q1-Q2</td><td>FY27/Q1-Q2</td><td>増減</td></tr>
 <tr><td>売上総利益</td><td>3,984 億円</td><td>4,864 億円</td><td>+22.1 %</td></tr>
@@ -154,11 +217,6 @@ Nintendo Co., Ltd.
 <tr><td>168.17 円</td><td>184.22 円</td><td>+16.05 円</td></tr>
 </table>
 
-※1 ゲーム専用機の売上高全体に占める割合
-※2 ゲーム専用機のソフト売上高全体に占める割合
-
-7
-
 * 売上総利益は売上原価の減少に伴い、前年同期比22.1%増の4,864億円となりました。
 
 * 売上総利益率はソフトウェアの販売が堅調に推移し、売上高に占める割合が上昇したことに加えて、売上原価として計上していた米国IEEPAに基づく関税の還付を受けたことなどにより、14.2ポイント増の50.4%となりました。
@@ -173,7 +231,7 @@ Nintendo Co., Ltd.
 
 <table>
 <tr><td></td><td>FY26/Q1-Q2</td><td>FY27/Q1-Q2</td><td>増減</td></tr>
-<tr><td>販売費及び一般管理費</td><td>2,532 <sub>億円</sub></td><td><sup></sup>2,699 億円</td><td>+6.6 %</td></tr>
+<tr><td>販売費及び一般管理費</td><td>2,532 億円</td><td>2,699 億円</td><td>+6.6 %</td></tr>
 <tr><td>売上高販管費率</td><td>23.0 %</td><td>27.9 %</td><td>+4.9 pt.</td></tr>
 <tr><td>営業利益</td><td>1,451 億円</td><td>2,165 億円</td><td>+49.1 %</td></tr>
 <tr><td>営業利益率</td><td>13.2 %</td><td>22.4 %</td><td>+9.2 pt.</td></tr>
@@ -201,7 +259,7 @@ Nintendo Co., Ltd.
 
 <!-- PAGE BREAK -->
 
-# 経常利益・中間純利益
+経常利益・中間純利益
 
 <table>
 <tr><td></td><td>FY26/Q1-Q2</td><td>FY27/Q1-Q2</td><td>増減</td></tr>
@@ -216,7 +274,7 @@ Nintendo Co., Ltd.
 
 <table>
 <tr><td>期末レート</td><td>FY26末</td><td>FY27/Q2</td><td>増減</td><td>配当金</td><td>FY26</td><td>FY27</td><td>増減</td></tr>
-<tr><td>1USドル</td><td>159.31 円</td><td>157.09 円</td><td>-2.22 円</td><td rowspan="2">中間</td><td rowspan="2">42 円</td><td rowspan="2">76 円</td><td rowspan="2">+34 円</td></tr>
+<tr><td>1USドル</td><td>159.31 円</td><td>157.09 円</td><td>-2.22 円</td><td rowspan="2">中間</td><td rowspan="2">&lt;span style="color:orange"&gt;42&lt;/span&gt; 円</td><td rowspan="2">76 円</td><td rowspan="2">+34 円</td></tr>
 <tr><td>1ユーロ</td><td>183.28 円</td><td>178.18 円</td><td>-5.10 円</td></tr>
 </table>
 
@@ -245,15 +303,15 @@ Nintendo Co., Ltd.
 <tr><td>年間配当</td><td>219 円</td><td>162 円</td><td>-57 円</td></tr>
 </table>
 
-FY27業績予想の前提
+### FY27業績予想の前提
 
-- 前提為替レートは1ドル150円、1ユーロ175円としています。
-- 米国の関税措置による影響は2026年3月末時点の税率を勘案しています。
-- メモリを中心とする部材価格の高騰や関税の支払い等に伴う原価への影響として、約1,000億円を織り込んでいます。
+* 前提為替レートは1ドル150円、1ユーロ175円としています。
+* 米国の関税措置による影響は2026年3月末時点の税率を勘案しています。
+* メモリを中心とする部材価格の高騰や関税の支払い等に伴う原価への影響として、約1,000億円を織り込んでいます。
 
 10
 
-- 2027年3月期の連結業績予想については、2026年5月8日に公表しました業績予想から変更はありません。
+* 2027年3月期の連結業績予想については、2026年5月8日に公表しました業績予想から変更はありません。
 
 Nintendo Co., Ltd.
 
@@ -273,9 +331,8 @@ Nintendo Co., Ltd.
 <tr><td>ソフトウェア</td><td>13,691 万本<sup>*1</sup></td><td>10,500 万本<sup>*2</sup></td><td>-23.3 %</td></tr>
 </table>
 
-\*1 FY26実績のソフトウェア販売数量には、ハードウェア等に同梱して販売した数量（Nintendo Switch 2 ソフトウェア約1,260万本、Nintendo Switchソフトウェア約96万本）を含みます。なお、Nintendo Switchソフトウェアのうち約51万本はNintendo Switch 2ハードウェアに同梱して販売しました。
-
-\*2 FY27予想のソフトウェア販売数量には、同梱ソフトウェアを含みません。なお、FY27/Q1-Q2実績ではNintendo Switch 2 ソフトウェア約105万本、Nintendo Switchソフトウェア約40万本をハードウェア等に同梱して販売しています。
+*1 FY26実績のソフトウェア販売数量には、ハードウェア等に同梱して販売した数量（Nintendo Switch 2 ソフトウェア約1,260万本、Nintendo Switchソフトウェア約96万本）を含みます。なお、Nintendo Switchソフトウェアのうち約51万本はNintendo Switch 2ハードウェアに同梱して販売しました。
+*2 FY27予想のソフトウェア販売数量には、同梱ソフトウェアを含みません。なお、FY27/Q1-Q2実績ではNintendo Switch 2 ソフトウェア約105万本、Nintendo Switchソフトウェア約40万本をハードウェア等に同梱して販売しています。
 
 11
 
@@ -287,7 +344,7 @@ Nintendo Co., Ltd.
 
 <!-- PAGE BREAK -->
 
-2. 参考資料
+## 2. 参考資料
 
 12
 
@@ -299,7 +356,7 @@ Nintendo Co., Ltd.
 
 <!-- PAGE BREAK -->
 
-**売上高内訳（地域別）**
+売上高内訳（地域別）
 
 （単位：百万円）
 
@@ -317,9 +374,7 @@ Nintendo Co., Ltd.
 <tr><td>合計</td><td>225,224</td><td>448,554</td><td>262,850</td><td>162,936</td><td>1,099,565</td></tr>
 </table>
 
-ゲーム専用機： ハードウェア（アクセサリ、amiibo含む）
-およびソフトウェア（パッケージ併売ダウンロードソフト、ダウンロード専用ソフト、
-追加コンテンツ、Nintendo Switch Online含む）の売上高です。
+- **ゲーム専用機**: ハードウェア（アクセサリ、amiibo含む）<br>およびソフトウェア（パッケージ併売ダウンロードソフト、ダウンロード専用ソフト、<br>追加コンテンツ、Nintendo Switch Online含む）の売上高です。
 
 - **IP関連収入等**: 映像コンテンツ収入、スマートデバイス向け課金収入、ロイヤリティ収入、<br>オフィシャルストアにおけるグッズ販売等の売上高です。
 
@@ -366,7 +421,7 @@ Nintendo Co., Ltd.
 
 デジタル売上高
 
-(単位：億円)
+（単位：億円）
 
 <table>
 <tr><td colspan="4">FY27</td></tr>
@@ -413,7 +468,7 @@ Nintendo Co., Ltd.
 <tr><td>Q1</td><td>Q2</td><td>Q3</td><td>Q4</td></tr>
 <tr><td>63.3%</td><td>54.5%</td><td></td><td></td></tr>
 <tr><td colspan="2">59.2%</td><td colspan="2"></td></tr>
-<tr><td colspan="3"></td><td></td></tr>
+<tr><td colspan="3">""</td><td></td></tr>
 <tr><td colspan="4"></td></tr>
 </table>
 
@@ -428,7 +483,7 @@ Nintendo Co., Ltd.
 
 （注） ・デジタル売上高：①パッケージ併売ダウンロードソフト（パッケージ版とダウンロード版を併売しているソフトのダウンロード版）、②ダウンロード専用ソフト、③追加コンテンツ、④Nintendo Switch Online等の売上高
 ・デジタル売上高比率：ゲーム専用機のソフト売上高に占めるデジタル売上高の割合
-・パッケージ併売ダウンロードソフト売上高比率：デジタル売上高に占めるパッケージ併売ダウンロードソフトの割合[= ①／（①+②+③+④)]
+・パッケージ併売ダウンロードソフト売上高比率：デジタル売上高に占めるパッケージ併売ダウンロードソフトの割合[= ①／（①+②+③+④）]
 
 主要な指標
 
@@ -492,7 +547,7 @@ Nintendo Co., Ltd.
 <tr><td colspan="4">74.7%</td></tr>
 </table>
 
-（注）・海外売上高比率：売上高全体に占める海外（日本国外）の売上高の割合
+（注） ・海外売上高比率：売上高全体に占める海外（日本国外）の売上高の割合
 ・ハード売上高比率：ゲーム専用機の売上高全体に占めるハード（アクセサリ含む）の売上高の割合
 ・自社ソフト売上高比率：ゲーム専用機のソフト売上高全体に占める自社ソフト売上高の割合
 
@@ -522,7 +577,7 @@ Nintendo Co., Ltd.
 <tr><td>Nintendo Switch</td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>ハード（全体）</td><td>日本</td><td>57</td><td>33</td><td>3,867</td><td></td></tr>
 <tr><td></td><td>米大陸</td><td>67</td><td>52</td><td>6,013</td><td></td></tr>
-<tr><td rowspan="2">""</td><td>欧州</td><td>36</td><td>19</td><td>4,022</td><td></td></tr>
+<tr><td rowspan="2"></td><td>欧州</td><td>36</td><td>19</td><td>4,022</td><td></td></tr>
 <tr><td>その他</td><td>28</td><td>23</td><td>1,818</td><td></td></tr>
 <tr><td></td><td>計</td><td>189</td><td>127</td><td>15,720</td><td>200</td></tr>
 <tr><td>うち Nintendo Switch</td><td>日本</td><td>10</td><td>5</td><td>2,115</td><td></td></tr>
@@ -548,9 +603,9 @@ Nintendo Co., Ltd.
 </table>
 
 （注） ・ソフトの販売数量は、パッケージソフトおよびパッケージ併売ダウンロードソフトの数量であり、ダウンロード専用ソフトおよび追加コンテンツは含みません。
-・ソフトの実績販売数量は、ハード等に同梱して販売した数量を含みます。
-・ソフトの予想販売数量は、ハード等に同梱して販売する数量を含みません。
-・「Nintendo Switch 2 Edition」ソフトウェアは、パッケージ版はNintendo Switch 2 ソフトウェアに含み、ダウンロード版はNintendo Switchソフトウェアに含みます。「アップグレードパス」のみの販売は、ソフトウェアの販売数量に含みません。
+  ・ソフトの実績販売数量は、ハード等に同梱して販売した数量を含みます。
+  ・ソフトの予想販売数量は、ハード等に同梱して販売する数量を含みません。
+  ・「Nintendo Switch 2 Edition」ソフトウェアは、パッケージ版はNintendo Switch 2 ソフトウェアに含み、ダウンロード版はNintendo Switchソフトウェアに含みます。「アップグレードパス」のみの販売は、ソフトウェアの販売数量に含みません。
 
 Nintendo Co., Ltd.
 
@@ -579,9 +634,9 @@ Nintendo Co., Ltd.
 <tr><td>リズム天国 ミラクルスターズ</td><td>289</td><td>213</td><td>77</td><td>289</td></tr>
 </table>
 
-(注) ソフトウェアの販売数量実績は、ハード等に同梱して販売した数量を含みます。
- *1 国内では株式会社ポケモンが、海外では当社が発売・販売するタイトルです。
- *2 当期発売のタイトルですが、発売に先行した出荷（セルイン）の一部を前期に計上しています。
+（注） ソフトウェアの販売数量実績は、ハード等に同梱して販売した数量を含みます。
+  *1 国内では株式会社ポケモンが、海外では当社が発売・販売するタイトルです。
+  *2 当期発売のタイトルですが、発売に先行した出荷（セルイン）の一部を前期に計上しています。
 
 # 任天堂主要製品発売日一覧（2026年4月～2026年9月）
 
@@ -603,12 +658,12 @@ Nintendo Co., Ltd.
 <tr><td>Nintendo Switch</td><td>発売日</td></tr>
 <tr><td>（ソフトウェア）</td><td></td></tr>
 <tr><td>Pokémon Champions <sup>*1</sup></td><td>2026/4/8</td></tr>
-<tr><td>かおヨッシー<sup>*1</sup></td><td>2026/4/9</td></tr>
+<tr><td>かおヨッシー <sup>*1</sup></td><td>2026/4/9</td></tr>
 <tr><td>トモダチコレクション わくわく生活</td><td>2026/4/16</td></tr>
 <tr><td>リズム天国 ミラクルスターズ</td><td>2026/7/2</td></tr>
 </table>
 
-（注） 発売日については日本国内のものを優先して表示しています。詳細については各地域の公式ホームページをご覧ください。
+（注）発売日については日本国内のものを優先して表示しています。詳細については各地域の公式ホームページをご覧ください。
 
 *1 ダウンロード版のみで発売するタイトルです。（「Pokémon Champions」と「かおヨッシー」は無料でダウンロードできます。）
 
@@ -634,7 +689,7 @@ Nintendo Co., Ltd.
 <tr><td>Xenoblade2 Nintendo Switch 2 Edition <sup>*2/*3</sup></td><td>2026/10/1</td></tr>
 <tr><td>Nintendo Switch Sports Resort</td><td>2026/10/22</td></tr>
 <tr><td>ゼルダの伝説 時のオカリナ</td><td>2026/11/5</td></tr>
-<tr><td>ピクミン4 Nintendo Switch 2 Edition + だれでもチャレンジ! ダンドリ検定<sup>*3</sup></td><td>2026/11/12</td></tr>
+<tr><td>ピクミン4  Nintendo Switch 2 Edition + だれでもチャレンジ! ダンドリ検定<sup>*3</sup></td><td>2026/11/12</td></tr>
 <tr><td>Xenoblade3 Nintendo Switch 2 Edition <sup>*3</sup></td><td>2026/12/3</td></tr>
 <tr><td>メトロイド ラヴェナス</td><td>2027/1/28</td></tr>
 <tr><td>ゼルダ無双 厄災の黙示録 DX<sup>*4</sup></td><td>2027/2/25</td></tr>
@@ -651,11 +706,7 @@ Nintendo Co., Ltd.
 <tr><td>かおピーチ <sup>*1</sup></td><td>2026/10/6</td></tr>
 </table>
 
-(注) ・予定については名称・発売日等が変更される場合があります。 ・発売日については日本国内のものを優先して表示しています。詳細については各地域の公式ホームページをご覧ください。
-*1 ダウンロード版のみで発売するタイトルです。（「かおルイージ」と「かおピーチ」は無料でダウンロードできます。）
-*2 ダウンロード版は、2026/7/30発売です。
-*3 パッケージ版・ダウンロード版いずれかの「Nintendo Switchソフト」をお持ちの方は「アップグレードパス」のみのご購入で、「Nintendo Switch 2 Edition」にアップグレードできます。
-*4 海外において当社がゲームソフトライセンスを受けて発売・販売するタイトルです。
+(注) ・予定については名称・発売日等が変更される場合があります。 ・発売日については日本国内のものを優先して表示しています。詳細については各地域の公式ホームページをご覧ください。 *1 ダウンロード版のみで発売するタイトルです。（「かおルイージ」と「かおピーチ」は無料でダウンロードできます。） *2 ダウンロード版は、2026/7/30発売です。 *3 パッケージ版・ダウンロード版いずれかの「Nintendo Switchソフト」をお持ちの方は「アップグレードパス」のみのご購入で、「Nintendo Switch 2 Edition」にアップグレードできます。 *4 海外において当社がゲームソフトライセンスを受けて発売・販売するタイトルです。
 
 Nintendo Co., Ltd.
 
@@ -674,16 +725,16 @@ Nintendo Co., Ltd.
 ・決算説明資料など
 
 [決算ハイライト](#)
-・連結損益計算書　　　　　（年度・四半期）
-・連結貸借対照表　　　　　（年度・四半期）
+・連結損益計算書　　　　　　（年度・四半期）
+・連結貸借対照表　　　　　　（年度・四半期）
 ・連結キャッシュフロー状況　（年度）
-・一株当たりデータ　　　　（年度）
-・地域別売上高　　　　　　（年度・四半期）
-・カテゴリー別売上高　　　（年度・四半期）
+・一株当たりデータ　　　　　（年度）
+・地域別売上高　　　　　　　（年度・四半期）
+・カテゴリー別上高　　　　　（年度・四半期）
 
 [ゲーム専用機実績](#)
-・累計販売数量　　　　　　（累計）
-・販売数量推移　　　　　　（年度・四半期）
+・累計販売数量　　　　　　　（累計）
+・販売数量推移　　　　　　　（年度・四半期）
 
 [主要タイトル販売実績](#)
 ・自社ソフトウェアの累計販売数量上位タイトル
@@ -695,11 +746,11 @@ Nintendo Co., Ltd.
 発売予定タイトル（ [日本](#)・[米国](#)・[欧州](#) ）
 ・任天堂およびソフトメーカーの発売予定タイトル
 
-（注） ・各タイトル名をクリックいただくと、当社HPの該当ページにジャンプします。
+（注）・各タイトル名をクリックいただくと、当社HPの該当ページにジャンプします。
 ・決算ハイライトは決算発表日から2営業日以内に更新されます。
 
 Nintendo Co., Ltd.
 
 18
 
-<!-- doc_id=parse-01m7rx2zxm2j9z1cgxbsear1j6 -->
+<!-- doc_id=parse-01mad5nr9m175bbgc9620w2yqh -->

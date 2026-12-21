@@ -1,16 +1,14 @@
-<figure type="ILLUSTRATION">United States of America
+# United States of America
+
 United States Patent and Trademark Office
 
+[logo: AMERICAN NINJA WARRIOR]
 
-<description>Decorative blackletter-style header banner with the words "United States of America" in large bold black gothic script arranged in an arc that curves upward, with the large initial letters "U" and "A" ornately flourished. Below it, a smaller line in the same blackletter font reads "United States Patent and Trademark Office" in a straight horizontal baseline.</description></figure>
-
-[logo: American Ninja Warrior]
-
-Reg. No. 5,886,375
-Registered Oct. 15, 2019
-Int. Cl.: 21
-Trademark
-Principal Register
+- **Reg. No.**: 5,886,375
+- **Registered**: Oct. 15, 2019
+- **Int. Cl.**: 21
+- Trademark
+- Principal Register
 
 Tokyo Broadcasting System Television, Inc.  (JAPAN CORPORATION)
 5-3-6 Akasaka, Minato-ku
@@ -62,4 +60,4 @@ The above documents will be accepted as timely if filed within six months after 
 
 Page: 2 of 2 / RN # 5886375
 
-<!-- doc_id=parse-01m7rz4xmvec3npmaqg7dtxcnq -->
+<!-- doc_id=parse-01mad6mm0c5pwy7ap7vrw6hnqx -->

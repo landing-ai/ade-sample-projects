@@ -3,7 +3,7 @@
 # Client Profile/Risk Assessment
 
 - **First Name**: Victoria
-- **Middle Name**: Ⓔ Elise
+- **Middle Name**: Elise
 - **Last Name**: Harrington
 - **Phone Number**: (346) 555-7712
 - **Address**: 15 River Oaks Blvd
@@ -118,7 +118,8 @@ Page **2** of **4**
 
 ***Long-Term Income*** *investors seek a significant level of income, and, due to their long-term time horizon or other factors, they employ higher-risk, more aggressive strategies that may offer higher potential income. Equities and high-yield bonds may be a significant percentage of the account.*
 
-***Moderate Growth and Income*** *investors seek to balance potential risk with higher potential growth and income. Equities are typically a significant portion of the account and will typically pay dividends.*
+***Moderate Growth and Income*** *investors seek to balance potential risk with higher potential growth and income.*
+*Equities are typically a significant portion of the account and will typically pay dividends.*
 
 ***Conservative Growth*** *investors want capital appreciation while controlling risk. These investors, having a moderate time frame, look for growth of assets while maintaining safety of principal. This strategy aims to accomplish this objective by maintaining assets in fixed income investments and broadly diversified equity exposure.*
 
@@ -130,11 +131,11 @@ Page **3** of **4**
 
 <!-- PAGE BREAK -->
 
-**Long-Term Growth** investors seek capital appreciation as their primary investment goal. A moderate to long-term time horizon and no need for income typically allows these investors to tolerate fluctuations in the value of their portfolios. With a substantial allocation to a diversified equity portfolio, this strategy is designed to offer considerable return potential within defined risk parameters.
+***Long-Term Growth*** *investors seek capital appreciation as their primary investment goal. A moderate to long-term time horizon and no need for income typically allows these investors to tolerate fluctuations in the value of their portfolios. With a substantial allocation to a diversified equity portfolio, this strategy is designed to offer considerable return potential within defined risk parameters.*
 
 *The models associated with the risk score ranges represent a broad-based asset allocation consistent with the general financial needs, time horizon and risk tolerance selected in this questionnaire. For assets earmarked to achieve a specific investment goal or assets in an individual account, the allocation or investment advisor selection may differ from the model scored on this questionnaire.*
 
-**Investment and Insurance Products:** ►**NOT FDIC Insured** ►**NO Bank Guarantee** ►**MAY Lose Value**
+**Investment and Insurance Products:** ▶**NOT FDIC Insured** ▶**NO Bank Guarantee** ▶**MAY Lose Value**
 
 Wells Fargo Advisors is the trade name used by two separate registered broker-dealers: Wells Fargo Advisors, LLC and Wells Fargo Advisors Financial Network, LLC, Members SIPC, non-bank affiliates of Wells Fargo & Company. First Clearing, LLC is a registered broker-dealer and non-bank affiliate of Wells Fargo & Company. ©2014 Wells Fargo Advisors, LLC. All rights reserved. CAR 0116-03193
 
@@ -142,4 +143,4 @@ Wells Fargo Advisors is the trade name used by two separate registered broker-de
 
 Page **4** of **4**
 
-<!-- doc_id=parse-01m7rtt6hds19rygzts9kjb5a2 -->
+<!-- doc_id=parse-01mad4qjdzcnn3h4f0ftd8cyp2 -->

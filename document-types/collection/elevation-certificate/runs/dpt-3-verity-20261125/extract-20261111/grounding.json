@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 7,
+  "preview_pages": [
+    1,
+    2,
+    6,
+    7
+  ],
+  "fields": [
+    {
+      "path": "firm.nfip_community_id",
+      "label": "NFIP community ID",
+      "value": "125144",
+      "page": 1,
+      "box": {
+        "xmin": 0.82217,
+        "ymin": 0.75139,
+        "xmax": 0.87517,
+        "ymax": 0.76222
+      },
+      "range": {
+        "end": 2803,
+        "start": 2797
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "firm-nfip_community_id.png"
+    },
+    {
+      "path": "firm.map_panel_number",
+      "label": "FIRM map panel",
+      "value": "12115C0239",
+      "page": 1,
+      "box": {
+        "xmin": 0.69226,
+        "ymin": 0.77466,
+        "xmax": 0.78463,
+        "ymax": 0.78483
+      },
+      "range": {
+        "end": 2876,
+        "start": 2866
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "firm-map_panel_number.png"
+    },
+    {
+      "path": "firm.bfe_source",
+      "label": "BFE source",
+      "value": "FIRM",
+      "page": 1,
+      "box": {
+        "xmin": 0.16884,
+        "ymin": 0.8585,
+        "xmax": 0.20324,
+        "ymax": 0.86736
+      },
+      "range": {
+        "end": 3172,
+        "start": 3168
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "firm-bfe_source.png"
+    },
+    {
+      "path": "firm.flood_zone",
+      "label": "Flood zone",
+      "value": "AE",
+      "page": 1,
+      "box": {
+        "xmin": 0.1781,
+        "ymin": 0.81994,
+        "xmax": 0.19994,
+        "ymax": 0.8298
+      },
+      "range": {
+        "end": 2997,
+        "start": 2995
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "firm-flood_zone.png"
+    },
+    {
+      "path": "firm.base_flood_elevation",
+      "label": "Base flood elevation",
+      "value": 10,
+      "page": 1,
+      "box": {
+        "xmin": 0.82449,
+        "ymin": 0.82016,
+        "xmax": 0.84145,
+        "ymax": 0.83003
+      },
+      "range": {
+        "end": 3068,
+        "start": 3066
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "firm-base_flood_elevation.png"
+    }
+  ]
+}

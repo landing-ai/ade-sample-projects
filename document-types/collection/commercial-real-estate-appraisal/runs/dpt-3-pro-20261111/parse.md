@@ -1,4 +1,4 @@
-# **APPRAISAL OF REAL PROPERTY**
+**APPRAISAL OF REAL PROPERTY**
 
 **GSA Office**
 Office Property
@@ -24,7 +24,7 @@ File Number: 112-2011-0074
 
 <!-- PAGE BREAK -->
 
-[logo: INTEGRA Realty Resources DALLAS/FORT WORTH]
+[logo: Integra Realty Resources Dallas/Fort Worth]
 
 March 3, 2011
 
@@ -38,7 +38,7 @@ Colleyville, Texas 76034
 
 Dear Mr. Healey:
 
-Integra Realty Resources – DFW, LLP is pleased to submit the accompanying appraisal of the referenced property. The purpose of the appraisal is to develop an opinion of the Fair Value, compliant with FAS 157. We have estimated the fair value of the fee simple interest, as of March 2, 2011. The client for the assignment is Kent International Holdings, Inc., and the intended use is for asset valuation purposes.
+Integra Realty Resources - DFW, LLP is pleased to submit the accompanying appraisal of the referenced property. The purpose of the appraisal is to develop an opinion of the Fair Value, compliant with FAS 157. We have estimated the fair value of the fee simple interest, as of March 2, 2011. The client for the assignment is Kent International Holdings, Inc., and the intended use is for asset valuation purposes.
 
 The appraisal is intended to conform with the Uniform Standards of Professional Appraisal Practice (USPAP), the Code of Professional Ethics and Standards of Professional Appraisal Practice of the Appraisal Institute, and the appraisal guidelines of Kent International Holdings, Inc.. The appraisal is also prepared in accordance with the appraisal regulations issued in connection with the Financial Institutions Reform, Recovery and Enforcement Act (FIRREA).
 
@@ -101,24 +101,22 @@ TX Certificate # 1320183-G
 
 # SUMMARY OF SALIENT FACTS AND CONCLUSIONS
 
-<table>
-<tr><td>Property Name</td><td>GSA Office</td></tr>
-<tr><td>Address</td><td>4211 Cedar Springs Drive<br>Dallas, Texas  75219</td></tr>
-<tr><td>Property Type</td><td>Office - Office</td></tr>
-<tr><td>Owner of Record</td><td>4211 Cedar Springs Partners</td></tr>
-<tr><td>Tax ID</td><td>001616000901A0000</td></tr>
-<tr><td>Land Area</td><td>0.84 acres; 36,589 SF</td></tr>
-<tr><td>Gross Building Area</td><td>39,329 SF</td></tr>
-<tr><td>Rentable Area</td><td>39,329 SF</td></tr>
-<tr><td>Percent Leased</td><td>100%</td></tr>
-<tr><td>Year Built</td><td>1985</td></tr>
-<tr><td>Zoning Designation</td><td>Planned Development, Office Overlay</td></tr>
-<tr><td>Highest and Best Use</td><td></td></tr>
-<tr><td>As if Vacant</td><td>Office use</td></tr>
-<tr><td>As Improved</td><td>Continued office use</td></tr>
-<tr><td>Exposure Time; Marketing Period</td><td>12 months; 12 months</td></tr>
-<tr><td>Date of the Report</td><td>March 3, 2011</td></tr>
-</table>
+- **Property Name**: GSA Office
+- **Address**: 4211 Cedar Springs Drive<br>Dallas, Texas  75219
+- **Property Type**: Office - Office
+- **Owner of Record**: 4211 Cedar Springs Partners
+- **Tax ID**: 001616000901A0000
+- **Land Area**: 0.84 acres; 36,589 SF
+- **Gross Building Area**: 39,329 SF
+- **Rentable Area**: 39,329 SF
+- **Percent Leased**: 100%
+- **Year Built**: 1985
+- **Zoning Designation**: Planned Development, Office Overlay
+- **Highest and Best Use**: [blank]
+  - **As if Vacant**: Office use
+  - **As Improved**: Continued office use
+- **Exposure Time; Marketing Period**: 12 months; 12 months
+- **Date of the Report**: March 3, 2011
 
 <table>
 <tr><td colspan="4">**VALUE CONCLUSIONS**</td></tr>
@@ -126,7 +124,7 @@ TX Certificate # 1320183-G
 <tr><td>Fair Value As Is</td><td>Fee Simple</td><td>March 2, 2011</td><td>$4,600,000</td></tr>
 </table>
 
-# EXTRAORDINARY ASSUMPTIONS & HYPOTHETICAL CONDITIONS
+## EXTRAORDINARY ASSUMPTIONS & HYPOTHETICAL CONDITIONS
 
 The value conclusions are subject to the following extraordinary assumptions and hypothetical conditions that may affect the assignment results.
 
@@ -134,14 +132,15 @@ The value conclusions are subject to the following extraordinary assumptions and
 
 [logo: IRR Integra Realty Resources]
 
-PAGE 1
+_______
+**PAGE 1**
 
 <!-- PAGE BREAK -->
 
-**GSA OFFICE**    **SUMMARY OF SALIENT FACTS AND CONCLUSIONS**
+GSA OFFICE SUMMARY OF SALIENT FACTS AND CONCLUSIONS
 
 <table>
-<tr><td colspan="3">**PART TWO**</td></tr>
+<tr><td colspan="3">PART TWO</td></tr>
 <tr><td>Number of Tenants</td><td>1</td><td></td></tr>
 <tr><td>Average Contract Rent/SF</td><td>$18.98</td><td></td></tr>
 <tr><td>Average Market Rent/SF</td><td>$18.50</td><td></td></tr>
@@ -154,7 +153,7 @@ PAGE 1
 <tr><td>Indicated Value</td><td>$4,600,000</td><td>($116.96/SF)</td></tr>
 <tr><td colspan="3">Income Capitalization Approach</td></tr>
 <tr><td>Potential Gross Income at Stabilization</td><td>$637,365</td><td>($16.21/SF)</td></tr>
-<tr><td>Stabilized % Vacancy &amp; Collection Loss</td><td>–</td><td></td></tr>
+<tr><td>Stabilized % Vacancy &amp; Collection Loss</td><td>-</td><td></td></tr>
 <tr><td>Effective Gross Income</td><td>$637,365</td><td>($16.21/SF)</td></tr>
 <tr><td>Operating Expenses</td><td>$302,164</td><td>($7.68/SF)</td></tr>
 <tr><td>Operating Expense Ratio</td><td>47.4%</td><td></td></tr>
@@ -167,7 +166,7 @@ PAGE 1
 
 [logo: IRR Integra Realty Resources]
 
-PAGE 2
+**PAGE 2**
 
 <!-- PAGE BREAK -->
 
@@ -181,23 +180,22 @@ PAGE 2
 
 The subject is an existing single-tenant, Class B office property containing 39,329 square feet of rentable area. The improvements were constructed in 1985, and are 100% leased to GSA of the effective appraisal date. The site area is 0.84 acres, or 36,589 square feet. A legal description of the property is in the Addenda.
 
-<table>
-<tr><td colspan="2">**PROPERTY IDENTIFICATION**</td></tr>
-<tr><td>Property Name</td><td>GSA Office</td></tr>
-<tr><td>Address</td><td>4211 Cedar Springs Drive<br>Dallas, Texas  75219</td></tr>
-<tr><td>Tax ID</td><td>001616000901A0000</td></tr>
-<tr><td>Legal Description</td><td>Lot 1A, Block 9/1616, Headwaters Addition</td></tr>
-</table>
+**PROPERTY IDENTIFICATION**
+
+- **Property Name**: GSA Office
+- **Address**: 4211 Cedar Springs Drive<br>Dallas, Texas  75219
+- **Tax ID**: 001616000901A0000
+- **Legal Description**: Lot 1A, Block 9/1616, Headwaters Addition
 
 ## CURRENT OWNERSHIP AND SALES HISTORY The owner of record is 4211 Cedar Springs Partners. This party acquired the property from Qualified Investment Corp. on March 2, 2004 for an undisclosed price. The subject is currently under contract to Kent International Holdings, Inc. for $4,325,000 or $109.97/SF. This contract price appears to be near current market levels. To the best of our knowledge, no other sale or transfer of ownership has occurred within the past three years.
 
-## TYPE OF VALUE, PROPERTY RIGHTS AND EFFECTIVE DATE
+# TYPE OF VALUE, PROPERTY RIGHTS AND EFFECTIVE DATE
 
 The purpose of the appraisal is to develop an opinion of the Fair Value, compliant with FAS 157. We estimate the fair value of the fee simple interest, as of March 2, 2011. The date of the report is March 3, 2011.
 
-**DEFINITION OF FAIR VALUE**
+# DEFINITION OF FAIR VALUE
 
-**Exit Market (as defined in SFAS 157)**
+## Exit Market (as defined in SFAS 157)
 
 The exit market is the requesting entity's principal market (transacting greatest volume with highest level of activity) or, in its absences, the most advantageous market that maximizes the value of the asset in its "highest and best use" from the perspective of that market participant.
 
@@ -211,7 +209,7 @@ PAGE 3
 
 <!-- PAGE BREAK -->
 
-**GSA OFFICE**    **RECONCILIATION AND CONCLUSION OF VALUE**
+**GSA OFFICE** `<spacer>` **RECONCILIATION AND CONCLUSION OF VALUE**
 
 ## RECONCILIATION AND CONCLUSION OF VALUE
 
@@ -226,7 +224,7 @@ Reconciliation involves the weighting of alternative value indications, based on
 <tr><td>Reconciled</td><td>$4,600,000</td></tr>
 </table>
 
-## SALES COMPARISON APPROACH
+**SALES COMPARISON APPROACH**
 
 The sales comparison approach is most reliable in an active market when an adequate quantity and quality of comparable sales data are available. In addition, it is typically the most relevant method for owner-user properties, because it directly considers the prices of alternative properties with similar utility for which potential buyers would be competing. The analysis and adjustment of the sales provides a reasonably narrow range of value indications. Nonetheless, it does not directly account for the income characteristics of the subject. Therefore, this approach is given secondary weight.
 
@@ -250,7 +248,7 @@ PAGE 78
 
 <!-- PAGE BREAK -->
 
-**GSA OFFICE** | **RECONCILIATION AND CONCLUSION OF VALUE**
+**GSA OFFICE** &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; **RECONCILIATION AND CONCLUSION OF VALUE**
 
 ## EXTRAORDINARY ASSUMPTIONS & HYPOTHETICAL CONDITIONS
 
@@ -258,7 +256,7 @@ The value conclusions are subject to the following extraordinary assumptions and
 
 1. An on-site inspection was conducted with limited access to some areas of the building. This analysis assumes the inspected portions of the building are representative of the non-inpsected areas.
 
-## EXPOSURE AND MARKETING TIMES
+# EXPOSURE AND MARKETING TIMES
 
 *Exposure time* is the length of time the subject property would have been exposed for sale in the market had it sold on the effective valuation date at the concluded market value. Exposure time is always presumed to precede the effective date of the appraisal. *Marketing time* is an estimate of the amount of time it might take to sell a property at the estimated market value immediately following the effective date of value.
 
@@ -278,6 +276,6 @@ Our estimate is supported by the following national investor survey data.
 
 [logo: IRR Integra Realty Resources]
 
-**PAGE 79**
+PAGE 79
 
-<!-- doc_id=parse-01m7rv1tc7b3x5q35tq3n50fmp -->
+<!-- doc_id=parse-01mad4swj2ye2jakbngjxrn6d1 -->

@@ -1,0 +1,87 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 1,
+  "preview_pages": [
+    1
+  ],
+  "fields": [
+    {
+      "path": "tax_year",
+      "label": "Tax year",
+      "value": "2025",
+      "page": 1,
+      "box": {
+        "xmin": 0.41247,
+        "ymin": 0.06281,
+        "xmax": 0.49591,
+        "ymax": 0.08204
+      },
+      "range": {
+        "end": 255,
+        "start": 251
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "tax_year.png"
+    },
+    {
+      "path": "estate_or_trust.ein",
+      "label": "Trust EIN (item A)",
+      "value": "00-4012343",
+      "page": 1,
+      "box": {
+        "xmin": 0.24468,
+        "ymin": 0.22102,
+        "xmax": 0.3317,
+        "ymax": 0.2317
+      },
+      "range": {
+        "end": 531,
+        "start": 521
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "estate_or_trust-ein.png"
+    },
+    {
+      "path": "income.interest_income",
+      "label": "Interest income (box 1)",
+      "value": 8500,
+      "page": 1,
+      "box": {
+        "xmin": 0.55966,
+        "ymin": 0.0924,
+        "xmax": 0.72467,
+        "ymax": 0.11943
+      },
+      "range": {
+        "end": 1280,
+        "start": 1259
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "income-interest_income.png"
+    },
+    {
+      "path": "income.ordinary_dividends",
+      "label": "Ordinary dividends (box 2a)",
+      "value": 189300,
+      "page": 1,
+      "box": {
+        "xmin": 0.5596,
+        "ymin": 0.12249,
+        "xmax": 0.72443,
+        "ymax": 0.14889
+      },
+      "range": {
+        "end": 1376,
+        "start": 1350
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "income-ordinary_dividends.png"
+    }
+  ]
+}

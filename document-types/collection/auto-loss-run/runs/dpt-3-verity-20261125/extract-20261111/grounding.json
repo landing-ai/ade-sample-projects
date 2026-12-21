@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 4,
+  "preview_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "fields": [
+    {
+      "path": "policies[1].policy_id",
+      "label": "Policy ID",
+      "value": "RMP-00370-201207",
+      "page": 1,
+      "box": {
+        "xmin": 0.26769,
+        "ymin": 0.82143,
+        "xmax": 0.35541,
+        "ymax": 0.83179
+      },
+      "range": {
+        "end": 5262,
+        "start": 5246
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "policies-1-policy_id.png"
+    },
+    {
+      "path": "policies[1].claims[1].claim_number",
+      "label": "Claim number",
+      "value": "APD201203832-1",
+      "page": 1,
+      "box": {
+        "xmin": 0.02441,
+        "ymin": 0.85555,
+        "xmax": 0.08408,
+        "ymax": 0.86451
+      },
+      "range": {
+        "end": 5541,
+        "start": 5527
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "policies-1-claims-1-claim_number.png"
+    },
+    {
+      "path": "policies[1].claims[1].cause_of_loss",
+      "label": "Cause of loss",
+      "value": "BACKED INTO VEHICLE OR OBJECT",
+      "page": 1,
+      "box": {
+        "xmin": 0.7467,
+        "ymin": 0.85545,
+        "xmax": 0.88073,
+        "ymax": 0.86463
+      },
+      "range": {
+        "end": 5685,
+        "start": 5656
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "policies-1-claims-1-cause_of_loss.png"
+    },
+    {
+      "path": "policies[1].claims[1].claimant",
+      "label": "Claimant",
+      "value": "Cameron County",
+      "page": 1,
+      "box": {
+        "xmin": 0.19042,
+        "ymin": 0.85551,
+        "xmax": 0.24867,
+        "ymax": 0.86648
+      },
+      "range": {
+        "end": 5564,
+        "start": 5550
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "policies-1-claims-1-claimant.png"
+    },
+    {
+      "path": "policies[1].claims[0].cause_of_loss",
+      "label": "Cause of loss",
+      "value": "STRUCK AN OBJECT",
+      "page": 1,
+      "box": {
+        "xmin": 0.74684,
+        "ymin": 0.8388,
+        "xmax": 0.82436,
+        "ymax": 0.84796
+      },
+      "range": {
+        "end": 5509,
+        "start": 5493
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "policies-1-claims-0-cause_of_loss.png"
+    }
+  ]
+}

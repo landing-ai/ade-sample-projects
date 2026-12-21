@@ -61,11 +61,10 @@ If a law, which applies to this loan and which sets maximum loan charges, is fin
 
 MULTISTATE FIXED RATE NOTE-Single Family-Fannie Mae/Freddie Mac UNIFORM INSTRUMENT
 Form 3200 1/01 MODIFIED
-Fello Mae, Inc.                    Page 1 of 3
+Fannie Mae, Inc.                    Page 1 of 3
 
-[e-signature]
-JQS
-Initials, ______
+[signature]
+Initials. \_\_\_\_\_\_\_\_\_\_\_\_\_\_
 V3200NOT 1117
 V3200NOT (CLS)
 03/06/2019 03:25 PM PST
@@ -78,11 +77,11 @@ PAGE 1 OF 5
 
 - **LOAN #**: [blank]
 
-6. BORROWER'S FAILURE TO PAY AS REQUIRED
+**6. BORROWER'S FAILURE TO PAY AS REQUIRED**
 
 (A) Late Charge for Overdue Payments
 
-If the Note Holder has not received the full amount of any monthly payment by the end of 15 calendar days after the date it is due, I will pay a late charge to the Note Holder. The late charge may not be more than 4.000 % of any Installment. Installment is defined as the total of principal, interest, taxes and insurance. I will pay this late charge promptly but only once on each late payment.
+If the Note Holder has not received the full amount of any monthly payment by the end of 15 calendar days after the date it is due, I will pay a late charge to the Note Holder. The late charge may not be more than 4.000 % of any installment. Installment is defined as the total of principal, interest, taxes and insurance. I will pay this late charge promptly but only once on each late payment.
 
 (B) Default
 
@@ -100,21 +99,21 @@ Even if, at a time when I am in default, the Note Holder does not require me to 
 
 If the Note Holder has required me to pay immediately in full as described above, the Note Holder will have the right to be paid back by me for all of its costs and expenses in enforcing this Note to the extent not prohibited by applicable law. Those expenses include, for example, reasonable attorneys' fees.
 
-7. GIVING OF NOTICES
+**7. GIVING OF NOTICES**
 
 Unless applicable law requires a different method, any notice that must be given to me under this Note will be given by delivering it or by mailing it by first class mail to me at the Property Address above or at a different address if I give the Note Holder a notice of my different address.
 
 Any notice that must be given to the Note Holder under this Note will be given by delivering it or by mailing it by first class mail to the Note Holder at the address stated in Section 3(A) above or at a different address if I am given a notice of that different address.
 
-8. OBLIGATIONS OF PERSONS UNDER THIS NOTE
+**8. OBLIGATIONS OF PERSONS UNDER THIS NOTE**
 
 If more than one person signs this Note, each person is fully and personally obligated to keep all of the promises made in this Note, including the promise to pay the full amount owed. Any person who is a guarantor, surety or endorser of this Note is also obligated to do these things. Any person who takes over these obligations, including the obligations of a guarantor, surety or endorser of this Note, is also obligated to keep all of the promises made in this Note. The Note Holder may enforce its rights under this Note against each person individually or against all of us together. This means that any one of us may be required to pay all of the amounts owed under this Note.
 
-9. WAIVERS
+**9. WAIVERS**
 
 I and any other person who has obligations under this Note waive the rights of Presentment and Notice of Dishonor. "Presentment" means the right to require the Note Holder to demand payment of amounts due. "Notice of Dishonor" means the right to require the Note Holder to give notice to other persons that amounts due have not been paid.
 
-10. UNIFORM SECURED NOTE
+**10. UNIFORM SECURED NOTE**
 
 This Note is a uniform instrument with limited variations in some jurisdictions. In addition to the protections given to the Note Holder under this Note, a Mortgage, Deed of Trust, or Security Deed (the "Security Instrument"), dated the same date as this Note, protects the Note Holder from possible losses which might result if I do not keep the promises which I make in this Note. That Security Instrument describes how and under what conditions I may be required to make immediate payment in full of all amounts I owe under this Note. Some of those conditions are described as follows:
 
@@ -122,17 +121,17 @@ If all or any part of the Property or any Interest in the Property is sold or tr
 
 If Lender exercises this option, Lender shall give Borrower notice of acceleration. The notice shall provide a period of not less than 30 days from the date the notice is given in accordance with Section 15 within which Borrower must pay all sums secured by this Security Instrument. If Borrower fails to pay these sums prior to the expiration of this period, Lender may invoke any remedies permitted by this Security Instrument without further notice or demand on Borrower.
 
-11. ALLONGE TO THIS NOTE
+**11. ALLONGE TO THIS NOTE**
 
 If an allonge providing for payment adjustments or for any other supplemental information is executed by me together with this Note, the covenants of the allonge are incorporated into and amends and supplements the covenants of this Note as if the allonge were a part of this Note. [Check applicable box]
 
-- [ ] Graduated Payment Allonge
-- [ ] Other [Specify]
+- [ ] Graduated Payment Allonge    - [ ] Other [Specify]
 
 MULTISTATE FIXED RATE NOTE-Single Family-Fannie Mae/Freddie Mac UNIFORM INSTRUMENT Form 3200 1/01 MODIFIED
-Ellie Mae, Inc.                    Page 2 of 3
+Ellie Mae, Inc. Page 2 of 3
 
-Initials: [signature]
+[e-signature]
+Initials:
 V3200NOT 1117
 V3200NOT (CLS)
 03/06/2010 03:25 PM PST
@@ -142,7 +141,7 @@ PAGE 2 OF 5
 
 <!-- PAGE BREAK -->
 
-**LOAN #**: [blank]
+LOAN # ███████████
 
 **12. V.A. REGULATIONS**
 
@@ -153,12 +152,11 @@ WITNESS THE HAND(S) AND SEAL(S) OF THE UNDERSIGNED
 [signature] (Seal)
 JOHN Q SAMPLE.
 
-- **Lender**: Mortgage Express, LLC<br>NMLS ID: 40831<br>- **Loan Originator**: Ryan Thomas Williams<br>NMLS ID: 111026
+- **Lender**: Mortgage Express, LLC<br>NMLS ID: 40831<br>**Loan Originator**: Ryan Thomas Williams<br>NMLS ID: 111026
 
 [Sign Original Only]
 
-MULTISTATE FIXED RATE NOTE-Single Family-Fannie Mae/Freddie Mac UNIFORM INSTRUMENT
-Form 3200 1/01 MODIFIED
+MULTISTATE FIXED RATE NOTE-Single Family-Fannie Mae/Freddie Mac UNIFORM INSTRUMENT Form 3200 1/01 MODIFIED
 Fannie Mae, Inc. Page 3 of 3
 
 Initials: [signature]
@@ -169,4 +167,4 @@ V3200NOT (CLS)
 - **EXHIBIT**: 1
 - **PAGE**: 3 OF 5
 
-<!-- doc_id=parse-01m7ryg8m6150z0qypf81rxw04 -->
+<!-- doc_id=parse-01mad671rvajjxwt7r2taa48pe -->

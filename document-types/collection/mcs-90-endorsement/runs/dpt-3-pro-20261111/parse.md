@@ -1,18 +1,15 @@
 FORM MCS-90
 
-**OMB No.: 2126-0008 Expiration: 5/31/2024**
+**OMB No.: 2126-0008    Expiration: 5/31/2024**
 
-- **USDOT Number**: [blank] - **Date Received**: [blank]
+- **USDOT Number**: [blank]
+- **Date Received**: [blank]
 
 **Please note, the expiration date as stated on this form relates to the process for renewing the Information Collection Request for this form with the Office of Management and Budget. This requirement to collect information as requested on this form does not expire. For questions, please contact the Office of Registration and Safety Information, Registration, Licensing, and Insurance Division.**
 
 A Federal Agency may not conduct or sponsor, and a person is not required to respond to, nor shall a person be subject to a penalty for failure to comply with a collection of information subject to the requirements of the Paperwork Reduction Act unless that collection of information displays a current valid OMB Control Number. The OMB Control Number for this information collection is 2126-0008. Public reporting for this collection of information is estimated to be approximately 2 minutes per response, including the time for reviewing instructions, gathering the data needed, and completing and reviewing the collection of information. All responses to this collection of information are mandatory. Send comments regarding this burden estimate or any other aspect of this collection of information, including suggestions for reducing this burden to: Information Collection Clearance Officer, Federal Motor Carrier Safety Administration, MC-RRA, Washington, D.C. 20590.
 
-<figure type="ILLUSTRATION">United States Department of Transportation
-Federal Motor Carrier Safety Administration
-
-
-<description>A horizontal rectangular logo with a thick dark blue border on a white background. On the left is a circular blue and white seal emblem with a stylized three-part design. To the right, the text "United States Department of Transportation" appears in dark gray regular type on the first line, and "Federal Motor Carrier Safety Administration" appears in bold dark navy type on the second line, left-aligned.</description></figure>
+[logo: United States Department of Transportation Federal Motor Carrier Safety Administration]
 
 **Endorsement for Motor Carrier Policies of Insurance for Public Liability under Sections 29 and 30 of the Motor Carrier Act of 1980**
 
@@ -20,7 +17,7 @@ Federal Motor Carrier Safety Administration
 
 - **Issued to**: BCT, INC.<br>(Motor Carrier name)
 - **of**: Idaho<br>(Motor Carrier state or province)
-- **Dated at**: Greenwood Village, CO **on this** 21st **day of** November , 2024
+- **Dated at**: Greenwood Village, CO **on this** 21st **day of** November **,** 2024
 - **Amending Policy Number**: WF011842 **Effective Date**: 11/01/2024
 - **Name of Insurance Company**: Northland Insurance Company
 
@@ -30,9 +27,9 @@ Federal Motor Carrier Safety Administration
 
 The policy to which this endorsement is attached provides primary or excess insurance, as indicated for the limits shown *(check only one)*:
 
-- **Insurance type**:
-  - [x] This insurance is primary and the company shall not be liable for amounts in excess of $ 750,000 for each accident.
-  - [ ] This insurance is excess and the company shall not be liable for amounts in excess of $ [blank] for each accident in excess of the underlying limit of $ [blank] for each accident.
+- [x] *This insurance is primary and the company shall not be liable for amounts in excess of $ 750,000 for each accident.*
+
+- [ ] *This insurance is excess and the company shall not be liable for amounts in excess of $ ___ for each accident in excess of the underlying limit of $ ___ for each accident.*
 
 Whenever required by the Federal Motor Carrier Safety Administration (FMCSA), the company agrees to furnish the FMCSA a duplicate of said policy and all its endorsements. The company also agrees, upon telephone request by an authorized representative of the FMCSA, to verify that the policy is in force as of a particular date. The telephone number to call is: 720-922-7200 .
 
@@ -50,7 +47,7 @@ Rev 5/26/2023
 
 FORM MCS-90
 
-**OMB No.: 2126-0008  Expiration: 5/31/2024**
+**OMB No.: 2126-0008    Expiration: 5/31/2024**
 
 **DEFINITIONS AS USED IN THIS ENDORSEMENT**
 
@@ -100,4 +97,4 @@ FORM MCS-90
 
 FORM MCS-90 Page 3 of 3
 
-<!-- doc_id=parse-01m7ry0q1mwvzq2rcpc970ke8y -->
+<!-- doc_id=parse-01mad60dsdznt03rxxdayssnrn -->

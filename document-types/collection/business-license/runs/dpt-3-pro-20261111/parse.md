@@ -1,5 +1,5 @@
 **BROWARD COUNTY LOCAL BUSINESS TAX RECEIPT**
-115 S. Andrews Ave., Rm. A-100, Ft. Lauderdale, FL 33301-1895 – 954-831-4000
+115 S. Andrews Ave., Rm. A-100, Ft. Lauderdale, FL 33301-1895 - 954-831-4000
 **VALID OCTOBER 1, 2019 THROUGH SEPTEMBER 30, 2020**
 
 - **DBA**: [blank]
@@ -16,7 +16,9 @@
 - **State/County/Cert/Reg**: [blank]
 - **Exemption Code**: [blank]
 
-**Rooms** **Seats** **Employees** 2 **Machines** **Professionals**
+<table>
+<tr><td>Rooms</td><td>Seats</td><td>Employees<br>2</td><td>Machines</td><td>Professionals</td></tr>
+</table>
 
 <table>
 <tr><td></td><td colspan="5">For Vending Business Only<br>Number of Machines: Vending Type:</td><td></td></tr>
@@ -24,7 +26,7 @@
 <tr><td>16.50</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>16.50</td></tr>
 </table>
 
-**This is a sample of a local business tax receipt**
+# **This is a sample of a local business tax receipt**
 
 **THIS RECEIPT MUST BE POSTED CONSPICUOUSLY IN YOUR PLACE OF BUSINESS**
 
@@ -35,6 +37,7 @@ This tax is levied for the privilege of doing business within Broward County and
 
 - **Mailing Address**: Generic Business LLC<br>123 Fourth St<br>FORT LAUDERDALE, FL
 
-- **Receipt #**: WWW-19-123456789<br>Paid 06/04/2020 16.50
+- **Receipt #**: WWW-19-123456789
+- **Paid**: 06/04/2020  16.50
 
-<!-- doc_id=parse-01m7rtfj2v891m3v6xtgk6pgm2 -->
+<!-- doc_id=parse-01mad4jjgx7rhekrpn0tw77rfz -->

@@ -1,50 +1,38 @@
-**TEXAS** USA
+**TEXAS** USA DRIVER LICENSE
 
-**DRIVER LICENSE**
+- **4d DL**: 12345678
+- **3 DOB**: 01/01/1990
+- **9 Class**: A
+- **1**: SAMPLE
+- **2**: JANE
+- **8**: 123 SAMPLE STREET<br>SAMPLE CITY, TX 12345
+- **4a Iss**: 01/04/2025
+- **4b Exp**: 01/01/2028
+- **15 Sex**: F
+- **16 Hgt**: 5'-10''
+- **18 Eyes**: BRO
+- **5 DD**: 12345678901234567890
+- **9a End**: NONE
+- **12 Rest**: NONE
 
-★
+[image: portrait photo of a woman]
 
-Colonel Thomas F. Mott [signature]
+[signature]
 
-4d DL 12345678 3 DOB 01/01/1990 9 Class A
+COMMUNICATION IMPEDIMENT
 
-1 SAMPLE
-
-2 JANE
-
-8 123 SAMPLE STREET
-SAMPLE CITY, TX 12345
-
-4a Iss 01/04/2025
-
-4b Exp 01/01/2028
-
-**COMMUNICATION IMPEDIMENT**
-
-15 Sex F 9a End NONE
-
-16 Hgt 5'-10'' 12 Rest NONE
-
-18 Eyes BRO
-
-5 DD 12345678901234567890
-
-[image: woman portrait]
-
-[image: Texas map with portrait]
-
-SAMPLE
-
-[logo: Texas star]
-
-[icon: heart]
-
-DONOR
-
-[logo: Disabled Veteran]
-
-Jane Sample [signature]
+[logo: Donor heart symbol]
 
 DISABLED VETERAN
 
-<!-- doc_id=parse-01m7rvs6080b4zgbkwdasf7br8 -->
+[seal: Texas state seal]
+
+[logo: Texas state outline with 0 0 0 0 0 0 digits]
+
+SAMPLE
+
+Colonel Truman F. Mott
+
+Jane Sample
+
+<!-- doc_id=parse-01mad538sqzccpxgxcmrkyre38 -->

@@ -1,0 +1,306 @@
+{
+  "extraction": {
+    "agent": {
+      "address": "123 Fake Grant Avenue, Auburn NY 12345",
+      "name": "Sample Financial Services, Inc."
+    },
+    "agent_signature": {
+      "company": "Sample Financial Services, Inc.",
+      "is_signed": false,
+      "signer_name": null
+    },
+    "execution_date": "2025-01-01",
+    "is_irrevocable": true,
+    "notary": {
+      "acknowledgment_date": "2025-01-15",
+      "commission_expiration": "2029-12-14",
+      "county": "Los Angeles",
+      "is_notarized": true,
+      "state": "California"
+    },
+    "powers_granted": [
+      "execute, endorse, assign and deliver promissory notes made payable to principal and secured by real property",
+      "execute, endorse, assign and deliver beneficial or mortgagee's interests and other rights under mortgages, deeds of trust and security instruments (Mortgage Rights)",
+      "execute, endorse, assign and deliver all other documents relating to payee's, obligee's or mortgagee's interest in the loans (Documents)"
+    ],
+    "principal": {
+      "county": "Oakland",
+      "name": "Fake Mortgage Company",
+      "office_address": "123 Main Fake Street, Anycity, CA 12345",
+      "representative_name": "James Doe",
+      "representative_title": "Senior Loan Officer",
+      "state": "California"
+    },
+    "principal_signature": {
+      "is_signed": true,
+      "signer_name": "James Doe",
+      "signer_title": "Senior Loan Officer"
+    },
+    "survives_incapacity": true
+  },
+  "extraction_metadata": {
+    "agent": {
+      "address": {
+        "ranges": [
+          {
+            "end": 449,
+            "start": 411
+          }
+        ],
+        "value": "123 Fake Grant Avenue, Auburn NY 12345"
+      },
+      "name": {
+        "ranges": [
+          {
+            "end": 407,
+            "start": 376
+          }
+        ],
+        "value": "Sample Financial Services, Inc."
+      }
+    },
+    "agent_signature": {
+      "company": {
+        "ranges": [
+          {
+            "end": 3181,
+            "start": 3150
+          }
+        ],
+        "value": "Sample Financial Services, Inc."
+      },
+      "is_signed": {
+        "ranges": null,
+        "value": false
+      },
+      "signer_name": {
+        "ranges": null,
+        "value": null
+      }
+    },
+    "execution_date": {
+      "ranges": [
+        {
+          "end": 3072,
+          "start": 3029
+        }
+      ],
+      "value": "2025-01-01"
+    },
+    "is_irrevocable": {
+      "ranges": null,
+      "value": true
+    },
+    "notary": {
+      "acknowledgment_date": {
+        "ranges": [
+          {
+            "end": 3285,
+            "start": 3270
+          },
+          {
+            "end": 3321,
+            "start": 3286
+          }
+        ],
+        "value": "2025-01-15"
+      },
+      "commission_expiration": {
+        "ranges": [
+          {
+            "end": 3582,
+            "start": 3572
+          },
+          {
+            "end": 3571,
+            "start": 3546
+          }
+        ],
+        "value": "2029-12-14"
+      },
+      "county": {
+        "ranges": [
+          {
+            "end": 3266,
+            "start": 3255
+          }
+        ],
+        "value": "Los Angeles"
+      },
+      "is_notarized": {
+        "ranges": null,
+        "value": true
+      },
+      "state": {
+        "ranges": [
+          {
+            "end": 3244,
+            "start": 3234
+          }
+        ],
+        "value": "California"
+      }
+    },
+    "powers_granted": [
+      {
+        "ranges": [
+          {
+            "end": 633,
+            "start": 530
+          },
+          {
+            "end": 747,
+            "start": 634
+          }
+        ],
+        "value": "execute, endorse, assign and deliver promissory notes made payable to principal and secured by real property"
+      },
+      {
+        "ranges": [
+          {
+            "end": 866,
+            "start": 748
+          },
+          {
+            "end": 975,
+            "start": 867
+          },
+          {
+            "end": 1087,
+            "start": 976
+          }
+        ],
+        "value": "execute, endorse, assign and deliver beneficial or mortgagee's interests and other rights under mortgages, deeds of trust and security instruments (Mortgage Rights)"
+      },
+      {
+        "ranges": [
+          {
+            "end": 1087,
+            "start": 976
+          },
+          {
+            "end": 1202,
+            "start": 1088
+          },
+          {
+            "end": 1251,
+            "start": 1203
+          }
+        ],
+        "value": "execute, endorse, assign and deliver all other documents relating to payee's, obligee's or mortgagee's interest in the loans (Documents)"
+      }
+    ],
+    "principal": {
+      "county": {
+        "ranges": [
+          {
+            "end": 180,
+            "start": 173
+          }
+        ],
+        "value": "Oakland"
+      },
+      "name": {
+        "ranges": [
+          {
+            "end": 81,
+            "start": 60
+          }
+        ],
+        "value": "Fake Mortgage Company"
+      },
+      "office_address": {
+        "ranges": [
+          {
+            "end": 170,
+            "start": 131
+          }
+        ],
+        "value": "123 Main Fake Street, Anycity, CA 12345"
+      },
+      "representative_name": {
+        "ranges": [
+          {
+            "end": 279,
+            "start": 270
+          }
+        ],
+        "value": "James Doe"
+      },
+      "representative_title": {
+        "ranges": [
+          {
+            "end": 308,
+            "start": 289
+          }
+        ],
+        "value": "Senior Loan Officer"
+      },
+      "state": {
+        "ranges": [
+          {
+            "end": 209,
+            "start": 199
+          },
+          {
+            "end": 197,
+            "start": 173
+          }
+        ],
+        "value": "California"
+      }
+    },
+    "principal_signature": {
+      "is_signed": {
+        "ranges": null,
+        "value": true
+      },
+      "signer_name": {
+        "ranges": [
+          {
+            "end": 3120,
+            "start": 3111
+          }
+        ],
+        "value": "James Doe"
+      },
+      "signer_title": {
+        "ranges": [
+          {
+            "end": 3148,
+            "start": 3129
+          }
+        ],
+        "value": "Senior Loan Officer"
+      }
+    },
+    "survives_incapacity": {
+      "ranges": null,
+      "value": true
+    }
+  },
+  "markdown": "POWER OF ATTORNEY\n\nKNOW ALL PERSONS BY THIS DOCUMENT:\n\nThat\nFake Mortgage Company\n(the \"Principal\"), with its principal offices at\n123 Main Fake Street, Anycity, CA 12345 ,\nOakland County, State of\n\nCalifornia\n, hereby represented by the following authorized individual\nJames Doe\n, (name) Senior Loan Officer (title), does with this document nominate,\nappoint, and constitute Sample Financial Services, Inc. of 123 Fake Grant Avenue, Auburn NY 12345\n(the \"Agent\"), its true and lawful attorney, and in its name, place, and stead:\nTo execute, endorse, assign, and deliver to third parties (1) promissory notes (the \"Promissory Notes\")\nmade payable to the order of principal, evidencing loans secured by real property, which Promissory Notes are now\nor may hereafter be in the possession of Agent; (2) any beneficial or mortgagee's interest, or assignment thereof, and\nany and all other rights and interests, under all mortgages, deeds of trusts, security agreements, and other\ninstruments evidencing, making or granting security for the Promissory Notes (\"Mortgage Rights\"); (3) all other\ndocuments evidencing, memorializing, or otherwise relating to payee's, obligee's, or mortgagee's interest in loans\nevidenced by the Promissory Notes (\"Documents\").\n\nPrincipal gives and grants to Agent full power and authority to do and perform every act necessary and\nproper to be done in the exercise of any of the foregoing powers as fully as Principal might or could do itself.\nPrincipal and Agent hereby acknowledge and agree that Agent has an interest in the subject matter of the\npowers granted herein, in that the loans evidenced by the Promissory Notes (and the related Mortgage Rights and\nDocuments) were originated and closed in the name of Principal, with Principal being denominated the original\npayee in the Promissory Notes and the original beneficiary or mortgagee in the deeds of trust or mortgages securing\npayment of the Promissory Notes, and immediately upon and concurrently with the closing of the loans, Principal\nand Agent do hereby agree that Agent is hereby vested irrevocably with the powers granted herein and that, with\nrespect to such loans, Principal does hereby forever renounce all right to (1) Revoke this\nPower of Attorney or any of the powers conferred upon Agent hereby or to appoint any other person to execute the\nsaid powers; and (2) do any of the acts that Agent is authorized to perform by this\n\nIf , prior to the exercise of the powers hereby conferred upon Agent, Principal shall have become bankrupt,\ndissolved, liquidated, disabled, incapacitated, or have died, and Agent sha 1 thereafter exercise such power, Principal\nhereby declares any such acts performed by Agent pursuant to this Power of Attorney\nbinding and effective in the same manner that they would have been had such bankruptcy, dissolution, liquidation,\ndisability, incapacity, or death of Principal not have occurred.\n\nBy signing below, I acknowledge that I have received a copy of this Power of Attorney and that I understand its\nterms. Executed this 01 day of 01 , 20 25 .\nPRINCIPAL AGENT\n\nBy:\nJames Doe\n\nName:\nJames Doe\n\nTitle:\nSenior Loan Officer\n\nSample Financial Services, Inc.\nBy:\n[blank]\n\nName:\n[blank]\nTitle:\n[blank]\n\nState of California\nCounty of Los Angeles :\n\ncertify that on\n01 15 , 2025 personally came before\nme and acknowledged under oath to my satisfaction that he/she is the President of the Corporation named herein and\npersonally signed this document and that he signed, sealed and delivered this document as his act and deed.\n\nNotary Commission Expires\n12/14/2029\nJohe Doe\n\n<!-- doc_id=parse-01mad8a55996s9arv0cn3s2cgr -->",
+  "metadata": {
+    "job_id": "extract-01mad8av2cc02ekp4z3pyzqj2v",
+    "version": null,
+    "model_version": "extract-20261111",
+    "duration_ms": 58677,
+    "doc_id": "parse-01mad8a55996s9arv0cn3s2cgr",
+    "credit_usage": 0.0,
+    "billing": {
+      "service_tier": "standard",
+      "total_credits": 2.0,
+      "input_markdown_chars": null,
+      "output_extraction_chars": null
+    },
+    "input_markdown_chars": 3641,
+    "output_extraction_chars": 1193,
+    "range_units": "unicode_codepoints",
+    "openapi_spec": "https://api.ade.landing.ai/openapi.json",
+    "filename": "inline_markdown.md",
+    "org_id": "u3z0u1hn4acl"
+  },
+  "output_ref": null,
+  "schema_violation_error": null,
+  "warnings": []
+}

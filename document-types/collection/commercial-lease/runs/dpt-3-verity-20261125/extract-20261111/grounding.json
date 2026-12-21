@@ -1,0 +1,106 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 1,
+  "preview_pages": [
+    1
+  ],
+  "fields": [
+    {
+      "path": "tenant.name",
+      "label": "Tenant",
+      "value": "Serve Robotics Inc.",
+      "page": 1,
+      "box": {
+        "xmin": 0.23322,
+        "ymin": 0.28709,
+        "xmax": 0.36092,
+        "ymax": 0.29734
+      },
+      "range": {
+        "end": 306,
+        "start": 287
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "tenant-name.png"
+    },
+    {
+      "path": "premises.rentable_square_feet",
+      "label": "Rentable square feet",
+      "value": 4200.0,
+      "page": 1,
+      "box": {
+        "xmin": 0.05522,
+        "ymin": 0.36446,
+        "xmax": 0.94494,
+        "ymax": 0.37718
+      },
+      "range": {
+        "end": 478,
+        "start": 362
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "premises-rentable_square_feet.png"
+    },
+    {
+      "path": "term_months",
+      "label": "Term (months)",
+      "value": 48,
+      "page": 1,
+      "box": {
+        "xmin": 0.45505,
+        "ymin": 0.4247,
+        "xmax": 0.48235,
+        "ymax": 0.43699
+      },
+      "range": {
+        "end": 672,
+        "start": 670
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "term_months.png"
+    },
+    {
+      "path": "base_rent_schedule[1].monthly_base_rent",
+      "label": "Monthly base rent (months 2-12)",
+      "value": 16800.0,
+      "page": 1,
+      "box": {
+        "xmin": 0.73181,
+        "ymin": 0.56498,
+        "xmax": 0.83728,
+        "ymax": 0.57764
+      },
+      "range": {
+        "end": 1011,
+        "start": 998
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "base_rent_schedule-1-monthly_base_rent.png"
+    },
+    {
+      "path": "security_deposit",
+      "label": "Security deposit",
+      "value": 73431.24,
+      "page": 1,
+      "box": {
+        "xmin": 0.23303,
+        "ymin": 0.87571,
+        "xmax": 0.30661,
+        "ymax": 0.88728
+      },
+      "range": {
+        "end": 2256,
+        "start": 2246
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "security_deposit.png"
+    }
+  ]
+}

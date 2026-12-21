@@ -4,7 +4,7 @@ Capitalization Table
 
 <table>
 <tr><td></td><td></td><td colspan="2">Common % w/o</td><td></td><td></td><td rowspan="2">Series B[1]</td><td rowspan="2">Series B %</td><td rowspan="2">Preferred %</td><td rowspan="2">Total Shares</td><td></td></tr>
-<tr><td></td><td>Common Stock</td><td>Common %   Pool</td><td></td><td>Series A[1]</td><td>Series A %</td><td>Total %</td></tr>
+<tr><td></td><td>Common Stock</td><td>Common % Pool</td><td></td><td>Series A[1]</td><td>Series A %</td><td>Total %</td></tr>
 <tr><td>Investors</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>New Investor</td><td>-</td><td>0.0%</td><td>0.0%</td><td>-</td><td>0.0%</td><td>4,775,322.0</td><td>100.0%</td><td>11.6%</td><td>4,775,322.0</td><td>8.3%</td></tr>
 <tr><td>Investor #1</td><td>-</td><td>0.0%</td><td>0.0%</td><td>10,000,000.0</td><td>27.4%</td><td>-</td><td>0.0%</td><td>24.2%</td><td>10,000,000.0</td><td>17.4%</td></tr>
@@ -24,4 +24,4 @@ Capitalization Table
 
 [1] This example assumes that the Preferred converts into Common Stock at a 1:1 ratio. If the Preferred converts into Common Stock at anything other than a 1:1 ratio, then the Preferred columns should be expanded into a "nominal shares" column and an as-converted shares column and all calculations in which the Preferred shares are combined with the shares of any other class or series (e.g., the "Total Shares" calculation) should draw on the as-converted shares.
 
-<!-- doc_id=parse-01m7rtk5gpmx45kf5t6c55djha -->
+<!-- doc_id=parse-01mad4m7fb44d60kvhe94afg1q -->

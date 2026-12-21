@@ -1,0 +1,106 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 1,
+  "preview_pages": [
+    1
+  ],
+  "fields": [
+    {
+      "path": "income.ordinary_business_income",
+      "label": "Ordinary business income (box 1)",
+      "value": 8068141,
+      "page": 1,
+      "box": {
+        "xmin": 0.54621,
+        "ymin": 0.09397,
+        "xmax": 0.72496,
+        "ymax": 0.12009
+      },
+      "range": {
+        "end": 3907,
+        "start": 3866
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "income-ordinary_business_income.png"
+    },
+    {
+      "path": "partner.capital_account.beginning",
+      "label": "Beginning capital account (item L)",
+      "value": 4488892,
+      "page": 1,
+      "box": {
+        "xmin": 0.42143,
+        "ymin": 0.78911,
+        "xmax": 0.49407,
+        "ymax": 0.8006
+      },
+      "range": {
+        "end": 2622,
+        "start": 2613
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "partner-capital_account-beginning.png"
+    },
+    {
+      "path": "partner.capital_account.other_increase_decrease",
+      "label": "Other increase (item L)",
+      "value": 12143540,
+      "page": 1,
+      "box": {
+        "xmin": 0.41315,
+        "ymin": 0.8344,
+        "xmax": 0.49454,
+        "ymax": 0.84618
+      },
+      "range": {
+        "end": 2951,
+        "start": 2941
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "partner-capital_account-other_increase_decrease.png"
+    },
+    {
+      "path": "partner.capital_account.withdrawals_and_distributions",
+      "label": "Withdrawals and distributions (item L)",
+      "value": -7514031,
+      "page": 1,
+      "box": {
+        "xmin": 0.3191,
+        "ymin": 0.84969,
+        "xmax": 0.49447,
+        "ymax": 0.86293
+      },
+      "range": {
+        "end": 3060,
+        "start": 3048
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "partner-capital_account-withdrawals_and_distributions.png"
+    },
+    {
+      "path": "deductions_and_other_items.distributions[0].amount",
+      "label": "Distributions (box 19 code A)",
+      "value": 7514031,
+      "page": 1,
+      "box": {
+        "xmin": 0.76951,
+        "ymin": 0.33608,
+        "xmax": 0.93793,
+        "ymax": 0.54455
+      },
+      "range": {
+        "end": 4801,
+        "start": 4702
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "deductions_and_other_items-distributions-0-amount.png"
+    }
+  ]
+}

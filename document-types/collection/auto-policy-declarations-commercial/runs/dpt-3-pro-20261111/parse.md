@@ -1,30 +1,30 @@
-[logo: Owners]
+*Owners*
 
 Page 1
 
+- 19020 (10-80)
 - **Issued**: 11-20-2015
-
-19020 (10-80)
 
 INSURANCE COMPANY
 6101 ANACAPRI BLVD., LANSING, MI 48917-3999
 
-AGENCY EXAMPLE AGENCY
-32-2356-69 MKT TERR 096
-
-INSURED SAMPLE EXCAVATION INC
+- **AGENCY**: EXAMPLE AGENCY<br>32-2356-69 MKT TERR 096
+- **INSURED**: SAMPLE EXCAVATION INC
 
 (435) 555-0176
 
-**AUTOMOBILE POLICY DECLARATIONS**
+# AUTOMOBILE POLICY DECLARATIONS
 
-- **Renewal Effective**: 12-29-2015
+Renewal Effective 12-29-2015
 
 - **POLICY NUMBER**: 95-342-160-75
 - **Company Use**: 46-31-UT-3494
 
 - **Company**: Bill
-- **POLICY TERM**: 12:01 a.m. 12-29-2015 to 12:01 a.m. 12-29-2016
+
+**POLICY TERM**
+12:01 a.m. to 12:01 a.m.
+12-29-2015 to 12-29-2016
 
 - **ADDRESS**: PO BOX 10<br>ANYTOWN UT 84790-1394
 
@@ -37,15 +37,19 @@ In consideration of payment of the premium shown below, this policy is renewed. 
 <tr><td>Combined Liability</td><td>$1Million ea occ</td><td></td><td>$718.69</td><td></td></tr>
 <tr><td>Residual Uninsured Motorist</td><td>$1Million ea pers/$1Million ea occ</td><td></td><td>24.97</td><td></td></tr>
 <tr><td>Underinsured Motorist</td><td>$1Million ea pers/$1Million ea occ</td><td colspan="2">75.01</td><td></td></tr>
-<tr><td>Uninsured Motorist Property Damage</td><td>$  3,500 ea occ($  250 deductible)</td><td colspan="2">3.29</td><td></td></tr>
-<tr><td>Personal Injury Protection</td><td>$  10,000 ea pers</td><td colspan="2">34.27</td><td></td></tr>
+<tr><td>Uninsured Motorist Property Damage</td><td>$ 3,500 ea occ($ 250 deductible)</td><td colspan="2">3.29</td><td></td></tr>
+<tr><td>Personal Injury Protection</td><td>$ 10,000 ea pers</td><td colspan="2">34.27</td><td></td></tr>
 <tr><td>Terrorism Coverage</td><td></td><td colspan="2">4.28</td><td></td></tr>
 <tr><td></td><td>TOTAL</td><td></td><td>$860.51</td><td></td></tr>
-<tr><td>Interested Parties:  None</td><td></td><td></td><td></td><td></td></tr>
-<tr><td colspan="2">Additional Forms For This Item: 79354 (06-14) 79355 (05-06) 79356 (07-06)</td><td>79357  (06-14)</td><td>79365  (11-03)</td><td></td></tr>
+<tr><td>Interested Parties: None</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Additional Forms For This Item: 79354 (06-14) 79355 (05-06) 79356 (07-06)</td><td>79357 (06-14)</td><td>79365 (11-03)</td><td></td></tr>
 </table>
 
-ITEM DETAILS: Medium truck operated within a 100 mile radius - service use. Gross Vehicle weight is 11,000. Industry Type: Contractor - Excavating. A 5% discount has been applied to automobiles used in contracting business. Vehicle Count Factor Applies. Rate Effective Date 08-20-2015
+ITEM DETAILS: Medium truck operated within a 100 mile radius - service use. Gross Vehicle weight is 11,000.
+Industry Type: Contractor - Excavating.
+A 5% discount has been applied to automobiles used in contracting business.
+Vehicle Count Factor Applies.
+Rate Effective Date 08-20-2015
 
 150 0033001 1149
 
@@ -65,7 +69,10 @@ ITEM DETAILS: Medium truck operated within a 100 mile radius - service use. Gros
 
 - **Additional Forms For This Item**: 79939 (03-05) 89023 (07-06) 89024 (07-06)
 
-ITEM DETAILS: Trailer operated within a 100 mile radius. Industry Type: Contractor - Excavating. Vehicle Count Factor Applies. Rate Effective Date 08-20-2015
+ITEM DETAILS: Trailer operated within a 100 mile radius.
+Industry Type: Contractor - Excavating.
+Vehicle Count Factor Applies.
+Rate Effective Date 08-20-2015
 
 150    0006500   1149
 
@@ -73,20 +80,19 @@ ITEM DETAILS: Trailer operated within a 100 mile radius. Industry Type: Contract
 
 Page 2
 
-19020 (10-80)
+- 19020 (10-80)
 - **Issued**: 11-20-2015
 
 OWNERS INS. CO.
-
-- **AGENCY**: EXAMPLE AGENCY<br>32-2356-69 MKT TERR 096
-
+- **AGENCY**: EXAMPLE AGENCY
+32-2356-69 MKT TERR 096
 - **INSURED**: SAMPLE EXCAVATION INC
 
-Company Bill
-- **POLICY NUMBER**: 95-342-160-75
-- **Company Use**: 46-31-UT-3494
+- **Company**: Bill
+- **POLICY NUMBER**: Company Use
+- **95-342-160-75**: 46-31-UT-3494
 
-- **Term**: 12-29-2015 to 12-29-2016
+Term 12-29-2015 to 12-29-2016
 
 <table>
 <tr><td>DESCRIPTION OF ITEM INSURED</td><td></td><td>TERRITORY</td><td>CLASS</td></tr>
@@ -105,8 +111,7 @@ Company Bill
 
 Additional Forms For This Item: 79354 (06-14) 79355 (05-06) 79357 (06-14) 79365 (11-03) 79939 (03-05) 89023 (07-06) 89024 (07-06)
 
-ITEM DETAILS: Extra heavy truck-tractor operated within a 100 mile radius.
-Gross Vehicle weight is 80,000.
+ITEM DETAILS: Extra heavy truck-tractor operated within a 100 mile radius. Gross Vehicle weight is 80,000.
 Industry Type: Contractor - Excavating.
 Vehicle Count Factor Applies.
 Rate Effective Date 08-20-2015
@@ -129,23 +134,25 @@ Additional Forms For This Item: 79939 (03-05) 89023 (07-06) 89024 (07-06)
 
 ITEM DETAILS: Trailer operated within a 100 mile radius. Industry Type: Contractor - Excavating. Vehicle Count Factor Applies. Rate Effective Date 08-20-2015
 
-150 0006500 1149
+150    0006500   1149
 
 <!-- PAGE BREAK -->
 
 Page   3
 
-19020 (10-80)
+- 19020 (10-80)
 - **Issued**: 11-20-2015
 
 OWNERS INS. CO.
 
-AGENCY EXAMPLE AGENCY
-32-2356-69 MKT TERR 096
+- **AGENCY**: EXAMPLE AGENCY<br>32-2356-69 MKT TERR 096
+- **INSURED**: SAMPLE EXCAVATION INC
 
-INSURED SAMPLE EXCAVATION INC
+Company
+Bill
 
-Company Bill - **POLICY NUMBER**: 95-342-160-75 Company Use 46-31-UT-3494
+- **POLICY NUMBER**: 95-342-160-75
+- Company Use: 46-31-UT-3494
 
 - **Term**: 12-29-2015 to 12-29-2016
 
@@ -168,13 +175,13 @@ Interested Parties: None
 Additional Forms For This Item: 79354 (06-14) 79355 (05-06) 79356 (07-06) 79357 (06-14) 79365 (11-03) 79939 (03-05) 89023 (07-06)
 
 ITEM DETAILS: Light truck operated within a 100 mile radius - service use.
-Gross Vehicle weight is  10,000.
+Gross Vehicle weight is 10,000.
 Industry Type: Contractor - Excavating.
 A 5% discount has been applied to automobiles used in contracting business.
 Vehicle Count Factor Applies.
 Rate Effective Date 08-20-2015
 
-150          0017501   1149
+150 0017501 1149
 
 <table>
 <tr><td colspan="4">6. 2011 FORD F250 SUPER DUTY<br>VIN: 8FT6X0B75BEB73942</td><td colspan="3">009<br>Washington County, UT</td></tr>
@@ -188,15 +195,10 @@ Rate Effective Date 08-20-2015
 <tr><td>Terrorism Coverage</td><td></td><td></td><td></td><td colspan="2">7.85</td><td></td></tr>
 <tr><td></td><td></td><td colspan="2">TOTAL</td><td colspan="2">$1,577.33</td><td></td></tr>
 <tr><td colspan="7">Interested Parties: None</td></tr>
-<tr><td>Additional Forms For This Item: 89024 (07-06)</td><td>79354 (06-14)</td><td>79355 (05-06)</td><td>79357  (06-14)</td><td>79365  (11-03)</td><td>79939  (03-05)</td><td>89023  (07-06)</td></tr>
+<tr><td>Additional Forms For This Item: 89024 (07-06)</td><td>79354 (06-14)</td><td>79355 (05-06)</td><td>79357 (06-14)</td><td>79365 (11-03)</td><td>79939 (03-05)</td><td>89023 (07-06)</td></tr>
 </table>
 
-ITEM DETAILS: Light truck operated within a 100 mile radius - service use.
-Gross Vehicle weight is  10,000.
-Industry Type: Contractor - Excavating.
-A 5% discount has been applied to automobiles used in contracting business.
-Vehicle Count Factor Applies.
-Rate Effective Date 08-20-2015
+ITEM DETAILS: Light truck operated within a 100 mile radius - service use. Gross Vehicle weight is 10,000. Industry Type: Contractor - Excavating. A 5% discount has been applied to automobiles used in contracting business. Vehicle Count Factor Applies. Rate Effective Date 08-20-2015
 
 150    0033001   1149
 
@@ -204,7 +206,7 @@ Rate Effective Date 08-20-2015
 
 Page 4
 
-19020 (10-80)
+- 19020 (10-80)
 - **Issued**: 11-20-2015
 
 OWNERS INS. CO.
@@ -213,52 +215,53 @@ OWNERS INS. CO.
 - **INSURED**: SAMPLE EXCAVATION INC
 
 Company Bill
-
 - **POLICY NUMBER**: 95-342-160-75
-- **Company Use**: 46-31-UT-3494
+Company Use
+- 46-31-UT-3494
 
-- **Term**: 12-29-2015 to 12-29-2016
-
-<table>
-<tr><td>DESCRIPTION OF ITEM INSURED</td><td>TERRITORY</td><td>CLASS</td></tr>
-<tr><td>7. 2011 FORD F250 SUPER DUTY</td><td>009</td><td></td></tr>
-<tr><td>VIN: 3FT3X8B15BEC29470</td><td colspan="2">Washington County, UT</td></tr>
-</table>
+Term 12-29-2015 to 12-29-2016
 
 <table>
-<tr><td>COVERAGES</td><td>LIMITS</td><td>PREMIUM</td></tr>
-<tr><td>Combined Liability</td><td>$1Million ea occ</td><td>$807.92</td></tr>
-<tr><td>Residual Uninsured Motorist</td><td>$1Million ea pers/$1Million ea occ</td><td>24.97</td></tr>
-<tr><td>Underinsured Motorist</td><td>$1Million ea pers/$1Million ea occ</td><td>75.01</td></tr>
-<tr><td>Personal Injury Protection</td><td>$ 10,000 ea pers</td><td>34.27</td></tr>
-<tr><td>Comprehensive</td><td>Actual Cash Value - $1,000 deductible</td><td>177.16</td></tr>
-<tr><td>Collision</td><td>Actual Cash Value - $1,000 deductible</td><td>450.15</td></tr>
-<tr><td>Terrorism Coverage</td><td></td><td>7.85</td></tr>
-<tr><td></td><td>TOTAL</td><td>$1,577.33</td></tr>
+<tr><td>DESCRIPTION OF ITEM INSURED</td><td></td><td>TERRITORY</td><td>CLASS</td></tr>
+<tr><td colspan="2">7. 2011 FORD F250 SUPER DUTY<br>VIN: 3FT3X8B15BEC29470</td><td colspan="2">009<br>Washington County, UT</td></tr>
+<tr><td>COVERAGES</td><td>LIMITS</td><td>PREMIUM</td><td></td></tr>
+<tr><td>Combined Liability</td><td>$1Million ea occ</td><td>$807.92</td><td></td></tr>
+<tr><td>Residual Uninsured Motorist</td><td>$1Million ea pers/$1Million ea occ</td><td>24.97</td><td></td></tr>
+<tr><td>Underinsured Motorist</td><td>$1Million ea pers/$1Million ea occ</td><td>75.01</td><td></td></tr>
+<tr><td>Personal Injury Protection</td><td>$ 10,000 ea pers</td><td>34.27</td><td></td></tr>
+<tr><td>Comprehensive</td><td>Actual Cash Value - $1,000 deductible</td><td>177.16</td><td></td></tr>
+<tr><td>Collision</td><td>Actual Cash Value - $1,000 deductible</td><td>450.15</td><td></td></tr>
+<tr><td>Terrorism Coverage</td><td></td><td>7.85</td><td></td></tr>
+<tr><td></td><td>TOTAL</td><td>$1,577.33</td><td></td></tr>
 </table>
 
 Interested Parties:
-  Lienholder: MOUNTAIN AMERICA CREDIT UNION, ISAOA, 7181 S CAMPUS VIEW DR, WEST JORDAN, UT 84084-4312
+Lienholder: MOUNTAIN AMERICA CREDIT UNION, ISAOA, 7181 S CAMPUS VIEW DR, WEST JORDAN, UT 84084-4312
 
 Additional Forms For This Item: 79354 (06-14) 79355 (05-06) 79357 (06-14) 79365 (11-03) 79939 (03-05) 89023 (07-06) 89024 (07-06)
 
-ITEM DETAILS: Light truck operated within a 100 mile radius - service use. Gross Vehicle weight is 10,000. Industry Type: Contractor - Excavating. A 5% discount has been applied to automobiles used in contracting business. Vehicle Count Factor Applies. Rate Effective Date 08-20-2015
+ITEM DETAILS: Light truck operated within a 100 mile radius - service use.
+Gross Vehicle weight is 10,000.
+Industry Type: Contractor - Excavating.
+A 5% discount has been applied to automobiles used in contracting business.
+Vehicle Count Factor Applies.
+Rate Effective Date 08-20-2015
 
 150 0033001 1149
 
 <table>
-<tr><td colspan="4">8. 2001 FORD F650 W/ATTACHMENTS<br>VIN: 5FDNF06Y94MA13127</td><td colspan="3">009<br>Washington County, UT</td></tr>
-<tr><td>COVERAGES</td><td colspan="2">**LIMITS**</td><td></td><td colspan="2">**PREMIUM**</td><td></td></tr>
-<tr><td>Combined Liability</td><td colspan="3">$1Million ea occ</td><td colspan="2">$945.04</td><td></td></tr>
-<tr><td>Residual Uninsured Motorist</td><td colspan="3">$1Million ea pers/$1Million ea occ</td><td colspan="2">26.28</td><td></td></tr>
-<tr><td>Underinsured Motorist</td><td colspan="3">$1Million ea pers/$1Million ea occ</td><td colspan="2">78.96</td><td></td></tr>
-<tr><td>Personal Injury Protection</td><td colspan="3">$ 10,000 ea pers</td><td colspan="2">36.07</td><td></td></tr>
-<tr><td>Comprehensive</td><td colspan="3">Actual Cash Value - $  500 deductible</td><td colspan="2">151.00</td><td></td></tr>
-<tr><td>Collision</td><td colspan="3">Actual Cash Value - $  500 deductible</td><td colspan="3">505.06</td></tr>
-<tr><td>Terrorism Coverage</td><td></td><td></td><td></td><td></td><td>8.71</td><td></td></tr>
-<tr><td></td><td></td><td colspan="2">TOTAL</td><td colspan="2">$1,751.12</td><td></td></tr>
-<tr><td colspan="7">Interested Parties: None</td></tr>
-<tr><td>Additional Forms For This Item: 89024 (07-06)</td><td>79354 (06-14)</td><td>79355 (05-06)</td><td>79357  (06-14)</td><td>79365  (11-03)</td><td>79939  (03-05)</td><td>89023  (07-06)</td></tr>
+<tr><td colspan="2">8. 2001 FORD F650 W/ATTACHMENTS<br>VIN: 5FDNF06Y94MA13127</td><td></td><td></td><td colspan="2">009<br>Washington County, UT</td></tr>
+<tr><td>COVERAGES</td><td colspan="2">**LIMITS**</td><td></td><td>PREMIUM</td><td></td></tr>
+<tr><td>Combined Liability</td><td colspan="2">$1Million ea occ</td><td></td><td>$945.04</td><td></td></tr>
+<tr><td>Residual Uninsured Motorist</td><td colspan="3">$1Million ea pers/$1Million ea occ</td><td>26.28</td><td></td></tr>
+<tr><td>Underinsured Motorist</td><td colspan="3">$1Million ea pers/$1Million ea occ</td><td>78.96</td><td></td></tr>
+<tr><td>Personal Injury Protection</td><td colspan="3">$ 10,000 ea pers</td><td>36.07</td><td></td></tr>
+<tr><td>Comprehensive</td><td colspan="3">Actual Cash Value - $ 500 deductible</td><td>151.00</td><td></td></tr>
+<tr><td>Collision</td><td colspan="3">Actual Cash Value - $ 500 deductible</td><td>505.06</td><td></td></tr>
+<tr><td>Terrorism Coverage</td><td></td><td></td><td></td><td>8.71</td><td></td></tr>
+<tr><td></td><td></td><td></td><td>TOTAL</td><td>$1,751.12</td><td></td></tr>
+<tr><td colspan="6">Interested Parties: None</td></tr>
+<tr><td>Additional Forms For This Item: 89024 (07-06)</td><td>79354 (06-14)</td><td>79355 (05-06)</td><td>79357 (06-14)</td><td>79365 (11-03)<br>79939 (03-05)</td><td>89023 (07-06)</td></tr>
 </table>
 
 ITEM DETAILS: Heavy truck operated within a 100 mile radius - service use. Gross Vehicle weight is 26,000. Industry Type: Contractor - Excavating. Vehicle Count Factor Applies. Rate Effective Date 08-20-2015
@@ -269,7 +272,7 @@ ITEM DETAILS: Heavy truck operated within a 100 mile radius - service use. Gross
 
 Page 5
 
-19020 (10-80)
+- 19020 (10-80)
 - **Issued**: 11-20-2015
 
 OWNERS INS. CO.
@@ -277,11 +280,11 @@ OWNERS INS. CO.
 32-2356-69 MKT TERR 096
 - **INSURED**: SAMPLE EXCAVATION INC
 
-Company Bill
-- **POLICY NUMBER**: 95-342-160-75
-- **Company Use**: 46-31-UT-3494
+- **Company**: Bill
+- **POLICY NUMBER**: Company Use
+- **95-342-160-75**: 46-31-UT-3494
 
-- **Term**: 12-29-2015 to 12-29-2016
+Term   12-29-2015   to   12-29-2016
 
 <table>
 <tr><td colspan="2">DESCRIPTION OF ITEM INSURED</td><td>TERRITORY</td><td>CLASS</td></tr>
@@ -318,10 +321,15 @@ Rate Effective Date 08-20-2015
 <tr><td>Terrorism Coverage</td><td></td><td></td><td></td><td>4.11</td><td></td></tr>
 <tr><td></td><td></td><td></td><td>TOTAL</td><td>$826.10</td><td></td></tr>
 <tr><td colspan="6">Interested Parties: None</td></tr>
-<tr><td>Additional Forms For This Item:</td><td>79354 (06-14)</td><td>79355 (05-06)</td><td>79357  (06-14)</td><td>79365  (11-03)</td><td></td></tr>
+<tr><td>Additional Forms For This Item:</td><td>79354 (06-14)</td><td>79355 (05-06)</td><td>79357 (06-14)</td><td>79365 (11-03)</td><td></td></tr>
 </table>
 
-ITEM DETAILS: Medium truck operated within a 100 mile radius - service use. Gross Vehicle weight is 11,000. Industry Type: Contractor - Excavating. A 5% discount has been applied to automobiles used in contracting business. Vehicle Count Factor Applies. Rate Effective Date 08-20-2015
+ITEM DETAILS: Medium truck operated within a 100 mile radius - service use.
+Gross Vehicle weight is 11,000.
+Industry Type: Contractor - Excavating.
+A 5% discount has been applied to automobiles used in contracting business.
+Vehicle Count Factor Applies.
+Rate Effective Date 08-20-2015
 
 150 0024503 1149
 
@@ -338,9 +346,8 @@ ITEM DETAILS: Medium truck operated within a 100 mile radius - service use. Gros
 
 Page 6
 
+- 19020 (10-80)
 - **Issued**: 11-20-2015
-
-19020 (10-80)
 
 OWNERS INS. CO.
 
@@ -348,7 +355,9 @@ OWNERS INS. CO.
 
 - **INSURED**: SAMPLE EXCAVATION INC
 
-Company Bill - **POLICY NUMBER**: 95-342-160-75 Company Use 46-31-UT-3494
+- Company Bill
+- **POLICY NUMBER**: 95-342-160-75
+- **Company Use**: 46-31-UT-3494
 
 - **Term**: 12-29-2015 to 12-29-2016
 
@@ -375,7 +384,7 @@ The Paid In Full Discount is based on favorable loss experience for the collecti
 
 <table>
 <tr><td>Forms That Apply To All Items:</td><td>79001</td><td>(03-99)</td><td>79360</td><td>(03-99)</td><td>79517</td><td>(01-07)</td><td>79524 (06-92)</td><td>79540 (03-99)</td><td>79419 (09-09)</td></tr>
-<tr><td>79727 (05-97)        79539 (03-99)</td><td>89009</td><td>(07-06)</td><td>89058</td><td>(04-07)</td><td>89368</td><td>(03-11)</td><td>69184 (05-13)</td><td>89007 (11-09)</td><td></td></tr>
+<tr><td>79727 (05-97) 79539 (03-99)</td><td>89009</td><td>(07-06)</td><td>89058</td><td>(04-07)</td><td>89368</td><td>(03-11)</td><td>69184 (05-13)</td><td>89007 (11-09)</td><td></td></tr>
 </table>
 
 A 12% Cumulative Multi-Policy Discount applies. Supporting policies are marked with an (X): Comm Umb( )
@@ -383,4 +392,4 @@ Comm Prop/Comm Liab(X) WC( ) Life( ) Personal( ) Farm( ).
 01149
 01140
 
-<!-- doc_id=parse-01m7rt837twt9xrvdk36mc4p04 -->
+<!-- doc_id=parse-01mad4f1mft06ttqp85x341v2d -->

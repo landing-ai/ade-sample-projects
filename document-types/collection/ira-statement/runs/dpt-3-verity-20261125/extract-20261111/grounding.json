@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 5,
+  "page_count": 10,
+  "preview_pages": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "fields": [
+    {
+      "path": "holdings[5].description",
+      "label": "Description",
+      "value": "ISHARES TR IBONDS 2027 TERM",
+      "page": 5,
+      "box": {
+        "xmin": 0.04556,
+        "ymin": 0.63694,
+        "xmax": 0.17233,
+        "ymax": 0.64769
+      },
+      "range": {
+        "end": 12578,
+        "start": 12551
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "holdings-5-description.png"
+    },
+    {
+      "path": "holdings[5].symbol",
+      "label": "Symbol",
+      "value": "IBHG",
+      "page": 5,
+      "box": {
+        "xmin": 0.26678,
+        "ymin": 0.63696,
+        "xmax": 0.28545,
+        "ymax": 0.64771
+      },
+      "range": {
+        "end": 12659,
+        "start": 12655
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "holdings-5-symbol.png"
+    },
+    {
+      "path": "holdings[5].quantity",
+      "label": "Quantity",
+      "value": 115,
+      "page": 5,
+      "box": {
+        "xmin": 0.38301,
+        "ymin": 0.63691,
+        "xmax": 0.39621,
+        "ymax": 0.64771
+      },
+      "range": {
+        "end": 12676,
+        "start": 12673
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "holdings-5-quantity.png"
+    },
+    {
+      "path": "holdings[5].price",
+      "label": "Price on 09/30/25",
+      "value": 22.49,
+      "page": 5,
+      "box": {
+        "xmin": 0.4614,
+        "ymin": 0.63629,
+        "xmax": 0.48551,
+        "ymax": 0.64895
+      },
+      "range": {
+        "end": 12691,
+        "start": 12686
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "holdings-5-price.png"
+    },
+    {
+      "path": "holdings[5].market_value",
+      "label": "Current market value",
+      "value": 2586.35,
+      "page": 5,
+      "box": {
+        "xmin": 0.56012,
+        "ymin": 0.63644,
+        "xmax": 0.59498,
+        "ymax": 0.64899
+      },
+      "range": {
+        "end": 12709,
+        "start": 12700
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "holdings-5-market_value.png"
+    }
+  ]
+}

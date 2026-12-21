@@ -1,0 +1,106 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 1,
+  "preview_pages": [
+    1
+  ],
+  "fields": [
+    {
+      "path": "number_of_cases.days_away_from_work",
+      "label": "Cases with days away from work (H)",
+      "value": 60,
+      "page": 1,
+      "box": {
+        "xmin": 0.14679,
+        "ymin": 0.46943,
+        "xmax": 0.15593,
+        "ymax": 0.47945
+      },
+      "range": {
+        "end": 1163,
+        "start": 1161
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "number_of_cases-days_away_from_work.png"
+    },
+    {
+      "path": "number_of_cases.job_transfer_or_restriction",
+      "label": "Cases with job transfer or restriction (I)",
+      "value": 25,
+      "page": 1,
+      "box": {
+        "xmin": 0.23634,
+        "ymin": 0.4695,
+        "xmax": 0.24543,
+        "ymax": 0.47944
+      },
+      "range": {
+        "end": 1174,
+        "start": 1172
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "number_of_cases-job_transfer_or_restriction.png"
+    },
+    {
+      "path": "number_of_days.days_away_from_work",
+      "label": "Total days away from work (K)",
+      "value": 938,
+      "page": 1,
+      "box": {
+        "xmin": 0.05377,
+        "ymin": 0.63639,
+        "xmax": 0.06708,
+        "ymax": 0.64539
+      },
+      "range": {
+        "end": 1372,
+        "start": 1369
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "number_of_days-days_away_from_work.png"
+    },
+    {
+      "path": "employment.annual_average_employees",
+      "label": "Annual average employees",
+      "value": 34321,
+      "page": 1,
+      "box": {
+        "xmin": 0.85645,
+        "ymin": 0.61362,
+        "xmax": 0.88624,
+        "ymax": 0.626
+      },
+      "range": {
+        "end": 3037,
+        "start": 3031
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "employment-annual_average_employees.png"
+    },
+    {
+      "path": "employment.total_hours_worked",
+      "label": "Total hours worked",
+      "value": 46120878,
+      "page": 1,
+      "box": {
+        "xmin": 0.84674,
+        "ymin": 0.64379,
+        "xmax": 0.89811,
+        "ymax": 0.65662
+      },
+      "range": {
+        "end": 3119,
+        "start": 3109
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "employment-total_hours_worked.png"
+    }
+  ]
+}

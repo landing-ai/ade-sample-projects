@@ -26,21 +26,19 @@ Page 1 of 6
 
 **TRUE CHECKING**
 
-<table>
-<tr><td colspan="2">ACCOUNT ACTIVITY SUMMARY</td></tr>
-<tr><td>Statement period number of days</td><td>33</td></tr>
-<tr><td>Average balance</td><td>$5,032.20</td></tr>
-<tr><td>Total service charge today</td><td>$6.00</td></tr>
-<tr><td>Year to date interest</td><td>$8.15</td></tr>
-</table>
+# ACCOUNT ACTIVITY SUMMARY
 
-**Previous balance** **06/28/2019** $3,005.93
+- **Statement period number of days**: 33
+- **Average balance**: $5,032.20
+- **Total service charge today**: $6.00
+- **Year to date interest**: $8.15
 
-Deposits/credits 10 $18,041.50
+- **Previous balance** 06/28/2019 $3,005.93
+- **Deposits/credits** 10 $18,041.50
+- **Checks/withdrawals** 54 $14,365.21
+- **Ending balance** 07/31/2019 $6,682.22
 
-Checks/withdrawals 54 $14,365.21
-
-**Ending balance** **07/31/2019** **$6,682.22**
+[image: pie chart of debits and credits]
 
 <table>
 <tr><td colspan="5">TRANSACTIONS</td></tr>
@@ -63,13 +61,11 @@ Checks/withdrawals 54 $14,365.21
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">CARSON BANK
-
-<description>A simple wordmark logo for Carson Bank. The text "CARSON BANK" is set in uppercase, widely letter-spaced, thin sans-serif capital letters in a muted dark teal-gray color on a white background, spanning the full width of the image in a single horizontal line.</description></figure>
+CARSON BANK
 
 EST. 1886
 
-**JOHN TEST**
+JOHN TEST
 
 Page 2 of 6
 
@@ -122,7 +118,7 @@ Page 2 of 6
 
 <!-- PAGE BREAK -->
 
-[logo: CARSON BANK]
+CARSON BANK
 
 EST. 1886
 
@@ -130,7 +126,7 @@ Page 3 of 6
 
 - **Account Number**: 6547
 
-**JOHN TEST**
+JOHN TEST
 
 <table>
 <tr><td colspan="2">**CHECKS** (continued)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
@@ -142,7 +138,7 @@ Page 3 of 6
 * Indicates Break In Sequence
 Number of Checks 8
 
-- **Total Amount of Checks**: $1,783.32
+**Total Amount of Checks $1,783.32**
 
 <table>
 <tr><td colspan="6">DAILY BALANCE SUMMARY</td></tr>
@@ -166,48 +162,53 @@ Page 4 of 6
 
 **JOHN TEST**
 
-- **Account Number**: 6547
+**Account Number:** 6547
 
-**READY RESERVE** &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **Account Number: 3216**
+**READY RESERVE** **Account Number: 3216**
 
 - **Closing Date**: 07/31/2019
 - **Last Closing Date**: 06/30/2019
 
-<table>
-<tr><td colspan="2">**Summary Of Account Activity**</td></tr>
-<tr><td colspan="2">**Principal Summary:**</td></tr>
-<tr><td>Previous Balance</td><td>926.18</td></tr>
-<tr><td>Advances &amp; Debits</td><td>0.00</td></tr>
-<tr><td>Payments &amp; Credits</td><td>13.17</td></tr>
-<tr><td>New Balance</td><td>913.01</td></tr>
-<tr><td colspan="2">**Interest Summary:**</td></tr>
-<tr><td>Paid This Period</td><td>12.91</td></tr>
-<tr><td>Paid Year-To-Date</td><td>100.60</td></tr>
-<tr><td>Charged This Period</td><td>14.09</td></tr>
-<tr><td colspan="2">**Fee Summary:**</td></tr>
-<tr><td>Fees Financed</td><td>0.00</td></tr>
-<tr><td>Other Fees</td><td>0.00</td></tr>
-<tr><td>A&amp;H/Credit Life Insurance</td><td>0.00</td></tr>
-<tr><td>Credit Limit</td><td>1,000.00</td></tr>
-<tr><td>Available Credit</td><td>86.99</td></tr>
-<tr><td>Average Daily Balance</td><td>921.93</td></tr>
-<tr><td>Days In Billing Cycle</td><td>31</td></tr>
-</table>
+**Summary Of Account Activity**
 
-- **Statement Date**: 07/31/2019
-- **Last Statement Date**: 06/28/2019
+**Principal Summary:**
+- **Previous Balance**: 926.18
+- **Advances & Debits**: 0.00
+- **Payments & Credits**: 13.17
+- **New Balance**: 913.01
 
-<table>
-<tr><td>Payment Information</td><td></td></tr>
-<tr><td>New Balance</td><td>913.01</td></tr>
-<tr><td>Current Payment Due Date</td><td>08/26/2019</td></tr>
-<tr><td>Current payment due</td><td>0.00</td></tr>
-<tr><td>Amount Past Due</td><td>0.00</td></tr>
-<tr><td>Late Charges Due</td><td>0.54</td></tr>
-<tr><td>Total Due</td><td>26.29</td></tr>
-<tr><td>Your Payment Will Be Debited On 08/26/2019</td><td></td></tr>
-<tr><td>Loan Is Past Maturity</td><td></td></tr>
-</table>
+**Interest Summary:**
+- **Paid This Period**: 12.91
+- **Paid Year-To-Date**: 100.60
+- **Charged This Period**: 14.09
+
+**Fee Summary:**
+- **Fees Financed**: 0.00
+- **Other Fees**: 0.00
+- **A&H/Credit Life Insurance**: 0.00
+
+- **Credit Limit**: 1,000.00
+- **Available Credit**: 86.99
+
+- **Average Daily Balance**: 921.93
+- **Days In Billing Cycle**: 31
+
+- **Statement Date**: 07/31/2019<br>- **Last Statement Date**: 06/28/2019
+
+**Payment Information**
+
+- **New Balance**: 913.01
+- **Current Payment Due Date**: 08/26/2019
+
+- **Current payment due**: 0.00
+- **Amount Past Due**: 0.00
+- **Late Charges Due**: 0.54
+
+- **Total Due**: 26.29
+
+Your Payment Will Be Debited On 08/26/2019
+
+Loan Is Past Maturity
 
 <table>
 <tr><td colspan="6">TRANSACTIONS</td></tr>
@@ -231,22 +232,20 @@ Page 4 of 6
 
 <!-- PAGE BREAK -->
 
-<figure type="ILLUSTRATION">CARSON BANK
-
-<description>A wide, minimalist wordmark logo reading "CARSON BANK" in uppercase, widely letter-spaced, geometric sans-serif letterforms rendered in a muted dark teal-gray color on a plain white background. The two words are separated by a small space, with "CARSON" and "BANK" set at the same height and weight, forming a single horizontal line.</description></figure>
+CARSON BANK
 
 EST. 1886
 
 Page 5 of 6
 
-JOHN TEST
+**JOHN TEST**
 
 - **Account Number**: 6547
 
 <table>
 <tr><td colspan="5">INTEREST CHARGE CALCULATION</td></tr>
 <tr><td colspan="5">**Your Annual Percentage Rate (APR) is the annual interest rate on your account.**</td></tr>
-<tr><td>Date</td><td>Annual Percentage Rate</td><td># of Days</td><td>Balance Subject<br>to Interest Rate</td><td>Interest<br>Charge</td></tr>
+<tr><td>Date</td><td>Annual Percentage Rate</td><td># of Days</td><td>Balance Subject to Interest Rate</td><td>Interest Charge</td></tr>
 <tr><td>07/01/2019</td><td>18.00000%</td><td>21</td><td>926.18</td><td>9.59</td></tr>
 <tr><td>07/22/2019</td><td>18.00000%</td><td>10</td><td>913.01</td><td>4.50</td></tr>
 <tr><td></td><td>Total:</td><td>31</td><td></td><td>14.09</td></tr>
@@ -281,39 +280,34 @@ $ [blank]
 - **F. Total of Column E**: $ [blank]
 - **G. Subtract line F from line D**: $ [blank]
 
-- **H. The ending balance in your check register**: $\_\_\_\_\_\_\_\_\_\_\_\_\_
-- **I. List deposits, transfers or interest credited not already listed in your check register**: [blank]
-
-$ ___
-$ ___
-$ ___
-$ ___
-$ ___
-$ ___
-
-- **J. Total of lines I**: $ ___
-- **K. Add line J to H**: $ ___
+- **H. The ending balance in your check register**: $ [blank]
+- **I. List deposits, transfers or interest credited not already listed in your check register**: $ [blank]
+$ [blank]
+$ [blank]
+$ [blank]
+$ [blank]
+- **J. Total of lines I**: $ [blank]
+- **K. Add line J to H**: $ [blank]
 - **L. List below all checks and charges not already reflected in your check register**
 
-| Check # | $ Amount | Check # | $ Amount |
-|---|---|---|---|
-| ___ | $ ___ | ___ | $ ___ |
-| ___ | $ ___ | ___ | $ ___ |
-| ___ | $ ___ | ___ | $ ___ |
-| ___ | $ ___ | ___ | $ ___ |
-| ___ | $ ___ | ___ | $ ___ |
-
-- **M. Total of Column L**: $ ___
-- **N. Subtract line M from line K**: $ ___
+Check # | $ Amount | Check # | $ Amount
+___ | $ ___ | ___ | $ ___
+___ | $ ___ | ___ | $ ___
+___ | $ ___ | ___ | $ ___
+___ | $ ___ | ___ | $ ___
+___ | $ ___ | ___ | $ ___
+- **M. Total of Column L**: $ [blank]
+- **N. Subtract line M from line K**: $ [blank]
 
 The balances (Line "G" and Line "N" above) should agree. If not, recheck your entries from this statement and your check register. All deposits and credits are subject to final collection.
 
 <u>**The following pertains to accounts established for personal, family or household purposes only.**</u>
-For information regarding business and custodial accounts please refer to your account disclosure. Contact us if you have a specific question pertaining to your account.
+
+For information regarding business and custodial accounts please refer to your account disclosure. Contact us if you have a specific question pertaining to your account
 
 **In Case of Errors or Questions About Your Electronic Transfers**
 
-Direct inquiries to us at our address or telephone number printed on the front page of this statement if you think your statement or receipt is wrong or if you need more information about a transfer on the statement or receipt. We must hear from us no later than 60 days after we sent you the FIRST statement on which the error or problem appeared.
+Direct inquiries to us at our address or telephone number printed on the front page of this statement if you think your statement or receipt is wrong or if you need more information about a transfer on the statement or receipt. We must hear from you no later than 60 days after we sent you the FIRST statement on which the error or problem appeared.
 
 1. Tell us your name and account number (if any).
 2. Describe the error or the transfer you are unsure about, and explain as clearly as you can why you believe there is an error or why you need more information.
@@ -360,4 +354,4 @@ may have to pay the amount in question. While we investigate whether or not ther
 1. Multiplying each of the average balances by the number of days in the billing cycle (or if the daily rate varied during the cycle, by multiplying by the number of days the applicable rate was in effect).
 2. Multiplying each of the results by the applicable periodic rate, and adding these products together.
 
-<!-- doc_id=parse-01m7rtbh4s2mxrcwndmhr6sezz -->
+<!-- doc_id=parse-01mad4h9aah2yfxsjgknddctf8 -->

@@ -1,7 +1,6 @@
 # Craig's Design and Landscaping Services
 
-PROFIT AND LOSS COMPARISON
-
+**PROFIT AND LOSS COMPARISON**
 August 2017
 
 <table>
@@ -36,7 +35,7 @@ August 2017
 <tr><td>NET INCOME</td><td>$ -19.68</td><td>$112.92</td></tr>
 </table>
 
-[logo: DAVIS & HODGDON]
+[logo: DH DAVIS & HODGDON]
 
 Accrual Basis  Wednesday, October 25, 2017 12:20 PM GMT-7
 
@@ -47,6 +46,7 @@ Accrual Basis  Wednesday, October 25, 2017 12:20 PM GMT-7
 Craig's Design and Landscaping Services
 
 PROFIT AND LOSS
+
 January - August, 2017
 
 <table>
@@ -90,10 +90,10 @@ January - August, 2017
 <tr><td>NET INCOME</td><td>$184.49</td></tr>
 </table>
 
-[logo: DH DAVIS & HODGDON]
+[logo: DAVIS & HODGDON]
 
 Accrual Basis  Wednesday, October 25, 2017 12:21 PM GMT-7
 
 [logo: Champlain Valley SCORE]
 
-<!-- doc_id=parse-01m7rtfmn65r54k97kwd1dtgx6 -->
+<!-- doc_id=parse-01mad4kmb2134kbmc0rw7xmstx -->

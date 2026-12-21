@@ -68,9 +68,8 @@
       "occurrence": 0
     },
     {
-      "path": "signatures[0].signer_title",
-      "label": "Signer title",
-      "occurrence": 0
+      "path": "employee.employed_since",
+      "label": "Employed since"
     },
     {
       "path": "signatures[0].signature_date",
@@ -96,12 +95,21 @@
       "pages": 1,
       "service_tier": "standard",
       "parse_credits": 0.9,
-      "extract_credits": 1.1
+      "extract_credits": 1.2
     },
     {
       "parse_model": "dpt-3-verity-20261111",
       "extract_model": "extract-20261111",
       "path": "runs/dpt-3-verity-20261111/extract-20261111",
+      "pages": 1,
+      "service_tier": "standard",
+      "parse_credits": 0.3,
+      "extract_credits": 1.1
+    },
+    {
+      "parse_model": "dpt-3-verity-20261125",
+      "extract_model": "extract-20261111",
+      "path": "runs/dpt-3-verity-20261125/extract-20261111",
       "pages": 1,
       "service_tier": "standard",
       "parse_credits": 0.3,

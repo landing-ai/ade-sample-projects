@@ -5,7 +5,7 @@
       "date_of_issue": "2025-01-04",
       "document_number": "12345678",
       "issuing_country": "USA",
-      "state_issuing": "TX"
+      "state_issuing": "TEXAS"
     },
     "document_type": "Driver License",
     "personal_info": {
@@ -25,8 +25,8 @@
       "date_of_expiry": {
         "ranges": [
           {
-            "end": 214,
-            "start": 197
+            "end": 224,
+            "start": 200
           }
         ],
         "value": "2028-01-01"
@@ -34,8 +34,8 @@
       "date_of_issue": {
         "ranges": [
           {
-            "end": 195,
-            "start": 178
+            "end": 199,
+            "start": 175
           }
         ],
         "value": "2025-01-04"
@@ -43,8 +43,8 @@
       "document_number": {
         "ranges": [
           {
-            "end": 88,
-            "start": 80
+            "end": 51,
+            "start": 43
           }
         ],
         "value": "12345678"
@@ -61,18 +61,18 @@
       "state_issuing": {
         "ranges": [
           {
-            "end": 170,
-            "start": 168
+            "end": 7,
+            "start": 2
           }
         ],
-        "value": "TX"
+        "value": "TEXAS"
       }
     },
     "document_type": {
       "ranges": [
         {
-          "end": 31,
-          "start": 17
+          "end": 28,
+          "start": 14
         }
       ],
       "value": "Driver License"
@@ -81,8 +81,8 @@
       "date_of_birth": {
         "ranges": [
           {
-            "end": 115,
-            "start": 74
+            "end": 75,
+            "start": 52
           }
         ],
         "value": "1990-01-01"
@@ -90,8 +90,8 @@
       "eye_color": {
         "ranges": [
           {
-            "end": 308,
-            "start": 305
+            "end": 281,
+            "start": 278
           }
         ],
         "value": "BRO"
@@ -99,8 +99,8 @@
       "given_names": {
         "ranges": [
           {
-            "end": 133,
-            "start": 129
+            "end": 122,
+            "start": 118
           }
         ],
         "value": "JANE"
@@ -108,8 +108,8 @@
       "height": {
         "ranges": [
           {
-            "end": 295,
-            "start": 268
+            "end": 262,
+            "start": 241
           }
         ],
         "value": "5 feet 10 inches"
@@ -125,8 +125,8 @@
       "sex": {
         "ranges": [
           {
-            "end": 254,
-            "start": 253
+            "end": 240,
+            "start": 239
           }
         ],
         "value": "F"
@@ -134,8 +134,8 @@
       "surname": {
         "ranges": [
           {
-            "end": 125,
-            "start": 119
+            "end": 108,
+            "start": 102
           }
         ],
         "value": "SAMPLE"
@@ -146,22 +146,22 @@
       }
     }
   },
-  "markdown": "**TEXAS** USA\n\n**DRIVER LICENSE**\n\n★\n\nColonel Thomas F. Mott [signature]\n\n4d DL 12345678 3 DOB 01/01/1990 9 Class A\n\n1 SAMPLE\n\n2 JANE\n\n8 123 SAMPLE STREET\nSAMPLE CITY, TX 12345\n\n4a Iss 01/04/2025\n\n4b Exp 01/01/2028\n\n**COMMUNICATION IMPEDIMENT**\n\n15 Sex F 9a End NONE\n\n16 Hgt 5'-10'' 12 Rest NONE\n\n18 Eyes BRO\n\n5 DD 12345678901234567890\n\n[image: woman portrait]\n\n[image: Texas map with portrait]\n\nSAMPLE\n\n[logo: Texas star]\n\n[icon: heart]\n\nDONOR\n\n[logo: Disabled Veteran]\n\nJane Sample [signature]\n\nDISABLED VETERAN\n\n<!-- doc_id=parse-01m7rvs6080b4zgbkwdasf7br8 -->",
+  "markdown": "**TEXAS** USA DRIVER LICENSE\n\n- **4d DL**: 12345678\n- **3 DOB**: 01/01/1990\n- **9 Class**: A\n- **1**: SAMPLE\n- **2**: JANE\n- **8**: 123 SAMPLE STREET<br>SAMPLE CITY, TX 12345\n- **4a Iss**: 01/04/2025\n- **4b Exp**: 01/01/2028\n- **15 Sex**: F\n- **16 Hgt**: 5'-10''\n- **18 Eyes**: BRO\n- **5 DD**: 12345678901234567890\n- **9a End**: NONE\n- **12 Rest**: NONE\n\n[image: portrait photo of a woman]\n\n[signature]\n\nCOMMUNICATION IMPEDIMENT\n\n[logo: Donor heart symbol]\n\nDISABLED VETERAN\n\n[seal: Texas state seal]\n\n[logo: Texas state outline with 0 0 0 0 0 0 digits]\n\nSAMPLE\n\nColonel Truman F. Mott\n\nJane Sample\n\n<!-- doc_id=parse-01mad538sqzccpxgxcmrkyre38 -->",
   "metadata": {
-    "job_id": "extract-01m7rvsez0xad83vbv8nyntz78",
+    "job_id": "extract-01mad53eakee64xfjs7njaf45t",
     "version": null,
     "model_version": "extract-20261111",
-    "duration_ms": 135371,
-    "doc_id": "parse-01m7rvs6080b4zgbkwdasf7br8",
+    "duration_ms": 26377,
+    "doc_id": "parse-01mad538sqzccpxgxcmrkyre38",
     "credit_usage": 0.0,
     "billing": {
       "service_tier": "standard",
-      "total_credits": 0.5,
+      "total_credits": 0.6,
       "input_markdown_chars": null,
       "output_extraction_chars": null
     },
-    "input_markdown_chars": 563,
-    "output_extraction_chars": 383,
+    "input_markdown_chars": 648,
+    "output_extraction_chars": 386,
     "range_units": "unicode_codepoints",
     "openapi_spec": "https://api.ade.landing.ai/openapi.json",
     "filename": "inline_markdown.md",

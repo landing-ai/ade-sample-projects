@@ -1,0 +1,107 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 2,
+  "preview_pages": [
+    1,
+    2
+  ],
+  "fields": [
+    {
+      "path": "itin",
+      "label": "ITIN",
+      "value": "NNN-NN-NNNN",
+      "page": 1,
+      "box": {
+        "xmin": 0.57072,
+        "ymin": 0.34074,
+        "xmax": 0.68647,
+        "ymax": 0.35016
+      },
+      "range": {
+        "end": 1250,
+        "start": 1239
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "itin.png"
+    },
+    {
+      "path": "notice.notice_number",
+      "label": "Notice number",
+      "value": "CP565",
+      "page": 1,
+      "box": {
+        "xmin": 0.7722,
+        "ymin": 0.04983,
+        "xmax": 0.81709,
+        "ymax": 0.05968
+      },
+      "range": {
+        "end": 137,
+        "start": 132
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "notice-notice_number.png"
+    },
+    {
+      "path": "notice.notice_date",
+      "label": "Notice date",
+      "value": "January 26, 2017",
+      "page": 1,
+      "box": {
+        "xmin": 0.77209,
+        "ymin": 0.06565,
+        "xmax": 0.88624,
+        "ymax": 0.07731
+      },
+      "range": {
+        "end": 191,
+        "start": 175
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "notice-notice_date.png"
+    },
+    {
+      "path": "notice.case_reference_number",
+      "label": "Case reference number",
+      "value": "99999",
+      "page": 1,
+      "box": {
+        "xmin": 0.77223,
+        "ymin": 0.12321,
+        "xmax": 0.81336,
+        "ymax": 0.13294
+      },
+      "range": {
+        "end": 344,
+        "start": 339
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "notice-case_reference_number.png"
+    },
+    {
+      "path": "recipient.date_of_birth",
+      "label": "Date of birth",
+      "value": "January 20, 1990",
+      "page": 1,
+      "box": {
+        "xmin": 0.57104,
+        "ymin": 0.389,
+        "xmax": 0.69761,
+        "ymax": 0.40157
+      },
+      "range": {
+        "end": 1414,
+        "start": 1398
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "recipient-date_of_birth.png"
+    }
+  ]
+}

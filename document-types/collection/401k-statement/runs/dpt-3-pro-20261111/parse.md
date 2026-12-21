@@ -1,4 +1,4 @@
-[logo: Publix]
+[logo: Publix®]
 
 PO Box 990064
 Hartford, CT 06199
@@ -7,17 +7,21 @@ Hartford, CT 06199
 
 **At Your Service**
 
-[icon: computer monitor]  https://publix401k.voya.com
+[icon: computer monitor]
+https://publix401k.voya.com
 
-[icon: phone]  1-888-401k-PLN (1-888-401-5756)
+[icon: phone]
+1-888-401k-PLN (1-888-401-5756)
 
-Customer Service Associates are available Monday - Friday, 8 a.m. - 8 p.m EST. Call 1-877-671-3146 for TDD communication services.
+Customer Service Associates are available
+Monday - Friday, 8 a.m. - 8 p.m EST. Call
+1-877-671-3146 for TDD communication services.
 
 JANE Q SAMPLE
 100 MAIN ST
 ANYTOWN FL  00000
 
-## Important Information
+# Important Information
 
 **Please read this statement carefully. Any error must be reported within 30 days.**
 
@@ -44,18 +48,30 @@ January 1, 2023 - March 31, 2023
 <tr><td>Year-To-Date Personal Investment Performance (c)</td><td>9.48%</td></tr>
 </table>
 
-# **Participant Profile**
+## **Participant Profile**
 
 - **Status**: Active
 - **Payroll Location**: 0399
 - **Employee Number**: 0000006263727
 
-<figure type="CHART">PUBLIX SUPER MARKETS, INC. 401(K) SMART PLAN
+<figure type="CHART">
+PUBLIX SUPER MARKETS, INC. 401(K) SMART PLAN
 Account Balance History
-<table><tr><th>Period</th><th>Balance</th></tr><tr><td>2019</td><td>$2K</td></tr><tr><td>2020</td><td>$6K</td></tr><tr><td>2021</td><td>$10K</td></tr><tr><td>2022</td><td>$11K</td></tr><tr><td>01/01/2023 (Opening value)</td><td>$11K</td></tr><tr><td>03/31/2023 (Closing value)</td><td>$14K</td></tr></table>
 
+<table>
+<tr><td>2019</td><td>$2K</td></tr>
+<tr><td>2020</td><td>$6K</td></tr>
+<tr><td>2021</td><td>$10K</td></tr>
+<tr><td>2022</td><td>$11K</td></tr>
+<tr><td>01/01/2023</td><td>$11K</td></tr>
+<tr><td>03/31/2023</td><td>$14K</td></tr>
+</table>
 
-<description>Vertical bar chart titled Account Balance History with y-axis ticks at $0, $3,750, $7,500, $11,250, and $15,000. Four orange-red bars for year-end totals 2019 ($2K), 2020 ($6K), 2021 ($10K), and 2022 ($11K) increase from left to right, labeled above each bar and grouped under the caption Comparison of your previous year-end total values. Two yellow bars on the right show 01/01/2023 ($11K) and 03/31/2023 ($14K), grouped under the bold caption Opening value vs. closing value. Bars share a common baseline with thin axis lines.</description></figure>
+Comparison of your previous year-end total values
+Opening value vs. closing value
+
+<description>Bar chart. Bars for 2019-2022 are dark orange and represent previous year-end totals; the two yellow bars at 01/01/2023 and 03/31/2023 show opening and closing values. Values are printed on the bars, and the y-axis ticks run $0 to $15,000.</description>
+</figure>
 
 S-RMT-STMT-VIPSU1
 
@@ -73,9 +89,7 @@ PO Box 990064
 Hartford, CT 06199
 
 # 401(k) SMART Plan Statement
-
 January 1, 2023 - March 31, 2023
-
 JANE Q SAMPLE
 
 # Your Estimated Monthly Income in Retirement
@@ -105,7 +119,7 @@ The estimated monthly payments in this statement are based on how long you and a
 
 The estimated monthly payments in this statement are for illustrative purposes only; they are not a guarantee.
 
-The estimated monthly payments in this statement are based on prevailing market conditions and other assumptions required under federal regulations. If you decide to purchase an annuity, the actual payments you receive will depend on a number of factors and may vary substantially from the estimated monthly payments in this statement. For example, your actual age at retirement, your actual account balance (reflecting future investment gains and losses, contributions, distributions, and fees), and the market conditions at the time of purchase will affect your actual payment amounts. The estimated monthly payments in this statement are the same whether you are male or female. This is required for annuities payable from an employer s plan. However, the same amount paid for an annuity available outside of an employer s plan may provide a larger monthly payment for males than for females since females are expected to live longer.
+The estimated monthly payments in this statement are based on prevailing market conditions and other assumptions required under federal regulations. If you decide to purchase an annuity, the actual payments you receive will depend on a number of factors and may vary substantially from the estimated monthly payments in this statement. For example, your actual age at retirement, your actual account balance (reflecting future investment gains and losses, contributions, distributions, and fees), and the market conditions at the time of purchase will affect your actual payment amounts. The estimated monthly payments in this statement are the same whether you are male or female. This is required for annuities payable from an employer's plan. However, the same amount paid for an annuity available outside of an employer's plan may provide a larger monthly payment for males than for females since females are expected to live longer.
 
 Unlike Social Security payments, the estimated monthly payments in this statement do not increase each year with a cost-of-living adjustment. Therefore, as prices increase over time, the fixed monthly payments will buy fewer goods and services.
 
@@ -121,7 +135,7 @@ PLAN | INVEST | PROTECT
 
 <!-- PAGE BREAK -->
 
-[logo: Publix]®
+[logo: Publix]
 
 PO Box 990064
 Hartford, CT 06199
@@ -132,17 +146,33 @@ January 1, 2023 - March 31, 2023
 
 JANE Q SAMPLE
 
-<figure type="CHART">Your Asset Allocation & Balance By Fund
+<figure type="CHART">
+Your Asset Allocation & Balance By Fund
 
+<table>
+<tr><td>Investment Type/Fund Name</td><td>Measure</td><td>Units/Shares x</td><td>Price =</td><td>Market Value</td></tr>
+<tr><td>0% Short Term Investments</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Cash Component of Publix Stock</td><td>Units</td><td>3.4121</td><td>$15.900381</td><td>$54.25</td></tr>
+<tr><td>0% Bond Funds</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0% Balanced Funds</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>53% Stock Funds</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>State Street S&P 500 Index Fund</td><td>Units</td><td>25.2361</td><td>$100.166000</td><td>$2,527.80</td></tr>
+<tr><td>T. Rowe Price Blue Chip Growth T4 Class</td><td>Units</td><td>38.9615</td><td>$55.570000</td><td>$2,165.09</td></tr>
+<tr><td>State Street S&P MidCap Index</td><td>Units</td><td>126.6616</td><td>$19.924000</td><td>$2,523.60</td></tr>
+<tr><td>47% Employer Stock</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Publix Stock</td><td>Shares</td><td>438.4381</td><td>$14.550000</td><td>$6,379.28</td></tr>
+<tr><td>Total Fund Balances</td><td></td><td></td><td></td><td>$13,650.02</td></tr>
+</table>
 
+Values as of March 31, 2023
+Your current asset allocation based on your total closing balances within each asset type
 
-<description>Pie chart on the left showing asset allocation: Employer Stock 47% (light blue, bottom-left slice) and Stock Funds 53% (magenta, right slice). Caption text below: Values as of March 31, 2023. Your current asset allocation based on your total closing balances within each asset type.</description>
-
-<table><thead><tr><th>Investment Type/Fund Name</th><th>Measure</th><th>Units/Shares x</th><th>Price =</th><th>Market Value</th></tr></thead><tbody><tr><td>0% Short Term Investments</td><td></td><td></td><td></td><td></td></tr><tr><td>Cash Component of Publix Stock</td><td>Units</td><td>3.4121</td><td>$15.900381</td><td>$54.25</td></tr><tr><td>0% Bond Funds</td><td></td><td></td><td></td><td></td></tr><tr><td>0% Balanced Funds</td><td></td><td></td><td></td><td></td></tr><tr><td>53% Stock Funds</td><td></td><td></td><td></td><td></td></tr><tr><td>State Street S&amp;P 500 Index Fund</td><td>Units</td><td>25.2361</td><td>$100.166000</td><td>$2,527.80</td></tr><tr><td>T. Rowe Price Blue Chip Growth T4 Class</td><td>Units</td><td>38.9615</td><td>$55.570000</td><td>$2,165.09</td></tr><tr><td>State Street S&amp;P MidCap Index</td><td>Units</td><td>126.6616</td><td>$19.924000</td><td>$2,523.60</td></tr><tr><td>47% Employer Stock</td><td></td><td></td><td></td><td></td></tr><tr><td>Publix Stock</td><td>Shares</td><td>438.4381</td><td>$14.550000</td><td>$6,379.28</td></tr><tr><td>Total Fund Balances</td><td></td><td></td><td></td><td>$13,650.02</td></tr></tbody></table></figure>
+<description>Pie chart of asset allocation by investment type: magenta slice Stock Funds 53% (upper right), light blue slice Employer Stock 47% (left); Short Term Investments (orange), Bond Funds (yellow) and Balanced Funds (red-orange) are 0%. The table's rows are the printed grid, with the percentage printed before each type name.</description>
+</figure>
 
 To better understand what asset allocation means and which asset allocation may be appropriate for your circumstances, visit your plan's Web site at https://publix401k.voya.com or call 1-888-401k-PLN (1-888-401-5756).
 
-# An Important Message about Investing for Retirement and Diversification
+## An Important Message about Investing for Retirement and Diversification
 
 For plan years beginning after December 31, 2006, the Plan must allow you to elect to move any portion of your account that is invested in company stock from that investment into other investment alternatives under the Plan. This right extends to all of the company stock held under the Plan. Fund transfers involving the Publix stock portion of the Publix Stock Fund will be held in processing until the next valuation effective date, which is generally March 1, May 1, August 1 or November 1. In deciding whether to exercise this right, you will want to give careful consideration to the information below that describes the importance of diversification. All of the investment options under the Plan are available to you if you decide to diversify out of company stock.
 
@@ -185,7 +215,7 @@ Below are your current investment elections. Beginning January 1, 2020, the allo
 <tr><td>Pre-Tax Bonus</td><td>5%</td></tr>
 </table>
 
-**Your Investment Elections for Future Contributions**
+## Your Investment Elections for Future Contributions
 
 <table>
 <tr><td>Investment Name</td><td>Allocation %</td></tr>
@@ -218,7 +248,7 @@ According to the plan records, there were no fees deducted from your account dur
 # Your Contribution & Vesting Summary
 
 <table>
-<tr><td>Contribution Type</td><td>Current Period Contributions</td><td>Year-To-Date Contributions</td><td>Total Market Value as of 03/31/2023 <sup>x</sup></td><td>Vested Percent</td><td></td><td>= Vested Market Value as of 03/31/2023</td></tr>
+<tr><td>Contribution Type</td><td>Current Period Contributions</td><td>Year-To-Date Contributions</td><td>Total Market Value as of 03/31/2023 x</td><td>Vested Percent</td><td></td><td>= Vested Market Value as of 03/31/2023</td></tr>
 <tr><td>Associate Pretax</td><td>$542.08</td><td>$542.08</td><td>$11,110.92</td><td>100%</td><td></td><td>$11,110.92</td></tr>
 <tr><td>Company Match</td><td>$572.87</td><td>$572.87</td><td>$2,539.10</td><td>100%</td><td></td><td>$2,539.10</td></tr>
 <tr><td>Total</td><td>$1,114.95</td><td>$1,114.95</td><td>$13,650.02</td><td></td><td></td><td>$13,650.02</td></tr>
@@ -239,23 +269,21 @@ PLAN | INVEST | PROTECT
 
 <!-- PAGE BREAK -->
 
-[logo: Publix]
+[logo: Publix®]
 
 PO Box 990064
 Hartford, CT 06199
 
-# **401(k) SMART Plan Statement**
-
+# 401(k) SMART Plan Statement
 January 1, 2023 - March 31, 2023
-
 JANE Q SAMPLE
 
 *continued from previous page*
 
-## Statement Messages
+# Statement Messages
 
-(b) Debits include new loans, fees, and forfeitures, if applicable.
-(c) Personal Investment Performance (PIP) is a measurement of the performance of YOUR entire account for the time you were invested in the plan during the statement period. PIP is calculated based on the performance of your investments during that period, taking into account your activity among investments. This method of calculating performance is used by the financial services industry. Other methods of calculating your PIP may yield different results. Call 1-888-401k-PLN (1-888-401-5756) for more information on your Personal Investment Performance.
+**(b)** Debits include new loans, fees, and forfeitures, if applicable.
+**(c)** Personal Investment Performance (PIP) is a measurement of the performance of YOUR entire account for the time you were invested in the plan during the statement period. PIP is calculated based on the performance of your investments during that period, taking into account your activity among investments. This method of calculating performance is used by the financial services industry. Other methods of calculating your PIP may yield different results. Call 1-888-401k-PLN (1-888-401-5756) for more information on your Personal Investment Performance.
 
 To obtain a prospectus for any of the Mutual Funds offered, call 1-888-401k-PLN (1-888-401-5756), select option 4 from the Main menu and follow the prompts to request a prospectus. To reach a Customer Service Associate, press 0 at any time during your call.
 
@@ -263,9 +291,12 @@ This statement contains time sensitive financial information. Please review the 
 
 Withdrawals processed on the last business day of the year will be taxable in the following year.
 
-<figure type="ILLUSTRATION">Download the Voya Retire Mobile App Experience an easier, secure and convenient way to access and manage your retirement account all on the go with the Voya Retire mobile app. 
+<figure type="ILLUSTRATION">
+Download the Voya Retire Mobile App
+Experience an easier, secure and convenient way to access and manage your retirement account all on the go with the Voya Retire mobile app.
 
-<description>A circular graphic on the left with a bold orange ring border enclosing a black-and-orange QR code pattern. The center of the QR code has a white circle containing the orange word VOYA in capital letters. The three corner finder squares are visible in orange and black. To the right, the bold black heading reads Download the Voya Retire Mobile App, followed by regular black body text in a sans-serif font describing the app.</description></figure>
+<description>Illustration of a QR code inside an orange circle with the word "VOYA" printed in the centre of the code. It sits to the left of the promotional text.</description>
+</figure>
 
 S-RMT-STMT-VIPSU1
 
@@ -277,16 +308,13 @@ PLAN | INVEST | PROTECT
 
 <!-- PAGE BREAK -->
 
-**Publix Super Markets, Inc. 401(k) SMART Plan Investment Returns**
+Publix Super Markets, Inc. 401(k) SMART Plan Investment Returns
 
-<figure type="ILLUSTRATION">Publix
+[logo: Publix]
 
+*Historical Investment Performance*
 
-<description>A dark gray logo wordmark reading "Publix" with a small registered trademark symbol at the lower right, centered on a plain white background. The lowercase letters are bold, rounded sans-serif forms with the "P" having a rounded bowl and the letters evenly spaced.</description></figure>
-
-Historical Investment Performance
-
-*<u>Period Ending March 31, 2023</u>*
+***Period Ending March 31, 2023***
 
 <table>
 <tr><td></td><td></td><td></td><td></td><td></td><td colspan="4">**Annualized**</td></tr>
@@ -318,7 +346,7 @@ PublixQ123InvRes
 
 <!-- PAGE BREAK -->
 
-# News From Your Plan Sponsor
+# ***News From Your Plan Sponsor***
 
 **Annual Matching Contribution**
 
@@ -332,7 +360,7 @@ The Publix Board of Directors declared the following dividends on its common sto
 * a quarterly cash dividend of 9 cents per share paid Feb. 1, 2023, to stockholders of record as of the close of business on Jan. 13, 2023; and
 * a quarterly cash dividend of 10 cents per share payable May 1, 2023, to stockholders of record as of the close of business on Apr. 14, 2023.
 
-If you're invested in the Publix Stock Fund as of a dividend record date, the dividend on your Publix stock is initially invested in the cash component of the Publix Stock Fund and is used to purchase Publix stock on the next valuation effective date. Dividends are not subject to the 25% investment election limit on the Publix Stock Fund. Publix stock valuation effective dates are generally March 1, May 1, Aug. 1 and Nov. 1. You can transfer your dividend to another investment fund option(s) by initiating a fund transfer before 4 p.m. Eastern time on the business day prior to the next Publix stock valuation effective date. Visit the SMART plan's website from PASSport at publix.org or use the Voya Retire app. You also can call the Information Line at 1-888-401k-PLN (1-888-401-5756). Customer Service Associates are available to assist you Monday – Friday from 8 a.m. to 8 p.m. Eastern time (except on stock market holidays).
+If you're invested in the Publix Stock Fund as of a dividend record date, the dividend on your Publix stock is initially invested in the cash component of the Publix Stock Fund and is used to purchase Publix stock on the next valuation effective date. Dividends are not subject to the 25% investment election limit on the Publix Stock Fund. Publix stock valuation effective dates are generally March 1, May 1, Aug. 1 and Nov. 1. You can transfer your dividend to another investment fund option(s) by initiating a fund transfer before 4 p.m. Eastern time on the business day prior to the next Publix stock valuation effective date. Visit the SMART plan's website from PASSport at publix.org or use the Voya Retire app. You also can call the Information Line at 1-888-401k-PLN (1-888-401-5756). Customer Service Associates are available to assist you Monday - Friday from 8 a.m. to 8 p.m. Eastern time (except on stock market holidays).
 
 **Lifetime Income Disclosure Illustration**
 
@@ -344,4 +372,4 @@ The SMART plan's website, Voya Retire app and Information Line are expected to t
 
 Publix and Voya wish you and your family a happy, healthy and prosperous 2023!
 
-<!-- doc_id=parse-01m7rsytxtmegd67z46hg0nmec -->
+<!-- doc_id=parse-01mad4aagdynzvbss15t3af3ta -->

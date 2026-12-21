@@ -4,13 +4,18 @@ DEPARTMENT OF HIGHWAY SAFETY AND MOTOR VEHICLES
 SUBMIT THIS FORM TO YOUR LOCAL TAX COLLECTOR OFFICE
 **[www.flhsmv.gov/offices/](https://www.flhsmv.gov/offices/)**
 
-# SEPARATE ODOMETER DISCLOSURE STATEMENT AND ACKNOWLEDGMENT
+**SEPARATE ODOMETER DISCLOSURE STATEMENT AND ACKNOWLEDGMENT**
 
-<table>
-<tr><td colspan="6">VEHICLE DESCRIPTION</td></tr>
-<tr><td>Vehicle Identification Number<br>1HGFK5G51JEA04321</td><td>Year<br>2,018</td><td>Make<br>Honda</td><td>Color</td><td>Body<br>Sedan</td><td>Title Number</td></tr>
-<tr><td colspan="6">**ODOMETER DISCLOSURE STATEMENT**</td></tr>
-</table>
+# **VEHICLE DESCRIPTION**
+
+- **Vehicle Identification Number**: 1HGFK5G51JEA04321
+- **Year**: 2,018
+- **Make**: Honda
+- **Color**: [blank]
+- **Body**: Sedan
+- **Title Number**: [blank]
+
+## **ODOMETER DISCLOSURE STATEMENT**
 
 **WARNING:** **Federal and State law requires that you state the mileage in connection with an application for a Certificate of Title. Failure to complete or providing a false statement may result in fines and/or imprisonment.**
 
@@ -18,26 +23,27 @@ WE STATE THAT THIS - [x] 5 or - [ ] 6 DIGIT ODOMETER NOW READS 751,23 .XX (NO TE
 
 **CAUTION:** Read carefully before checking a box.
 
-- [x] 1. REFLECTS ACTUAL MILEAGE.
-- [ ] 2. IS IN EXCESS OF ITS MECHANICAL LIMITS. (EXCESS OF ITS MECHANICAL LIMITS APPLIES TO 5 DIGIT ODOMETERS)
-- [ ] 3. IS NOT THE ACTUAL MILEAGE. **WARNING – ODOMETER DISCREPANCY**
+  - [x] 1. REFLECTS ACTUAL MILEAGE.
+  - [ ] 2. IS IN EXCESS OF ITS MECHANICAL LIMITS.(EXCESS OF ITS MECHANICAL LIMITS APPLIES TO 5 DIGIT ODOMETERS)
+  - [ ] 3. IS NOT THE ACTUAL MILEAGE. **WARNING - ODOMETER DISCREPANCY**
 
 UNDER PENALTIES OF PERJURY, I DECLARE THAT I HAVE READ THE FOREGOING DOCUMENT AND THAT THE FACTS STATED IN IT ARE TRUE.
 
-<table>
-<tr><td>Seller’s Signature</td><td colspan="2">**Seller's Printed Name**<br>Jane Q Sample</td></tr>
-<tr><td colspan="3">**Seller's Street Address**<br>100 Main St</td></tr>
-<tr><td colspan="2">City State<br>Miami FL</td><td>Zip<br>33101</td></tr>
-</table>
+- **Seller's Signature**: [blank]
+- **Seller's Printed Name**: Jane Q Sample
+- **Seller's Street Address**: 100 Main St
+- **City**: Miami
+- **State**: FL
+- **Zip**: 33101
 
-<table>
-<tr><td>Buyer’s Signature</td><td colspan="2">**Buyer's Printed Name**<br>John Q Sample</td></tr>
-<tr><td colspan="3">**Buyer's Street Address** 200 Oak St</td></tr>
-<tr><td colspan="2">**City** State<br>Orlando FL</td><td>Zip<br>32801</td></tr>
-</table>
+- **Buyer's Signature**: [blank]
+- **Buyer's Printed Name**: John Q Sample
+- **Buyer's Street Address**: 200 Oak St
+- **City**: Orlando
+- **State**: FL
+- **Zip**: 32801
 
 **WHO IS AUTHORIZED TO COMPLETE THIS FORM?**
-
 ANY PERSON WHO IS BUYING OR SELLING A MOTOR VEHICLE AND WHO MUST MAKE OR ACKNOWLEDGE AN ODOMETER DISCLOSURE, IN ORDER TO COMPLY WITH STATE OR FEDERAL ODOMETER DISCLOSURE LAW.
 
 **WHEN SHOULD THIS FORM BE USED?**
@@ -62,4 +68,4 @@ Check your local phone book government pages or visit the following website for 
 
 HSMV 82993 (REV. 11/11)
 
-<!-- doc_id=parse-01m7ry61j8rjka71v2jhrw622h -->
+<!-- doc_id=parse-01mad637ad8pjn9fj3sp42pq6t -->

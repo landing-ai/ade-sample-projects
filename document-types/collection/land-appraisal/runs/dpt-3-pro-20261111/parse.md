@@ -2,15 +2,14 @@ Warren Land & Livestock, Inc.
 
 File No # ***REDACTED***
 
-## Uniform Agricultural Appraisal Report
-
-**Property Identification**
+# Uniform Agricultural Appraisal Report
 
 - **Owner/Occupant**: ***REDACTED***
 - **Property Address**: ***REDACTED***
 - **State/County**: MT / Powder River
 - **Property Location**: ***REDACTED***
-- **Highest & Best Use**: "As If" Vacant: Agriculture; "As Improved": Agriculture
+- **Highest & Best Use**: Agriculture "As If" Vacant
+- **Highest & Best Use**: Agriculture "As Improved"
 - **Zoning**: Agriculture
 - **Unit Type**:
   - [x] Economic Sized Unit
@@ -18,14 +17,15 @@ File No # ***REDACTED***
 - **FEMA Community #**: N/A
 - **FEMA Map #**: [blank]
 - **FEMA Zone/Date**: NA
-- **Legal Description**: See attached; SEC ***, TWP ***S, RNG ***E; Attached: [x]
+- **Legal Description**: See attached SEC ***  TWP ***S  RNG ***E  Attached [x]
 - **Purpose of Report**: Estate Planning
 - **Use/Intended User(s)**: Owner, Attorney and Accountants
 - **Rights Appraised**: Fee Simple
-- **Value Definition**: [blank]; Attached: [x]
+- **Value Definition**: [blank] Attached [x]
 - **Assignment**: Engagement Letter dated 01-14-15
 - **Report Type**: Appraisal Report (Standards Rule 2-2)
 - **Extent of Process/Scope of Work**: See Scope of Work Page.
+
 - **Total Deeded Acres**: 10,777.89
 - **Effective Unit Size**: 10,778.00
 - **Zip Code**: 59317
@@ -34,38 +34,45 @@ File No # ***REDACTED***
 - **Primary Land Type**: Grazing
 - **Primary Commodity**: Livestock
 
-<table>
-<tr><td rowspan="18">Appraisal Report Summary</td><td colspan="6">Summary of Facts and Conclusions</td></tr>
-<tr><td>Date of Inspection:</td><td colspan="2">01/22/15 Effective Date of Appraisal:</td><td colspan="3">01/22/15</td></tr>
-<tr><td>Value Indication -</td><td colspan="5">Cost Approach: ... $ 5,152,000</td></tr>
-<tr><td>-</td><td colspan="5">Income Approach: ... $ 5,132,000</td></tr>
-<tr><td colspan="6">- Sales Comparison Approach: ... $ 5,227,000</td></tr>
-<tr><td>Opinion of Value:</td><td colspan="5">(Estimated Marketing Time ___ 12 months ) ... $ 5,200,000</td></tr>
-<tr><td>Cost of Repairs:</td><td>$</td><td colspan="2">___ Cost of Additions: $ ___</td><td colspan="2"></td></tr>
-<tr><td>Allocation:</td><td></td><td>Land: $ 4,686,234</td><td>$ 435</td><td>/ Acre</td><td>( 90 %)</td></tr>
-<tr><td></td><td colspan="2">Land Improvements: $ ___</td><td>$</td><td>/ Acre</td><td>( 0 %)</td></tr>
-<tr><td colspan="3">Structural Improvement Contribution: **$** 513,766</td><td>$ 48</td><td>/</td><td>( 10 %)</td></tr>
-<tr><td colspan="3">Non-Realty Items: **$** ___</td><td>$ 0</td><td>/</td><td>( 0 %)</td></tr>
-<tr><td colspan="3">Leased Fee Value (Remaining term of encumbrance ___ ) $ ___</td><td>$</td><td>/</td><td>( 0 %)</td></tr>
-<tr><td colspan="3">Leasehold Value: ... **$**</td><td>$</td><td></td><td>( 0 %)</td></tr>
-<tr><td></td><td colspan="2">Overall Value:</td><td>$ 482</td><td>Acre</td><td>( 100 %)</td></tr>
-<tr><td colspan="2">**Income and Other Data Summary:**</td><td colspan="4">[x] Cash Rent<br>[ ] Share<br>[ ] Owner/Operator<br>[ ] FAMC Suppl. Attached</td></tr>
-<tr><td>Income Multiplier</td><td></td><td>)  Income Estimate:</td><td colspan="3">$ _____ 7.75 / _____ (unit)</td></tr>
-<tr><td>Expense Ratio</td><td>27.52 %</td><td>Expense Estimate:</td><td colspan="3">$ ______ 2.13 ______ / ______ (unit)</td></tr>
-<tr><td>Overall Cap Rate:</td><td>1.18 %</td><td>Net Property Income:</td><td colspan="3">$ 5.62 / (unit)</td></tr>
-</table>
+## Summary of Facts and Conclusions
 
-<table>
-<tr><td colspan="5">Area-Regional-Market Area Data and Trends:</td><td colspan="5">**Subject Property Rating:**</td></tr>
-<tr><td></td><td>Above Avg.</td><td>Avg.</td><td>Below Avg.</td><td>N/A</td><td></td><td>Above Avg.</td><td>Avg.</td><td>Below Avg.</td><td>N/A</td></tr>
-<tr><td>Value Trend</td><td>[ ]</td><td>[x]</td><td>[ ]</td><td>[ ]</td><td>Location</td><td></td><td>X</td><td></td><td></td></tr>
-<tr><td>Sales Activity Trend</td><td>[ ]</td><td>[x]</td><td>[ ]</td><td>[ ]</td><td>Soil Quality/Productivity</td><td></td><td>X</td><td></td><td></td></tr>
-<tr><td>Property Compatibility</td><td>[ ]</td><td>[x]</td><td>[ ]</td><td>[ ]</td><td>Improvement Rating</td><td>X</td><td></td><td></td><td></td></tr>
-<tr><td>Effective Purchase Power</td><td>[ ]</td><td>[x]</td><td>[ ]</td><td>[ ]</td><td>Compatibility</td><td></td><td>X</td><td></td><td></td></tr>
-<tr><td>Demand</td><td>[ ]</td><td>[x]</td><td>[ ]</td><td>[ ]</td><td>Rentability</td><td>X</td><td></td><td></td><td></td></tr>
-<tr><td>Development Potential</td><td>[ ]</td><td>[x]</td><td>[ ]</td><td>[ ]</td><td>Market Appeal</td><td>X</td><td></td><td></td><td></td></tr>
-<tr><td>Desirability</td><td>[ ]</td><td>[x]</td><td>[ ]</td><td>[ ]</td><td>Overall Property Rating</td><td></td><td>X</td><td></td><td></td></tr>
-</table>
+- **Date of Inspection**: 01/22/15
+- **Effective Date of Appraisal**: 01/22/15
+- **Value Indication**: 
+  - Cost Approach: $ 5,152,000
+  - Income Approach: $ 5,132,000
+  - Sales Comparison Approach: $ 5,227,000
+- **Opinion of Value**: (Estimated Marketing Time 12 months) $ 5,200,000
+- **Cost of Repairs**: $ [blank]
+- **Cost of Additions**: $ [blank]
+- **Allocation**:
+  - Land: $ 4,686,234 $ 435 / Acre (90 %)
+  - Land Improvements: $ [blank] $ [blank] / Acre (0 %)
+  - Structural Improvement Contribution: $ 513,766 $ 48 / [blank] (10 %)
+  - Non-Realty Items: $ [blank] $ 0 / [blank] (0 %)
+  - Leased Fee Value (Remaining term of encumbrance [blank]) $ [blank] $ [blank] / [blank] (0 %)
+  - Leasehold Value: $ [blank] $ [blank] / [blank] (0 %)
+  - Overall Value: $ 482 / Acre (100 %)
+- **Income and Other Data Summary**:
+  - [x] Cash Rent
+  - [ ] Share
+  - [ ] Owner/Operator
+  - [ ] FAMC Suppl. Attached
+- **Income Multiplier**: [blank] ( )
+- **Expense Ratio**: 27.52 %
+- **Overall Cap Rate**: 1.18 %
+- **Income Estimate**: $ 7.75 / [blank] (unit)
+- **Expense Estimate**: $ 2.13 / [blank] (unit)
+- **Net Property Income**: $ 5.62 / [blank] (unit)
+
+- **Area-Regional-Market Area Data and Trends**:
+  - **Value Trend**: 
+  - [ ] Above Avg.
+  - [x] Avg.
+  - [ ] Below Avg.
+  - [ ] N/A
+
+Need to structure properly.
 
 ©1998-2014 AgWare, Inc. All Rights Reserved.
 
@@ -77,11 +84,9 @@ UAAR®
 
 Warren Land & Livestock, Inc.
 
-UAAR®
+<u>UAAR®</u>
 
 - **File No #**: ***REDACTED***
-
-Sales Comparison Approach (1-5)
 
 <table>
 <tr><td rowspan="11">Sale Data</td><td>Sale Data</td><td>Subject</td><td>Sale #1 D155</td><td>Sale #2 D39</td><td>Sale #3 D659</td><td>Sale #4 D78</td><td>Sale #5 D558</td></tr>
@@ -97,7 +102,7 @@ Sales Comparison Approach (1-5)
 <tr><td>Expense Ratio</td><td></td><td>17.80</td><td>22.04</td><td>20.83</td><td>19.01</td><td>16.58</td></tr>
 <tr><td rowspan="25">Sale Comparison</td><td colspan="7">The Appraiser has cited sales of similar property to the subject and considered these in the market analysis. The description below includes a dollar adjustment reflecting market reaction to those items of significant variation between the subject and the sales documented. When significant items are superior to the property appraised, a negative adjustment is applied. If the item is inferior, a positive adjustment is applied. Thus, each sale is adjusted for the measurable dissimilarities and each sale producing a separate value indication. The indications from each sale are then reconciled into one indication of value for this approach.</td></tr>
 <tr><td>CEV Price/ Acres</td><td></td><td>414.07</td><td>456.61</td><td>474.78</td><td>469.33</td><td>487.76</td></tr>
-<tr><td colspan="7">**LAND AND IMPROVEMENT ADJUSTMENTS**</td></tr>
+<tr><td colspan="7">LAND AND IMPROVEMENT ADJUSTMENTS</td></tr>
 <tr><td>Land Adjustment</td><td></td><td>20.80</td><td>20.65</td><td>-12.02</td><td>-5.65</td><td>1.72</td></tr>
 <tr><td>Impvt. Adjustment</td><td></td><td>33.60</td><td>-8.60</td><td>12.58</td><td>37.73</td><td>11.85</td></tr>
 <tr><td>Adjusted Price</td><td></td><td>468.47</td><td>468.66</td><td>475.34</td><td>501.41</td><td>501.33</td></tr>
@@ -121,7 +126,7 @@ Sales Comparison Approach (1-5)
 <tr><td>ADJUSTED PRICE</td><td></td><td>472</td><td>481</td><td>489</td><td>517</td><td>523</td></tr>
 <tr><td colspan="7">**Analysis/Comments:** *(Discuss positive and negative aspects of each sale as they affect value)*<br>As mentioned in the Valuation Process, the Sales Comparison Approach to value as used in this report examines the sales of similar-type properties which are then analyzed and compared to subject for an indicated value. No sale in the immediate area was exactly comparable to the property being appraised, yet adequate sales data was available for a comparable relationship. Overall features of the subject property lend themselves to average to above average salablility and/or rent ability. The sales have been adjusted for land mix, improvements and time.<br><br>(continued)</td></tr>
 <tr><td rowspan="3"></td><td colspan="4">**Sales Comparison Approach Summary:**</td><td></td><td colspan="2"></td></tr>
-<tr><td colspan="2">Property Basis (Value Range):<br>Unit Basis: $ 485.00 /</td><td colspan="3">$ 304.00 to $ 448.00<br>Acre X 10,778 Acres = $ 5,227,330.00</td><td colspan="2">**Sales Comparison Indication:** **$** 5,227,000</td></tr>
+<tr><td colspan="2">Property Basis (Value Range):<br>Unit Basis: $ 485.00 /</td><td colspan="3">$ 304.00 to $ 448.00<br>Acre × 10,778 Acres = $ 5,227,330.00</td><td colspan="2">**Sales Comparison Indication:** <br>**$** 5,227,000</td></tr>
 <tr><td>Multiplier Basis:</td><td>$</td><td>X</td><td colspan="2">(multiple) = $</td><td></td><td></td></tr>
 </table>
 
@@ -133,11 +138,9 @@ Page 36 of 70
 
 Warren Land & Livestock, Inc.
 
-[logo: UAAR®]
+<u>UAAR®</u>
 
 - **File No #**: ***REDACTED***
-
-Sales Comparison Approach (6-10)
 
 <table>
 <tr><td rowspan="11">Sale Data</td><td>Sale Data</td><td>Subject</td><td>Sale #6 D472</td><td>Sale #7 D319</td><td>Sale #8 D113</td><td>Sale #9 D475</td><td>Sale #10 D62</td></tr>
@@ -158,9 +161,9 @@ Sales Comparison Approach (6-10)
 <tr><td>Impvt. Adjustment</td><td></td><td>9.71</td><td>32.76</td><td>23.32</td><td>2.06</td><td>47.59</td></tr>
 <tr><td>Adjusted Price</td><td></td><td>469.16</td><td>451.60</td><td>494.91</td><td>467.60</td><td>440.85</td></tr>
 <tr><td colspan="7">TIME ADJUSTMENTS</td></tr>
-<tr><td>[x] Yr. [ ] Mo.</td><td>Periods</td><td>1.75</td><td>2.42</td><td>2.59</td><td>3.92</td><td>3.17</td></tr>
-<tr><td>[ ] Smpl [x] Cmp.</td><td>Rate</td><td>3.00</td><td>3.00</td><td>3.00</td><td>3.00</td><td>3.00</td></tr>
-<tr><td>[x] Auto. [ ] Man.</td><td>Time Adjustment</td><td>24.91</td><td>33.49</td><td>39.38</td><td>57.44</td><td>43.31</td></tr>
+<tr><td>[x] Yr.<br>[ ] Mo.</td><td>Periods</td><td>1.75</td><td>2.42</td><td>2.59</td><td>3.92</td><td>3.17</td></tr>
+<tr><td>[ ] Smpl<br>[x] Cmp.</td><td>Rate</td><td>3.00</td><td>3.00</td><td>3.00</td><td>3.00</td><td>3.00</td></tr>
+<tr><td>[x] Auto.<br>[ ] Man.</td><td>Time Adjustment</td><td>24.91</td><td>33.49</td><td>39.38</td><td>57.44</td><td>43.31</td></tr>
 <tr><td></td><td>Time Adj. Price</td><td>494.07</td><td>485.09</td><td>534.29</td><td>525.04</td><td>484.16</td></tr>
 <tr><td colspan="7">**OTHER ADJUSTMENTS**</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
@@ -175,7 +178,7 @@ Sales Comparison Approach (6-10)
 <tr><td></td><td>Adjustment</td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Net Adjustments</td><td rowspan="2"></td><td>11</td><td>70</td><td>34</td><td>-101</td><td>94</td></tr>
 <tr><td>ADJUSTED PRICE</td><td>494</td><td>485</td><td>534</td><td>525</td><td>484</td></tr>
-<tr><td colspan="7">**Analysis/Comments:** *(Discuss positive and negative aspects of each sale as they affect value)*<br>A total of ten sales were evaluated for comparison to the subject. Each sale has components for comparison to the subject. The sales are considered to have similar location, land classification, topography and/or production as the subject. Sales #1, #2, and #3 occurred less than 12 months ago. Sales #4, #5, and #6 occurred less than two years ago. Sales #7, #8, #9 and #10 are older but representative of similar sized ranches in the subject area. It is reported by local brokers that the appreciation in this area has averaged about 3% annually over the last four years. The appreciation rate of 3% utilized in this report has been calculated according to the month of sale through the effective month of this report. All of the sales are considered to be similar ranch properties as the subject.<br><br>The sales are all located within a 75 mile radius of the subject property. The properties are situated in Powder River County (6 sales), Rosebud County (2 sales), Custer County (1 sale) and Big Horn County (1 sale). Five of the sales are located to the north; one sale is to the west; one sale is to the south, and three sales are located to the east. Please refer to the Comparable Sales Map. (continued)</td></tr>
+<tr><td colspan="7">**Analysis/Comments:** *(Discuss positive and negative aspects of each sale as they affect value)* A total of ten sales were evaluated for comparison to the subject. Each sale has components for comparison to the subject. The sales are considered to have similar location, land classification, topography and/or production as the subject. Sales #1, #2, and #3 occurred less than 12 months ago. Sales #4, #5, and #6 occurred less than two years ago. Sales #7, #8, #9 and #10 are older but representative of similar sized ranches in the subject area. It is reported by local brokers that the appreciation in this area has averaged about 3% annually over the last four years. The appreciation rate of 3% utilized in this report has been calculated according to the month of sale through the effective month of this report. All of the sales are considered to be similar ranch properties as the subject.<br>The sales are all located within a 75 mile radius of the subject property. The properties are situated in Powder River County (6 sales), Rosebud County (2 sales), Custer County (1 sale) and Big Horn County (1 sale). Five of the sales are located to the north; one sale is to the west; one sale is to the south, and three sales are located to the east. Please refer to the Comparable Sales Map. (continued)</td></tr>
 </table>
 
 ©1998-2014 AgWare, Inc. All Rights Reserved.
@@ -186,7 +189,7 @@ Page 37 of 70
 
 Warren Land & Livestock, Inc.
 
-UAAR®
+<u>UAAR®</u>
 
 - **File No #**: ***REDACTED***
 
@@ -194,7 +197,7 @@ UAAR®
 
 <table>
 <tr><td rowspan="13">Gross Income Estimate</td><td colspan="8">**Basis of Income Estimate:** Cash [x] Share [ ] Owner/Operator [ ] FAMC [ ] See Attached</td></tr>
-<tr><td rowspan="2">Income Source</td><td rowspan="2">Units</td><td rowspan="2">Unit<br>Measure</td><td rowspan="2">Stabilized Yield</td><td colspan="2">Total Production</td><td colspan="2">Cash/Share/Owner's Income</td></tr>
+<tr><td rowspan="2">Income Source</td><td rowspan="2">Units</td><td rowspan="2">Unit<br>Measure</td><td rowspan="2">Stabilized<br>Yield</td><td colspan="2">Total Production</td><td colspan="2">Cash/Share/Owner's Income</td></tr>
 <tr><td>Stabilized $/Unit</td><td>Gross Income</td><td>Share %</td><td>Income</td></tr>
 <tr><td>Hayland</td><td>880.00</td><td>Acre</td><td></td><td>$ 20.00</td><td>$ 17,600</td><td>100</td><td>$ 17,600</td></tr>
 <tr><td>Pasture</td><td>9,887.89</td><td>Acre</td><td></td><td>$ 6.00</td><td>$ 59,327</td><td>100</td><td>$ 59,327</td></tr>
@@ -203,17 +206,17 @@ UAAR®
 <tr><td></td><td></td><td></td><td></td><td>$</td><td>$</td><td></td><td>$</td></tr>
 <tr><td></td><td></td><td></td><td></td><td>$</td><td>$</td><td></td><td>$</td></tr>
 <tr><td></td><td></td><td></td><td></td><td>$</td><td>$</td><td></td><td>$</td></tr>
-<tr><td colspan="6">[x] X **Improvements Included in Land Rent** Rent: $ /mo., $ /yr</td><td></td><td>$</td></tr>
-<tr><td colspan="4"></td><td colspan="4">**Stabilized Gross Income = $** 83,559</td></tr>
+<tr><td colspan="6">[x] **Improvements Included in Land Rent** Rent: $ /mo., $ /yr</td><td></td><td>$</td></tr>
+<tr><td colspan="4"></td><td colspan="4">Stabilized Gross Income = $ 83,559</td></tr>
 <tr><td colspan="8">**Comments:** *(Typical area rental terms and conditions)* Agricultural properties can be leased on a shared basis or cash rent bases with variances depending upon the terms. Straight cash rental lease rates have been utilized herein. The cash rental rates for the various land classification have been estimated based upon market derived research and conversations with local operators. We believe these rates are reasonable and are typical for the area. The subject ranch has a good balance of hayland and pasture land. It is estimated that about 8% of the ranch's total carrying capacity comes from leased lands. Taxes are based upon Powder River County's 2014 tax year records. Management is estimated at 6% of gross income.</td></tr>
 </table>
 
 <table>
 <tr><td rowspan="8">Expenses</td><td>Expense Items:</td><td></td><td>Additional Expenses:</td><td>Additional Expenses:</td><td>Additional Expenses:</td></tr>
-<tr><td>Real Estate Tax $</td><td>8,744</td><td>$</td><td>_____________ $</td><td>_____________ $</td></tr>
-<tr><td>Insurance $</td><td>1,496</td><td>$</td><td>_____________ $</td><td>_____________ $</td></tr>
-<tr><td>Maintenance $</td><td>7,200</td><td>$</td><td>_____________ $</td><td>_____________ $</td></tr>
-<tr><td>Management $</td><td>5,013</td><td>$</td><td>_____________ $</td><td>_____________ $</td></tr>
+<tr><td>Real Estate Tax $</td><td>8,744</td><td>$</td><td>_____ $</td><td>_____ $</td></tr>
+<tr><td>Insurance $</td><td>1,496</td><td>$</td><td>_____ $</td><td>_____ $</td></tr>
+<tr><td>Maintenance $</td><td>7,200</td><td>$</td><td>_____ $</td><td>_____ $</td></tr>
+<tr><td>Management $</td><td>5,013</td><td>$</td><td>_____ $</td><td>_____ $</td></tr>
 <tr><td>Public Lease $</td><td>543</td><td>$</td><td></td><td></td></tr>
 <tr><td>$</td><td></td><td>$</td><td rowspan="2">Total Expenses = $</td><td rowspan="2">6 22,996 ( 27.52 %)</td></tr>
 <tr><td>$</td><td></td><td>$</td></tr>
@@ -232,18 +235,14 @@ UAAR®
 
 **Analysis/Comments:** Seven sales were analyzed for the value based on the Income Approach. These sales indicate a market derived cap rate ranging from 1.02% to 1.62%. Sale D78 exhibits recreational values on the pasture and reflects the highest cap rate herein. Recreational influences can skew this approach to value, and minor changes in cap rates can have a significant affect on value. The remaining six sales represent a melded cap rate of 1.18% which was used herein to estimate the final value of the subject property based on the Income Approach. This resulted in a total land value of $5,132,000. This approach is considered the least reliable approach to value and was given the least consideration in the final analysis of value.
 
-<table>
-<tr><td colspan="2">Total Deeded Acres: 10,777.89</td><td></td><td></td></tr>
-<tr><td>Gross Income:</td><td>$ 83,559 = $</td><td>7.75 /</td><td>Acre</td></tr>
-<tr><td>Expenses:</td><td>( $ 22,996 ) = $</td><td>2.13 /</td><td>Acre</td></tr>
-<tr><td>Net Income:</td><td>$ 60,563 = $</td><td>5.62 /</td><td>Acre</td></tr>
-</table>
+- **Total Deeded Acres**: 10,777.89
+- **Gross Income**: $ 83,559 = $ 7.75 / Acre
+- **Expenses**: ( $ 22,996 ) = $ 2.13 / Acre
+- **Net Income**: $ 60,563 = $ 5.62 / Acre
 
-<table>
-<tr><td colspan="3">Net Income / Cap Rate = Indicated Value</td></tr>
-<tr><td>$ 60,563 /</td><td>1.1800</td><td>% = $ 5,132,458</td></tr>
-<tr><td colspan="2">Income Approach Indication =</td><td>$ 5,132,000</td></tr>
-</table>
+Net Income / Cap Rate = Indicated Value
+$ 60,563 / 1.1800 % = $ 5,132,458
+**Income Approach Indication = $** 5,132,000
 
 ©1998-2014 AgWare, Inc. All Rights Reserved.
 
@@ -253,39 +252,36 @@ Page 39 of 70
 
 Warren Land & Livestock, Inc.
 
-[logo: UAAR®]
+<u>UAAR®</u>
 
 File No # ***REDACTED***
 
 <table>
-<tr><td colspan="3">Reconciliation and Opinion of Value</td></tr>
-<tr><td rowspan="3">Summary</td><td>Cost Approach</td><td>$ 5,152,000</td></tr>
-<tr><td>Income Approach</td><td>$ 5,132,000</td></tr>
-<tr><td>Sales Comparison Approach</td><td>$ 5,227,000</td></tr>
+<tr><td colspan="3">**Reconciliation and Opinion of Value**</td></tr>
+<tr><td rowspan="3">Summary</td><td>Cost Approach ......</td><td>$ 5,152,000</td></tr>
+<tr><td>Income Approach ......</td><td>$ 5,132,000</td></tr>
+<tr><td>Sales Comparison Approach ......</td><td>$ 5,227,000</td></tr>
 </table>
 
 **Analysis of Each Approach and Opinion of Value:** The primary approaches to value that were used in the analysis of value of the subject property were the Cost Approach and the Sales Comparison Approach. The Income Approach was given the lease consideration in valuation. The Cost Approach is based on the premise that the informed purchaser will pay no more for a property than the cost of construction of an equally desirable substitute with equal utility, less applicable depreciation. The land value within the Cost Approach has been estimated by comparison of the ten comparable sales herein, which are considered to provide reliable comparisons in various degrees. The contributory value of the improvements is approximately 10% of the overall value. Construction costs and depreciation of the buildings were derived from Marshall Swift Building Cost Guide. Physical deterioration, functional obsolescence and external obsolescence were established by the appraiser's general knowledge and by limited market support.
 
-The Sales Comparison Approach herein analyzes comparable sales of similar-type properties. These sales require various adjustments as mentioned in the correlation of comparable sales. No paired sales could be selected for adjustments made, yet relationships for adjustments shown are supported to a lesser degree.
+**Correlation** The Sales Comparison Approach herein analyzes comparable sales of similar-type properties. These sales require various adjustments as mentioned in the correlation of comparable sales. No paired sales could be selected for adjustments made, yet relationships for adjustments shown are supported to a lesser degree.
 
 The Income Approach is the conversion of economic benefits into value and is based primarily on the property's productive capacity, requiring measurement of the property's income stream. We have placed less emphasis on this approach in determining an estimate of value for the subject property as it has less relevance to value in the current subject market which is seeing influence from recreationalists and hobby ranchers.
 
 In summary, based primarily on the Sales Comparison Approach and the Cost Approach, a final value of $5,200,000 has been concluded for the ***REDACTED*** Ranch property as of January 22, 2015.
 
-- **Opinion Of Value -** (*Estimated Marketing Time* 12 *months, see attached*): $ 5,200,000
-  - **Cost of Repairs**: $ [blank]
-  - **Cost of Additions**: $ [blank]
-
-**Allocation:** (*Total Deeded Units:* 10,777.89 )
-- **Land**: $ 4,686,234 $ 435 / Acre ( 90 %)
+- **Opinion Of Value -** *(Estimated Marketing Time* 12 *months, see attached)* $ 5,200,000
+- **Cost of Repairs**: $ [blank]
+- **Cost of Additions**: $ [blank]
+- **Allocation:** *(Total Deeded Units:* 10,777.89 *)* Land: $ 4,686,234 $ 435 / Acre ( 90 %)
 - **Land Improvements**: $ [blank] $ [blank] / Acre ( 0 %)
 - **Structural Improvement Contribution**: $ 513,766 $ 48 / ( 10 %)
-
-**Value Estimate of Non-Realty Items:**
-- **Value of Personal Property** (*local market basis*): $ [blank]
+- **Value Estimate of Non-Realty Items:**
+- **Value of Personal Property** *(local market basis)*: $ [blank]
 - **Value of Other Non-Realty Interests**: $ [blank]
-- **Non-Realty Items**: $ [blank] $ 0 / ( 0 %)
-- **Leased Fee Value** (*Remaining Term of Encumbrance* ): $ [blank] $ [blank] / ( 0 %)
+- **Non-Realty Items**: $ 0 / ( 0 %)
+- **Leased Fee Value** *(Remaining Term of Encumbrance* ): $ [blank] $ [blank] / ( 0 %)
 - **Leasehold Value**: $ [blank] $ [blank] / ( 0 %)
 - **Overall Value**: $ 5,200,000 $ 482 / Acre ( 100 %)
 
@@ -293,4 +289,4 @@ In summary, based primarily on the Sales Comparison Approach and the Cost Approa
 
 Page 40 of 70
 
-<!-- doc_id=parse-01m7rxkww2r5kdhtbej16s1rbq -->
+<!-- doc_id=parse-01mad5tfywp09cy3d6mxsrqxv2 -->

@@ -1,0 +1,109 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 3,
+  "page_count": 6,
+  "preview_pages": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "fields": [
+    {
+      "path": "vehicles[0].vin",
+      "label": "VIN",
+      "value": "3FA6P0HD2FR401300",
+      "page": 3,
+      "box": {
+        "xmin": 0.20451,
+        "ymin": 0.15416,
+        "xmax": 0.3439,
+        "ymax": 0.16336
+      },
+      "range": {
+        "end": 5242,
+        "start": 5225
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "vehicles-0-vin.png"
+    },
+    {
+      "path": "coverages[1].coverage",
+      "label": "Coverage",
+      "value": "Personal Injury Protection",
+      "page": 3,
+      "box": {
+        "xmin": 0.17689,
+        "ymin": 0.28349,
+        "xmax": 0.31437,
+        "ymax": 0.29612
+      },
+      "range": {
+        "end": 5707,
+        "start": 5681
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "coverages-1-coverage.png"
+    },
+    {
+      "path": "coverages[1].deductible",
+      "label": "Deductible",
+      "value": 8000,
+      "page": 3,
+      "box": {
+        "xmin": 0.78171,
+        "ymin": 0.28368,
+        "xmax": 0.82248,
+        "ymax": 0.29518
+      },
+      "range": {
+        "end": 5758,
+        "start": 5752
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "coverages-1-deductible.png"
+    },
+    {
+      "path": "coverages[1].premium",
+      "label": "Coverage premium",
+      "value": 129,
+      "page": 3,
+      "box": {
+        "xmin": 0.90015,
+        "ymin": 0.28386,
+        "xmax": 0.92112,
+        "ymax": 0.29416
+      },
+      "range": {
+        "end": 5770,
+        "start": 5767
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "coverages-1-premium.png"
+    },
+    {
+      "path": "total_12_month_premium",
+      "label": "Total 12-month premium",
+      "value": 3559,
+      "page": 3,
+      "box": {
+        "xmin": 0.85571,
+        "ymin": 0.41544,
+        "xmax": 0.92125,
+        "ymax": 0.42684
+      },
+      "range": {
+        "end": 6535,
+        "start": 6526
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "total_12_month_premium.png"
+    }
+  ]
+}

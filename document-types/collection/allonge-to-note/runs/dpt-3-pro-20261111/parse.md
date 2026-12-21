@@ -13,13 +13,16 @@ ALLONGE TO NOTE
 
 WITHOUT RECOURSE: PennyMac Corp.
 
-<figure type="ILLUSTRATION">BY ________ TITLE: Kateryna Kolysnichenko, Authorized Representative 
+<figure type="ILLUSTRATION">
+BY
+TITLE: Kateryna Kolysnichenko, Authorized Representative
 
-<description>A large handwritten cursive signature in black ink, with a long looping stroke that starts at the top right, sweeps down the left side in a wide arc, and curves back at the bottom. A horizontal signature line sits above the printed text, with the signature crossing over the line near its middle.</description></figure>
+<description>Signature block. A large handwritten signature sits above the blank line after "BY", overlapping the line and extending well below the text.</description>
+</figure>
 
-EXHIBIT 1 (handwritten over a line)
-PAGE 4 OF 5
+- **EXHIBIT**: 1
+- **PAGE**: 4 OF 5
 
-¦
+¡¡
 
-<!-- doc_id=parse-01m7rsytm7vkemty6c4yb998xd -->
+<!-- doc_id=parse-01mad4aa3mhfq53qjt54kfxe28 -->

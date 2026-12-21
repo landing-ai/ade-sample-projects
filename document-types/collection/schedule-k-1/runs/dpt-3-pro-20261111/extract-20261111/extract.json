@@ -51,21 +51,21 @@
       "net_short_term_capital_gain": null,
       "ordinary_business_income": 8068141,
       "ordinary_dividends": null,
-      "other_income": [],
+      "other_income": null,
       "other_net_rental_income": null,
       "qualified_dividends": null,
       "royalties": null,
       "total_guaranteed_payments": null
     },
     "partner": {
-      "address": "PO BOX 99 & BIRCH BRANCH ST, JOHNS, NFLD, CANADA, A1C5N5",
+      "address": "PO BOX 99 & BIRCH BRANCH ST JOHNS, NFLD, CANADA, A1C5N5",
       "capital_account": {
         "beginning": 4488892,
         "contributed": null,
         "current_year_net_income": null,
         "ending": 9118401,
         "other_increase_decrease": 12143540,
-        "withdrawals_and_distributions": 7514031
+        "withdrawals_and_distributions": -7514031
       },
       "contributed_property_with_builtin_gain": false,
       "domestic_or_foreign": "foreign",
@@ -92,7 +92,7 @@
       "tin": "000-00-0022"
     },
     "partnership": {
-      "address": "631 N MCKINLEY DRIVE, RENO NV 89510",
+      "address": "631 N MCKINLEY DRIVE RENO NV 89510",
       "ein": "00-2000001",
       "irs_center": "EFILE",
       "name": "SAM STARLING LLP",
@@ -106,8 +106,8 @@
     "amended_k1": {
       "ranges": [
         {
-          "end": 3788,
-          "start": 3771
+          "end": 2710,
+          "start": 2679
         }
       ],
       "value": false
@@ -118,8 +118,8 @@
           "amount": {
             "ranges": [
               {
-                "end": 4584,
-                "start": 4539
+                "end": 3840,
+                "start": 3786
               }
             ],
             "value": 19946
@@ -127,8 +127,8 @@
           "code": {
             "ranges": [
               {
-                "end": 4530,
-                "start": 4529
+                "end": 3797,
+                "start": 3796
               }
             ],
             "value": "A"
@@ -140,8 +140,8 @@
           "amount": {
             "ranges": [
               {
-                "end": 4249,
-                "start": 4233
+                "end": 3735,
+                "start": 3710
               }
             ],
             "value": 3560
@@ -149,8 +149,8 @@
           "code": {
             "ranges": [
               {
-                "end": 4224,
-                "start": 4223
+                "end": 3729,
+                "start": 3728
               }
             ],
             "value": "P"
@@ -162,8 +162,8 @@
           "amount": {
             "ranges": [
               {
-                "end": 4963,
-                "start": 4849
+                "end": 3940,
+                "start": 3905
               }
             ],
             "value": 7514031
@@ -171,8 +171,8 @@
           "code": {
             "ranges": [
               {
-                "end": 4813,
-                "start": 4812
+                "end": 3930,
+                "start": 3929
               }
             ],
             "value": "A"
@@ -186,8 +186,8 @@
       "multiple_activities_at_risk": {
         "ranges": [
           {
-            "end": 5867,
-            "start": 5752
+            "end": 4076,
+            "start": 4026
           }
         ],
         "value": false
@@ -195,8 +195,8 @@
       "multiple_activities_passive": {
         "ranges": [
           {
-            "end": 5867,
-            "start": 5752
+            "end": 4136,
+            "start": 4077
           }
         ],
         "value": false
@@ -207,8 +207,8 @@
           "amount": {
             "ranges": [
               {
-                "end": 4963,
-                "start": 4849
+                "end": 3976,
+                "start": 3941
               }
             ],
             "value": 9265
@@ -216,8 +216,8 @@
           "code": {
             "ranges": [
               {
-                "end": 4813,
-                "start": 4812
+                "end": 3964,
+                "start": 3963
               }
             ],
             "value": "A"
@@ -227,8 +227,8 @@
       "schedule_k3_attached": {
         "ranges": [
           {
-            "end": 4459,
-            "start": 4410
+            "end": 3785,
+            "start": 3736
           }
         ],
         "value": false
@@ -243,8 +243,8 @@
           "amount": {
             "ranges": [
               {
-                "end": 4963,
-                "start": 4849
+                "end": 3904,
+                "start": 3841
               }
             ],
             "value": 77513
@@ -252,8 +252,8 @@
           "code": {
             "ranges": [
               {
-                "end": 4798,
-                "start": 4797
+                "end": 3865,
+                "start": 3864
               }
             ],
             "value": "C"
@@ -264,8 +264,8 @@
     "final_k1": {
       "ranges": [
         {
-          "end": 3770,
-          "start": 3755
+          "end": 2710,
+          "start": 2679
         }
       ],
       "value": false
@@ -282,8 +282,8 @@
       "interest_income": {
         "ranges": [
           {
-            "end": 4637,
-            "start": 4613
+            "end": 3156,
+            "start": 3126
           }
         ],
         "value": 9265
@@ -295,8 +295,8 @@
       "net_rental_real_estate_income": {
         "ranges": [
           {
-            "end": 4131,
-            "start": 4085
+            "end": 2932,
+            "start": 2880
           }
         ],
         "value": 20300
@@ -312,8 +312,8 @@
       "ordinary_business_income": {
         "ranges": [
           {
-            "end": 4005,
-            "start": 3961
+            "end": 2879,
+            "start": 2829
           }
         ],
         "value": 8068141
@@ -322,7 +322,10 @@
         "ranges": null,
         "value": null
       },
-      "other_income": [],
+      "other_income": {
+        "ranges": null,
+        "value": null
+      },
       "other_net_rental_income": {
         "ranges": null,
         "value": null
@@ -344,18 +347,22 @@
       "address": {
         "ranges": [
           {
-            "end": 1034,
-            "start": 866
+            "end": 928,
+            "start": 901
+          },
+          {
+            "end": 956,
+            "start": 929
           }
         ],
-        "value": "PO BOX 99 & BIRCH BRANCH ST, JOHNS, NFLD, CANADA, A1C5N5"
+        "value": "PO BOX 99 & BIRCH BRANCH ST JOHNS, NFLD, CANADA, A1C5N5"
       },
       "capital_account": {
         "beginning": {
           "ranges": [
             {
-              "end": 2697,
-              "start": 2688
+              "end": 2157,
+              "start": 2115
             }
           ],
           "value": 4488892
@@ -371,8 +378,8 @@
         "ending": {
           "ranges": [
             {
-              "end": 3243,
-              "start": 3234
+              "end": 2408,
+              "start": 2369
             }
           ],
           "value": 9118401
@@ -380,8 +387,8 @@
         "other_increase_decrease": {
           "ranges": [
             {
-              "end": 3018,
-              "start": 3008
+              "end": 2319,
+              "start": 2255
             }
           ],
           "value": 12143540
@@ -389,18 +396,22 @@
         "withdrawals_and_distributions": {
           "ranges": [
             {
-              "end": 3137,
-              "start": 3116
+              "end": 2368,
+              "start": 2320
             }
           ],
-          "value": 7514031
+          "value": -7514031
         }
       },
       "contributed_property_with_builtin_gain": {
         "ranges": [
           {
-            "end": 3393,
-            "start": 3376
+            "end": 2505,
+            "start": 2495
+          },
+          {
+            "end": 2482,
+            "start": 2410
           }
         ],
         "value": false
@@ -408,8 +419,8 @@
       "domestic_or_foreign": {
         "ranges": [
           {
-            "end": 1204,
-            "start": 1197
+            "end": 1106,
+            "start": 1099
           }
         ],
         "value": "foreign"
@@ -417,8 +428,8 @@
       "entity_type": {
         "ranges": [
           {
-            "end": 1417,
-            "start": 1407
+            "end": 1266,
+            "start": 1256
           }
         ],
         "value": "INDIVIDUAL"
@@ -431,8 +442,8 @@
         "nonrecourse_ending": {
           "ranges": [
             {
-              "end": 2079,
-              "start": 2046
+              "end": 1740,
+              "start": 1692
             }
           ],
           "value": 1100000
@@ -457,8 +468,8 @@
       "name": {
         "ranges": [
           {
-            "end": 968,
-            "start": 956
+            "end": 900,
+            "start": 888
           }
         ],
         "value": "SAM STARLING"
@@ -466,8 +477,8 @@
       "partner_type": {
         "ranges": [
           {
-            "end": 1305,
-            "start": 1087
+            "end": 1055,
+            "start": 1012
           }
         ],
         "value": "limited_partner_or_other_llc_member"
@@ -475,8 +486,8 @@
       "retirement_plan": {
         "ranges": [
           {
-            "end": 1614,
-            "start": 1370
+            "end": 1351,
+            "start": 1268
           }
         ],
         "value": false
@@ -485,8 +496,8 @@
         "capital_beginning": {
           "ranges": [
             {
-              "end": 1746,
-              "start": 1744
+              "end": 1529,
+              "start": 1527
             }
           ],
           "value": 10
@@ -494,8 +505,8 @@
         "capital_ending": {
           "ranges": [
             {
-              "end": 1768,
-              "start": 1766
+              "end": 1529,
+              "start": 1527
             }
           ],
           "value": 10
@@ -503,8 +514,8 @@
         "loss_beginning": {
           "ranges": [
             {
-              "end": 1676,
-              "start": 1674
+              "end": 1488,
+              "start": 1486
             }
           ],
           "value": 10
@@ -512,8 +523,8 @@
         "loss_ending": {
           "ranges": [
             {
-              "end": 1698,
-              "start": 1696
+              "end": 1488,
+              "start": 1486
             }
           ],
           "value": 10
@@ -521,8 +532,8 @@
         "profit_beginning": {
           "ranges": [
             {
-              "end": 1605,
-              "start": 1603
+              "end": 1450,
+              "start": 1448
             }
           ],
           "value": 10
@@ -530,8 +541,8 @@
         "profit_ending": {
           "ranges": [
             {
-              "end": 1605,
-              "start": 1603
+              "end": 1450,
+              "start": 1448
             }
           ],
           "value": 10
@@ -540,8 +551,8 @@
       "tin": {
         "ranges": [
           {
-            "end": 835,
-            "start": 824
+            "end": 792,
+            "start": 781
           }
         ],
         "value": "000-00-0022"
@@ -551,17 +562,25 @@
       "address": {
         "ranges": [
           {
-            "end": 513,
-            "start": 389
+            "end": 485,
+            "start": 405
+          },
+          {
+            "end": 506,
+            "start": 486
+          },
+          {
+            "end": 520,
+            "start": 507
           }
         ],
-        "value": "631 N MCKINLEY DRIVE, RENO NV 89510"
+        "value": "631 N MCKINLEY DRIVE RENO NV 89510"
       },
       "ein": {
         "ranges": [
           {
-            "end": 387,
-            "start": 377
+            "end": 404,
+            "start": 394
           }
         ],
         "value": "00-2000001"
@@ -569,8 +588,8 @@
       "irs_center": {
         "ranges": [
           {
-            "end": 572,
-            "start": 567
+            "end": 577,
+            "start": 572
           }
         ],
         "value": "EFILE"
@@ -578,8 +597,8 @@
       "name": {
         "ranges": [
           {
-            "end": 472,
-            "start": 456
+            "end": 485,
+            "start": 469
           }
         ],
         "value": "SAM STARLING LLP"
@@ -587,8 +606,8 @@
       "publicly_traded": {
         "ranges": [
           {
-            "end": 632,
-            "start": 574
+            "end": 646,
+            "start": 586
           }
         ],
         "value": false
@@ -597,8 +616,8 @@
     "tax_period_beginning": {
       "ranges": [
         {
-          "end": 176,
-          "start": 133
+          "end": 189,
+          "start": 143
         }
       ],
       "value": "01/01/2025"
@@ -606,8 +625,8 @@
     "tax_period_ending": {
       "ranges": [
         {
-          "end": 176,
-          "start": 133
+          "end": 189,
+          "start": 143
         }
       ],
       "value": "12/31/2025"
@@ -615,39 +634,40 @@
     "tax_year": {
       "ranges": [
         {
-          "end": 85,
-          "start": 81
-        },
-        {
-          "end": 176,
-          "start": 133
+          "end": 4356,
+          "start": 4352
         }
       ],
       "value": "2025"
     }
   },
-  "markdown": "# Schedule K-1 (Form 1065)\n\nDepartment of the Treasury\nInternal Revenue Service\n\n2025\n\nService\n\nFor calendar year 2025, or tax year\n\nending 01 / 01 / 2025 ending 12 / 31 / 2025\n\n# Partner's Share of Income, Deductions, Credits, etc. See separa\n\n**See separate instructions.**\n\n**Part I Information About the Partnership**\n\n- **A**: Partnership's employer identification number\n00-2000001\n\n- **B**: Partnership's name, address, city, state, and ZIP code<br>SAM STARLING LLP<br>631 N MCKINLEY DRIVE<br>RENO NV 89510\n\n- **C**: IRS center where partnership filed return: EFILE\n\n- [ ] Check if this is a publicly traded partnership (PTP)\n\n<table>\n<tr><td colspan=\"5\">Part II Information About the Partner</td></tr>\n<tr><td>E</td><td colspan=\"4\">Partner's SSN or TIN (Do not use TIN of a disregarded entity. See instructions.)<br>000-00-0022</td></tr>\n<tr><td colspan=\"5\">F Name, address, city, state, and ZIP code for partner entered in E. See instructions.<br>SAM STARLING<br>PO BOX 99 &amp; BIRCH BRANCH ST<br>JOHNS, NFLD, CANADA, A1C5N5</td></tr>\n<tr><td>G<br>H1<br>H2</td><td colspan=\"4\">[ ] General partner or LLC member-manager [x] Limited partner or other LLC member<br>[ ] Domestic partner [x] Foreign partner<br>[ ] If the partner is a disregarded entity (DE), enter the partner's:<br>TIN ___ Name ___</td></tr>\n<tr><td>I1<br>I2<br>J</td><td rowspan=\"2\" colspan=\"4\">What type of entity is this partner? INDIVIDUAL<br>If this partner is a retirement plan (IRA/SEP/Keogh/etc.), check here . [ ]<br>Partner's share of profit, loss, and capital (see instructions):<br>**Beginning** **Ending**<br>Profit 10 % | 10 %</td></tr>\n<tr><td></td></tr>\n<tr><td></td><td>Loss</td><td>10 %</td><td></td><td>10 %</td></tr>\n<tr><td></td><td>Capital</td><td>10 %</td><td></td><td>10 %</td></tr>\n<tr><td></td><td colspan=\"4\">Check if decrease is due to:<br>[ ] Sale or [ ] Exchange of partnership interest. See instructions.</td></tr>\n<tr><td>K1</td><td colspan=\"4\">Partner’s share of liabilities:</td></tr>\n<tr><td></td><td>Nonrecourse . .</td><td colspan=\"3\">Beginning Ending<br>$ $ 1,100,000</td></tr>\n<tr><td></td><td>Qualified nonrecourse financing . . . .</td><td>$</td><td colspan=\"2\">$</td></tr>\n<tr><td></td><td>Recourse . . . .</td><td colspan=\"3\">$ $</td></tr>\n<tr><td>K2<br>K3</td><td colspan=\"4\">Check this box if item K1 includes liability amounts from lower-tier partnerships ☐<br>Check if any of the above liability is subject to guarantees or other payment obligations by the partner. See instructions . . . . . ☐</td></tr>\n<tr><td>L</td><td colspan=\"4\">Partner's Capital Account Analysis</td></tr>\n<tr><td></td><td colspan=\"2\">**Beginning capital account** . . . $</td><td colspan=\"2\">4,488,892</td></tr>\n<tr><td></td><td colspan=\"2\">Capital contributed during the year . $_</td><td colspan=\"2\"></td></tr>\n<tr><td></td><td colspan=\"2\">Current year net income (loss) . . . $</td><td colspan=\"2\">\"\"</td></tr>\n<tr><td></td><td colspan=\"2\">Other increase (decrease) (attach explanation) $</td><td colspan=\"2\">12,143,540</td></tr>\n<tr><td></td><td colspan=\"2\">Withdrawals and distributions . . . $</td><td colspan=\"2\">(          7,514,031)</td></tr>\n<tr><td></td><td colspan=\"2\">**Ending capital account** . . . . $</td><td colspan=\"2\">9,118,401</td></tr>\n<tr><td>M</td><td colspan=\"4\">Did the partner contribute property with a built-in gain (loss)?</td></tr>\n<tr><td></td><td>[ ] Yes<br>[x] No</td><td colspan=\"3\">If “Yes,” attach statement. See instructions.</td></tr>\n<tr><td>N</td><td colspan=\"4\">Partner's Share of Net Unrecognized Section 704(c) Gain or (Loss)</td></tr>\n<tr><td></td><td colspan=\"2\">Beginning . . . . . $ .</td><td colspan=\"2\"></td></tr>\n<tr><td></td><td colspan=\"2\">Ending . . . . . . . $ .</td><td colspan=\"2\"></td></tr>\n</table>\n\n- [ ] Final K-1\n- [ ] Amended K-1\n\n651123\nOMB No. 1545-0123\n\n<table>\n<tr><td colspan=\"4\">Part III Partner's Share of Current Year Income,<br>Deductions, Credits, and Other Items</td></tr>\n<tr><td>1</td><td>Ordinary business income (loss)<br>8,068,141</td><td>14</td><td>Self-employment earnings (loss)</td></tr>\n<tr><td>2</td><td>Net rental real estate income (loss)<br>20,300</td><td></td><td></td></tr>\n<tr><td>3</td><td>Other net rental income (loss)</td><td>15<br>P</td><td>Credits<br>3,560</td></tr>\n<tr><td>4a</td><td>Guaranteed payments for services</td><td></td><td></td></tr>\n<tr><td>4b</td><td>Guaranteed payments for capital</td><td>16</td><td>Schedule K-3 is attached if checked . . . . . [ ]</td></tr>\n<tr><td>4c</td><td>Total guaranteed payments</td><td>17<br>A</td><td>Alternative minimum tax (AMT) items<br>19,946</td></tr>\n<tr><td>5</td><td>Interest income<br>9,265</td><td></td><td></td></tr>\n<tr><td>6a</td><td>Ordinary dividends</td><td></td><td></td></tr>\n<tr><td>6b</td><td>Qualified dividends</td><td rowspan=\"7\">18<br>C<br><br>19<br>A<br><br>20<br>A</td><td rowspan=\"7\">Tax-exempt income and nondeductible expenses<br>77,513<br>Distributions<br>7,514,031<br>Other information<br>9,265</td></tr>\n<tr><td>6c</td><td>Dividend equivalents</td></tr>\n<tr><td>7</td><td>Royalties</td></tr>\n<tr><td>8</td><td>Net short-term capital gain (loss)</td></tr>\n<tr><td>9a</td><td>Net long-term capital gain (loss)</td></tr>\n<tr><td>9b</td><td>Collectibles (28%) gain (loss)</td></tr>\n<tr><td>9c</td><td>Unrecaptured section 1250 gain</td></tr>\n<tr><td>10</td><td>Net section 1231 gain (loss)</td><td></td><td></td></tr>\n<tr><td>11</td><td>Other income (loss)</td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td></tr>\n<tr><td>12</td><td>Section 179 deduction</td><td>21</td><td>Foreign taxes paid or accrued</td></tr>\n<tr><td>13</td><td>Other deductions</td><td rowspan=\"3\" colspan=\"2\"></td></tr>\n<tr><td></td><td></td></tr>\n<tr><td></td><td></td></tr>\n<tr><td colspan=\"4\">22 [ ] More than one activity for at-risk purposes*<br>23 [ ] More than one activity for passive activity purposes*</td></tr>\n<tr><td colspan=\"4\">*See attached statement for additional information.</td></tr>\n<tr><td colspan=\"4\">For IRS Use Only</td></tr>\n</table>\n\n**For Paperwork Reduction Act Notice, see the Instructions for Form 1065.**\n\nwww.irs.gov/Form1065\n\nCat. No. 11394R\n\n# Schedule K-1 (Form 1065) 2025\n\nbeginnin\n\n<!-- doc_id=parse-01m7ryz7x1pfx0zypc6srz2t3n -->",
+  "markdown": "# Schedule K-1 (Form 1065)\n\nDepartment of the Treasury\nInternal Revenue Service\n\n[logo: 2025]\n\n...ervice\n\nFor calendar year 2025, or tax year\n\n...ending 01 / 01 / 2025 ending 12 / 31 / 2025\n\n# Partner's Share of Income, Deductions, Credits, etc. **See separa**\n\n**See separate instructions.**\n\n**Part I** Information About the Partnership\n\n- **A** Partnership's employer identification number: 00-2000001\n- **B** Partnership's name, address, city, state, and ZIP code: SAM STARLING LLP\n631 N MCKINLEY DRIVE\nRENO NV 89510\n- **C** IRS center where partnership filed return: EFILE\n- **D**\n  - [ ] Check if this is a publicly traded partnership (PTP)\n\n**Part II Information About the Partner**\n\n- **E** Partner's SSN or TIN (Do not use TIN of a disregarded entity. See instructions.): 000-00-0022\n\n- **F** Name, address, city, state, and ZIP code for partner entered in E. See instructions.: SAM STARLING\nPO BOX 99 & BIRCH BRANCH ST\nJOHNS, NFLD, CANADA, A1C5N5\n\n- **G**\n  - [ ] General partner or LLC member-manager\n  - [x] Limited partner or other LLC member\n\n- **H1**\n  - [ ] Domestic partner\n  - [x] Foreign partner\n\n- **H2** If the partner is a disregarded entity (DE), enter the partner's: TIN ___ Name ___\n\n- **I1** What type of entity is this partner?: INDIVIDUAL\n\n- **I2** If this partner is a retirement plan (IRA/SEP/Keogh/etc.), check here: [ ]\n\n- **J** Partner's share of profit, loss, and capital (see instructions):\n  - Profit: Beginning 10 %, Ending 10 %\n  - Loss: Beginning 10 %, Ending 10 %\n  - Capital: Beginning 10 %, Ending 10 %\n\n- Check if decrease is due to:\n  - [ ] Sale\n  - [ ] Exchange of partnership interest. See instructions.\n\n- **K1** Partner's share of liabilities:\n  - Nonrecourse: Beginning $, Ending $ 1,100,000\n  - Qualified nonrecourse financing: Beginning $, Ending $\n  - Recourse: Beginning $, Ending $\n\n- **K2** Check this box if item K1 includes liability amounts from lower-tier partnerships: [ ]\n\n- **K3** Check if any of the above liability is subject to guarantees or other payment obligations by the partner. See instructions: [ ]\n\n- **L** Partner's Capital Account Analysis\n  - Beginning capital account: $ 4,488,892\n  - Capital contributed during the year: $ [blank]\n  - Current year net income (loss): $ [blank]\n  - Other increase (decrease) (attach explanation): $ 12,143,540\n  - Withdrawals and distributions: $ (7,514,031)\n  - Ending capital account: $ 9,118,401\n\n- **M** Did the partner contribute property with a built-in gain (loss)?\n  - [ ] Yes\n  - [x] No\n  - If \"Yes,\" attach statement. See instructions.\n\n- **N** Partner's Share of Net Unrecognized Section 704(c) Gain or (Loss)\n  - Beginning: $ [blank]\n  - Ending: $ [blank]\n\n- [ ] Final K-1 [ ] Amended K-1\n\n651123\nOMB No. 1545-0123\n\n**Part III** Partner's Share of Current Year Income, Deductions, Credits, and Other Items\n\n- **1**: Ordinary business income (loss) 8,068,141\n- **2**: Net rental real estate income (loss) 20,300\n- **3**: Other net rental income (loss) [blank]\n- **4a**: Guaranteed payments for services [blank]\n- **4b**: Guaranteed payments for capital [blank]\n- **4c**: Total guaranteed payments [blank]\n- **5**: Interest income 9,265\n- **6a**: Ordinary dividends [blank]\n- **6b**: Qualified dividends [blank]\n- **6c**: Dividend equivalents [blank]\n- **7**: Royalties [blank]\n- **8**: Net short-term capital gain (loss) [blank]\n- **9a**: Net long-term capital gain (loss) [blank]\n- **9b**: Collectibles (28%) gain (loss) [blank]\n- **9c**: Unrecaptured section 1250 gain [blank]\n- **10**: Net section 1231 gain (loss) [blank]\n- **11**: Other income (loss) [blank]\n- **12**: Section 179 deduction [blank]\n- **13**: Other deductions [blank]\n- **14**: Self-employment earnings (loss) [blank]\n- **15**: Credits P 3,560\n- **16**: Schedule K-3 is attached if checked [ ]\n- **17**: Alternative minimum tax (AMT) items A 19,946\n- **18**: Tax-exempt income and nondeductible expenses C 77,513\n- **19**: Distributions A 7,514,031\n- **20**: Other information A 9,265\n- **21**: Foreign taxes paid or accrued [blank]\n\n- [ ] More than one activity for at-risk purposes*\n- [ ] More than one activity for passive activity purposes*\n\n*See attached statement for additional information.\n\nFor IRS Use Only\n\n**For Paperwork Reduction Act Notice, see the Instructions for Form 1065.**\n\nwww.irs.gov/Form1065\n\nCat. No. 11394R\n\n# Schedule K-1 (Form 1065) 2025\n\nbeginnin\n\n<!-- doc_id=parse-01mad6g6dm3thkdp5xfpjjq15p -->",
   "metadata": {
-    "job_id": "extract-01m7ryzyc9sb6b0qgcge5sjqk0",
+    "job_id": "extract-01mad6hgjwgxv1993beht57064",
     "version": null,
     "model_version": "extract-20261111",
-    "duration_ms": 95890,
-    "doc_id": "parse-01m7ryz7x1pfx0zypc6srz2t3n",
+    "duration_ms": 41976,
+    "doc_id": "parse-01mad6g6dm3thkdp5xfpjjq15p",
     "credit_usage": 0.0,
     "billing": {
       "service_tier": "standard",
-      "total_credits": 3.3,
+      "total_credits": 2.9,
       "input_markdown_chars": null,
       "output_extraction_chars": null
     },
-    "input_markdown_chars": 6224,
-    "output_extraction_chars": 2013,
+    "input_markdown_chars": 4416,
+    "output_extraction_chars": 2014,
     "range_units": "unicode_codepoints",
     "openapi_spec": "https://api.ade.landing.ai/openapi.json",
     "filename": "inline_markdown.md",
     "org_id": "u3z0u1hn4acl"
   },
   "output_ref": null,
-  "schema_violation_error": null,
-  "warnings": []
+  "schema_violation_error": "The value at 'income.other_income' was not found in the document, so null was returned. Since the schema requires a non-null value, verify that the document indeed doesn't contain this data, and if so, update the schema to allow null by adding 'null' to the field's type (e.g., type: ['string', 'null']) or by setting nullable: true.",
+  "warnings": [
+    {
+      "code": "nonconformant_output",
+      "msg": "The value at 'income.other_income' was not found in the document, so null was returned. Since the schema requires a non-null value, verify that the document indeed doesn't contain this data, and if so, update the schema to allow null by adding 'null' to the field's type (e.g., type: ['string', 'null']) or by setting nullable: true."
+    }
+  ]
 }

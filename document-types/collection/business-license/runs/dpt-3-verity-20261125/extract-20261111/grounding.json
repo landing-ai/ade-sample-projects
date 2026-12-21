@@ -1,0 +1,106 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 1,
+  "preview_pages": [
+    1
+  ],
+  "fields": [
+    {
+      "path": "receipt_number",
+      "label": "Receipt number",
+      "value": "327-123456",
+      "page": 1,
+      "box": {
+        "xmin": 0.71151,
+        "ymin": 0.15842,
+        "xmax": 0.80888,
+        "ymax": 0.17455
+      },
+      "range": {
+        "end": 232,
+        "start": 222
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "receipt_number.png"
+    },
+    {
+      "path": "issuing_authority.name",
+      "label": "Issuing county",
+      "value": "Broward County",
+      "page": 1,
+      "box": {
+        "xmin": 0.18758,
+        "ymin": 0.05189,
+        "xmax": 0.41193,
+        "ymax": 0.07622
+      },
+      "range": {
+        "end": 14,
+        "start": 0
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "issuing_authority-name.png"
+    },
+    {
+      "path": "business.location_address",
+      "label": "Location address",
+      "value": "123 Fourth St",
+      "page": 1,
+      "box": {
+        "xmin": 0.20168,
+        "ymin": 0.27135,
+        "xmax": 0.32739,
+        "ymax": 0.28648
+      },
+      "range": {
+        "end": 378,
+        "start": 365
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "business-location_address.png"
+    },
+    {
+      "path": "capacity.employees",
+      "label": "Employees",
+      "value": 2,
+      "page": 1,
+      "box": {
+        "xmin": 0.48574,
+        "ymin": 0.37016,
+        "xmax": 0.49421,
+        "ymax": 0.38458
+      },
+      "range": {
+        "end": 502,
+        "start": 501
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "capacity-employees.png"
+    },
+    {
+      "path": "fees.total_paid",
+      "label": "Total paid",
+      "value": 16.5,
+      "page": 1,
+      "box": {
+        "xmin": 0.85674,
+        "ymin": 0.48911,
+        "xmax": 0.90077,
+        "ymax": 0.50281
+      },
+      "range": {
+        "end": 878,
+        "start": 874
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "fees-total_paid.png"
+    }
+  ]
+}

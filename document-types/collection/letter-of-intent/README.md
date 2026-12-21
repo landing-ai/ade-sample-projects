@@ -24,14 +24,14 @@ time queued. Costs are the credits billed (`metadata.billing.total_credits`).
 |---|---|
 | Snapshot | `dpt-3-pro-20261111` |
 | Output | [`runs/dpt-3-pro-20261111/`](runs/dpt-3-pro-20261111/) |
-| Processed (UTC) | 2026-11-19 03:31 |
+| Processed (UTC) | 2026-12-21 20:49 |
 | Region | US |
 
 ### Parse accuracy
 
 | | DPT-3 Pro |
 |---|---|
-| Characters returned | 104,721 |
+| Characters returned | 104,787 |
 | Accuracy | To come |
 
 ### Parse speed
@@ -41,8 +41,8 @@ server load, so treat small differences between models as noise.
 
 | | DPT-3 Pro |
 |---|---|
-| Total | 39.8 s |
-| Per page | 0.8 s |
+| Total | 18.6 s |
+| Per page | 0.4 s |
 
 ### Parse cost
 
@@ -61,7 +61,7 @@ six.
 |---|---|
 | Snapshot | `extract-20261111` |
 | Output | [`runs/dpt-3-pro-20261111/extract-20261111/`](runs/dpt-3-pro-20261111/extract-20261111/) |
-| Processed (UTC) | 2026-11-19 03:32 |
+| Processed (UTC) | 2026-12-21 20:50 |
 | Region | US |
 
 ### Extract accuracy
@@ -79,17 +79,17 @@ server load, so treat small differences between models as noise.
 
 | | Pro markdown |
 |---|---|
-| Total | 315.1 s |
-| Per schema field (28) | 11.25 s |
-| Per value returned | 6.56 s |
+| Total | 92.6 s |
+| Per schema field (28) | 3.31 s |
+| Per value returned | 2.10 s |
 
 ### Extract cost
 
 | | Pro markdown |
 |---|---|
-| Total | 24.8 credits |
-| Per schema field (28) | 0.886 credits |
-| Per value returned | 0.517 credits |
+| Total | 24.6 credits |
+| Per schema field (28) | 0.879 credits |
+| Per value returned | 0.559 credits |
 
 ## Origin
 

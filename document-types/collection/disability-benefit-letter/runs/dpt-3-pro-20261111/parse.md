@@ -1,10 +1,9 @@
-<figure type="ILLUSTRATION">Social Security Administration
-Benefit Verification Letter
+[logo: Social Security Administration] Social Security Administration
+**Benefit Verification Letter**
 
+D
 
-<description>A circular black and white seal of the U.S. Social Security Administration on the left, featuring an eagle with spread wings on top of a shield with vertical stripes, with the text "SOCIAL SECURITY" around the upper arc and "ADMINISTRATION" around the lower arc, and "USA" in the center. To the right of the seal is the title text "Social Security Administration" in a serif font, with "Benefit Verification Letter" in bold serif font beneath it. A partial letter "D" is visible at the far right edge.</description></figure>
-
-- **Date**: April 16, 2026<br>- **BNC#**: 98AW400G04124<br>- **REF**: A
+- **Date**: April 16, 2026<br>**BNC#**: 98AW400G04124<br>**REF**: A
 
 JANE SAMPLE
 100 MAIN ST
@@ -47,7 +46,7 @@ See Next Page
 
 Page 2 of 2
 
-## Medicare Information
+**Medicare Information**
 
 You are entitled to hospital insurance under Medicare beginning August 2025.
 
@@ -65,7 +64,7 @@ The date of birth shown on our records is November 14, 1981 .
 
 Please visit http://oig.ssa.gov/r or call the Inspector General's Fraud Hotline at 1-800-269-0271 (TTY 1-866-501-2101).
 
-## If You Have Questions
+**If You Have Questions**
 
 **Need more help?**
 
@@ -80,4 +79,4 @@ CAROLINA PR 00987
 
 Social Security Administration
 
-<!-- doc_id=parse-01m7rvqb54hph5c95gn8mgz2ex -->
+<!-- doc_id=parse-01mad52b93jv2vjtg5shyf2m85 -->

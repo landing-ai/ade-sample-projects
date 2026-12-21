@@ -1,0 +1,87 @@
+{
+  "parse_model": "dpt-3-verity-20261125",
+  "extract_model": "extract-20261111",
+  "feature_page": 1,
+  "page_count": 1,
+  "preview_pages": [
+    1
+  ],
+  "fields": [
+    {
+      "path": "earnings[0].current",
+      "label": "Monthly service annuity",
+      "value": 2148.58,
+      "page": 1,
+      "box": {
+        "xmin": 0.31128,
+        "ymin": 0.3843,
+        "xmax": 0.36037,
+        "ymax": 0.40039
+      },
+      "range": {
+        "end": 785,
+        "start": 777
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "earnings-0-current.png"
+    },
+    {
+      "path": "taxes[0].current",
+      "label": "Federal withholding",
+      "value": 257.82,
+      "page": 1,
+      "box": {
+        "xmin": 0.75863,
+        "ymin": 0.38435,
+        "xmax": 0.79706,
+        "ymax": 0.398
+      },
+      "range": {
+        "end": 854,
+        "start": 848
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "taxes-0-current.png"
+    },
+    {
+      "path": "summary.total_deductions_current",
+      "label": "Total deductions",
+      "value": 802.5,
+      "page": 1,
+      "box": {
+        "xmin": 0.71876,
+        "ymin": 0.72684,
+        "xmax": 0.75787,
+        "ymax": 0.74033
+      },
+      "range": {
+        "end": 1741,
+        "start": 1736
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "summary-total_deductions_current.png"
+    },
+    {
+      "path": "summary.net_pay_current",
+      "label": "Net pay",
+      "value": 1088.26,
+      "page": 1,
+      "box": {
+        "xmin": 0.8548,
+        "ymin": 0.72692,
+        "xmax": 0.90342,
+        "ymax": 0.74284
+      },
+      "range": {
+        "end": 1759,
+        "start": 1751
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "summary-net_pay_current.png"
+    }
+  ]
+}
