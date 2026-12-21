@@ -29,25 +29,6 @@
       "image": "report_title.png"
     },
     {
-      "path": "order.order_number",
-      "label": "Order number",
-      "value": "999999-9999",
-      "page": 1,
-      "box": {
-        "xmin": 0.11086,
-        "ymin": 0.11729,
-        "xmax": 0.20209,
-        "ymax": 0.12724
-      },
-      "range": {
-        "end": 109,
-        "start": 98
-      },
-      "occurrence": 0,
-      "matched": true,
-      "image": "order-order_number.png"
-    },
-    {
       "path": "specimen_dates.collected",
       "label": "Collected",
       "value": "06/28/2026",
@@ -67,42 +48,61 @@
       "image": "specimen_dates-collected.png"
     },
     {
-      "path": "specimen_dates.received",
-      "label": "Received",
-      "value": "07/01/2026",
+      "path": "results[0].result",
+      "label": "Elastase (µg/g)",
+      "value": ">500",
       "page": 1,
       "box": {
-        "xmin": 0.8478,
-        "ymin": 0.14846,
-        "xmax": 0.92569,
-        "ymax": 0.15842
+        "xmin": 0.03095,
+        "ymin": 0.2631,
+        "xmax": 0.96917,
+        "ymax": 0.82482
       },
       "range": {
-        "end": 363,
-        "start": 353
+        "end": 518,
+        "start": 514
       },
       "occurrence": 0,
       "matched": true,
-      "image": "specimen_dates-received.png"
+      "image": "results-0-result.png"
     },
     {
-      "path": "specimen_dates.reported",
-      "label": "Reported",
-      "value": "07/07/2026",
+      "path": "results[1].result",
+      "label": "Fat stain",
+      "value": "None",
       "page": 1,
       "box": {
-        "xmin": 0.84784,
-        "ymin": 0.16334,
-        "xmax": 0.92571,
-        "ymax": 0.17343
+        "xmin": 0.03095,
+        "ymin": 0.2631,
+        "xmax": 0.96917,
+        "ymax": 0.82482
       },
       "range": {
-        "end": 388,
-        "start": 378
+        "end": 544,
+        "start": 540
       },
       "occurrence": 0,
       "matched": true,
-      "image": "specimen_dates-reported.png"
+      "image": "results-1-result.png"
+    },
+    {
+      "path": "results[2].result",
+      "label": "Carbohydrates",
+      "value": "Negative",
+      "page": 1,
+      "box": {
+        "xmin": 0.03095,
+        "ymin": 0.2631,
+        "xmax": 0.96917,
+        "ymax": 0.82482
+      },
+      "range": {
+        "end": 584,
+        "start": 576
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "results-2-result.png"
     }
   ]
 }
