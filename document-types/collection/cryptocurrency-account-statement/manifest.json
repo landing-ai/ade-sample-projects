@@ -67,9 +67,14 @@
       "path": "transactions[2].amount_usd",
       "label": "Amount (USD)",
       "occurrence": 0
+    },
+    {
+      "path": "transactions[2].transaction_hash",
+      "label": "Transaction hash",
+      "occurrence": 0
     }
   ],
-  "notes": "Features one complete transaction row on page 1 (row 3, a send): its time, direction, BTC amount and USD value, so the overlay reads as a single transaction. The request suggested the balance summary's total received and total sent as well; both extracted correctly (0.18467513 BTC) but ground OFF, because the parse read the page's asterisk and dash rule lines as a table grid and split each figure across two cells ('0' and '18467513'), so neither range contains the whole value and they are not featured. No transaction hash or wallet address is featured: both are stand-ins, and the hash is the least useful value to show. The source URL is a Scribd listing and the website shows it as plain text, not a link. Residual risk, accepted by the operator: the amounts and to-the-second timestamps are as printed and could be matched to the real transactions on the public Bitcoin blockchain.",
+  "notes": "Features one complete transaction row on page 1 (row 3, a send): its time, direction, BTC amount, USD value and transaction hash, so the overlay reads as a single transaction. The request suggested the balance summary's total received and total sent as well; both extracted correctly (0.18467513 BTC) but ground OFF, because the parse read the page's asterisk and dash rule lines as a table grid and split each figure across two cells ('0' and '18467513'), so neither range contains the whole value and they are not featured. At the reviewer's request the row's transaction hash is featured too: the full 64-character hash extracts correctly on both models; the parse wraps it across two lines of the cell, and the box covers both lines. No wallet address is featured. The source URL is a Scribd listing and the website shows it as plain text, not a link. Residual risk, accepted by the operator: the amounts and to-the-second timestamps are as printed and could be matched to the real transactions on the public Bitcoin blockchain.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",

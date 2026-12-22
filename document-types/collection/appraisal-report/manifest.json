@@ -14,29 +14,33 @@
       "clearance_note": "Official GSE sample of the redesigned Uniform Residential Appraisal Report (URAR), published by Freddie Mac on its UAD page for the industry to build and test against. Downloaded by script. The source PDF is 302 pages of sample scenarios; this folder keeps pages 180-200 only, the complete 21-page URAR for Single Family Scenario 1, split out with PyMuPDF (page 179, the scenario's introduction cover, is not part of the URAR and was left out). Every value is illustrative specimen data: Betty and Bob Borrower, Agatha Appraiser, 123 Falling Tree Ct, Treeville VA 12345, DEF Bank. No redaction needed. Photo areas are grey placeholders in the original. The PDF metadata was reset to Freddie Mac as author and a title naming the scenario."
     }
   },
-  "feature_page": 15,
+  "feature_page": 1,
   "fields": [
     {
-      "path": "comparables[0].sale_price",
-      "label": "Comp 1 sale price"
-    },
-    {
-      "path": "comparables[0].net_adjustment_total",
-      "label": "Comp 1 net adjustment",
+      "path": "summary.subject_address",
+      "label": "Subject address",
       "occurrence": 0
     },
     {
-      "path": "comparables[0].adjusted_price",
-      "label": "Comp 1 adjusted price",
+      "path": "summary.effective_date",
+      "label": "Effective date",
       "occurrence": 0
     },
     {
-      "path": "comparables[0].comparable_weight",
-      "label": "Comp 1 weight",
+      "path": "summary.planned_unit_development",
+      "label": "Planned unit development",
+      "occurrence": {
+        "pro": 1,
+        "verity": 0
+      }
+    },
+    {
+      "path": "summary.units_excluding_adus",
+      "label": "Units excluding ADUs",
       "occurrence": 0
     }
   ],
-  "notes": "Features one column of the Sales Comparison Approach Summary rows on page 15 (report page 15 of 21): Comparable #1's sale price, the net of its adjustments, the resulting adjusted price, and the weight the appraiser gave it. Read top to bottom they are the arithmetic of one comparable, 460,000 + 30,760 = 490,760. The request suggested these four plus the Indicated Value ($491,000). The Indicated Value was dropped: its extracted value grounds to the Summary on page 1 and, off-target, to a Listing Status table on page 13, never to the Indicated Value cell on page 15, so it cannot appear on this overlay. sale_price is pinned to occurrence 1, the Summary row on page 15; occurrence 0 is the Sale Price row at the top of the grid on page 14. No person is featured.",
+  "notes": "Features the Summary on page 1 (report page 1 of 21), as asked at review: the subject address printed under the report title, the effective date of the appraisal, the Planned Unit Development (PUD) answer (Yes is checked, extracted as true) and the number of units excluding ADUs (1). The schema gained summary.subject_address, planned_unit_development and units_excluding_adus for this; the existing subject_property address fields come from the Subject Property section on page 2. The PUD and units descriptions name the first page because the same items are repeated on page 2, and an extraction can otherwise ground them there (one of three Pro extractions did). The PUD box is the checked Yes box in the Verity run; in the Pro run it is the PUD label (occurrence 1), because Pro's checkbox occurrence boxes the whole Yes/No table. The requested Opinion of Market Value ($491,000) is not featured: DPT-3 Verity's parse leaves that cell of the page-1 Summary empty, so its extraction grounds the value to the reconciliation on page 17 and the sales comparison on page 15, never page 1 (DPT-3 Pro reads and grounds it on page 1). The page-15 Sales Comparison Approach Summary rows (comparable #1's sale price, net adjustment, adjusted price and weight) featured earlier still extract and ground there. No person is featured.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",
@@ -54,7 +58,7 @@
       "pages": 21,
       "service_tier": "standard",
       "parse_credits": 26.8,
-      "extract_credits": 15.6
+      "extract_credits": 15.8
     },
     {
       "parse_model": "dpt-3-verity-20261111",
@@ -72,7 +76,7 @@
       "pages": 21,
       "service_tier": "standard",
       "parse_credits": 9.5,
-      "extract_credits": 15.2
+      "extract_credits": 15.3
     }
   ]
 }

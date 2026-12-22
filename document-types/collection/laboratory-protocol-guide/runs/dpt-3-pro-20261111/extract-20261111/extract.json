@@ -5,7 +5,7 @@
     "protocol_steps": [
       {
         "incubation_time": null,
-        "key_caution": "During the whole experiment it is crucial that the cells never dry out, which should be considered when choosing the cell culture vessel geometry.",
+        "key_caution": "During the whole experiment it is crucial that the cells never dry out.",
         "reagents": [],
         "step_name": "Experiment Planning and Sample Preparation",
         "temperature": null,
@@ -13,7 +13,7 @@
       },
       {
         "incubation_time": "10 minutes",
-        "key_caution": "Some proteins are destroyed by methanol fixation, and some antibodies do not detect proteins in formalin-fixed samples.",
+        "key_caution": "Optimal fixation conditions should be determined individually for each experiment, since some proteins are destroyed by methanol fixation and some antibodies do not detect proteins in formalin-fixed samples.",
         "reagents": [
           "4% formalin solution (in PBS, pH 7.4)",
           "100% chilled methanol",
@@ -21,15 +21,15 @@
         ],
         "step_name": "Sample Fixation",
         "temperature": "room temperature",
-        "wash_after": "3x for 5 minutes in a washing solution, (e.g., PBS)"
+        "wash_after": "3x for 5 minutes in a washing solution (e.g., PBS)"
       },
       {
         "incubation_time": null,
-        "key_caution": "Especially when staining membranous proteins, the permeabilization step has to be done with caution, because Triton X-100 can destroy the cell membrane.",
+        "key_caution": "Especially when staining membranous proteins, permeabilization must be done with caution, because Triton X-100 can destroy the cell membrane.",
         "reagents": [
           "Triton X-100 in PBS solution",
-          "Tween-20 in PBS solution",
-          "saponin"
+          "Tween-20 in PBS solution (less harsh)",
+          "saponin (alternative to classic detergents)"
         ],
         "step_name": "Cell Permeabilization",
         "temperature": null,
@@ -37,9 +37,9 @@
       },
       {
         "incubation_time": "30 minutes up to one hour",
-        "key_caution": "Excessively long blocking steps should be avoided, as this can reduce the specific binding of the primary antibody, and therefore reduce the signal.",
+        "key_caution": "Excessively long blocking steps should be avoided, as this can reduce the specific binding of the primary antibody and therefore reduce the signal.",
         "reagents": [
-          "serum of the secondary antibody host",
+          "serum of the host in which the secondary antibody was made",
           "bovine serum albumin (BSA)",
           "milk"
         ],
@@ -50,19 +50,15 @@
       {
         "incubation_time": null,
         "key_caution": "Antibody concentrations that are too high and incubation times that are too long can result in an unspecific background signal.",
-        "reagents": [
-          "primary antibody"
-        ],
+        "reagents": [],
         "step_name": "Primary Antibody Incubation",
         "temperature": null,
         "wash_after": "3x for 5 minutes in a washing solution"
       },
       {
         "incubation_time": null,
-        "key_caution": "Since fluorophores are sensitive to light, from this step on all steps of the protocol need to be carried out in the dark.",
-        "reagents": [
-          "secondary antibody solution (fluorophore-conjugated)"
-        ],
+        "key_caution": "Since fluorophores are sensitive to light, from now on all steps of the protocol need to be carried out in the dark.",
+        "reagents": [],
         "step_name": "Secondary Antibody Incubation",
         "temperature": null,
         "wash_after": "3x for 5 minutes in a washing solution"
@@ -72,8 +68,7 @@
         "key_caution": "The sample should be covered with a mounting medium that has a low autofluorescence.",
         "reagents": [
           "DAPI",
-          "ibidi Mounting Medium",
-          "ibidi Mounting Medium With DAPI"
+          "mounting medium with low autofluorescence"
         ],
         "step_name": "Counterstain and Mounting",
         "temperature": null,
@@ -89,6 +84,148 @@
       }
     ],
     "publisher": "ibidi GmbH",
+    "staining_examples": [
+      {
+        "cells": "Primary mouse brain microvascular endothelial cells (pMBMECs)",
+        "culture_conditions": null,
+        "data_credit": "Sidar Aydin, Britta Engelhardt, Ruth Lyck, Theodor Kocher Institute, Bern, Switzerland",
+        "imaging": "20x objective on a Nikon Eclipse microscope",
+        "stains": [
+          {
+            "color": "Red",
+            "reagent": null,
+            "target": "zonula occludens (ZO)-1, endothelial cell junctions"
+          },
+          {
+            "color": "Blue",
+            "reagent": "DAPI",
+            "target": "nuclei"
+          }
+        ],
+        "title": "Visualization of Endothelial Cell Junctions",
+        "vessel": "12 Well Chamber, removable"
+      },
+      {
+        "cells": "Rat dorsal root ganglionic cells and Schwann cells",
+        "culture_conditions": null,
+        "data_credit": "Tamara Weiss, Division of Plastic and Reconstructive Surgery, Medical University of Vienna, Austria",
+        "imaging": "LEICA SP8X laser scanning microscope",
+        "stains": [
+          {
+            "color": "Green",
+            "reagent": null,
+            "target": "neurofilament"
+          },
+          {
+            "color": "Magenta",
+            "reagent": null,
+            "target": "NGFR"
+          },
+          {
+            "color": "White",
+            "reagent": "DAPI",
+            "target": "nuclei"
+          }
+        ],
+        "title": "Immunostaining of Rat Dorsal Root Ganglionic Cells and Schwann Cells",
+        "vessel": "μ-Slide 8 Well"
+      },
+      {
+        "cells": "Rat hippocampal neurons plated over astrocytes",
+        "culture_conditions": null,
+        "data_credit": "Daniel Hoeppner, Lieber Institute for Brain Development. Baltimore, MD, USA",
+        "imaging": "Confocal microscopy",
+        "stains": [
+          {
+            "color": "Red",
+            "reagent": null,
+            "target": "Synapsin 1, a pre-synaptic marker"
+          },
+          {
+            "color": "White",
+            "reagent": null,
+            "target": "neuron-specific Tubulin Beta-III"
+          },
+          {
+            "color": "Blue",
+            "reagent": "DAPI",
+            "target": "nuclear counterstain"
+          }
+        ],
+        "title": "Rat Hippocampal Neuron and Astrocyte Staining",
+        "vessel": "μ-Plate 24 Well"
+      },
+      {
+        "cells": "Human umbilical vein endothelial cells (HUVECs)",
+        "culture_conditions": "under flow conditions",
+        "data_credit": "S. Zahler, Munich, Germany",
+        "imaging": null,
+        "stains": [
+          {
+            "color": "Red",
+            "reagent": "Cy5-conjugated antibody",
+            "target": "actin cytoskeleton"
+          },
+          {
+            "color": "Green",
+            "reagent": "Alexa 488-conjugated antibody",
+            "target": "adherens junctions, marked by VE-cadherin"
+          },
+          {
+            "color": "Blue",
+            "reagent": "DAPI",
+            "target": "nuclear counterstaining"
+          }
+        ],
+        "title": "Adherens Junctions and Actin Cytoskeleton of HUVECs Under Flow",
+        "vessel": "μ-Slide I0.4 Luer"
+      },
+      {
+        "cells": "Madin-Darby canine kidney (MDCK) cells",
+        "culture_conditions": null,
+        "data_credit": null,
+        "imaging": "Widefield fluorescence using 100x objective lens with oil immersion",
+        "stains": [
+          {
+            "color": "Green",
+            "reagent": "Alexa488-Phalloidin",
+            "target": "F-actin cytoskeleton"
+          },
+          {
+            "color": "Red",
+            "reagent": "MitoTracker",
+            "target": "mitochondria"
+          },
+          {
+            "color": "Blue",
+            "reagent": "DAPI",
+            "target": "nuclear counterstaining"
+          }
+        ],
+        "title": "Mitochondria Staining of MDCK cells",
+        "vessel": "μ-Slide VI0.4"
+      },
+      {
+        "cells": "Differentiated mouse fibroblasts",
+        "culture_conditions": "cultured on an elastic surface (28 kPa)",
+        "data_credit": "R. Merkel, Jülich, Germany",
+        "imaging": null,
+        "stains": [
+          {
+            "color": "Green",
+            "reagent": "Alexa 488-conjugated antibody",
+            "target": "focal adhesions, marked by zyxin"
+          },
+          {
+            "color": "Red",
+            "reagent": "Cy5-conjugated antibody",
+            "target": "alpha-smooth muscle actin"
+          }
+        ],
+        "title": "Focal Adhesions of Differentiated Mouse Fibroblasts on an Elastic Surface",
+        "vessel": "μ-Dish 35 mm, high ESS (28 kPa)"
+      }
+    ],
     "troubleshooting": [
       {
         "problem": "High Background",
@@ -225,8 +362,13 @@
           "value": null
         },
         "key_caution": {
-          "ranges": null,
-          "value": "During the whole experiment it is crucial that the cells never dry out, which should be considered when choosing the cell culture vessel geometry."
+          "ranges": [
+            {
+              "end": 10768,
+              "start": 10452
+            }
+          ],
+          "value": "During the whole experiment it is crucial that the cells never dry out."
         },
         "reagents": [],
         "step_name": {
@@ -260,11 +402,11 @@
         "key_caution": {
           "ranges": [
             {
-              "end": 11529,
-              "start": 11410
+              "end": 11681,
+              "start": 11327
             }
           ],
-          "value": "Some proteins are destroyed by methanol fixation, and some antibodies do not detect proteins in formalin-fixed samples."
+          "value": "Optimal fixation conditions should be determined individually for each experiment, since some proteins are destroyed by methanol fixation and some antibodies do not detect proteins in formalin-fixed samples."
         },
         "reagents": [
           {
@@ -316,11 +458,11 @@
         "wash_after": {
           "ranges": [
             {
-              "end": 11637,
-              "start": 11586
+              "end": 11681,
+              "start": 11327
             }
           ],
-          "value": "3x for 5 minutes in a washing solution, (e.g., PBS)"
+          "value": "3x for 5 minutes in a washing solution (e.g., PBS)"
         }
       },
       {
@@ -331,29 +473,39 @@
         "key_caution": {
           "ranges": [
             {
-              "end": 12420,
-              "start": 12268
+              "end": 12627,
+              "start": 12150
             }
           ],
-          "value": "Especially when staining membranous proteins, the permeabilization step has to be done with caution, because Triton X-100 can destroy the cell membrane."
+          "value": "Especially when staining membranous proteins, permeabilization must be done with caution, because Triton X-100 can destroy the cell membrane."
         },
         "reagents": [
           {
-            "ranges": null,
+            "ranges": [
+              {
+                "end": 12148,
+                "start": 11819
+              }
+            ],
             "value": "Triton X-100 in PBS solution"
-          },
-          {
-            "ranges": null,
-            "value": "Tween-20 in PBS solution"
           },
           {
             "ranges": [
               {
-                "end": 12448,
-                "start": 12441
+                "end": 12148,
+                "start": 11819
               }
             ],
-            "value": "saponin"
+            "value": "Tween-20 in PBS solution (less harsh)"
+          },
+          {
+            "ranges": [
+              {
+                "end": 12627,
+                "start": 12150
+              }
+            ],
+            "value": "saponin (alternative to classic detergents)"
           }
         ],
         "step_name": {
@@ -393,15 +545,20 @@
           "ranges": [
             {
               "end": 13701,
-              "start": 13553
+              "start": 13494
             }
           ],
-          "value": "Excessively long blocking steps should be avoided, as this can reduce the specific binding of the primary antibody, and therefore reduce the signal."
+          "value": "Excessively long blocking steps should be avoided, as this can reduce the specific binding of the primary antibody and therefore reduce the signal."
         },
         "reagents": [
           {
-            "ranges": null,
-            "value": "serum of the secondary antibody host"
+            "ranges": [
+              {
+                "end": 13492,
+                "start": 13169
+              }
+            ],
+            "value": "serum of the host in which the secondary antibody was made"
           },
           {
             "ranges": [
@@ -454,17 +611,7 @@
           ],
           "value": "Antibody concentrations that are too high and incubation times that are too long can result in an unspecific background signal."
         },
-        "reagents": [
-          {
-            "ranges": [
-              {
-                "end": 13743,
-                "start": 13727
-              }
-            ],
-            "value": "primary antibody"
-          }
-        ],
+        "reagents": [],
         "step_name": {
           "ranges": [
             {
@@ -494,15 +641,15 @@
           "value": null
         },
         "key_caution": {
-          "ranges": null,
-          "value": "Since fluorophores are sensitive to light, from this step on all steps of the protocol need to be carried out in the dark."
+          "ranges": [
+            {
+              "end": 16644,
+              "start": 16528
+            }
+          ],
+          "value": "Since fluorophores are sensitive to light, from now on all steps of the protocol need to be carried out in the dark."
         },
-        "reagents": [
-          {
-            "ranges": null,
-            "value": "secondary antibody solution (fluorophore-conjugated)"
-          }
-        ],
+        "reagents": [],
         "step_name": {
           "ranges": [
             {
@@ -553,20 +700,11 @@
           {
             "ranges": [
               {
-                "end": 19940,
-                "start": 19919
+                "end": 19484,
+                "start": 19271
               }
             ],
-            "value": "ibidi Mounting Medium"
-          },
-          {
-            "ranges": [
-              {
-                "end": 20009,
-                "start": 19978
-              }
-            ],
-            "value": "ibidi Mounting Medium With DAPI"
+            "value": "mounting medium with low autofluorescence"
           }
         ],
         "step_name": {
@@ -625,6 +763,764 @@
       ],
       "value": "ibidi GmbH"
     },
+    "staining_examples": [
+      {
+        "cells": {
+          "ranges": [
+            {
+              "end": 34896,
+              "start": 34835
+            }
+          ],
+          "value": "Primary mouse brain microvascular endothelial cells (pMBMECs)"
+        },
+        "culture_conditions": {
+          "ranges": null,
+          "value": null
+        },
+        "data_credit": {
+          "ranges": [
+            {
+              "end": 35300,
+              "start": 35214
+            }
+          ],
+          "value": "Sidar Aydin, Britta Engelhardt, Ruth Lyck, Theodor Kocher Institute, Bern, Switzerland"
+        },
+        "imaging": {
+          "ranges": [
+            {
+              "end": 35202,
+              "start": 35159
+            }
+          ],
+          "value": "20x objective on a Nikon Eclipse microscope"
+        },
+        "stains": [
+          {
+            "color": {
+              "ranges": [
+                {
+                  "end": 34906,
+                  "start": 34903
+                }
+              ],
+              "value": "Red"
+            },
+            "reagent": {
+              "ranges": null,
+              "value": null
+            },
+            "target": {
+              "ranges": [
+                {
+                  "end": 35203,
+                  "start": 34804
+                }
+              ],
+              "value": "zonula occludens (ZO)-1, endothelial cell junctions"
+            }
+          },
+          {
+            "color": {
+              "ranges": [
+                {
+                  "end": 35086,
+                  "start": 35082
+                }
+              ],
+              "value": "Blue"
+            },
+            "reagent": {
+              "ranges": [
+                {
+                  "end": 35127,
+                  "start": 35123
+                }
+              ],
+              "value": "DAPI"
+            },
+            "target": {
+              "ranges": [
+                {
+                  "end": 35109,
+                  "start": 35103
+                }
+              ],
+              "value": "nuclei"
+            }
+          }
+        ],
+        "title": {
+          "ranges": [
+            {
+              "end": 34802,
+              "start": 34759
+            }
+          ],
+          "value": "Visualization of Endothelial Cell Junctions"
+        },
+        "vessel": {
+          "ranges": [
+            {
+              "end": 35364,
+              "start": 35338
+            }
+          ],
+          "value": "12 Well Chamber, removable"
+        }
+      },
+      {
+        "cells": {
+          "ranges": [
+            {
+              "end": 35897,
+              "start": 35847
+            }
+          ],
+          "value": "Rat dorsal root ganglionic cells and Schwann cells"
+        },
+        "culture_conditions": {
+          "ranges": null,
+          "value": null
+        },
+        "data_credit": {
+          "ranges": [
+            {
+              "end": 36196,
+              "start": 36097
+            }
+          ],
+          "value": "Tamara Weiss, Division of Plastic and Reconstructive Surgery, Medical University of Vienna, Austria"
+        },
+        "imaging": {
+          "ranges": [
+            {
+              "end": 36085,
+              "start": 36049
+            }
+          ],
+          "value": "LEICA SP8X laser scanning microscope"
+        },
+        "stains": [
+          {
+            "color": {
+              "ranges": [
+                {
+                  "end": 35982,
+                  "start": 35977
+                }
+              ],
+              "value": "Green"
+            },
+            "reagent": {
+              "ranges": null,
+              "value": null
+            },
+            "target": {
+              "ranges": [
+                {
+                  "end": 35975,
+                  "start": 35962
+                }
+              ],
+              "value": "neurofilament"
+            }
+          },
+          {
+            "color": {
+              "ranges": [
+                {
+                  "end": 35998,
+                  "start": 35991
+                }
+              ],
+              "value": "Magenta"
+            },
+            "reagent": {
+              "ranges": null,
+              "value": null
+            },
+            "target": {
+              "ranges": [
+                {
+                  "end": 35989,
+                  "start": 35985
+                }
+              ],
+              "value": "NGFR"
+            }
+          },
+          {
+            "color": {
+              "ranges": [
+                {
+                  "end": 36016,
+                  "start": 36011
+                }
+              ],
+              "value": "White"
+            },
+            "reagent": {
+              "ranges": [
+                {
+                  "end": 36009,
+                  "start": 36005
+                }
+              ],
+              "value": "DAPI"
+            },
+            "target": {
+              "ranges": [
+                {
+                  "end": 36086,
+                  "start": 35847
+                }
+              ],
+              "value": "nuclei"
+            }
+          }
+        ],
+        "title": {
+          "ranges": [
+            {
+              "end": 35845,
+              "start": 35777
+            }
+          ],
+          "value": "Immunostaining of Rat Dorsal Root Ganglionic Cells and Schwann Cells"
+        },
+        "vessel": {
+          "ranges": [
+            {
+              "end": 36284,
+              "start": 36270
+            }
+          ],
+          "value": "μ-Slide 8 Well"
+        }
+      },
+      {
+        "cells": {
+          "ranges": [
+            {
+              "end": 36768,
+              "start": 36722
+            }
+          ],
+          "value": "Rat hippocampal neurons plated over astrocytes"
+        },
+        "culture_conditions": {
+          "ranges": null,
+          "value": null
+        },
+        "data_credit": {
+          "ranges": [
+            {
+              "end": 37071,
+              "start": 36996
+            }
+          ],
+          "value": "Daniel Hoeppner, Lieber Institute for Brain Development. Baltimore, MD, USA"
+        },
+        "imaging": {
+          "ranges": [
+            {
+              "end": 36718,
+              "start": 36699
+            }
+          ],
+          "value": "Confocal microscopy"
+        },
+        "stains": [
+          {
+            "color": {
+              "ranges": [
+                {
+                  "end": 36778,
+                  "start": 36775
+                }
+              ],
+              "value": "Red"
+            },
+            "reagent": {
+              "ranges": null,
+              "value": null
+            },
+            "target": {
+              "ranges": [
+                {
+                  "end": 36876,
+                  "start": 36843
+                }
+              ],
+              "value": "Synapsin 1, a pre-synaptic marker"
+            }
+          },
+          {
+            "color": {
+              "ranges": [
+                {
+                  "end": 36883,
+                  "start": 36878
+                }
+              ],
+              "value": "White"
+            },
+            "reagent": {
+              "ranges": null,
+              "value": null
+            },
+            "target": {
+              "ranges": [
+                {
+                  "end": 36919,
+                  "start": 36887
+                }
+              ],
+              "value": "neuron-specific Tubulin Beta-III"
+            }
+          },
+          {
+            "color": {
+              "ranges": [
+                {
+                  "end": 36929,
+                  "start": 36925
+                }
+              ],
+              "value": "Blue"
+            },
+            "reagent": {
+              "ranges": [
+                {
+                  "end": 36937,
+                  "start": 36933
+                }
+              ],
+              "value": "DAPI"
+            },
+            "target": {
+              "ranges": [
+                {
+                  "end": 36961,
+                  "start": 36941
+                }
+              ],
+              "value": "nuclear counterstain"
+            }
+          }
+        ],
+        "title": {
+          "ranges": [
+            {
+              "end": 36697,
+              "start": 36652
+            }
+          ],
+          "value": "Rat Hippocampal Neuron and Astrocyte Staining"
+        },
+        "vessel": {
+          "ranges": [
+            {
+              "end": 37251,
+              "start": 37236
+            }
+          ],
+          "value": "μ-Plate 24 Well"
+        }
+      },
+      {
+        "cells": {
+          "ranges": [
+            {
+              "end": 37857,
+              "start": 37810
+            }
+          ],
+          "value": "Human umbilical vein endothelial cells (HUVECs)"
+        },
+        "culture_conditions": {
+          "ranges": [
+            {
+              "end": 37987,
+              "start": 37810
+            }
+          ],
+          "value": "under flow conditions"
+        },
+        "data_credit": {
+          "ranges": [
+            {
+              "end": 38196,
+              "start": 38170
+            }
+          ],
+          "value": "S. Zahler, Munich, Germany"
+        },
+        "imaging": {
+          "ranges": null,
+          "value": null
+        },
+        "stains": [
+          {
+            "color": {
+              "ranges": [
+                {
+                  "end": 37992,
+                  "start": 37989
+                }
+              ],
+              "value": "Red"
+            },
+            "reagent": {
+              "ranges": [
+                {
+                  "end": 38037,
+                  "start": 38014
+                }
+              ],
+              "value": "Cy5-conjugated antibody"
+            },
+            "target": {
+              "ranges": [
+                {
+                  "end": 38012,
+                  "start": 37994
+                }
+              ],
+              "value": "actin cytoskeleton"
+            }
+          },
+          {
+            "color": {
+              "ranges": [
+                {
+                  "end": 38045,
+                  "start": 38040
+                }
+              ],
+              "value": "Green"
+            },
+            "reagent": {
+              "ranges": [
+                {
+                  "end": 38119,
+                  "start": 38090
+                }
+              ],
+              "value": "Alexa 488-conjugated antibody"
+            },
+            "target": {
+              "ranges": [
+                {
+                  "end": 38088,
+                  "start": 38047
+                }
+              ],
+              "value": "adherens junctions, marked by VE-cadherin"
+            }
+          },
+          {
+            "color": {
+              "ranges": [
+                {
+                  "end": 38126,
+                  "start": 38122
+                }
+              ],
+              "value": "Blue"
+            },
+            "reagent": {
+              "ranges": [
+                {
+                  "end": 38157,
+                  "start": 38153
+                }
+              ],
+              "value": "DAPI"
+            },
+            "target": {
+              "ranges": [
+                {
+                  "end": 38151,
+                  "start": 38128
+                }
+              ],
+              "value": "nuclear counterstaining"
+            }
+          }
+        ],
+        "title": {
+          "ranges": [
+            {
+              "end": 37808,
+              "start": 37746
+            }
+          ],
+          "value": "Adherens Junctions and Actin Cytoskeleton of HUVECs Under Flow"
+        },
+        "vessel": {
+          "ranges": [
+            {
+              "end": 38296,
+              "start": 38266
+            }
+          ],
+          "value": "μ-Slide I0.4 Luer"
+        }
+      },
+      {
+        "cells": {
+          "ranges": [
+            {
+              "end": 38890,
+              "start": 38852
+            }
+          ],
+          "value": "Madin-Darby canine kidney (MDCK) cells"
+        },
+        "culture_conditions": {
+          "ranges": null,
+          "value": null
+        },
+        "data_credit": {
+          "ranges": null,
+          "value": null
+        },
+        "imaging": {
+          "ranges": [
+            {
+              "end": 39161,
+              "start": 39094
+            }
+          ],
+          "value": "Widefield fluorescence using 100x objective lens with oil immersion"
+        },
+        "stains": [
+          {
+            "color": {
+              "ranges": [
+                {
+                  "end": 38977,
+                  "start": 38972
+                }
+              ],
+              "value": "Green"
+            },
+            "reagent": {
+              "ranges": [
+                {
+                  "end": 39020,
+                  "start": 39001
+                }
+              ],
+              "value": "Alexa488-Phalloidin"
+            },
+            "target": {
+              "ranges": [
+                {
+                  "end": 38999,
+                  "start": 38979
+                }
+              ],
+              "value": "F-actin cytoskeleton"
+            }
+          },
+          {
+            "color": {
+              "ranges": [
+                {
+                  "end": 39026,
+                  "start": 39023
+                }
+              ],
+              "value": "Red"
+            },
+            "reagent": {
+              "ranges": [
+                {
+                  "end": 39053,
+                  "start": 39042
+                }
+              ],
+              "value": "MitoTracker"
+            },
+            "target": {
+              "ranges": [
+                {
+                  "end": 39040,
+                  "start": 39028
+                }
+              ],
+              "value": "mitochondria"
+            }
+          },
+          {
+            "color": {
+              "ranges": [
+                {
+                  "end": 39060,
+                  "start": 39056
+                }
+              ],
+              "value": "Blue"
+            },
+            "reagent": {
+              "ranges": [
+                {
+                  "end": 39091,
+                  "start": 39087
+                }
+              ],
+              "value": "DAPI"
+            },
+            "target": {
+              "ranges": [
+                {
+                  "end": 39085,
+                  "start": 39062
+                }
+              ],
+              "value": "nuclear counterstaining"
+            }
+          }
+        ],
+        "title": {
+          "ranges": [
+            {
+              "end": 38850,
+              "start": 38815
+            }
+          ],
+          "value": "Mitochondria Staining of MDCK cells"
+        },
+        "vessel": {
+          "ranges": [
+            {
+              "end": 39254,
+              "start": 39228
+            }
+          ],
+          "value": "μ-Slide VI0.4"
+        }
+      },
+      {
+        "cells": {
+          "ranges": [
+            {
+              "end": 39723,
+              "start": 39691
+            }
+          ],
+          "value": "Differentiated mouse fibroblasts"
+        },
+        "culture_conditions": {
+          "ranges": [
+            {
+              "end": 39968,
+              "start": 39691
+            }
+          ],
+          "value": "cultured on an elastic surface (28 kPa)"
+        },
+        "data_credit": {
+          "ranges": [
+            {
+              "end": 40005,
+              "start": 39979
+            }
+          ],
+          "value": "R. Merkel, Jülich, Germany"
+        },
+        "imaging": {
+          "ranges": null,
+          "value": null
+        },
+        "stains": [
+          {
+            "color": {
+              "ranges": [
+                {
+                  "end": 39843,
+                  "start": 39838
+                }
+              ],
+              "value": "Green"
+            },
+            "reagent": {
+              "ranges": [
+                {
+                  "end": 39908,
+                  "start": 39879
+                }
+              ],
+              "value": "Alexa 488-conjugated antibody"
+            },
+            "target": {
+              "ranges": [
+                {
+                  "end": 39877,
+                  "start": 39845
+                }
+              ],
+              "value": "focal adhesions, marked by zyxin"
+            }
+          },
+          {
+            "color": {
+              "ranges": [
+                {
+                  "end": 39737,
+                  "start": 39734
+                }
+              ],
+              "value": "Red"
+            },
+            "reagent": {
+              "ranges": [
+                {
+                  "end": 39966,
+                  "start": 39943
+                }
+              ],
+              "value": "Cy5-conjugated antibody"
+            },
+            "target": {
+              "ranges": [
+                {
+                  "end": 39941,
+                  "start": 39916
+                }
+              ],
+              "value": "alpha-smooth muscle actin"
+            }
+          }
+        ],
+        "title": {
+          "ranges": [
+            {
+              "end": 39689,
+              "start": 39616
+            }
+          ],
+          "value": "Focal Adhesions of Differentiated Mouse Fibroblasts on an Elastic Surface"
+        },
+        "vessel": {
+          "ranges": [
+            {
+              "end": 40114,
+              "start": 40071
+            },
+            {
+              "end": 39968,
+              "start": 39691
+            }
+          ],
+          "value": "μ-Dish 35 mm, high ESS (28 kPa)"
+        }
+      }
+    ],
     "troubleshooting": [
       {
         "problem": {
@@ -1273,20 +2169,20 @@
   },
   "markdown": "<figure type=\"PHOTOGRAPH\">\nPhotograph of a false-coloured fluorescence microscopy image of cells: a multi-lobed blue nucleus in the centre, a smaller blue nucleus at the bottom edge, red cytoplasm surrounding them, and green fibrous filaments running diagonally across the lower right.\n\n<description>Photograph of a false-coloured fluorescence micrograph of cells. Blue lobed nucleus in the centre with a smaller blue nucleus at the bottom edge; red diffuse cytoplasm around them; green fibrous structures (likely actin or filaments) running diagonally from lower left to upper right. No printed text or labels.</description>\n</figure>\n\ncells in focus [logo: ibidi]\n\n# ibidi Application Guide\n\n## Immunofluorescence Assays\n\n<table>\n<tr><td>The Principle of Immunofluorescence</td><td></td></tr>\n<tr><td>Assays . . . . . . . . . . . . . . . . . . . . . . . . .</td><td>2</td></tr>\n<tr><td>Immunofluorescence Staining: A Typical Workflow. . . . . . . . . . . . . . . . .</td><td>3</td></tr>\n<tr><td>Experiment Planning and Sample Preparation . . . .</td><td>4</td></tr>\n<tr><td>Sample Fixation . . . . . . . . . . . . . . . . . . . . . . . . .</td><td>4</td></tr>\n<tr><td>Cell Permeabilization</td><td>5</td></tr>\n<tr><td>Blocking</td><td>5</td></tr>\n<tr><td>Primary Antibody Incubation</td><td>5</td></tr>\n<tr><td>Secondary Antibody Incubation</td><td>6</td></tr>\n<tr><td>Counterstain and Mounting</td><td>7</td></tr>\n<tr><td>Microscopy</td><td>7</td></tr>\n<tr><td>Troubleshooting</td><td>8</td></tr>\n</table>\n\n<table>\n<tr><td>Immunofluorescence With the ibidi Chambers</td><td>9</td></tr>\n<tr><td>Comparison of Immunocytochemistry Protocols</td><td>10</td></tr>\n<tr><td>Chambered Coverslips</td><td>11</td></tr>\n<tr><td>Channel Slides</td><td>11</td></tr>\n<tr><td>Chamber Slides</td><td>12</td></tr>\n</table>\n\n# Immunofluorescence Applied: Experimental Examples ........... 13\n\nRat Hippocampal Neuron and Astrocyte Staining 14\n\nVisualization of Endothelial Cell Junctions ..... 13\n\nImmunostaining of Rat Dorsal Root Ganglionic Cells and Schwann Cells ................. 13\n\nAdherens Junctions and Actin Cytoskeleton of HUVECs Under Flow ...................... 14\n\nMitochondria Staining of MDCK cells ......... 14\n\nFocal Adhesions of Differentiated Mouse Fibroblasts on an Elastic Surface ............ 15\n\n## Selected Publications\n\nC. Xu, et al. NPTX2 promotes colorectal cancer growth and liver metastasis by the activation of the canonical Wnt/beta-catenin pathway via FZD6. Cell Death & Disease, 2019, 10.1038/s41419-019-1467-7\n[read abstract](#)\n\nKobayashi, T., et al. Principles of early human development and germ cell program from conserved model systems. Nature, 2017, 10.1038/nature22812\n[read abstract](#)\n\nH. Tada et al. Porphyromonas gingivalis Gingipain-Dependently Enhances IL-33 Production in Human Gingival Epithelial Cells. PloS one, 2016, 10.1371/journal.pone.0152794\n[read abstract](#)\n\nN. J. Foy, M. Akhrymuk, A. V. Shustov, E. I. Frolova and I. Frolov. Hypervariable Domain of Nonstructural Protein nsP3 of Venezuelan Equine Encephalitis Virus Determines Cell-Specific Mode of Virus Replication. Journal of Virology, 2013, 10.1128/jvi.00720-13\n[read abstract](#)\n\n[logo: ibidi.com]\n\n<!-- PAGE BREAK -->\n\n# The Principle of Immunofluorescence Assays\n\nImmunofluorescence (IF) is a powerful approach for getting insight into cellular structures and processes using microscopy. Specific proteins can be assessed for their expression and location, making immunofluorescence indispensable for scientists to solve many cell biological questions.\n\nAn immunofluorescence experiment is based on the following principal steps:\n\n1. Specific antibodies bind to the protein of interest.\n\n2. Fluorescent dyes are coupled to these immune complexes in order to visualize the protein of interest using microscopy.\n\nIt is distinguished between direct and indirect immunofluorescence. In direct immunofluorescence, the primary antibody is directly coupled to a fluorophore (also called fluorochrome), allowing for easy handling and quick visualization. In indirect immunofluorescence, a secondary fluorophore-coupled antibody, which specifically binds to the primary antibody, is used to visualize the structure of interest.\n\nAlthough the second approach is more time-consuming than direct immunofluorescence, it has several big advantages, such as it is generally less expensive, because the secondary antibody can be used for different primary antibodies. In addition, several proteins can be specifically visualized in parallel in one single sample (multicolor immunofluorescence) by combining multiple primary antibodies with specific secondary antibodies-each of them labeled with a different fluorophore.\n\n<figure type=\"PHOTOGRAPH\">\nImmunofluorescence staining of the von-Willebrand-Factor (vWF) in endothelial cells (HUVECs). Actin was stained using phalloidin (green), nuclei are stained with DAPI (blue).\n\n<description>Photograph of fluorescence microscopy of endothelial cells. Blue DAPI-stained nuclei are scattered across the field, red punctate vWF staining fills the cytoplasm, and green phalloidin-stained actin filaments run diagonally through the cells. The caption sits below the image.</description>\n</figure>\n\n<figure type=\"DIAGRAM\">\nDirect Immunofluorescence\n\nFluorophore\nAntibody\nAntigene\n\nIndirect Immunofluorescence\n\nSecondary antibody\nPrimary antibody\nFluorophore\nAntigene\n\nThe principle of direct immunofluorescence and indirect immunofluorescence.\n\n<description>Diagram comparing two panels. Left: a teal antibody with fluorophores attached binds directly to an antigen on a peach cell surface. Right: an unlabelled teal primary antibody binds the antigen, and a purple secondary antibody with a fluorophore binds the primary antibody. Fluorophores are green starburst shapes.</description>\n</figure>\n\n2\n\n<!-- PAGE BREAK -->\n\n# Immunofluorescence Staining: A Typical Workflow\n\nEvery immunofluorescence staining protocol consists of four major steps (cultivation, fixation, staining, imaging), which can be subdivided as follows:\n\n<figure type=\"DIAGRAM\">\nExperiment Planning\nSample Preparation\nSample Fixation\nCell Permeabilization\nBlocking\n\n<description>Process diagram of four cell panels, read left to right. The first panel has a red background and the cell has no membrane outline. The third panel's cell has a dashed outline, and the fourth panel adds grey, faded protein shapes inside the cell.</description>\n</figure>\n\n<figure type=\"DIAGRAM\">\nPrimary Antibody Incubation\nSecondary Antibody Incubation\nCounterstain and Mounting\nMicroscopy\n60 x\n\n<description>Process diagram of four sequential panels of a cell on a substrate, left to right: primary antibody incubation (teal Y-shaped primary antibodies binding a target), secondary antibody incubation (purple secondary antibodies with green fluorescent tags added), counterstain and mounting (blue-stained nucleus, fluorescent tags present), and microscopy (blue glow around the nucleus, with a microscope objective labelled 60 x below). Arrows connect the panels in order.</description>\n</figure>\n\nImmunofluorescence staining is a very sensitive method that might require **[troubleshooting](#)**. Slight changes in the protocol can lead to different results that are no longer comparable. Therefore, it is very important to precisely maintain the exact same conditions in your specific protocol (e.g., cell density, antibody dilution, incubation temperature, and incubation time). The following is an overview of the different steps of an **[indirect immunofluorescence](#)** staining protocol.\n\n## ibidi Solutions\n\nThe ibidi **<u>μ-Slides and μ-Dishes</u>** with a **<u>coverslip bottom</u>** for inverted microscopy are available in a variety of geometries that will fit any of your specific needs for immunocytochemistry. All immunofluorescence staining steps can be performed directly in the slides or dishes.\n\n<figure type=\"PHOTOGRAPH\">\nPhotograph of several clear plastic cell culture vessels containing red-pink medium: a multi-well plate at upper left, a rectangular multi-well tray in the centre, a round petri dish at upper right, and a larger rectangular multi-well plate in the lower right foreground. No printed labels are visible.\n\n<description>Photograph of cell culture labware on a white background; the vessels are clear plastic with red-tinted culture medium in the wells and dish, and the image is framed by a thin grey border.</description>\n</figure>\n\nThe geometry of the ibidi [**Channel Slides**](Channel Slides) is ideal for the exact exchange of small medium amounts, which is necessary during immunocytochemistry stainings. In addition, the coverslip bottom of the channel μ-Slides eliminates the need for additional coverslips.\n\nIn the ibidi [Chamber Slides](https://www.ibidi.com/), a silicone gasket with separated chambers is mounted on a standard glass slide. The slides are ideal for the long-term storage of samples that are mounted with a glass coverslip.\n\nUnlike most plastic materials used for cell culture, the ibidi labware is compatible with standard fixation methods. For a full overview, please check out our [chemical compatibility table](chemical compatibility table). All immunofluorescence staining steps can be performed directly in the slides or dishes.\n\n3\n\n<!-- PAGE BREAK -->\n\n# Experiment Planning and Sample Preparation\n\n<figure type=\"DIAGRAM\">\nTarget antigene\nNon-target antigene\n\n<description>Schematic diagram of a cell on a surface, with a pink background and a blue layer beneath it. Dotted lines link the two printed labels to the antibody-like complexes: the target antigene label points to a complex near the lower left of the cell and the non-target antigene label points to a complex near the right side. Several other complexes (yellow cores with teal and purple parts) sit inside the cell, and a purple-blue oval marks the nucleus. A blue V-shaped symbol lies below the surface.</description>\n</figure>\n\nBefore starting an immunostaining, a literature research should be done to determine the expression levels and intracellular localization of the protein of interest in the chosen model system. Some proteins have a very low expression, either generally, or in certain cell lines. In this case, the expression might have to be induced by external stimuli or overexpression techniques.\n\nFurther, the optimal cell density has to be determined. In general, a confluence of 70%-80% is recommended for IF.\n\nIn addition, the ideal cell culture vessel geometry and substrate/ coating must be determined, and needs to be compatible with the chosen microscopy method. During the whole experiment, it is crucial that the cells never dry out, which should be considered when choosing the appropriate cell culture vessel geometry.\n\nFinally, the number of samples to be stained and analyzed for statistical significance, including the appropriate controls, should be planned in advance.\n\n# Sample Fixation\n\n[image: cell diagram with nucleus and labeled molecules on a glass slide]\n\nThe first step of an immunofluorescence staining protocol is to fixate the sample. This is usually done by incubating the sample for 10 minutes at room temperature in a 4% formalin solution (in PBS, pH 7.4), which crosslinks the proteins. The sample can also be fixated in 100% chilled methanol or acetone.\n\nOptimal fixation conditions should be determined individually for each experiment. Some proteins are destroyed by methanol fixation, and some antibodies do not detect proteins in formalin-fixed samples. After fixation, it is very important to wash the sample 3x for 5 minutes in a washing solution, (e.g., PBS) to remove the fixation solution completely.\n\n# Cell Permeabilization\n\n[image: cell with dashed outline, nucleus, and antibody-like particles inside, with a downward chevron below]\n\nIn order to stain intracellular proteins, the cell needs to be permeabilized. Without this step, it is not possible for the antibodies to enter the cell through the lipid membrane. The permeabilization requires incubation in a detergent, for example Triton X-100 or Tween-20 (for a less harsh permeabilization) in a PBS solution.\n\nThis step must be optimized depending on the protein of interest, the used antibody, and the experimental conditions. Especially when staining membranous proteins, the permeabilization step has to be done with caution, because Triton X-100 can destroy the cell membrane. In this case, using saponin might be an alternative to classic detergents. Don't forget that methanol-fixed samples are already permeabilized, since alcohols easily wash out the lipids of the cell membrane.\n\nAfter this step, the sample has to be washed 3x for 5 minutes in a washing solution.\n\n4\n\n<!-- PAGE BREAK -->\n\n<figure type=\"DIAGRAM\">\nBlocking\n\n```\nTarget antigene\nBlocked non-target antigene\n```\n\n<description>Diagram of a cell on a substrate in a blocking step. Yellow-and-teal antibody shapes bind the target antigene at the cell surface and inside the cell; grey blobs labelled \"Blocked non-target antigene\" are shown without antibodies. A blue down-pointing arrow sits below the cell, indicating the next step.</description>\n</figure>\n\nIn order to minimize intra- or extracellular background signals, non-specific antigens should be blocked by incubating the sample in (1) the serum of the host, in which the secondary antibody was made, (2) bovine serum albumin (BSA), or (3) milk. The first option is the most recommended because of its highest specificity.\n\nTypical blocking times are from 30 minutes up to one hour. Excessively long blocking steps should be avoided, as this can reduce the specific binding of the primary antibody, and therefore reduce the signal.\n\n<figure type=\"DIAGRAM\">\nPrimary Antibody Incubation\n\n<description>Diagram of a cell on a substrate with a nucleus, grey protein complexes, and teal Y-shaped primary antibodies binding a yellow-orange target; a blue downward chevron arrow sits below, indicating the next step.</description>\n</figure>\n\nThe selection of the primary antibody and its incubation conditions is the most critical step of an immunofluorescence staining protocol. Especially, if the protocol has not yet been established in the lab, a literature research is crucial. A suitable primary antibody must have a high specificity for the antigen of interest. Furthermore, whether the antibody is mono- or polyclonal influences its specificity. Many antibody manufacturers list references on their product pages, in which the antibody was successfully used in an immunofluorescence staining.\n\nAnother highly relevant property of the primary antibody is its originating host, as it determines the secondary antibody. This is especially important when doing multicolor stainings, because different specific primary antibodies for the parallel detection of several antigens in the same sample must be produced in different hosts, in order to avoid cross-reactivity.\n\nThe optimal incubation conditions must be determined carefully for each experiment. Antibody concentrations that are too high and incubation times that are too long can result in an unspecific background signal. Conversely, concentrations that are too low and incubation times that are too short can lead to a very weak or missing signal.\n\nAfter incubation with the primary antibody, the samples should be washed 3x for 5 minutes in a washing solution in order to avoid background fluorescence.\n\n5\n\n<!-- PAGE BREAK -->\n\n<figure type=\"DIAGRAM\">\nSecondary Antibody Incubation\n\n<description>Schematic diagram of a cell on a light blue substrate. Teal Y-shaped primary antibodies bind grey antigens and a yellow antigen, while purple Y-shaped secondary antibodies bind the primary antibodies. Green starburst fluorophores are attached to the secondary antibodies, and a blue oval marks the nucleus. A blue downward chevron sits below the cell.</description>\n</figure>\n\nTo be suitable for fluorescence microscopy, stable fluorophores must be used, because the sample is generally exposed to a high number of photons. Also, fluorophore brightness should be taken into account, because the antigen with the highest expression level should be detected with the fluorophore with the lowest brightness. When doing a multicolor staining, the spectral overlap of the conjugated fluorophores should be carefully considered as well. Respective tables can be found on the manufacturers' websites.\n\nThe incubation in the secondary antibody solution should be carried out according to manufacturer's protocol. Since fluorophores are sensitive to light, from now on all steps of the protocol need to be carried out in the dark.\n\nIn order to avoid background fluorescence, the samples should be washed 3x for 5 minutes in a washing solution after incubation with the secondary antibody.\n\n<figure type=\"DIAGRAM\">\nExcurse: What is a fluorophore?\n\nEnergy levels\nExcited states\nS2\nS1\nRadiation-free energy transfer\nExcitation\nEmission\nS0\nGround state\nIntensity\nS0→S2\nS1→S0\nStokes shift\nWavelength [nm]\n\n<description>Diagram of a fluorophore's energy levels and spectra. Left: the energy-level ladder with ground state S0 and excited states S2 and S1; a green upward arrow marks excitation from S0 to S2, a wavy orange arrow marks radiation-free energy transfer from S2 down to S1, and a red downward arrow marks emission from S1 to S0. Below: two Gaussian curves on an intensity-versus-wavelength axis, a green absorption peak (S0→S2) and a red emission peak (S1→S0) at longer wavelength, bracketed as the Stokes shift; a rainbow wavelength bar runs beneath, from blue-green at left to dark red at right.</description>\n</figure>\n\nA fluorophore (also called fluorochrome) is a chemical molecule, which is used to label specific structures for microscopic analysis. For example, the green fluorescent protein (GFP), red fluorescent protein (RFP), and yellow fluorescent protein (YFP) are widely-used fluorophores in research.\n\nFluorophores are excited when they absorb light of a certain wavelength, leading to re-emission of light at a defined higher wavelength. A successful excitation by light transfers the fluorophore from the ground state (S0) to an excited state (S2). This high-energy state is not stable and quickly undergoes changes. The fluorophore vibrates, leading to light release and a return to the ground state after a few picoseconds. The vibrations in the exited states cause the so-called Stokes shift, which means that the wavelength of the emitted light is always higher than that of the excitation light.\n\n6\n\n<!-- PAGE BREAK -->\n\n<figure type=\"DIAGRAM\">\nCounterstain and Mounting\n\n<description>Schematic diagram of a cell on a glass slide. Inside the cell are a blue oval nucleus, two purple Y-shaped antibodies with green starburst fluorescent labels, a teal antibody bound to a yellow-orange target, and two grey clustered targets. A dark blue downward chevron arrow sits below the cell, indicating the next step in the sequence.</description>\n</figure>\n\nThe final step before microscopy is the counterstaining of the nuclei and the mounting. In order to avoid drying out of the samples, and to guarantee a stable refractive index of the cellular environment (a prerequisite for successful microscopy), the sample needs to be mounted.\n\nFor this, the sample should be covered with a mounting medium that has a low autofluorescence. DAPI, the standard for nuclear counterstaining, is either included in the mounting medium, or can be added separately.\n\n<figure type=\"ILLUSTRATION\">\nMicroscopy\n\n60 x\n\n<description>Illustration of a cell on a microscope slide above a 60x objective. Teal and purple antibodies bind green fluorescent starbursts, a yellow-tipped probe sits at the lower left, and a large blue nucleus lies in the centre. Grey shapes mark further binding sites, and the blue glow around the nucleus suggests fluorescence.</description>\n</figure>\n\n## ibidi Solutions\n\nThe **[ibidi Mounting Medium](https://www.ibidi.com)** and the **[ibidi Mounting Medium With DAPI](https://www.ibidi.com)** have a very low autofluorescence, prevent photobleaching and allow the sample to be stored for several weeks on the μ-Slide without the need for additional coverslips.\n\nIf your experiment requires long-term storage of immunostained samples, we recommend using the ibidi **[Chamber Slides, removable](https://www.ibidi.com)**. Since signals could fade if fluorophores are exposed to light for a longer period, the samples always must be stored in the dark.\n\n[image: bottle of ibidi Mounting Medium]\n\n[image: chamber slides in trays]\n\n7\n\n<!-- PAGE BREAK -->\n\n# Troubleshooting\n\nImmunocytochemistry is a very sensitive method that requires a lot of experience and optimization. Slight changes in the protocol can markedly alter the results. If you get a low signal, no signal, or a high background, please consult the following troubleshooting guide.\n\nHigh Background\n\n<table>\n<tr><td>Reason</td><td>Solution</td></tr>\n<tr><td>Inappropriate or too long fixation, leading to artefacts</td><td>Reduce fixation time or change the fixative</td></tr>\n<tr><td>Insufficient blocking</td><td>Prolong the incubation time, consider using a different blocking solution (we recommend using serum from the secondary antibody host)</td></tr>\n<tr><td>No specificity of the primary antibody</td><td>Use a primary antibody that is proven to work for immuno-fluorescence in the chosen model system; if available, use a knockdown/knockout sample as a negative control</td></tr>\n<tr><td>Too high primary/secondary antibody concentration, too long incubation time, too high incubation temperature</td><td>Optimize the antibody concentration and incubation time/ temperature, consult manufacturer's protocol</td></tr>\n<tr><td>Cross-reactivity of the secondary antibody</td><td>Use isotype controls for the secondary antibody to check for cross-reactivity</td></tr>\n<tr><td>Not enough washing</td><td>Verify that all washing steps are carried out properly; if necessary, prolong the washing steps</td></tr>\n<tr><td>Bleaching during imaging</td><td>Use a secondary antibody conjugated to a fluorophore suitable for your chosen microscopy technique</td></tr>\n<tr><td>Low signal intensity, resulting in noise</td><td>Optimize the signal-to-noise ratio, e.g., by using a brighter fluorophore for detection; if applicable, increase the expression of the antigen of interest (e.g., by overexpression or by addition of inducing agents)</td></tr>\n<tr><td>High autofluorescence</td><td>Check the sample autofluorescence by using unstained controls; use fresh fixation solutions (expired formalin solutions might have a high autofluorescence); use materials with low autofluorescence (e.g., ibidi μ-Slides or Chamber Slides); use mounting medium with low autofluorescence (e.g., ibidi Mounting Medium / ibidi Mounting Medium With DAPI)</td></tr>\n</table>\n\nLow Signal or Lack of Signal\n\n<table>\n<tr><td>Reason</td><td>Solution</td></tr>\n<tr><td>Drying out of the sample</td><td>Always keep the sample moist</td></tr>\n<tr><td>Overfixation of the sample, leading to epitope damage</td><td>Reduce fixation time or change the fixative</td></tr>\n<tr><td>Inadequate permeabilization method</td><td>Optimize or skip the permeabilization step</td></tr>\n<tr><td>No binding of primary antibody to the antigen of interest</td><td>Use a primary antibody that is proven to work for immunofluorescence in the chosen model system; check the antibody functionality by using a positive control (e.g., by overexpression or by addition of inducing agents)</td></tr>\n<tr><td>Too high primary/secondary antibody dilution, too short incubation time, too low incubation temperature</td><td>Increase the antibody concentration or the incubation time/temperature; consult manufacturer's protocol</td></tr>\n<tr><td>Very low or no antigen expression</td><td>Use a positive control (e.g., an overexpression model); reconsider your experimental system</td></tr>\n<tr><td>Inappropriate microscopy detection method</td><td>Use a more sensitive method for image acquisition; check your used filter/laser setup; use a brighter fluorophore for detection</td></tr>\n</table>\n\n8\n\n<!-- PAGE BREAK -->\n\n**Immunofluorescence**\n**With the ibidi Chambers**\n\n<figure type=\"PHOTOGRAPH\">\nibidi provides several solutions that fit your needs for immunofluorescence assays:\n\n<table>\n<tr><td></td><td>Chambered Coverslips</td><td>Channel Slides</td><td>Chamber Slides, removable</td></tr>\n<tr><td>Bottom material</td><td>Glass Coverslip or Polymer Coverslip</td><td>Glass Coverslip or Polymer Coverslip</td><td>Standard glass slide</td></tr>\n<tr><td>Additional coverslips required?</td><td>No</td><td>No</td><td>Yes (for mounting)</td></tr>\n<tr><td>Microscope type</td><td>Inverted</td><td>Inverted</td><td>Inverted &amp; upright</td></tr>\n<tr><td>Mounting medium</td><td>Non-hardening</td><td>Non-hardening</td><td>Hardening</td></tr>\n<tr><td>Sample storage</td><td>Short-term</td><td>Short-term</td><td>Long-term</td></tr>\n</table>\n\n<description>Photograph-and-table comparison of three ibidi slide types. Three product photos show a chambered coverslip with pink-filled wells, a channel slide with a row of channels, and a removable chamber slide on a glass slide. Each photo sits above its name, which is printed as a link; the table below gives the printed comparison rows. The photos carry no printed labels beyond the product names.</description>\n</figure>\n\n## Benefits of ibidi μ-Chambers\n\n1. **High-resolution imaging**\n\n   The ibidi slides are ideal for **widefield fluorescence**, **confocal imaging**, **FRAP**, **FRET**, **FLIM**, and undisturbed **phase contrast imaging**.\n\n2. **Fast and simple handling**\n\n   The all-in-one chambers simplify your immunofluorescence protocol.\n\n3. **Cost-effective experiments**\n\n   Only a small number of cells and low reagent volumes are needed.\n\n<figure type=\"PHOTOGRAPH\">\nWith their thin coverslip botton, the ibidi μ-Dishes and μ-Plates are also ideally suitable for immuno-fluorescence stainings and high-resolution microscopy.\n\n<description>Promotional panel with two product photographs on the right: a black multiwell plate with about 24 pink-filled wells (top) and a round dish with red-pink medium (bottom). The \"μ-Dishes\" and \"μ-Plates\" names are blue underlined links in the text.</description>\n</figure>\n\nFind detailed immunofluorescence staining protocols in the ibidi Application Notes:\n\n* [AN 02: Fluorescence Staining using a μ-Slide I (PDF)](#)\n* [AN 09: Fluorescence Staining using a μ-Slide VI <sup>0.4</sup> (PDF)](#)\n* [AN 15: Fluorescence Staining using a μ-Slide y-shaped (PDF)](#)\n* [AN 16: Fluorescence Staining using a μ-Slide 8 Well (PDF)](#)\n* [AN 49: Fluorescence Staining using a 12 Well Chamber, removable (PDF)](#)\n* [AN 50: Fluorescence Staining using a 3 Well Chamber, removable (PDF)](#)\n* [AN 45: Mounting Medium Types (PDF)](#)\n\n9\n\n<!-- PAGE BREAK -->\n\n# Comparison of Immunocytochemistry Protocols: Traditional Staining vs. Staining With ibidi Solutions\n\nWhen using any of the ibidi solutions, the immunofluorescence staining protocol is much shorter than the traditional protocol. There is no need to grow the cells on loose coverslips-the cells can be grown and stained directly in the ibidi slides.\n\n<figure type=\"DIAGRAM\">\nProtocol With Cells on Coverslips\nTraditional method with nail polish mounting\n\n<description>Schematic diagram of a lab protocol. A six-well plate holds coverslips in some wells, one coverslip floats above the plate, forceps lift a coverslip toward a shallow dish of liquid, and a glass microscope slide at the bottom has a coverslip placed in its centre.</description>\n</figure>\n\n* Sterilize coverslips and slides\n* Coat coverslips\n* Place sterile coverslips into 6-well plate\n* Seed cells in large volume\n* Peel off the coverslip\n* Wash\n* Fix - wash - permeabilize - wash - block\n* Incubate in primary antibody - wash - incubate in secondary antibody\n* Wash\n* Mount cells with mounting medium\n* Mount coverslip with nail polish\n\n<figure type=\"DIAGRAM\">\nProtocol With ibidi μ-Slides\nTime-saving method using all-in-one chambers\n\n<description>Cross-section schematic of two ibidi μ-Slide chamber designs. Both show cells (ovals with blue nuclei) sitting on the bottom of the slide in green medium. The left design has a central well with open walls on either side and no printed labels. The right design has two chamber compartments separated by a central wall, with the medium curving up at the walls.</description>\n</figure>\n\n* ~~Sterilize coverslips and slides~~\n* ~~Coat coverslips~~\n* ~~Place sterile coverslips into 6-well plate~~\n* Seed cells ~~in large volume~~\n* ~~Peel off the coverslip~~\n* Wash\n* Fix - wash - permeabilize - wash - block\n* Incubate in primary antibody - wash - incubate in secondary antibody\n* Wash\n* Mount cells with mounting medium\n* ~~Mount coverslip with nail polish~~\n\n## ibidi Solutions\n\nThe **ibidi Mounting Medium** and the **ibidi Mounting Medium With DAPI** have a very low autofluorescence, prevent photobleaching and allow the sample to be stored for several weeks on the μ-Slide without the need for additional coverslips.\n\nIf your experiment requires the long-term storage of immunostained samples, we recommend using the **ibidi Chamber Slides, removable**.\n\n[image: bottle of ibidi Mounting Medium]\n\n[image: ibidi Chamber Slides, removable]\n\n10\n\n<!-- PAGE BREAK -->\n\nChambered Coverslips\n\n<figure type=\"FLOWCHART\">\n```diagram/mermaid\nflowchart LR\nn1[\"Cell seeding\"]\nn2[\"Cultivation\"]\nn3[\"Fixation\"]\nn4[\"Staining\"]\nn5[\"Imaging\"]\nn1 --> n2\nn2 --> n3\nn3 --> n4\nn4 --> n5\n```\n\n60 x\n\n<description>Process flowchart of five steps left to right, drawn as chamber-slide illustrations with chevron arrows. Cultivation is shown with red-tinted medium, fixation with light blue, staining with green, and imaging with a microscope objective below the chamber.</description>\n</figure>\n\nWhen using chambered coverslips, such as the ibidi [μ-Slides](μ-Slides), the cell culture and the whole immunofluorescence staining protocol can be performed in the same well, without the necessity of any additional coverslips or tweezers. After mounting, the results can be observed through the coverslip bottom using high-resolution microscopy.\n\n## Advantages\n\n* No coverslip handling\n* Parallel assays without cross-contamination\n\nFind more information and technical details about the coverslip bottom of the ibidi chambers **[on our website](#)**.\n\n## Limitations\n\n* Storage time is restricted to several weeks, because of the gas exchange through the plastic material from which the slides are made\n\nThe ibidi **μ-Slides** are available in a variety of well numbers, volumes, and geometries that fit your specific experiment.\n[image: ibidi μ-Slide well plates in red]\n\n# Channel Slides\n\n[image: Cell seeding] Cell seeding → [image: Cultivation] Cultivation → [image: Fixation] Fixation → [image: Staining] Staining → [image: Imaging] Imaging [image: 60 x]\n\nThe ibidi channel slides are particularly suitable for immunofluorescence stainings: The geometry of the ibidi **[Channel Slides](#)** is ideal for the exact exchange of small medium amounts, which is necessary during immunocytochemistry stainings. In addition, the coverslip bottom of the channel μ-Slides eliminates the need for additional coverslips.\n\n## Advantages\n\n* Meniscus-free phase contrast microscopy\n* Low volumes of reagents needed\n* Homogeneous cell and antibody distribution\n\nFind more information and technical details about the coverslip bottom of the ibidi chambers **[on our website](#)**.\n\n## Limitations\n\n* Storage time is restricted to several weeks, because of the gas exchange through the plastic material from which the slides are made\n\nThe **<u>μ-Slide VI<sup>0.4</sup></u>** is ideal for general low-volume immuno-fluorescence assays.\nThe **<u>μ-Slide I Luer</u>** enables immunofluorescence staining in low-density cultures in the context of flow experiments.\n\n11\n\n<!-- PAGE BREAK -->\n\n<figure type=\"DIAGRAM\">\nChamber Slides\n\nSeeding → Cultivation → Chamber removal → Fixation & Staining → Mounting & Imaging → Storage\n\n<description>Process diagram of six sequential steps shown as illustrations joined by blue chevron arrows. Seeding shows a pipette adding red-stained cells into wells of a multi-well chamber on a slide; Cultivation shows the chambers with red cells; Chamber removal shows the chamber walls being lifted off the slide; Fixation & Staining shows a slide with green-stained square spots; Mounting & Imaging shows a coverslipped slide under a microscope objective labelled 60 x; Storage shows an open slide box with slides inside.</description>\n</figure>\n\nIn the ibidi **[Chamber Slides](#)**, a silicone gasket with separated chambers is mounted on a standard glass slide. The ibidi Chamber Slides for immunofluorescence are ideal for the long-term storage of samples that are mounted with a glass coverslip.\n\nFor high-throughput approaches, the silicone gasket can be removed before starting the staining. This allows for the processing of several slides at once in a staining jar. As an alternative to low-throughput experiments, the silicone gasket can be left in position, allowing for separate staining in each well. [image: staining jars with slides and 100 ml arrow]\n\n## Advantages\n\n* Ideal for long-term storage\n* High-throughput screening possible\n\n<figure type=\"PHOTOGRAPH\">\nThe ibidi Chamber Slides, removable are available with 3 wells, 8 wells, and 12 wells.\n\n<description>Photograph of three product chamber slides with clear lids, shown beside a text panel. The slides have pink-filled wells, increasing in count from left to right, and the lids are partly raised.</description>\n</figure>\n\n<figure type=\"DIAGRAM\">\nCultivation\nMicroscopy\nLid\nRemovable silicone gasket (wells)\nStandard glass slide\n60 x\nGlass coverslip\nMounting medium\nStandard glass slide\n\n<description>Schematic diagram in two panels. The top panel, Cultivation, shows a lid over a glass slide with a removable silicone gasket forming wells filled with pink medium and cells. The bottom panel, Microscopy, shows a 60x objective above a glass coverslip over cells in mounting medium on a glass slide. Labels point to each part as listed.</description>\n</figure>\n\n# Limitations\n\n* No high-resolution microscopy during cell cultivation\n\n12\n\n<!-- PAGE BREAK -->\n\n# Immunofluorescence Applied: Experimental Examples\n\n* [Visualization of Endothelial Cell Junctions](#)\n* [Immunostaining of Rat Dorsal Root Ganglionic Cells and Schwann Cells](#)\n* [Rat Hippocampal Neuron and Astrocyte Staining](#)\n* [Adherens Junctions and Actin Cytoskeleton of HUVECs Under Flow](#)\n* [Mitochondria Staining of MDCK cells](#)\n* [Focal Adhesions of Differentiated Mouse Fibroblasts on an Elastic Surface](#)\n\n# Visualization of Endothelial Cell Junctions\n\nImmunofluorescence staining of primary mouse brain microvascular endothelial cells (pMBMECs), cultured in the ibidi <u>**12 Well Chamber, removable**</u>. Red color delineates the endothelial cell junctions labeled for zonula occludens (ZO)-1, highlighting their matured state. Blue color shows the nuclei stained with DAPI. The image was acquired with a 20x objective on a Nikon Eclipse microscope.\n\n*Data by Sidar Aydin, Britta Engelhardt, Ruth Lyck, Theodor Kocher Institute, Bern, Switzerland.*\n\n- **ibidi product used**: [image: 12 well chamber, removable tray]<br>[image]<br>- **12 Well Chamber, removable**\n\n<figure type=\"PHOTOGRAPH\">\n\n<description>Photograph of a fluorescence microscopy field of cultured cells. Blue nuclei are scattered across the field, and red-stained cell borders outline a dense mosaic of polygonal cells on a black background. A small scale bar is faintly visible in the lower-right corner, with no legible text.</description>\n\n</figure>\n\n# Immunostaining of Rat Dorsal Root Ganglionic Cells and Schwann Cells\n\nRat dorsal root ganglionic cells and Schwann cells cultured in an ibidi [μ-Slide 8 Well](https://) and stained for neurofilament (green), NGFR (magenta), and DAPI (white). The image was obtained with a LEICA SP8X laser scanning microscope.\n\n*Data by Tamara Weiss, Division of Plastic and Reconstructive Surgery, Medical University of Vienna, Austria.*\n\nibidi product used:\n\n[image: μ-Slide 8 well plate with pink liquid]\n\n[μ-Slide 8 Well](https://www.ibidi.com)\n\n<figure type=\"PHOTOGRAPH\">\n\n<description>Photograph of a fluorescence microscopy image of a central cluster of white-grey cell nuclei surrounded by magenta-stained cellular processes and bright green fibrous projections radiating outward on a black background. No printed text is visible.</description>\n\n</figure>\n\n13\n\n<!-- PAGE BREAK -->\n\n# Rat Hippocampal Neuron and Astrocyte Staining\n\nConfocal microscopy of rat hippocampal neurons plated over astrocytes, cultured on ibidi [**μ-Plate 24 Well**](https://www.ibidi.com/) . Red is Synapsin 1, a pre-synaptic marker, white is neuron-specific Tubulin Beta-III, and blue is DAPI, a nuclear counterstain.\n\n<figure type=\"DIAGRAM\">\nData by Daniel Hoeppner, Lieber Institute for Brain Development. Baltimore, MD, USA.\n\n<description>Text-only credit line in italic type, with no graphic content.</description>\n</figure>\n\nibidi product used:\n\n[image: 24-well plate with pink wells]\n\nμ-Plate 24 Well\n\n<figure type=\"PHOTOGRAPH\">\nPhotomicrograph of neurons and their processes, with no printed text.\n\n<description>Fluorescence micrograph on a black background: a dense network of white branching neuronal processes, red punctate dots scattered along them, and several round blue nuclei (about eight visible, the largest at right-centre and lower left). A bright, larger cell body with red-stained processes sits at the right-centre. No labels or scale bar are printed.</description>\n</figure>\n\n# Adherens Junctions and Actin Cytoskeleton of HUVECs Under Flow\n\nHuman umbilical vein endothelial cells (HUVECs) were cultured under [flow conditions](flow conditions) in the ibidi [μ-Slide I<sup>0.4</sup> Luer](μ-Slide I<sup>0.4</sup> Luer).\n\nRed: actin cytoskeleton (Cy5-conjugated antibody). Green: adherens junctions, marked by VE-cadherin (Alexa 488-conjugated antibody). Blue: nuclear counterstaining (DAPI).\n\n*Data by S. Zahler, Munich, Germany.*\n\nibidi product used:\n\n[image: microscope slide with pink channel]\n\n*μ-Slide I<sup>0.4</sup> Luer*\n\n<figure type=\"PHOTOGRAPH\">\nFour-panel fluorescence micrograph, 2x2 grid, with no printed labels.\n\n<description>Fluorescence microscopy image in four panels on black backgrounds. Top left: blue stained nuclei scattered across the field. Top right: green stained cell borders outlining polygonal cells. Bottom left: red stained fibrous filaments running in diagonal bundles. Bottom right: merged overlay of blue nuclei, green cell borders and red filaments showing cells arranged in a sheet.</description>\n</figure>\n\n# Mitochondria Staining of MDCK cells\n\nMadin-Darby canine kidney (MDCK) cells were cultured in the ibidi [μ-Slide VI<sup>0.4</sup>](https://www.ibidi.com/) .\n\nGreen: F-actin cytoskeleton (Alexa488-Phalloidin). Red: mitochondria (MitoTracker). Blue: nuclear counterstaining (DAPI). Widefield fluorescence using 100x objective lens with oil immersion.\n\nibidi product used:\n\n[image: μ-Slide VI slide with pink wells]\n\n*μ-Slide VI*<sup>0.4</sup>\n\n<figure type=\"PHOTOGRAPH\">\n\n<description>Fluorescence microscopy photograph of cultured epithelial cells on a black background. Green marks the cell borders, red marks the cytoplasm and blue marks the nuclei; several cells are clustered in the centre and others sit at the edges. No printed text is present.</description>\n</figure>\n\n14\n\n<!-- PAGE BREAK -->\n\n# Focal Adhesions of Differentiated Mouse Fibroblasts on an Elastic Surface\n\nDifferentiated mouse fibroblasts were cultured on an elastic surface using the [μ-Dish<sup>35 mm, high</sup> ESS](https://www.ibidi.com) (28 kPa). Green: focal adhesions, marked by zyxin (Alexa 488-conjugated antibody). Red: alpha-smooth muscle actin (Cy5-conjugated antibody).\n\n*Data by R. Merkel, Jülich, Germany.*\n\n**ibidi product used:**\n\n[image: petri dish with red liquid]\n\n<u>μ-Dish</u><sup>35 mm, high</sup> **ESS**\n\n<figure type=\"PHOTOGRAPH\">\nFluorescence micrographs of cultured cells, side by side. Left panel in green, right panel in red.\n\n<description>Photograph of fluorescence micrographs of cultured cells, two side-by-side panels: green fluorescence on the left, red fluorescence on the right. The green panel shows a spread cell with a central round nucleus outline and fine punctate green signal across the cell body, plus neighbouring cells at the lower right. The red panel shows the same field with dense bundled red filamentous fibres across the cells, many running diagonally. A small red scale bar sits at the lower right of the green panel. No printed text labels appear.</description>\n</figure>\n\n15\n\n<!-- PAGE BREAK -->\n\n<figure type=\"PHOTOGRAPH\">\n\n<description>Photograph of a fluorescence microscopy image of cells in false colour: blue multi-lobed nucleus with dark chromatin spots in the centre, a second smaller blue nucleus at the bottom edge, red-stained cytoplasm surrounding them, and green fibrous filaments running diagonally from upper right to lower left against a white background. No printed text.</description>\n\n</figure>\n\n[logo: ibidi cells in focus]\n\n**Manufacturer**\n\n**ibidi GmbH**\nLochhamer Schlag 11\n82166 Gräfelfing\nGermany\n\n**Toll free within Germany:**\nPhone: 0800/00 11 11 28\nFax: 0800/00 11 11 29\n\n**International calls:**\nPhone: +49 89/520 46 17-0\nFax: +49 89/520 46 17-59\n\n**E-Mail**: info@ibidi.com\nibidi.com\n\n**North American Headquarters**\nibidi USA, Inc.\n2920 Marketplace Drive\nFitchburg, WI 53719\nUSA\n\n**Toll free within the US:**\nPhone: +1 844 276 6363\n\nInternational calls:\n- **Phone**: +1 608 441 8181\n- **Fax**: +1 608 441 8383\n\n- **E-Mail**: ibidiusa@ibidi.com<br>ibidi.com\n\n*All ibidi products are for research use only! Errors and omissions excepted.*\n\n© ibidi GmbH\nFL_AG_039, V 1.0 2019/09\n\nFor free samples, application notes, and handling movies, please visit us at:\n\n[logo: ibidi.com]\n\n<!-- doc_id=parse-01mad5tbxt2k0nhxhfhmjagv3j -->",
   "metadata": {
-    "job_id": "extract-01mad5v29h4ar393jg4c0ge3vv",
+    "job_id": "extract-01madfqzgtsr8vy0s55fe1e32b",
     "version": null,
     "model_version": "extract-20261111",
-    "duration_ms": 86540,
+    "duration_ms": 133019,
     "doc_id": "parse-01mad5tbxt2k0nhxhfhmjagv3j",
     "credit_usage": 0.0,
     "billing": {
       "service_tier": "standard",
-      "total_credits": 15.5,
+      "total_credits": 18.5,
       "input_markdown_chars": null,
       "output_extraction_chars": null
     },
     "input_markdown_chars": 42097,
-    "output_extraction_chars": 6986,
+    "output_extraction_chars": 10059,
     "range_units": "unicode_codepoints",
     "openapi_spec": "https://api.ade.landing.ai/openapi.json",
     "filename": "inline_markdown.md",

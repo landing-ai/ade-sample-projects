@@ -22,12 +22,6 @@
       "occurrence": 0
     },
     {
-      "path": "premises.rentable_square_feet",
-      "label": "Rentable square feet",
-      "occurrence": 0,
-      "large_box": "Grounded to the clause that states it; the box spans the clause"
-    },
-    {
       "path": "term_months",
       "label": "Term (months)",
       "occurrence": 0
@@ -38,12 +32,17 @@
       "occurrence": 0
     },
     {
+      "path": "base_rent_schedule[2].monthly_base_rent",
+      "label": "Monthly base rent (months 13-24)",
+      "occurrence": 0
+    },
+    {
       "path": "security_deposit",
       "label": "Security deposit",
       "occurrence": 0
     }
   ],
-  "notes": "The request named no feature page or fields; its notes suggested five as suggestions only: tenant, rentable square feet, term, monthly base rent for months 2-12, and security deposit. All five ground ok on page 1 and ship as suggested, so the overlay reads as the deal summary: who leases how much space, for how long, at what rent, against what deposit. The tenant is a company; no person is featured. The source exhibit is 27 rendered pages; the request asked for page 1 only, the Basic Lease Information, so the sample is that one page. Lease date, permitted use, landlord notice address and rent-waiver months ground OFF (ISO date, multi-line address, a count inferred from prose) and were not candidates.",
+  "notes": "The request named no feature page or fields; its notes suggested five as suggestions only: tenant, rentable square feet, term, monthly base rent for months 2-12, and security deposit. At review the rentable square feet was dropped and the monthly base rent for months 13-24 added, so the overlay reads as the deal summary: who leases the space, for how long, the first two steps of the rent schedule, and the deposit. The tenant is a company; no person is featured. The source exhibit is 27 rendered pages; the request asked for page 1 only, the Basic Lease Information, so the sample is that one page. Lease date, permitted use, landlord notice address and rent-waiver months ground OFF (ISO date, multi-line address, a count inferred from prose) and were not candidates.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",

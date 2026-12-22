@@ -8,23 +8,23 @@
   ],
   "fields": [
     {
-      "path": "borrower.name",
-      "label": "Borrower",
-      "value": "Stephanie Carter",
+      "path": "servicemember_status.is_any_borrower_servicemember",
+      "label": "Any borrower a servicemember",
+      "value": false,
       "page": 1,
       "box": {
-        "xmin": 0.14391,
-        "ymin": 0.16075,
-        "xmax": 0.24135,
-        "ymax": 0.19126
+        "xmin": 0.05453,
+        "ymin": 0.34417,
+        "xmax": 0.91575,
+        "ymax": 0.4143
       },
       "range": {
-        "end": 234,
-        "start": 218
+        "end": 1333,
+        "start": 1323
       },
       "occurrence": 0,
       "matched": true,
-      "image": "borrower-name.png"
+      "image": "servicemember_status-is_any_borrower_servicemember.png"
     },
     {
       "path": "property_details.property_occupancy_status",

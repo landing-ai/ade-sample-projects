@@ -8,99 +8,99 @@
   ],
   "fields": [
     {
-      "path": "terms[4].year",
+      "path": "terms[5].year",
       "label": "Term year",
       "value": 2020,
       "page": 1,
       "box": {
-        "xmin": 0.01655,
-        "ymin": 0.81641,
-        "xmax": 0.04786,
-        "ymax": 0.82611
+        "xmin": 0.48495,
+        "ymin": 0.28278,
+        "xmax": 0.51704,
+        "ymax": 0.29286
       },
       "range": {
-        "end": 4889,
-        "start": 4885
+        "end": 6628,
+        "start": 6624
       },
       "occurrence": 0,
       "matched": true,
-      "image": "terms-4-year.png"
+      "image": "terms-5-year.png"
     },
     {
-      "path": "terms[4].courses[6].course_title",
-      "label": "Course carried to the next column",
-      "value": "CHEMISTRY TERM 2",
+      "path": "terms[5].courses[0].course_code",
+      "label": "Course code",
+      "value": "ARS61T",
       "page": 1,
       "box": {
-        "xmin": 0.64515,
-        "ymin": 0.22688,
-        "xmax": 0.75957,
-        "ymax": 0.23623
+        "xmin": 0.54985,
+        "ymin": 0.30611,
+        "xmax": 0.59467,
+        "ymax": 0.31446
       },
       "range": {
-        "end": 6342,
-        "start": 6326
+        "end": 6739,
+        "start": 6733
       },
       "occurrence": 0,
       "matched": true,
-      "image": "terms-4-courses-6-course_title.png"
+      "image": "terms-5-courses-0-course_code.png"
     },
     {
-      "path": "terms[4].courses[6].actual_mark",
+      "path": "terms[5].courses[0].course_title",
+      "label": "Course",
+      "value": "DESIGN AND DRAWING",
+      "page": 1,
+      "box": {
+        "xmin": 0.62396,
+        "ymin": 0.29084,
+        "xmax": 0.77611,
+        "ymax": 0.31502
+      },
+      "range": {
+        "end": 6766,
+        "start": 6748
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "terms-5-courses-0-course_title.png"
+    },
+    {
+      "path": "terms[5].courses[0].actual_mark",
       "label": "Mark",
-      "value": "73",
+      "value": "84",
       "page": 1,
       "box": {
-        "xmin": 0.8026,
-        "ymin": 0.22615,
-        "xmax": 0.8162,
-        "ymax": 0.23493
+        "xmin": 0.80161,
+        "ymin": 0.30249,
+        "xmax": 0.81502,
+        "ymax": 0.31109
       },
       "range": {
-        "end": 6353,
-        "start": 6351
+        "end": 6777,
+        "start": 6775
       },
       "occurrence": 0,
       "matched": true,
-      "image": "terms-4-courses-6-actual_mark.png"
+      "image": "terms-5-courses-0-actual_mark.png"
     },
     {
-      "path": "terms[4].term_credits_averaged",
-      "label": "Term credits averaged",
-      "value": 7.0,
+      "path": "terms[5].courses[0].credits_attempted",
+      "label": "Credits attempted",
+      "value": 1.0,
       "page": 1,
       "box": {
-        "xmin": 0.91649,
-        "ymin": 0.2561,
-        "xmax": 0.93997,
-        "ymax": 0.26484
+        "xmin": 0.8837,
+        "ymin": 0.30109,
+        "xmax": 0.90653,
+        "ymax": 0.30989
       },
       "range": {
-        "end": 6592,
-        "start": 6589
+        "end": 6800,
+        "start": 6797
       },
       "occurrence": 0,
       "matched": true,
-      "image": "terms-4-term_credits_averaged.png"
-    },
-    {
-      "path": "terms[4].term_average",
-      "label": "Term average",
-      "value": 75.43,
-      "page": 1,
-      "box": {
-        "xmin": 0.54654,
-        "ymin": 0.26192,
-        "xmax": 0.58494,
-        "ymax": 0.27084
-      },
-      "range": {
-        "end": 6535,
-        "start": 6530
-      },
-      "occurrence": 0,
-      "matched": true,
-      "image": "terms-4-term_average.png"
+      "image": "terms-5-courses-0-credits_attempted.png"
     }
   ]
 }

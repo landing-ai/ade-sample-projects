@@ -108,7 +108,7 @@
               "boolean",
               "null"
             ],
-            "description": "True if a handwritten or digital signature is present in the block, false if the signature line is empty"
+            "description": "True if a handwritten or digital signature is present in the block (in the document text a signature appears as a [signature] or [e-signature] mark), false if the signature line is empty. Ground this to the signature mark."
           },
           "signature_date": {
             "type": [

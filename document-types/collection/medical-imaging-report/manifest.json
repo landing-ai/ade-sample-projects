@@ -40,6 +40,16 @@
   "feature_page": 2,
   "fields": [
     {
+      "path": "patient_report.report_fax_date",
+      "label": "Fax date",
+      "occurrence": 0
+    },
+    {
+      "path": "patient_report.referring_doctor",
+      "label": "Referring doctor",
+      "occurrence": 0
+    },
+    {
       "path": "study_details.exam_description",
       "label": "Exam",
       "occurrence": 0
@@ -53,14 +63,9 @@
       "path": "study_details.comparison",
       "label": "Comparison study",
       "occurrence": 0
-    },
-    {
-      "path": "report_findings.technique",
-      "label": "Technique",
-      "occurrence": 0
     }
   ],
-  "notes": "Replaces the earlier medical-imaging-report folder (a 3-page New York State DOCCS sample report), at the operator's direction. The request supplied the schema (schema_mri_report.json, used unchanged) and named no feature page or fields. Page 2 features the study itself: what was scanned, when, what it was compared against and how it was imaged. The findings and impression, the most interesting text on the page, could not be featured: each spans several lines and grounds OFF, one range per line, none of which contains the whole value. Identifier fields (MRN, accession number) and physician names ground ok but were deliberately not featured: the study fields make the same point without them.",
+  "notes": "Replaces the earlier medical-imaging-report folder (a 3-page New York State DOCCS sample report), at the operator's direction. The request supplied the schema (schema_mri_report.json) and named no feature page or fields. Page 2 features the report as it arrived: the fax date in the header line at the top of the page, the referring doctor, what was scanned, when, and what it was compared against. Fields chosen at review: the fax date and referring doctor were added and the technique dropped to stay within five. The schema's one addition, patient_report.report_fax_date, exists for the overlay: the fax header prints on both pages, and the supplied fax_transmission_details.transmission_datetime grounds to the cover sheet's header on page 1, so the report page's own header date needed a field of its own. The findings and impression, the most interesting text on the page, could not be featured: each spans several lines and grounds OFF, one range per line, none of which contains the whole value. Identifier fields (MRN, accession number) ground ok but were deliberately not featured.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",

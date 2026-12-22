@@ -17,13 +17,25 @@
   "feature_page": 1,
   "fields": [
     {
-      "path": "practitioner.license_number",
-      "label": "License number",
+      "path": "patient.file_number",
+      "label": "Patient file number",
       "occurrence": 0
     },
     {
-      "path": "form_number",
-      "label": "Form number",
+      "path": "practitioner.first_name",
+      "label": "Practitioner first name",
+      "occurrence": 0,
+      "large_box": "Pro returns no word boxes for the B10 comb-box name, so each part of the name boxes the whole B10 name row."
+    },
+    {
+      "path": "practitioner.last_name",
+      "label": "Practitioner last name",
+      "occurrence": 0,
+      "large_box": "Pro returns no word boxes for the B10 comb-box name, so each part of the name boxes the whole B10 name row."
+    },
+    {
+      "path": "practitioner.license_number",
+      "label": "License number",
       "occurrence": 0
     },
     {
@@ -32,7 +44,7 @@
       "occurrence": 0
     }
   ],
-  "notes": "This is a state disability-insurance physician certificate (California SDI, DE 2501 Part B), not an insurance carrier's Attending Physician Statement; it carries the same core content an underwriter or claims examiner reads from an APS. The page overlay features the certifying practitioner's credential (license type and issuing state) and the care timeline (under care from, treatment interval checkbox, date disability began), all on page 1 (printed page 11). The request suggested these plus the 'still treating' checkbox in B12; that checkbox extracted correctly (true) but grounds OFF, as booleans do here, so it was not featured. The request's alternative of page 2 (diagnosis, treatment, ICD-10 box) was not used: the diagnosis and treatment text ground to individual comb-box characters (OFF), leaving only the ICD-10 box. The primary ICD-10 code is misprinted by the publisher (a digit 5 where the letter S belongs) and is deliberately not featured. Known extraction error: B29 (work-related) parsed as Yes although No is marked, so history.work_related is wrong.",
+  "notes": "This is a state disability-insurance physician certificate (California SDI, DE 2501 Part B), not an insurance carrier's Attending Physician Statement; it carries the same core content an underwriter or claims examiner reads from an APS. The page overlay features, on page 1 (printed page 11), the patient's file number (B2), the certifying practitioner's first and last name (B10) and license number (B6), and the treatment interval checked in B12. Revised at review: the form number was dropped and the patient's file number and practitioner's name added. The schema gained practitioner.first_name and last_name because the existing practitioner.name ('Geoff Booker') grounds to two separate markdown lines, neither of which contains the full name; Pro gives the comb-box name no word boxes, so both parts box the whole B10 row. The requested date disability began (B13, 01/25/2025) extracts correctly but is not featured: the parse gives its digits no box of their own, so its box covers only the '[x] Yes - enter date disability began' label and not the date. The 'still treating' checkbox in B12 extracted correctly (true) but is not featured. The diagnosis and treatment text on page 2 ground to individual comb-box characters. The primary ICD-10 code is misprinted by the publisher (a digit 5 where the letter S belongs) and is deliberately not featured. B29 (work-related) now extracts correctly as No.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",
@@ -50,7 +62,7 @@
       "pages": 3,
       "service_tier": "standard",
       "parse_credits": 3.4,
-      "extract_credits": 2.6
+      "extract_credits": 2.7
     }
   ]
 }

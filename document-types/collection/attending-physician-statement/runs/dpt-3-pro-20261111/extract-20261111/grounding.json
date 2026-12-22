@@ -10,6 +10,63 @@
   ],
   "fields": [
     {
+      "path": "patient.file_number",
+      "label": "Patient file number",
+      "value": "69-642-38",
+      "page": 1,
+      "box": {
+        "xmin": 0.55711,
+        "ymin": 0.11019,
+        "xmax": 0.91915,
+        "ymax": 0.12786
+      },
+      "range": {
+        "end": 334,
+        "start": 284
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "patient-file_number.png"
+    },
+    {
+      "path": "practitioner.first_name",
+      "label": "Practitioner first name",
+      "value": "Geoff",
+      "page": 1,
+      "box": {
+        "xmin": 0.05645,
+        "ymin": 0.34147,
+        "xmax": 0.95222,
+        "ymax": 0.39617
+      },
+      "range": {
+        "end": 954,
+        "start": 949
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "practitioner-first_name.png"
+    },
+    {
+      "path": "practitioner.last_name",
+      "label": "Practitioner last name",
+      "value": "Booker",
+      "page": 1,
+      "box": {
+        "xmin": 0.05645,
+        "ymin": 0.34147,
+        "xmax": 0.95222,
+        "ymax": 0.39617
+      },
+      "range": {
+        "end": 995,
+        "start": 989
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "practitioner-last_name.png"
+    },
+    {
       "path": "practitioner.license_number",
       "label": "License number",
       "value": "634-027930",
@@ -27,25 +84,6 @@
       "occurrence": 0,
       "matched": true,
       "image": "practitioner-license_number.png"
-    },
-    {
-      "path": "form_number",
-      "label": "Form number",
-      "value": "DE 2501 Rev. 82 (10-24)",
-      "page": 1,
-      "box": {
-        "xmin": 0.05882,
-        "ymin": 0.96177,
-        "xmax": 0.21708,
-        "ymax": 0.97313
-      },
-      "range": {
-        "end": 2803,
-        "start": 2780
-      },
-      "occurrence": 0,
-      "matched": true,
-      "image": "form_number.png"
     },
     {
       "path": "treatment_period.treatment_interval",

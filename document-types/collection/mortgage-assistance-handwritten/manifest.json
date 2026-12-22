@@ -17,9 +17,10 @@
   "feature_page": 1,
   "fields": [
     {
-      "path": "borrower.name",
-      "label": "Borrower",
-      "occurrence": 0
+      "path": "servicemember_status.is_any_borrower_servicemember",
+      "label": "Any borrower a servicemember",
+      "occurrence": 0,
+      "large_box": "The parse could not place the ticked answer's words, so the box is the whole servicemember question block with the ticked No on its first line."
     },
     {
       "path": "property_details.property_occupancy_status",
@@ -43,7 +44,7 @@
       "occurrence": 0
     }
   ],
-  "notes": "The request supplied the schema (doc_35_chase_mortgage_assistance_handwritten_form_schema.json, used unchanged, 27 leaf fields) and named no feature page or fields. The overlay pairs two handwritten values (the loan number and borrower name) with two hand-ticked checkboxes (primary residence, owner occupied). The borrower name is featured because the data is an invented specimen. Occurrence 1 is pinned for the two property checkboxes: occurrence 0 is the question label. A fifth field was tried twice and dropped: real_estate_tax_details.real_estate_tax_payer and insurance_details.insurance_payer both have correct ranges ('[x] Lender does') but their boxes land one and two rows low in the lower section of the form, so neither crop shows its tick. Boolean fields derived from tick marks ground OFF, to the question rather than the tick. Changed for the website page: the loan number was dropped from the featured fields because the 20261111 run reads it as \"44398122O\", and the property use was dropped because its box covers both checkbox rows. The overlay now features the borrower, occupancy, and who pays the insurance premiums and the real estate tax. Occupancy and the insurance payer pin occurrence per run: the 20260710 parse lists the question label first, so its tick is occurrence 1, while the 20261111 parse lists the tick first, at occurrence 0.",
+  "notes": "The request supplied the schema (doc_35_chase_mortgage_assistance_handwritten_form_schema.json, used unchanged, 27 leaf fields) and named no feature page or fields. The overlay features hand-ticked answers: whether any borrower is a servicemember (false: No is ticked), the occupancy (Owner Occupied), and who pays the insurance premiums and the real estate tax (Lender does). At review the borrower name was dropped and the loan number and servicemember question were asked for. The servicemember answer is correct, but the parse could not place the words of that question block, so its box covers all five servicemember questions; the ticked No sits on the block's first line. The loan number is not featured because the 20261111 parse misreads it: the hand-written number is 443781220 and DPT-3 Pro 20261111 returns \"44398122O\" (a 9 for the 7 and a letter O for the final zero), which extraction copies; the 20260710 parse read it correctly. Occupancy and the insurance payer pin occurrence per run: the 20260710 parse lists the question label first, so its tick is occurrence 1, while the 20261111 parse lists the tick first, at occurrence 0. The property use was not featured because its box covers both checkbox rows.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",

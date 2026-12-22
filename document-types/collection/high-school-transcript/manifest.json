@@ -57,32 +57,32 @@
   "feature_page": 1,
   "fields": [
     {
-      "path": "terms[4].year",
+      "path": "terms[5].year",
       "label": "Term year",
       "occurrence": 0
     },
     {
-      "path": "terms[4].courses[6].course_title",
-      "label": "Course carried to the next column",
+      "path": "terms[5].courses[0].course_code",
+      "label": "Course code",
       "occurrence": 0
     },
     {
-      "path": "terms[4].courses[6].actual_mark",
+      "path": "terms[5].courses[0].course_title",
+      "label": "Course",
+      "occurrence": 0
+    },
+    {
+      "path": "terms[5].courses[0].actual_mark",
       "label": "Mark",
       "occurrence": 0
     },
     {
-      "path": "terms[4].term_credits_averaged",
-      "label": "Term credits averaged",
-      "occurrence": 0
-    },
-    {
-      "path": "terms[4].term_average",
-      "label": "Term average",
+      "path": "terms[5].courses[0].credits_attempted",
+      "label": "Credits attempted",
       "occurrence": 0
     }
   ],
-  "notes": "The request named no feature page or fields. Features the one term that breaks across the two columns: the '2020 / Term: 2' heading and six courses sit at the bottom of the left column, and the seventh course (CHEMISTRY TERM 2), the term's credit totals and its 75.43% average sit at the top of the right column, above the next term's heading. Extraction put all seven courses and the totals in the same term, which is the reading order a person would use, so the overlay shows one term assembled from both columns. No named individual is featured. term_credits_attempted and term_credits_earned for that term ground OFF (empty range), so term_credits_averaged is featured instead. The weighted ('**') and not-averaged ('*') flags are booleans and cannot be illustrated; they are also the least reliable leaves, wrong on two of the six 2022 Term 1 courses.",
+  "notes": "The request named no feature page or fields. At the reviewer's request the featured fields are clustered in one place on the page: the '2020 / Term: 1' heading at the top of the right column and the first course row beneath it (ARS61T, DESIGN AND DRAWING, mark 84, 1.00 credits attempted). All read ok against the scan. credits_attempted is featured rather than credits_earned because both are 1.00 and both ground to the first figure of the printed '1.00 / 1.00' pair, which is the attempted one. The course title's box is taller than its line because DPT-3 Pro gives only the table cell box, which takes in part of the heading row above. No named individual is featured. An earlier version featured 2020 Term 2, the one term that breaks across the two columns (six courses at the bottom of the left column, the seventh, CHEMISTRY TERM 2, and the term totals at the top of the right); extraction put all seven courses and the totals in the same term, the reading order a person would use. Its term_credits_attempted and term_credits_earned ground OFF (empty range). The weighted ('**') and not-averaged ('*') flags are booleans and cannot be illustrated; they are also the least reliable leaves, wrong on two of the six 2022 Term 1 courses.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",

@@ -27,22 +27,22 @@
       "occurrence": 0
     },
     {
-      "path": "box_12[0].amount",
-      "label": "Amount",
+      "path": "box_13.statutory_employee",
+      "label": "Statutory employee (box 13)",
       "occurrence": 0
     },
     {
-      "path": "box_14_other",
-      "label": "Other (box 14 write-in)",
+      "path": "box_13.retirement_plan",
+      "label": "Retirement plan (box 13)",
       "occurrence": 0
     },
     {
-      "path": "state_and_local.local_income_tax",
-      "label": "Local income tax (box 19)",
+      "path": "box_13.third_party_sick_pay",
+      "label": "Third-party sick pay (box 13)",
       "occurrence": 0
     }
   ],
-  "notes": "Fields chosen by the document owner after the first build: boxes 1, 3, 13, 14 and 19. The first build featured boxes 1, 2, 4 and 6. The owner also asked for box 12c's code 'D' with its amount; it was dropped because the parse loses the box 12 codes (each sits beside a small vertical 'Code' label), so the code extracts as null, and the owner chose not to feature box 12 at all. Box 13 is featured through third_party_sick_pay, which extracts true and has its own tight range covering the label and the ticked box. build_images.py flags it because the word 'True' never appears on the page, which is expected for a checkbox; the crop was checked by eye. statutory_employee and retirement_plan share one range covering both boxes, so either would show two ticks in one crop. Box 16 state wages (120.00) is in the parse but extracts synthesized, with no range.",
+  "notes": "Fields chosen by the document owner: boxes 1 and 3 with the three box 13 checkboxes. At review box 14 was dropped and the box 13 checkboxes asked for; box 12a's amount and box 19 local income tax were dropped to stay within five. All three box 13 boxes are ticked on this sample and all three extract true. Each has its own tight range covering its label and ticked box; being booleans they have no text to match, so the crops were checked by eye. Earlier the owner asked for box 12c's code 'D' with its amount and later chose not to feature box 12: the box 12 codes sit beside a small vertical 'Code' label, and in this run 12b's and 12d's codes ground to the whole form. Box 16 state wages (120.00) grounds ok but is not featured.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",

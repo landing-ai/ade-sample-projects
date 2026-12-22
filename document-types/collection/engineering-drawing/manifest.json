@@ -26,16 +26,25 @@
       "occurrence": 0
     },
     {
-      "path": "sheets[4].file_name",
-      "label": "CAD file name",
-      "occurrence": 0
+      "path": "drop_curb.concrete_thickness",
+      "label": "Concrete thickness",
+      "occurrence": 0,
+      "large_box": "Read correctly from the drawing; the model boxes the whole drawing figure, not the callout."
     },
     {
-      "path": "drop_curb.notes[1]",
-      "label": "Sidewalk note"
+      "path": "drop_curb.transition_length",
+      "label": "Transition length",
+      "occurrence": 0,
+      "large_box": "Read correctly from the drawing; the model boxes the whole drawing figure, not the callout."
+    },
+    {
+      "path": "drop_curb.max_gradient",
+      "label": "Maximum gradient",
+      "occurrence": 0,
+      "large_box": "Read correctly from the drawing; the model boxes the whole drawing figure, not the callout."
     }
   ],
-  "notes": "Eleven AutoCAD-plotted sheets (C-1 through CW-1), one standard detail per sheet, each with a drawing, leader-line callouts, numbered notes and an identical title block (detail number, file name, date issued, revision date). The PDF has NO text layer: every label is vector geometry, so every value has to come from reading the drawing, not from embedded text. Page 5 (DW-1, Driveway/Sidewalk Drop Curb) is the feature page: an isometric view with a dense spread of leader-line callouts pointing into the drawing from all sides, and dimensions set along the skewed drawing axes rather than horizontally. It has no table; its regions are the drawing callouts, the dimension strings, three numbered notes, and the title block. Featured fields are all outside the drawing: the detail name and CAD file name from the title block table, the curb reveal limit from note 1, and the City Engineer from the text beside the logo. The drawing fields (max_gradient, transition_length, concrete_thickness and the rest) all extract correctly but are not featured: DPT-3 parses the drawing as one DIAGRAM figure and the callout labels exist only in its generated description, so every one grounds to the whole figure block and renders an identical crop of the entire drawing. city_engineer is pinned to occurrence 6 because its 11 ranges are not in page order; that is the page 5 one. max_curb_reveal is pinned to occurrence 0, the note line carrying the value; occurrence 1 is the note's second line.",
+  "notes": "Eleven AutoCAD-plotted sheets (C-1 through CW-1), one standard detail per sheet, each with a drawing, leader-line callouts, numbered notes and an identical title block (detail number, file name, date issued, revision date). The PDF has NO text layer: every label is vector geometry, so every value has to come from reading the drawing, not from embedded text. Page 5 (DW-1, Driveway/Sidewalk Drop Curb) is the feature page: an isometric view with a dense spread of leader-line callouts pointing into the drawing from all sides, and dimensions set along the skewed drawing axes rather than horizontally. It has no table; its regions are the drawing callouts, the dimension strings, three numbered notes, and the title block. Featured: the detail number from the title block, the curb reveal limit from note 1 (grounded tightly to the note line), and, at the reviewer's request, three values read from the drawing itself: the concrete thickness (6\"), the transition length (6'-0\") and the maximum gradient (1:12). All three were checked against the drawing's callouts and are correct. DPT-3 parses the drawing as one DIAGRAM figure and the callout labels exist only in its generated description, so each of the three grounds to the whole figure block (about 48% of the page) and carries a large_box reason; their boxes coincide. The sheet's CAD file name (DW-1.DWG) and the sidewalk note (note 2) extract and ground correctly but were dropped to keep five fields: the reviewer dropped the note, and the file name was the field least related to the drop curb values requested. max_curb_reveal is pinned to occurrence 0, the note line carrying the value.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",

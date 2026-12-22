@@ -9,6 +9,25 @@
   ],
   "fields": [
     {
+      "path": "bnc_number",
+      "label": "BNC number",
+      "value": "98AW400G04124",
+      "page": 1,
+      "box": {
+        "xmin": 0.68957,
+        "ymin": 0.12865,
+        "xmax": 0.84543,
+        "ymax": 0.1438
+      },
+      "range": {
+        "end": 159,
+        "start": 146
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "bnc_number.png"
+    },
+    {
       "path": "current_benefits.period_start",
       "label": "Benefit amounts effective from",
       "value": "December 2025",
@@ -26,25 +45,6 @@
       "occurrence": 0,
       "matched": true,
       "image": "current_benefits-period_start.png"
-    },
-    {
-      "path": "current_benefits.gross_monthly_benefit",
-      "label": "Monthly benefit before deductions",
-      "value": 1137.3,
-      "page": 1,
-      "box": {
-        "xmin": 0.11765,
-        "ymin": 0.45418,
-        "xmax": 0.82176,
-        "ymax": 0.48449
-      },
-      "range": {
-        "end": 558,
-        "start": 457
-      },
-      "occurrence": 0,
-      "matched": true,
-      "image": "current_benefits-gross_monthly_benefit.png"
     },
     {
       "path": "current_benefits.medical_insurance_premium_deduction",

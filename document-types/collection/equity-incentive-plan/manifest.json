@@ -14,38 +14,30 @@
       "clearance_note": "The company's own plan document, published for stockholders and participants on Alcoa's equity-plan page (https://www.alcoa.com/equity-plan/). Downloaded directly by script. It contains no personal data and no signatures; the PDF metadata carries only Word's placeholder author."
     }
   },
-  "feature_page": 5,
+  "feature_page": 1,
   "fields": [
     {
-      "path": "share_reserve.total_shares_reserved",
-      "label": "Shares reserved",
-      "occurrence": 0,
-      "large_box": "Grounded to the clause that states it; the box spans the clause"
+      "path": "restatement_date",
+      "label": "Restated as of"
     },
     {
-      "path": "share_reserve.incentive_stock_option_limit",
-      "label": "Incentive stock option limit",
-      "occurrence": 0,
-      "large_box": "Grounded to the clause that states it; the box spans the clause"
+      "path": "award_types[1]",
+      "label": "Award type"
     },
     {
-      "path": "share_reserve.full_value_award_ratios[2].shares_counted",
-      "label": "Full-value award counting ratio",
-      "occurrence": 0
+      "path": "award_types[3]",
+      "label": "Award type"
     },
     {
-      "path": "share_reserve.full_value_award_ratios[2].period_start",
-      "label": "Ratio effective from",
-      "occurrence": 0
+      "path": "award_types[5]",
+      "label": "Award type"
     },
     {
-      "path": "director_annual_award_limit",
-      "label": "Director annual award cap",
-      "occurrence": 0,
-      "large_box": "Grounded to the clause that states it; the box spans the clause"
+      "path": "change_in_control_ownership_threshold_percent",
+      "label": "Change-in-control threshold (%)"
     }
   ],
-  "notes": "Features the share pool and award limits on page 5 (Section 4(a), with the director cap from the end of Section 3 just above it): how many shares the plan reserves, the separate cap on incentive stock options, how many shares each full-value award consumes under the current ratio and from when, and the annual cap on director awards. These are the numbers a proxy adviser or compensation analyst reads a plan for, and they sit in one paragraph of running legal prose rather than a table. The request suggested page 5 with the reserve, ISO limit, full-value counting ratio and director cap; all four resolve as ok on page 5 and shipped, with the ratio's effective date added as a fifth. The incentive stock option limit is pinned to occurrence 1, the line reading 'shall not exceed 38,000,000'; occurrence 0 boxes the previous line, which does not contain the number. The ratio's effective date is pinned to occurrence 1, the line reading 'May 6, 2026 and thereafter'.",
+  "notes": "Features page 1, the opening of the plan: the restatement date under the title, three of the award types the 'Award' definition lists (Stock Appreciation Right, Restricted Share Unit, Cash Incentive Award), and the 30% ownership threshold in the first change-in-control trigger. Moved from page 5 (the share reserve, ISO limit and full-value counting ratios) in December 2026: there the reserve, ISO limit and director cap grounded to whole clauses rather than their figures, so their boxes covered most of the paragraph. Every page 1 field boxes its own words on dpt-3-pro-20261111 and dpt-3-verity-20261125.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",

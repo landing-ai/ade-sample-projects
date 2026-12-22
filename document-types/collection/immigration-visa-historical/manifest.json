@@ -32,12 +32,17 @@
       "occurrence": 0
     },
     {
-      "path": "governing_law",
-      "label": "Granted under",
+      "path": "issue_date",
+      "label": "Issue date",
+      "occurrence": 0
+    },
+    {
+      "path": "bearer.name",
+      "label": "Bearer",
       "occurrence": 0
     }
   ],
-  "notes": "No feature page or fields were requested. The overlay shows the visa as an instrument of the 1924 quota system: its number, the consulate that issued it, the preference box checked, the national quota it was charged to, and the act it was granted under. No individual is featured, though the bearer's name and photograph are on the page. fee ($9.00) is extracted correctly but grounds to the parse's description of the photograph rather than to the fee line, so it is not featured. The dates ground OFF only because the schema normalizes them to YYYY-MM-DD. Changed for the website page: Quota was dropped from the featured fields because its box on the 20261111 run sits on the Nationality blank.",
+  "notes": "No feature page or fields were requested. The overlay shows the visa as an instrument of the 1924 quota system and the person it was issued to: its number, the consulate that issued it, the preference box checked, the issue date, and the bearer's name. At the reviewer's request governing_law (Immigration Act of 1924) was dropped and the issue date and the bearer were added. The bearer, Basia CHTOURMAN, is typed on the visa and is featured with the reviewer's approval under the historical-record exemption recorded above. issue_date is normalized by the schema to 1927-02-02 and grounds to the typed 'February 2nd, 1927'; the expiry date and the passport dates are split across several lines and do not ground to a single box. fee ($9.00) is extracted correctly. Changed for the website page: Quota was dropped from the featured fields because its box on the 20261111 run sits on the Nationality blank.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",

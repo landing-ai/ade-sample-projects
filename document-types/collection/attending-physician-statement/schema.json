@@ -37,6 +37,14 @@
           "type": "string",
           "description": "Practitioner's name as shown on license, from B10, as 'First Last'."
         },
+        "first_name": {
+          "type": "string",
+          "description": "Practitioner's first name as shown on license, from the B10 (First) box."
+        },
+        "last_name": {
+          "type": "string",
+          "description": "Practitioner's last name as shown on license, from the B10 (Last) box."
+        },
         "license_number": {
           "type": "string",
           "description": "License number from B6, exactly as printed including hyphens."

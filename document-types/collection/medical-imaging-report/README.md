@@ -10,7 +10,7 @@ study details, history, comparison, technique, findings, impression and signatur
 | | |
 |---|---|
 | Pages | 2 |
-| Fields in the extraction schema | 22 |
+| Fields in the extraction schema | 23 |
 
 DPT-3 Pro ran at standard tier through the jobs API, and the extraction used
 `extract-20261111`.
@@ -60,15 +60,15 @@ six.
 |---|---|
 | Snapshot | `extract-20261111` |
 | Output | [`runs/dpt-3-pro-20261111/extract-20261111/`](runs/dpt-3-pro-20261111/extract-20261111/) |
-| Processed (UTC) | 2026-12-21 20:52 |
+| Processed (UTC) | 2026-12-22 00:14 |
 | Region | US |
 
 ### Extract accuracy
 
 | | Pro markdown |
 |---|---|
-| Fields requested | 22 |
-| Non-null fields returned | 25 |
+| Fields requested | 23 |
+| Non-null fields returned | 26 |
 | Accuracy | To come |
 
 ### Extract speed
@@ -78,17 +78,17 @@ server load, so treat small differences between models as noise.
 
 | | Pro markdown |
 |---|---|
-| Total | 34.6 s |
-| Per schema field (22) | 1.57 s |
-| Per value returned | 1.39 s |
+| Total | 31.8 s |
+| Per schema field (23) | 1.38 s |
+| Per value returned | 1.22 s |
 
 ### Extract cost
 
 | | Pro markdown |
 |---|---|
 | Total | 3.4 credits |
-| Per schema field (22) | 0.155 credits |
-| Per value returned | 0.136 credits |
+| Per schema field (23) | 0.148 credits |
+| Per value returned | 0.131 credits |
 
 ## Origin
 

@@ -27,25 +27,6 @@
       "image": "tenant-name.png"
     },
     {
-      "path": "premises.rentable_square_feet",
-      "label": "Rentable square feet",
-      "value": 4200,
-      "page": 1,
-      "box": {
-        "xmin": 0.05515,
-        "ymin": 0.3639,
-        "xmax": 0.94484,
-        "ymax": 0.40682
-      },
-      "range": {
-        "end": 708,
-        "start": 428
-      },
-      "occurrence": 0,
-      "matched": true,
-      "image": "premises-rentable_square_feet.png"
-    },
-    {
       "path": "term_months",
       "label": "Term (months)",
       "value": 48,
@@ -82,6 +63,25 @@
       "occurrence": 0,
       "matched": true,
       "image": "base_rent_schedule-1-monthly_base_rent.png"
+    },
+    {
+      "path": "base_rent_schedule[2].monthly_base_rent",
+      "label": "Monthly base rent (months 13-24)",
+      "value": 17304.0,
+      "page": 1,
+      "box": {
+        "xmin": 0.73196,
+        "ymin": 0.5817,
+        "xmax": 0.82067,
+        "ymax": 0.59432
+      },
+      "range": {
+        "end": 1185,
+        "start": 1174
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "base_rent_schedule-2-monthly_base_rent.png"
     },
     {
       "path": "security_deposit",

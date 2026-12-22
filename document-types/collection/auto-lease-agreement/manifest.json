@@ -63,6 +63,11 @@
   "feature_page": 1,
   "fields": [
     {
+      "path": "vehicle.vin",
+      "label": "Vehicle ID",
+      "occurrence": 0
+    },
+    {
       "path": "payment_calculation.base_scheduled_payment",
       "label": "Base scheduled payment",
       "occurrence": 0
@@ -72,22 +77,17 @@
       "label": "Capitalized cost reduction (cash)"
     },
     {
-      "path": "payment_calculation.adjusted_capitalized_cost",
-      "label": "Adjusted capitalized cost",
-      "occurrence": 0
-    },
-    {
-      "path": "payment_calculation.residual_value",
-      "label": "Residual value",
-      "occurrence": 0
-    },
-    {
       "path": "payment_calculation.total_scheduled_payment",
       "label": "Total monthly payment",
       "occurrence": 0
+    },
+    {
+      "path": "disclosures.total_of_payments",
+      "label": "Total of payments",
+      "occurrence": 0
     }
   ],
-  "notes": "The request named only the document and the source; no feature page or fields were requested. Features the Item 7 payment calculation on page 1, the federally required walk from vehicle price to monthly payment: gross capitalized cost, minus the capitalized cost reduction, gives the adjusted capitalized cost; the residual value is what the car is assumed to be worth at lease end; the total scheduled payment is the resulting monthly payment with tax. All five ground ok to their own right-hand column cells on page 1, so one overlay reads as a single calculation. No named individual is featured. The schema has 55 leaf fields and every one was populated; every field has at least one ok citation on its page. The OFF citations (one of the two for the first payment date, a second source for the due day, one property-damage citation, one assignee citation) are not featured.",
+  "notes": "The request named only the document and the source; no feature page or fields were requested. Features page 1: the leased vehicle's ID (VIN) from Item 1, the Item 7 payment figures (the cash capitalized cost reduction, the base scheduled payment and the total monthly payment with tax), and the Item 5 Total of Payments, what the lessee will have paid by the end of the lease. Revised at review: the adjusted capitalized cost and residual value were dropped, and the Vehicle ID and total of payments added; all were already in the schema, so extraction was not re-run. No named individual is featured. The schema has 55 leaf fields. The OFF citations (one of the two for the first payment date, a second source for the due day, one property-damage citation, one assignee citation) are not featured.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",

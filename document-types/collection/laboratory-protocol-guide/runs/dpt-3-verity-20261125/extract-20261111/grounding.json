@@ -1,109 +1,109 @@
 {
   "parse_model": "dpt-3-verity-20261125",
   "extract_model": "extract-20261111",
-  "feature_page": 8,
+  "feature_page": 14,
   "page_count": 16,
   "preview_pages": [
     1,
     6,
-    8,
-    10
+    10,
+    14
   ],
   "fields": [
     {
-      "path": "troubleshooting[1].problem",
-      "label": "Problem",
-      "value": "High Background",
-      "page": 8,
+      "path": "staining_examples[3].title",
+      "label": "Example",
+      "value": "Adherens Junctions and Actin Cytoskeleton of HUVECs Under Flow",
+      "page": 14,
       "box": {
-        "xmin": 0.10828,
-        "ymin": 0.16816,
-        "xmax": 0.24484,
-        "ymax": 0.17999
+        "xmin": 0.10687,
+        "ymin": 0.36634,
+        "xmax": 0.85533,
+        "ymax": 0.38255
       },
       "range": {
-        "end": 15288,
-        "start": 15273
+        "end": 26055,
+        "start": 25993
       },
       "occurrence": 0,
       "matched": true,
-      "image": "troubleshooting-1-problem.png"
+      "image": "staining_examples-3-title.png"
     },
     {
-      "path": "troubleshooting[1].reason",
-      "label": "Reason (row 2)",
-      "value": "Insufficient blocking",
-      "page": 8,
+      "path": "staining_examples[3].cells",
+      "label": "Cells",
+      "value": "Human umbilical vein endothelial cells (HUVECs)",
+      "page": 14,
       "box": {
-        "xmin": 0.11325,
-        "ymin": 0.23816,
-        "xmax": 0.24784,
-        "ymax": 0.24904
+        "xmin": 0.10825,
+        "ymin": 0.40432,
+        "xmax": 0.47557,
+        "ymax": 0.41463
       },
       "range": {
-        "end": 15493,
-        "start": 15472
+        "end": 26104,
+        "start": 26057
       },
       "occurrence": 0,
       "matched": true,
-      "image": "troubleshooting-1-reason.png"
+      "image": "staining_examples-3-cells.png"
     },
     {
-      "path": "troubleshooting[1].solution",
-      "label": "Solution (row 2)",
-      "value": "Prolong the incubation time, consider using a different blocking solution (we recommend using serum from the secondary antibody host)",
-      "page": 8,
+      "path": "staining_examples[3].stains[0].reagent",
+      "label": "Red stain reagent",
+      "value": "Cy5-conjugated antibody",
+      "page": 14,
       "box": {
-        "xmin": 0.48091,
-        "ymin": 0.23802,
-        "xmax": 0.86076,
-        "ymax": 0.27589
+        "xmin": 0.27806,
+        "ymin": 0.4549,
+        "xmax": 0.4681,
+        "ymax": 0.46651
       },
       "range": {
-        "end": 15635,
-        "start": 15502
+        "end": 26234,
+        "start": 26211
       },
       "occurrence": 0,
       "matched": true,
-      "image": "troubleshooting-1-solution.png"
+      "image": "staining_examples-3-stains-0-reagent.png"
     },
     {
-      "path": "troubleshooting[5].reason",
-      "label": "Reason (row 6)",
-      "value": "Not enough washing",
-      "page": 8,
+      "path": "staining_examples[3].stains[1].target",
+      "label": "Green stain marks",
+      "value": "adherens junctions, marked by VE-cadherin",
+      "page": 14,
       "box": {
-        "xmin": 0.11318,
-        "ymin": 0.3961,
-        "xmax": 0.25213,
-        "ymax": 0.40713
+        "xmin": 0.15898,
+        "ymin": 0.46898,
+        "xmax": 0.46726,
+        "ymax": 0.48048
       },
       "range": {
-        "end": 16284,
-        "start": 16266
+        "end": 26285,
+        "start": 26244
       },
       "occurrence": 0,
       "matched": true,
-      "image": "troubleshooting-5-reason.png"
+      "image": "staining_examples-3-stains-1-target.png"
     },
     {
-      "path": "troubleshooting[5].solution",
-      "label": "Solution (row 6)",
-      "value": "Verify that all washing steps are carried out properly; if necessary, prolong the washing steps",
-      "page": 8,
+      "path": "staining_examples[3].stains[1].reagent",
+      "label": "Green stain reagent",
+      "value": "Alexa 488-conjugated antibody",
+      "page": 14,
       "box": {
-        "xmin": 0.48078,
-        "ymin": 0.39624,
-        "xmax": 0.8498,
-        "ymax": 0.42062
+        "xmin": 0.10802,
+        "ymin": 0.48303,
+        "xmax": 0.34111,
+        "ymax": 0.49472
       },
       "range": {
-        "end": 16388,
-        "start": 16293
+        "end": 26316,
+        "start": 26287
       },
       "occurrence": 0,
       "matched": true,
-      "image": "troubleshooting-5-solution.png"
+      "image": "staining_examples-3-stains-1-reagent.png"
     }
   ]
 }

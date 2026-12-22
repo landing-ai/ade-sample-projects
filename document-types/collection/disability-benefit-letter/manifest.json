@@ -71,13 +71,13 @@
   "feature_page": 1,
   "fields": [
     {
-      "path": "current_benefits.period_start",
-      "label": "Benefit amounts effective from",
+      "path": "bnc_number",
+      "label": "BNC number",
       "occurrence": 0
     },
     {
-      "path": "current_benefits.gross_monthly_benefit",
-      "label": "Monthly benefit before deductions",
+      "path": "current_benefits.period_start",
+      "label": "Benefit amounts effective from",
       "occurrence": 0
     },
     {
@@ -91,7 +91,7 @@
       "occurrence": 0
     }
   ],
-  "notes": "Features the 'Information About Current Social Security Benefits' section on page 1 end to end: the month the amounts take effect, the gross monthly benefit, the Medicare premium deducted and the net payment, so the overlay reads as one calculation. The request suggested the monthly benefit amounts, the Medicare premium deduction and the benefit dates in that section; all of them shipped. The operator asked for impersonal fields (amounts, deductions, Medicare dates) and not the disability onset date, which was kept as printed but is not featured. The Medicare entitlement dates extract and ground correctly but are on page 2, so they cannot share this overlay. gross_monthly_benefit grounds twice: occurrence 0 is the sentence's first line, which does not contain the amount, so occurrence 1, the line carrying $1,137.30, is pinned. No person is featured. The source URL is a Scribd user upload, not a publisher page: the website should show it as plain text, not as a link. Known extraction fault, left visible: current_benefits.period_end comes back as the string 'null' rather than a JSON null.",
+  "notes": "Features the letter's BNC number (BNC#, printed in the letter's header block on page 1) and the 'Information About Current Social Security Benefits' section: the month the amounts take effect, the Medicare premium deducted and the net monthly payment. The reviewer asked to drop the gross monthly benefit ($1,137.30), which extracts correctly but grounds to the sentence that states it, and to add the BNC number. The operator asked for impersonal fields (amounts, deductions, Medicare dates) and not the disability onset date, which was kept as printed but is not featured. The Medicare entitlement dates extract and ground correctly but are on page 2, so they cannot share this overlay. No person is featured. The source URL is a Scribd user upload, not a publisher page: the website should show it as plain text, not as a link. current_benefits.period_end is null, correctly: the letter gives only a start month for the current amounts.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",

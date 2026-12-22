@@ -11,7 +11,7 @@ air-to-surface nuclear missile.
 | | |
 |---|---|
 | Pages | 14 |
-| Fields in the extraction schema | 16 |
+| Fields in the extraction schema | 17 |
 
 DPT-3 Pro ran at standard tier through the jobs API, and the extraction used
 `extract-20261111`.
@@ -61,15 +61,15 @@ six.
 |---|---|
 | Snapshot | `extract-20261111` |
 | Output | [`runs/dpt-3-pro-20261111/extract-20261111/`](runs/dpt-3-pro-20261111/extract-20261111/) |
-| Processed (UTC) | 2026-12-21 20:29 |
+| Processed (UTC) | 2026-12-22 00:15 |
 | Region | US |
 
 ### Extract accuracy
 
 | | Pro markdown |
 |---|---|
-| Fields requested | 16 |
-| Non-null fields returned | 16 |
+| Fields requested | 17 |
+| Non-null fields returned | 17 |
 | Accuracy | To come |
 
 ### Extract speed
@@ -79,17 +79,17 @@ server load, so treat small differences between models as noise.
 
 | | Pro markdown |
 |---|---|
-| Total | 106.6 s |
-| Per schema field (16) | 6.66 s |
+| Total | 100.6 s |
+| Per schema field (17) | 5.92 s |
 | Per value returned | 0.85 s |
 
 ### Extract cost
 
 | | Pro markdown |
 |---|---|
-| Total | 8.4 credits |
-| Per schema field (16) | 0.525 credits |
-| Per value returned | 0.067 credits |
+| Total | 8.5 credits |
+| Per schema field (17) | 0.500 credits |
+| Per value returned | 0.072 credits |
 
 ## Origin
 

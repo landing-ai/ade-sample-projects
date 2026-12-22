@@ -22,27 +22,27 @@
       "occurrence": 0
     },
     {
-      "path": "order.order_number",
-      "label": "Order number",
-      "occurrence": 0
-    },
-    {
       "path": "specimen_dates.collected",
       "label": "Collected",
       "occurrence": 0
     },
     {
-      "path": "specimen_dates.received",
-      "label": "Received",
-      "occurrence": 0
+      "path": "results[0].result",
+      "label": "Elastase (µg/g)",
+      "large_box": "Both models parse the results table as one figure (its range bars are graphics), so every result boxes the whole table"
     },
     {
-      "path": "specimen_dates.reported",
-      "label": "Reported",
-      "occurrence": 0
+      "path": "results[1].result",
+      "label": "Fat stain",
+      "large_box": "Both models parse the results table as one figure (its range bars are graphics), so every result boxes the whole table"
+    },
+    {
+      "path": "results[2].result",
+      "label": "Carbohydrates",
+      "large_box": "Both models parse the results table as one figure (its range bars are graphics), so every result boxes the whole table"
     }
   ],
-  "notes": "The request suggested results-table fields (elastase, calprotectin, secretory IgA, occult blood, total SCFAs). None could be featured. Every value in the results table extracts correctly, but every range lands one table cell after its value: the analyte grounds to its result cell, the result to its unit cell, the reference interval to the next row's analyte. The parse itself is correct cell by cell; the shift is in the extraction's ranges, it affects only this table (which the parse wraps in a <figure type=\"CHART\"> because of the range-bar graphics), and a second extract-only run reproduced it exactly. The featured fields come from the header instead: the report, its order, and the specimen's collected, received and reported dates, all printed MM/DD/YYYY and kept as printed by the schema, so they ground ok. The patient block is specimen data and is not featured.",
+  "notes": "Features page 1: the report title, collection date, and the first three Digestion / Absorption results (Elastase >500 µg/g, Fat Stain None, Carbohydrates Negative). DPT-3 Pro and Verity both wrap the results table in a <figure type=\"DIAGRAM\"> because of its range-bar graphics, so every result grounds to the whole table and the three featured results share one box. The values all match the printed report. Before December 2026 no result could be featured: on the earlier runs every range landed one table cell after its value (the analyte grounded to its result cell, and so on). The December re-run (dpt-3-pro-20261111 updated, dpt-3-verity-20261125, extract-20261111) no longer shifts, so each range now holds its own value; order number and the received and reported dates were dropped to make room. The patient block is specimen data and is not featured.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",

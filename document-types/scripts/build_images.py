@@ -145,6 +145,10 @@ def value_appears_in(value: Any, source: str) -> bool:
     2025" and 3099.67 to "$ 3,099.67"."""
     if value is None:
         return True
+    # A boolean is read from a checkbox, a mark or a phrase, never printed as
+    # "true"/"false", so there is no text to compare. Check its box by eye.
+    if isinstance(value, bool):
+        return True
     text = source.lower()
     text_digits = "".join(c for c in text if c.isdigit())
     # Numbers: compare by value, not by repr. Extraction returns 1215.0 for "$1,215" and
@@ -171,6 +175,18 @@ def value_appears_in(value: Any, source: str) -> bool:
         # "09/02/2023". Same digits, different order, so a substring test fails on
         # every date field. Fall back to comparing the multiset for date-shaped values.
         if len(digits) == 8 and sorted(digits) == sorted(text_digits.strip()):
+            return True
+    # ISO dates grounded to a written-out date: "1886-06-19" to "this 19 day of June
+    # 1886" or "the 19th day of June A.D. 1886". Year, day and month must all appear.
+    iso = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", literal)
+    if iso:
+        year, month, day = iso.group(1), int(iso.group(2)), int(iso.group(3))
+        months = ["january", "february", "march", "april", "may", "june", "july",
+                  "august", "september", "october", "november", "december"]
+        name = months[month - 1] if 1 <= month <= 12 else None
+        if (name and re.search(rf"\b{year}\b", text)
+                and re.search(rf"\b0?{day}(st|nd|rd|th)?\b", text)
+                and re.search(rf"\b{name[:3]}", text)):
             return True
     return False
 

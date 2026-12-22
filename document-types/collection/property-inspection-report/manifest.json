@@ -17,27 +17,28 @@
   "feature_page": 4,
   "fields": [
     {
-      "path": "roof_findings[5].category",
-      "label": "Recommendation category (item 3.2)"
-    },
-    {
-      "path": "roof_findings[1].category",
-      "label": "Recommendation category (item 2.2)",
+      "path": "roof.condition",
+      "label": "Roof condition",
       "occurrence": 0
     },
     {
-      "path": "roof_findings[2].category",
-      "label": "Recommendation category (item 2.3)",
+      "path": "roof.issues_found[1]",
+      "label": "Issue found",
       "occurrence": 0
     },
     {
-      "path": "roof_findings[3].item_number",
-      "label": "Damaged shingles item",
+      "path": "roof.issues_found[2]",
+      "label": "Issue found",
       "occurrence": 0
     },
     {
-      "path": "roof_findings[3].location",
-      "label": "Damaged shingles location",
+      "path": "roof.recommended_actions[1]",
+      "label": "Recommended action",
+      "occurrence": 0
+    },
+    {
+      "path": "roof.recommended_actions[2]",
+      "label": "Recommended action",
       "occurrence": 0
     }
   ],
@@ -47,7 +48,7 @@
     20,
     29
   ],
-  "notes": "The request named no feature page or fields; its notes suggested a system page or the deficiency summary on pages 29-30, with the roof covering material, deficiency 2.4 and its location, a recommendation category and drainage item 3.1 as suggestions. Page 4 (printed 'Page 3 of 29', the Roof and Attic section) is featured, and tells one story: what the roof is, how the inspector classed two of its recommendations (IMPROVE for exposed nail heads at 2.2, MAINTENANCE for moss at 2.3), and which item records the damaged shingles and where they are. Drainage item 3.1 is not featured: its observation runs over three lines and grounds as one range per line, so inspect_fields.py marks it OFF, as it does every multi-line observation on the page; its item number alone grounds correctly but says little. The summary table on page 29 grounds cleanly too, but every value there is a full table cell of several lines, which makes a crowded overlay, and the same deficiency 2.4 appears on page 4 in context. The roof covering material grounds to a sentence ADE placed as the caption of a photograph figure, so its box is the whole figure: the sentence and the three roof photographs below it. The value is in the box and the photos show the roof it describes. The roof life cycle stage was featured at first and dropped, because it comes from the same sentence and drew the identical box. The schema was revised three times with extraction only: the first version asked for every observation in the Roof and Attic section, and extraction repeated the Report Summary rows as observations, dropped item 5.1 and lost the heading for items 9.x, so the array was narrowed to roof coverings and drainage (items 2.x and 3.x). A version asking for one summary entry per table row returned 23 of the 29 numbered deficiencies, because one cell can hold several; asking for one entry per deficiency number returned all 29. Where a nullable field has nothing to report, extraction returns an empty string or null inconsistently in the summary locations. Previews are pages 4, 10, 20 and 29 rather than the default sampling, which included the cover: the cover's only content beyond the specimen names is a wide photograph of a real house, which the request asked not to feature, and the page 29 summary table is the more useful preview.",
+  "notes": "Features page 4, Roof and Attic, by request: the roof's stated condition, and two of the issues the inspector found with the actions recommended for them (moss/lichen growth, cleaned off; damaged shingles, replaced). The schema gained roof.condition, roof.issues_found and roof.recommended_actions in December 2026, extracted as short phrases in the report's own words, and the extraction was re-run on the dpt-3-pro-20261111 and dpt-3-verity-20261125 parses. These two pairs are featured because each phrase boxes its own words on both models; the other actions are paraphrased on at least one model. The roof material is not featured: the sentence naming it ('fiberglass based asphalt shingles') is printed just above the roof photographs, and both models fold it into the photographs' figure: Pro boxes that figure whole (17% of the page) and Verity returns it empty, so Verity's extraction reads 'composition shingles' from item 3.3 instead.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",
@@ -65,7 +66,7 @@
       "pages": 30,
       "service_tier": "standard",
       "parse_credits": 37.1,
-      "extract_credits": 31.2
+      "extract_credits": 32.0
     },
     {
       "parse_model": "dpt-3-verity-20261111",
@@ -83,7 +84,7 @@
       "pages": 30,
       "service_tier": "standard",
       "parse_credits": 11.4,
-      "extract_credits": 27.2
+      "extract_credits": 27.9
     }
   ]
 }

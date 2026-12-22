@@ -6,6 +6,7 @@
     "bulletin_date": { "type": "string", "description": "Date of the issue as printed on the cover, e.g. '25 January 1957'" },
     "copy_number": { "type": ["string", "null"], "description": "Copy No. printed on the cover" },
     "classification": { "type": ["string", "null"], "description": "Original security classification marked on the pages, e.g. 'TOP SECRET'" },
+    "no_change_in_class": { "type": ["boolean", "null"], "description": "true if the 'NO CHANGE IN CLASS.' checkbox in the cover's document-control block (DOCUMENT NO., DECLASSIFIED, CLASS. CHANGED TO) is checked, false if it is empty" },
     "release": {
       "type": "object",
       "description": "The declassification release stamp printed at the top and foot of each page",

@@ -77,7 +77,7 @@
       "occurrence": 0
     }
   ],
-  "notes": "The request named feature page 1 and no fields; page 1 is honoured. Features when the letter was issued, by whom, for what role, and the attestation: whether it is signed and when. The signature is kept at the document owner's request to show signature detection. signatures[0].is_signed grounds to the parse's [SIGNED] attestation label, whose box is exactly the signature image; build_images.py flags it because the word 'true' is not on the page, which is expected for a boolean, and the crop was checked by eye. signed_by is correctly null: the signature is illegible and no name is printed. No person is featured. employer.name grounds only to the letterhead in this run (the sign-off line is not among its ranges), so it is pinned to occurrence 0. employed_since grounds to the same line as designation and would render an identical crop; that line shows both, so only designation is featured.",
+  "notes": "The request named feature page 1 and no fields; page 1 is honoured. Features when the letter was issued, by whom, since when and in what role the employee is employed, and the signature. The signature is kept at the document owner's request to show signature detection. signatures[0].signature_date is the featured signature field: the parse reads the signature and its date stamp as one attestation block with no word boxes ('[signature]' on DPT-3 Pro, '[e-signature]' on Verity, then 'Date: 04.25.2022; 19:22:46 IST'), so its box covers the signature image together with the date on both models. signatures[0].is_signed extracts True on both models but cannot be featured: on Verity 20261125 the extraction gives it no grounding range, even after its schema description was reworded to point at the signature mark and the extraction re-run. On Pro it grounds to the same attestation block. signed_by is correctly null: the signature is illegible and no name is printed. No person is featured. employer.name is pinned to occurrence 0, the letterhead; on Pro it also grounds to the sign-off line.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",
@@ -95,7 +95,7 @@
       "pages": 1,
       "service_tier": "standard",
       "parse_credits": 0.9,
-      "extract_credits": 1.2
+      "extract_credits": 1.1
     },
     {
       "parse_model": "dpt-3-verity-20261111",

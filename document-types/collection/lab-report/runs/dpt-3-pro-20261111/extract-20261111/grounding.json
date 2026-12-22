@@ -9,80 +9,99 @@
   ],
   "fields": [
     {
-      "path": "test_results[3].test_name",
-      "label": "Test",
-      "value": "LYMPHOCYTE",
+      "path": "patient_details.name",
+      "label": "Patient",
+      "value": "Mr. Saubhik Bhaumik",
       "page": 1,
       "box": {
-        "xmin": 0.08327,
-        "ymin": 0.3861,
-        "xmax": 0.19526,
-        "ymax": 0.3975
+        "xmin": 0.03776,
+        "ymin": 0.17156,
+        "xmax": 0.24261,
+        "ymax": 0.18581
       },
       "range": {
-        "end": 907,
-        "start": 897
+        "end": 204,
+        "start": 185
       },
       "occurrence": 0,
       "matched": true,
-      "image": "test_results-3-test_name.png"
+      "image": "patient_details-name.png"
     },
     {
-      "path": "test_results[3].result",
+      "path": "collection_date",
+      "label": "Collected on",
+      "value": "2024-10-17",
+      "page": 1,
+      "box": {
+        "xmin": 0.51741,
+        "ymin": 0.19979,
+        "xmax": 0.6951,
+        "ymax": 0.20974
+      },
+      "range": {
+        "end": 367,
+        "start": 337
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "collection_date.png"
+    },
+    {
+      "path": "test_results[7].test_name",
+      "label": "Test",
+      "value": "PLATELET COUNT",
+      "page": 1,
+      "box": {
+        "xmin": 0.03776,
+        "ymin": 0.45863,
+        "xmax": 0.18024,
+        "ymax": 0.47003
+      },
+      "range": {
+        "end": 1171,
+        "start": 1157
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "test_results-7-test_name.png"
+    },
+    {
+      "path": "test_results[7].result",
       "label": "Result",
-      "value": "18",
+      "value": "3.5",
       "page": 1,
       "box": {
         "xmin": 0.4125,
-        "ymin": 0.3861,
-        "xmax": 0.43038,
-        "ymax": 0.3975
+        "ymin": 0.45863,
+        "xmax": 0.43486,
+        "ymax": 0.47003
       },
       "range": {
-        "end": 920,
-        "start": 918
+        "end": 1183,
+        "start": 1180
       },
       "occurrence": 0,
       "matched": true,
-      "image": "test_results-3-result.png"
+      "image": "test_results-7-result.png"
     },
     {
-      "path": "test_results[3].reference_values[0].referecne_high",
-      "label": "Reference high",
-      "value": 40,
-      "page": 1,
-      "box": {
-        "xmin": 0.77271,
-        "ymin": 0.3861,
-        "xmax": 0.79059,
-        "ymax": 0.3975
-      },
-      "range": {
-        "end": 946,
-        "start": 944
-      },
-      "occurrence": 0,
-      "matched": true,
-      "image": "test_results-3-reference_values-0-referecne_high.png"
-    },
-    {
-      "path": "test_results[3].reference_values[0].reference_low",
+      "path": "test_results[7].reference_values[0].reference_low",
       "label": "Reference range low",
-      "value": 20,
+      "value": 1.5,
       "page": 1,
       "box": {
         "xmin": 0.74043,
-        "ymin": 0.3861,
-        "xmax": 0.75831,
-        "ymax": 0.3975
+        "ymin": 0.45863,
+        "xmax": 0.76279,
+        "ymax": 0.47003
       },
       "range": {
-        "end": 941,
-        "start": 939
+        "end": 1214,
+        "start": 1211
       },
       "occurrence": 0,
       "matched": true,
-      "image": "test_results-3-reference_values-0-reference_low.png"
+      "image": "test_results-7-reference_values-0-reference_low.png"
     }
   ]
 }

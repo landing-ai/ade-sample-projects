@@ -17,19 +17,23 @@
   "feature_page": 1,
   "fields": [
     {
+      "path": "document_title",
+      "label": "Document type",
+      "occurrence": 0
+    },
+    {
       "path": "business_name",
       "label": "Business name",
       "occurrence": 0
     },
     {
-      "path": "registered_agent.name",
-      "label": "Registered agent"
+      "path": "filing_date",
+      "label": "Filing date (stamp)",
+      "occurrence": 1
     },
     {
-      "path": "filing_state_details.state_name",
-      "label": "Filing state (stamp)",
-      "occurrence": 0,
-      "large_box": "Read from the filing stamp; the box is the stamp"
+      "path": "registered_agent.name",
+      "label": "Registered agent"
     },
     {
       "path": "principal_office_address.mailing_address",
@@ -37,7 +41,7 @@
       "occurrence": 0
     }
   ],
-  "notes": "The request named no feature page or fields. Four impersonal fields are featured: the LLC's name (box 1), the entity type from the form title, the state read from the Secretary of State's FILED EFFECTIVE stamp, and the handwritten filing number in the 'Secretary of State use only' box. All read ok. Every date on the page (the stamp's '2018 APR-9 PM 2:51', the register line '04/09/2018 05:00') extracted correctly but was normalised to ISO, so it grounds OFF and cannot be featured. The individuals on the form (organizers, governors, registered agent) and their address were deliberately not featured, although they ground ok. The schema is the team's existing business_registration_schema.json, used unchanged; it requires contact.email, which a Certificate of Organization does not carry, so extraction returned null with a nonconformant_output warning.",
+  "notes": "The request named no feature page or fields. Featured: the document type from the form title ('CERTIFICATE OF ORGANIZATION'), the LLC's name (box 1), the filing date read from the Secretary of State's FILED EFFECTIVE stamp, the registered agent and the principal office's mailing address. At review the state read from the stamp was dropped and the filing date and document type were added. The schema is the team's existing business_registration_schema.json with two changes made at review: a document_title property was added, because the existing document_type is an enum (domestic_registration or foreign_registration) and cannot return the printed title, and filing_date's description now points at the FILED EFFECTIVE stamp. Filing_date is returned as an ISO date (2018-04-09) with two ranges: the register line '04/09/2018 05:00' in the 'Secretary of State use only' box, which grounds OFF (the time's digits break the match) and boxes the whole box, and the stamp '2018 APR -9 PM 2:51', which grounds ok; occurrence 1 pins the stamp. The schema requires contact.email, which a Certificate of Organization does not carry, so extraction returns null with a nonconformant_output warning.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",
@@ -55,7 +59,7 @@
       "pages": 1,
       "service_tier": "standard",
       "parse_credits": 1.0,
-      "extract_credits": 1.7
+      "extract_credits": 1.8
     }
   ]
 }

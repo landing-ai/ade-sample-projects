@@ -169,6 +169,27 @@
             "null"
           ],
           "description": "How the attic is ventilated."
+        },
+        "condition": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "The overall condition of the roof covering as the report states it in its first Roof Coverings item, in the report's words, e.g. 'acceptable condition with wear consistent with its age'."
+        },
+        "issues_found": {
+          "type": "array",
+          "description": "Each problem the inspector found with the roof coverings or roof drainage (items 2.x and 3.x), one per observation, as a short phrase copied from the report's wording, e.g. 'exposed nail heads at the roof'. Leave out observations that report no problem.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "recommended_actions": {
+          "type": "array",
+          "description": "Each action the inspector recommends for the roof coverings or roof drainage (items 2.x and 3.x), one per observation, as a short phrase copied from the report's wording, e.g. 'have all exposed nail heads sealed'.",
+          "items": {
+            "type": "string"
+          }
         }
       },
       "required": [

@@ -30,25 +30,6 @@
       "image": "participant_name.png"
     },
     {
-      "path": "account_value",
-      "label": "Account value",
-      "value": 13650.02,
-      "page": 1,
-      "box": {
-        "xmin": 0.31089,
-        "ymin": 0.4124,
-        "xmax": 0.42491,
-        "ymax": 0.42859
-      },
-      "range": {
-        "end": 728,
-        "start": 718
-      },
-      "occurrence": 0,
-      "matched": true,
-      "image": "account_value.png"
-    },
-    {
       "path": "activity_summary.closing_value",
       "label": "Account balance",
       "value": 13650.02,
@@ -104,6 +85,25 @@
       "occurrence": 0,
       "matched": true,
       "image": "activity_summary-employee_contributions.png"
+    },
+    {
+      "path": "activity_summary.employer_contributions",
+      "label": "Employer contributions",
+      "value": 572.87,
+      "page": 1,
+      "box": {
+        "xmin": 0.3831,
+        "ymin": 0.50876,
+        "xmax": 0.43122,
+        "ymax": 0.51913
+      },
+      "range": {
+        "end": 935,
+        "start": 929
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "activity_summary-employer_contributions.png"
     }
   ]
 }

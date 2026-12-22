@@ -49,42 +49,61 @@
       "image": "drop_curb-max_curb_reveal.png"
     },
     {
-      "path": "sheets[4].file_name",
-      "label": "CAD file name",
-      "value": "DW-1.DWG",
+      "path": "drop_curb.concrete_thickness",
+      "label": "Concrete thickness",
+      "value": "6\"",
       "page": 5,
       "box": {
-        "xmin": 0.50437,
-        "ymin": 0.95185,
-        "xmax": 0.58556,
-        "ymax": 0.96187
+        "xmin": 0.03696,
+        "ymin": 0.09848,
+        "xmax": 0.96511,
+        "ymax": 0.61583
       },
       "range": {
-        "end": 6791,
-        "start": 6783
+        "end": 5542,
+        "start": 5540
       },
       "occurrence": 0,
       "matched": true,
-      "image": "sheets-4-file_name.png"
+      "image": "drop_curb-concrete_thickness.png"
     },
     {
-      "path": "drop_curb.notes[1]",
-      "label": "Sidewalk note",
-      "value": "SIDEWALK SHALL BE INSTALLED FLUSH WITH EXISTING DRIVEWAY.",
+      "path": "drop_curb.transition_length",
+      "label": "Transition length",
+      "value": "6'-0\"",
       "page": 5,
       "box": {
-        "xmin": 0.07799,
-        "ymin": 0.72597,
-        "xmax": 0.43946,
-        "ymax": 0.75063
+        "xmin": 0.03696,
+        "ymin": 0.09848,
+        "xmax": 0.96511,
+        "ymax": 0.61583
       },
       "range": {
-        "end": 6467,
-        "start": 6410
+        "end": 5760,
+        "start": 5755
       },
       "occurrence": 0,
       "matched": true,
-      "image": "drop_curb-notes-1.png"
+      "image": "drop_curb-transition_length.png"
+    },
+    {
+      "path": "drop_curb.max_gradient",
+      "label": "Maximum gradient",
+      "value": "1:12",
+      "page": 5,
+      "box": {
+        "xmin": 0.03696,
+        "ymin": 0.09848,
+        "xmax": 0.96511,
+        "ymax": 0.61583
+      },
+      "range": {
+        "end": 5588,
+        "start": 5584
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "drop_curb-max_gradient.png"
     }
   ]
 }

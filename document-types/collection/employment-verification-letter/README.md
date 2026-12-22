@@ -65,7 +65,7 @@ six.
 |---|---|---|
 | Snapshot | `extract-20261111` | `extract-20261111` |
 | Output | [`runs/dpt-3-verity-20261125/extract-20261111/`](runs/dpt-3-verity-20261125/extract-20261111/) | [`runs/dpt-3-pro-20261111/extract-20261111/`](runs/dpt-3-pro-20261111/extract-20261111/) |
-| Processed (UTC) | 2026-12-21 21:20 | 2026-12-21 20:37 |
+| Processed (UTC) | 2026-12-22 00:14 | 2026-12-22 00:16 |
 | Region | US | US |
 
 ### Extract accuracy
@@ -83,17 +83,17 @@ server load, so treat small differences between models as noise.
 
 | | Verity markdown | Pro markdown |
 |---|---|---|
-| Total | 33.6 s | 32.4 s |
-| Per schema field (16) | 2.10 s | 2.02 s |
-| Per value returned | 2.24 s | 2.16 s |
+| Total | 44.6 s | 25.4 s |
+| Per schema field (16) | 2.79 s | 1.59 s |
+| Per value returned | 2.97 s | 1.70 s |
 
 ### Extract cost
 
 | | Verity markdown | Pro markdown |
 |---|---|---|
-| Total | 1.1 credits | 1.2 credits |
-| Per schema field (16) | 0.069 credits | 0.075 credits |
-| Per value returned | 0.073 credits | 0.080 credits |
+| Total | 1.1 credits | 1.1 credits |
+| Per schema field (16) | 0.069 credits | 0.069 credits |
+| Per value returned | 0.073 credits | 0.073 credits |
 
 ## Origin
 

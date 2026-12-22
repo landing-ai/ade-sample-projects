@@ -11,7 +11,7 @@ notary acknowledgment.
 | | |
 |---|---|
 | Pages | 5 |
-| Fields in the extraction schema | 35 |
+| Fields in the extraction schema | 36 |
 
 DPT-3 Pro ran at standard tier through the jobs API, and the extraction used
 `extract-20261111`.
@@ -61,15 +61,15 @@ six.
 |---|---|
 | Snapshot | `extract-20261111` |
 | Output | [`runs/dpt-3-pro-20261111/extract-20261111/`](runs/dpt-3-pro-20261111/extract-20261111/) |
-| Processed (UTC) | 2026-12-21 20:35 |
+| Processed (UTC) | 2026-12-22 00:13 |
 | Region | US |
 
 ### Extract accuracy
 
 | | Pro markdown |
 |---|---|
-| Fields requested | 35 |
-| Non-null fields returned | 32 |
+| Fields requested | 36 |
+| Non-null fields returned | 33 |
 | Accuracy | To come |
 
 ### Extract speed
@@ -79,17 +79,17 @@ server load, so treat small differences between models as noise.
 
 | | Pro markdown |
 |---|---|
-| Total | 54.1 s |
-| Per schema field (35) | 1.55 s |
-| Per value returned | 1.39 s |
+| Total | 58.2 s |
+| Per schema field (36) | 1.62 s |
+| Per value returned | 1.46 s |
 
 ### Extract cost
 
 | | Pro markdown |
 |---|---|
 | Total | 3.9 credits |
-| Per schema field (35) | 0.111 credits |
-| Per value returned | 0.100 credits |
+| Per schema field (36) | 0.108 credits |
+| Per value returned | 0.098 credits |
 
 ## Origin
 

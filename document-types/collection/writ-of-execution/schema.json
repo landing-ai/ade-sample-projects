@@ -145,6 +145,20 @@
         "null"
       ],
       "description": "True if the writ is signed for the court"
+    },
+    "court_seal_text": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "The words printed around the court seal stamped beside the court's signature, as they read on the seal"
+    },
+    "marked_attorney": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "The attorney whose box is marked [X] in the 'Submitted by' attorney list at the foot of the writ, with the bar number exactly as printed, e.g. 'Name #000000'"
     }
   }
 }
