@@ -9,52 +9,36 @@
       "url": "Not published online: specimen filled in by hand by LandingAI staff",
       "publisher": "LandingAI (form: JPMorgan Chase Request for Mortgage Assistance Form, D19693 RMA 09/13, page 1)",
       "title": "Request for Mortgage Assistance Form (Chase), page 1, hand-completed specimen",
-      "retrieved": "2026-11-16",
+      "retrieved": "2026-12-21",
       "clearance": "public",
-      "clearance_note": "Page 1 of Chase's published Request for Mortgage Assistance form, printed, filled in by hand by a LandingAI staff member with invented data, and scanned. Every name, Social Security number, date of birth, phone number, email address, mailing address, loan number and counselor detail on it is fictitious, written for this specimen; the phone numbers use the 555 range. No real borrower's data is present. Taken from LandingAI's internal marketing document library (doc35); PDF metadata cleared. The Chase name and logo appear because they are printed on the form itself; Chase did not produce or endorse this specimen."
+      "clearance_note": "Page 1 of Chase's published Request for Mortgage Assistance form, printed, filled in by hand by a LandingAI staff member with invented data, and scanned. This is the Johnson specimen (doc35_chase_mortgage_assistance_johnson.pdf), which replaced an earlier Carter specimen in December 2026. Every name, Social Security number, date of birth, phone number, email address, mailing address, loan number and counselor detail on it is fictitious, written for this specimen; the agent's phone number uses the 555 range. No real borrower's data is present. Taken from LandingAI's internal marketing document library (doc35); PDF metadata cleared. The Chase name and logo appear because they are printed on the form itself; Chase did not produce or endorse this specimen."
     }
   },
   "feature_page": 1,
   "fields": [
     {
+      "path": "loan_number",
+      "label": "Loan number (handwritten)",
+      "occurrence": 0
+    },
+    {
+      "path": "borrower.name",
+      "label": "Borrower (handwritten)",
+      "occurrence": 0
+    },
+    {
       "path": "servicemember_status.is_any_borrower_servicemember",
-      "label": "Any borrower a servicemember",
-      "occurrence": 0,
-      "large_box": "The parse could not place the ticked answer's words, so the box is the whole servicemember question block with the ticked No on its first line."
+      "label": "Servicemember (No ticked)",
+      "occurrence": 0
     },
     {
       "path": "property_details.property_occupancy_status",
-      "label": "Occupancy",
-      "occurrence": {
-        "dpt-3-pro-20260710": 1,
-        "dpt-3-pro-20261111": 0
-      }
-    },
-    {
-      "path": "insurance_details.insurance_payer",
-      "label": "Insurance paid by",
-      "occurrence": {
-        "dpt-3-pro-20260710": 1,
-        "dpt-3-pro-20261111": 0
-      }
-    },
-    {
-      "path": "real_estate_tax_details.real_estate_tax_payer",
-      "label": "Property tax paid by",
+      "label": "Property is (ticked)",
       "occurrence": 0
     }
   ],
-  "notes": "The request supplied the schema (doc_35_chase_mortgage_assistance_handwritten_form_schema.json, used unchanged, 27 leaf fields) and named no feature page or fields. The overlay features hand-ticked answers: whether any borrower is a servicemember (false: No is ticked), the occupancy (Owner Occupied), and who pays the insurance premiums and the real estate tax (Lender does). At review the borrower name was dropped and the loan number and servicemember question were asked for. The servicemember answer is correct, but the parse could not place the words of that question block, so its box covers all five servicemember questions; the ticked No sits on the block's first line. The loan number is not featured because the 20261111 parse misreads it: the hand-written number is 443781220 and DPT-3 Pro 20261111 returns \"44398122O\" (a 9 for the 7 and a letter O for the final zero), which extraction copies; the 20260710 parse read it correctly. Occupancy and the insurance payer pin occurrence per run: the 20260710 parse lists the question label first, so its tick is occurrence 1, while the 20261111 parse lists the tick first, at occurrence 0. The property use was not featured because its box covers both checkbox rows.",
+  "notes": "The request supplied the schema (doc_35_chase_mortgage_assistance_handwritten_form_schema.json, used unchanged) and named no feature page or fields. In December 2026 the source was switched from the Carter specimen to the Johnson specimen, at the reviewer's request, because dpt-3-pro-20261111 misread the Carter loan number (443781220 as '44398122O') and the reviewer wanted a handwritten value featured. On the Johnson scan Pro reads the handwriting correctly: the loan number 99213 4875 and the borrower Marcus Johnson are featured, with two hand-ticked answers: the servicemember question (No) and the property's occupancy (Owner Occupied). Pro places handwritten words poorly: the words of a handwritten value share one box, which sits on part of it, so the loan number's box covers '99213' and the name's covers 'Johnson'. The values themselves are exact. Not featured: the mailing address is read as '9810 Bissonet St', but the reviewer reads the house number as 8810 (the first digit's loop is open), so it is left out; 'Primary Residence' is ticked, but one hand-drawn loop spans the Primary Residence and Owner Occupied boxes and Pro marks only Owner Occupied, so property_type is null; the date of birth is read correctly (1980-02-18) but the printed '2/18/1980' does not pad the month, so the value check cannot match it; 'other single-family properties owned' is read correctly (2) but its box lands on an empty checkbox; the insurance company (Allstate) is correct but boxes the whole lower right quarter of the page. The SSN is invented but is not featured. Pro only: the form is not a Verity document.",
   "runs": [
-    {
-      "parse_model": "dpt-3-pro-20260710",
-      "extract_model": "extract-20260903",
-      "path": "runs/dpt-3-pro-20260710/extract-20260903",
-      "pages": 1,
-      "service_tier": "standard",
-      "parse_credits": 1.7,
-      "extract_credits": 2.1
-    },
     {
       "parse_model": "dpt-3-pro-20261111",
       "extract_model": "extract-20261111",
@@ -62,7 +46,7 @@
       "pages": 1,
       "service_tier": "standard",
       "parse_credits": 1.7,
-      "extract_credits": 2.1
+      "extract_credits": 2.0
     }
   ]
 }
