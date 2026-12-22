@@ -1,5 +1,6 @@
 {
-  "model": "pro",
+  "parse_model": "dpt-3-pro-20261111",
+  "extract_model": "extract-20261111",
   "feature_page": 1,
   "page_count": 1,
   "preview_pages": [
@@ -12,14 +13,14 @@
       "value": "De Shon Andrews",
       "page": 1,
       "box": {
-        "xmin": 0.13022,
-        "ymin": 0.16958,
-        "xmax": 0.87097,
-        "ymax": 0.18585
+        "xmin": 0.13293,
+        "ymin": 0.17159,
+        "xmax": 0.26123,
+        "ymax": 0.18261
       },
       "range": {
-        "end": 218,
-        "start": 108
+        "end": 132,
+        "start": 117
       },
       "occurrence": 0,
       "matched": true,
@@ -31,56 +32,56 @@
       "value": "tends to show that a felony has been committed or that a particular person has committed a felony.",
       "page": 1,
       "box": {
-        "xmin": 0.12041,
-        "ymin": 0.48912,
-        "xmax": 0.81862,
-        "ymax": 0.50604
+        "xmin": 0.13133,
+        "ymin": 0.49032,
+        "xmax": 0.81529,
+        "ymax": 0.50539
       },
       "range": {
-        "end": 1810,
-        "start": 1707
+        "end": 1845,
+        "start": 1747
       },
       "occurrence": 0,
       "matched": true,
       "image": "grounds-0.png"
     },
     {
-      "path": "issuance.issuing_judge",
-      "label": "Issuing judge",
-      "value": "Patricia M. Schnegg",
+      "path": "search_scope",
+      "label": "Commanded to search",
+      "value": "premises, vehicles, persons, telephonic records",
       "page": 1,
       "box": {
-        "xmin": 0.12349,
-        "ymin": 0.78146,
-        "xmax": 0.82672,
-        "ymax": 0.80929
+        "xmin": 0.54767,
+        "ymin": 0.57761,
+        "xmax": 0.86438,
+        "ymax": 0.59231
       },
       "range": {
-        "end": 2852,
-        "start": 2833
+        "end": 2228,
+        "start": 2181
       },
       "occurrence": 0,
       "matched": true,
-      "image": "issuance-issuing_judge.png"
+      "image": "search_scope.png"
     },
     {
-      "path": "court.department",
-      "label": "Department",
-      "value": "123",
+      "path": "court.county",
+      "label": "County",
+      "value": "Los Angeles",
       "page": 1,
       "box": {
-        "xmin": 0.13013,
-        "ymin": 0.79381,
-        "xmax": 0.82133,
-        "ymax": 0.81412
+        "xmin": 0.62262,
+        "ymin": 0.07808,
+        "xmax": 0.75525,
+        "ymax": 0.09125
       },
       "range": {
-        "end": 2925,
-        "start": 2853
+        "end": 64,
+        "start": 53
       },
       "occurrence": 0,
       "matched": true,
-      "image": "court-department.png"
+      "image": "court-county.png"
     }
   ]
 }

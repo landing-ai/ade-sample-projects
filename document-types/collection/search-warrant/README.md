@@ -1,97 +1,143 @@
 # Search Warrant
 
+**On the website:** [landing.ai/document-type/search-warrant](https://landing.ai/document-type/search-warrant)
+
 The face page of a Los Angeles County search warrant and affidavit. It is a printed court
 form with the affiant's sworn statement, the Penal Code 1524 grounds as a row of
 X-or-blank lines, the magistrate's signature and issuance block, the Superior Court seal,
-a "FILED" stamp and a fax header printed upside down along the bottom edge. One portrait
-page, a faxed and scanned image with an OCR text layer.
+a "FILED" stamp and a fax header printed upside down along the bottom edge.
+
+| | |
+|---|---|
+| Pages | 1 |
+| Fields in the extraction schema | 16 |
+
+DPT-3 Pro ran at standard tier through the jobs API, and the extraction used
+`extract-20261111`.
+Times are the processing time the API reports (`metadata.duration_ms`), not counting
+time queued. Costs are the credits billed (`metadata.billing.total_credits`).
+
+## Parse performance
+
+| | DPT-3 Pro |
+|---|---|
+| Snapshot | `dpt-3-pro-20261111` |
+| Output | [`runs/dpt-3-pro-20261111/`](runs/dpt-3-pro-20261111/) |
+| Processed (UTC) | 2026-12-22 18:09 |
+| Region | US |
+
+### Parse accuracy
+
+| | DPT-3 Pro |
+|---|---|
+| Characters returned | 3,128 |
+| Accuracy | To come |
+
+### Parse speed
+
+Times are from a single run of each model. They vary from run to run with
+server load, so treat small differences between models as noise.
+
+| | DPT-3 Pro |
+|---|---|
+| Total | 36.4 s |
+| Per page | 36.4 s |
+
+### Parse cost
+
+| | DPT-3 Pro |
+|---|---|
+| Total | 1.3 credits |
+| Per page | 1.30 credits |
+
+## Extract performance
+
+The Pro markdown was extracted with the schema. "Per value
+returned" divides by every non-empty value extracted, so an array of six items counts
+six.
+
+| | Pro markdown |
+|---|---|
+| Snapshot | `extract-20261111` |
+| Output | [`runs/dpt-3-pro-20261111/extract-20261111/`](runs/dpt-3-pro-20261111/extract-20261111/) |
+| Processed (UTC) | 2026-12-22 18:09 |
+| Region | US |
+
+### Extract accuracy
+
+| | Pro markdown |
+|---|---|
+| Fields requested | 16 |
+| Non-null fields returned | 16 |
+| Accuracy | To come |
+
+### Extract speed
+
+Times are from a single run of each model. They vary from run to run with
+server load, so treat small differences between models as noise.
+
+| | Pro markdown |
+|---|---|
+| Total | 24.4 s |
+| Per schema field (16) | 1.53 s |
+| Per value returned | 1.53 s |
+
+### Extract cost
+
+| | Pro markdown |
+|---|---|
+| Total | 1.3 credits |
+| Per schema field (16) | 0.081 credits |
+| Per value returned | 0.081 credits |
+
+## Origin
+
+`source/search-warrant-page-3.pdf` is page 3 of an 11-page fax of the **search warrant
+and affidavit** filed with the Superior Court of California, County of Los Angeles, in
+the 2009 Chris Brown case. It is **1 page, portrait**, a faxed and scanned image with an
+OCR text layer.
 
 | | |
 |---|---|
 | Publisher | Superior Court of California, County of Los Angeles (court filing; the affidavit is by a Los Angeles Police Department detective) |
-| Source URL | https://www.scribd.com/document/81929901/Chris-Brown-Police-Report |
-| File | Page 3 of the 11-page upload. The operator extracted it and downloaded it manually |
+| Source | [Scribd upload](https://www.scribd.com/document/81929901/Chris-Brown-Police-Report), page 3 of 11, extracted and downloaded by hand |
 | Retrieved | 2026-11-16 |
-| Clearance | `public` |
+| Clearance | Public |
 
-## Clearance
-
-This is a court filing from the 2009 Chris Brown case. The detective's affidavit was
-widely published by news media in March 2009, for example by NBC Washington ("LAPD
-Detective's Affidavit Details Alleged Beating By Chris Brown Of Rihanna"). Scribd is not
-the publisher. The uploader there is only where this copy came from.
+The detective's affidavit was widely published by news media in March 2009, for example
+by NBC Washington ("LAPD Detective's Affidavit Details Alleged Beating By Chris Brown Of
+Rihanna"). Scribd is not the publisher; the uploader there is only where this copy came
+from.
 
 This page names only officials acting in their role: the detective who swore the
 affidavit and the Superior Court judge who issued the warrant. The people and places to
 be searched are on the pages it refers to ("SEE PAGE NO. 2 thru 4"), which are not
-included. The request described the page as already redacted. In fact it had nothing to
-redact, and its text layer was read to confirm that. The PDF's metadata was cleared, and
-nothing else was changed. The signatures stay as written.
+included. Nothing needed redacting, and the text layer was read to confirm that. The PDF
+metadata was cleared and nothing else was changed. Full provenance is in `manifest.json`
+under `source.origin`.
 
 ## Why this document
 
-It is a legal form that has been faxed, filed and scanned. A stamp runs vertically
-through the text, the fax header is upside down, the grounds are marked with a bare "X"
-in a blank, and the handwritten date, time, district and department sit on the form's
-underlines. It tests whether extraction can tell which ground was marked and read the
-issuance block through the noise.
+### Who processes it
 
-## Schema
+Search warrants move between police, prosecutors, courts and defense counsel, usually as
+scans or faxes of signed paper forms.
 
-No schema was supplied, so one was written: the warrant number, the court (state, county,
-judicial district, department), the affiant (name and the two requests the affiant
-checks), the marked grounds, the search scope, and issuance (judge, title, date, time and
-the two approvals). That is 16 leaf fields.
+- **Courts and clerks:** file, index and seal warrants and their returns.
+- **Prosecutors:** track which warrants support which evidence in a case.
+- **Defense attorneys:** review warrants in discovery and challenge their grounds or
+  scope.
+- **Law enforcement records units:** log warrants issued, served and returned.
+- **Legal research and journalism:** read warrants that have become part of the public
+  record.
 
-## Featured fields, page 1
+### What it contains
 
-| Field | Label | Value |
-|---|---|---|
-| `affiant.name` | Affiant (sworn officer) | De Shon Andrews |
-| `grounds[0]` | Ground marked (Penal Code 1524) | tends to show that a felony has been committed or that a particular person has committed a felony. |
-| `issuance.issuing_judge` | Issuing judge | Patricia M. Schnegg |
-| `court.department` | Department | 123 |
-
-The request asked for page 3 of the original fax. That is this file's only page.
-
-The marked ground is the strongest field. The extraction returned only the line marked X,
-of six possible grounds, and boxed exactly that line. The judge's title and the judicial
-district are also correct, but they share one line box with the department, so only the
-department is featured from that line.
-
-## What the extraction got wrong
-
-The handwritten values are where this page is hard, and three came back wrong. None is
-featured.
-
-- **Warrant number.** The page reads `58168`. The extraction returned `581168`, with an
-  extra 1, probably from the vertical stroke in the handwriting.
-- **Issue date.** It came back as `2007-07-20`. The day (20) is right. The month and
-  year are hard to read, but the warrant cannot predate the February 2009 case, and the
-  page was faxed on 03/05/2009.
-- **Issue time.** It came back as `4:55 a.m./p.m.`, without resolving which is circled
-  (p.m.).
-
-The Hobbs sealing and night search booleans are all correctly `false`, but they ground
-`OFF`, because a boolean has no matching text to box.
-
-## Grounding
-
-- **The affiant's name boxes its whole first line.** The name opens the sworn
-  paragraph, and the box covers that one line, not the paragraph.
-- **The judge's box takes in the title line below**, because the printed name is
-  partly overprinted by the signature.
-- **The stamp text is parsed as stray lines** ("FILED", "PM 4 3", fragments of the clerk
-  stamp). It did not disturb any featured value.
-
-## Credits
-
-2.60 credits at standard tier (parse and extract).
-
-## Regenerate
-
-```
-.venv/bin/python document-types/scripts/run_ade.py search-warrant
-.venv/bin/python document-types/scripts/inspect_fields.py search-warrant --page 1
-.venv/bin/python document-types/scripts/build_images.py search-warrant
-```
+- **A faxed, filed and scanned court form,** with a stamp running vertically through the
+  text and an upside-down fax header.
+- **Grounds marked with a bare "X"** in one of six blanks; only the marked one applies.
+- **Printed and handwritten values side by side:** the typed affiant and judge, the
+  handwritten date, time, district and department.
+- **Bracketed checkboxes** for Hobbs sealing and night search, asked twice: once by the
+  affiant and once by the judge.
+- **Signatures and a court seal** over the issuance block.

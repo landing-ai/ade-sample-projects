@@ -27,15 +27,26 @@
       "occurrence": 0
     },
     {
-      "path": "issuance.issuing_judge",
-      "label": "Issuing judge",
+      "path": "search_scope",
+      "label": "Commanded to search",
       "occurrence": 0
     },
     {
-      "path": "court.department",
-      "label": "Department",
+      "path": "court.county",
+      "label": "County",
       "occurrence": 0
     }
   ],
-  "notes": "Requested: feature page 3 of the original 11-page fax. The operator supplied that page as a one-page file, so it is page 1 here. No schema was supplied, so one was written. The request said the page was already redacted. It had nothing to redact: no private individual appears on it, and its text layer was checked to confirm that. Featured: the sworn affiant, the warrant's ground (the one Penal Code 1524 box marked X), the issuing judge and the department. The judge's title, judicial district and department all ground to the same single line box, so only the department is featured from that line. Not featured, because the extraction is wrong: warrant_number came back as 581168, but the page reads 58168, with an extra 1 inserted. date_issued came back as 2007-07-20. The handwritten month and year are hard to read, but the warrant cannot predate the February 2009 case, and the page was faxed on 03/05/2009. time_issued came back as '4:55 a.m./p.m.', with the circled p.m. left unresolved. The four Hobbs sealing and night search booleans are correct but ground OFF (a boolean has no text to match)."
+  "notes": "Requested: feature page 3 of the original 11-page fax. The operator supplied that page as a one-page file, so it is page 1 here. No schema was supplied, so one was written. The request said the page was already redacted. It had nothing to redact: no private individual appears on it, and its text layer was checked to confirm that. December 2026: re-run on dpt-3-pro-20261111 and extract-20261111 (Pro only: a form with handwriting), replacing the July run. The search_scope description was tightened after review: the earlier extraction returned the page reference 'SEE PAGE NO. 2 thru 4'; it now returns the commanded scope, 'premises, vehicles, persons, telephonic records'. Featured: the sworn affiant, the warrant's ground (the one Penal Code 1524 box marked X), the search scope and the county. Not featured: the judge's name, title, judicial district, department and the issuance checkboxes all ground to one box around the signature block (7% of the page). The night search and Hobbs answers are read correctly (NO), but their boxes sit on the label and the YES option, not on the X. Wrong in the extraction: warrant_number came back as 58108, but the page reads 58168. date_issued came back as 2007-07-20 and time_issued as 7:55 a.m.; the page reads 4:55 with p.m. circled, and the handwritten month and year are hard to read, but the warrant cannot predate the February 2009 case, and the page was faxed on 03/05/2009.",
+  "runs": [
+    {
+      "parse_model": "dpt-3-pro-20261111",
+      "extract_model": "extract-20261111",
+      "path": "runs/dpt-3-pro-20261111/extract-20261111",
+      "pages": 1,
+      "service_tier": "standard",
+      "parse_credits": 1.3,
+      "extract_credits": 1.3
+    }
+  ]
 }
