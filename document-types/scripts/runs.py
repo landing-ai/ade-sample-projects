@@ -92,7 +92,7 @@ def is_complete(run: "Run") -> bool:
 
 
 def family(parse_model: str) -> str:
-    """dpt-3-verity-20261111 -> verity"""
+    """dpt-3-verity-20261125 -> verity"""
     parts = parse_model.split("-")
     return parts[2] if len(parts) > 2 else parse_model
 
