@@ -1,45 +1,45 @@
 {
   "extraction": {
     "borrower": {
-      "date_of_birth": "1972-09-25",
-      "home_phone_number": "(346) 555-7812",
-      "mailing_address": "7910 Memorial Dr, Houston, TX 77024",
-      "name": "Stephanie Carter",
-      "social_security_number": "522-90-1149"
+      "date_of_birth": "1980-02-18",
+      "home_phone_number": null,
+      "mailing_address": "9810 Bissonet St Houston TX 77074",
+      "name": "Marcus Johnson",
+      "social_security_number": "601 88 2241"
     },
     "co_borrower": {
-      "date_of_birth": "1990-01-10",
+      "date_of_birth": null,
       "home_phone_number": null,
-      "name": "Michael Carter",
-      "social_security_number": "500-11-2290"
+      "name": null,
+      "social_security_number": null
     },
     "insurance_details": {
-      "insurance_company_name": null,
+      "insurance_company_name": "Allstate",
       "insurance_company_phone_number": null,
       "insurance_payer": "Lender does",
-      "is_policy_current": false
+      "is_policy_current": true
     },
-    "loan_number": "44398122O",
+    "loan_number": "99213 4875",
     "mortgage_assistance_history": {
-      "had_hamp_permanent_modification_other_property": null,
-      "had_hamp_trial_or_permanent_modification_principal": null,
-      "other_single_family_properties_owned": null,
-      "previously_requested_assistance": null
+      "had_hamp_permanent_modification_other_property": true,
+      "had_hamp_trial_or_permanent_modification_principal": true,
+      "other_single_family_properties_owned": 2,
+      "previously_requested_assistance": false
     },
     "property_details": {
-      "is_property_listed_for_sale": false,
-      "property_address": "7910 Memorial Dr, Houston, TX 77024",
+      "is_property_listed_for_sale": true,
+      "property_address": "9810 Bissonet St Houston TX 77074",
       "property_occupancy_status": "Owner Occupied",
-      "property_type": "Primary Residence"
+      "property_type": null
     },
     "real_estate_tax_details": {
-      "is_real_estate_tax_current": false,
+      "is_real_estate_tax_current": true,
       "real_estate_tax_payer": "Lender does"
     },
     "servicemember_status": {
-      "is_active_duty_post_9_11": null,
+      "is_active_duty_post_9_11": true,
       "is_any_borrower_servicemember": false,
-      "is_deployed_or_PCS": null
+      "is_deployed_or_PCS": true
     }
   },
   "extraction_metadata": {
@@ -47,86 +47,71 @@
       "date_of_birth": {
         "ranges": [
           {
-            "end": 306,
-            "start": 277
+            "end": 310,
+            "start": 280
           }
         ],
-        "value": "1972-09-25"
+        "value": "1980-02-18"
       },
       "home_phone_number": {
-        "ranges": [
-          {
-            "end": 361,
-            "start": 347
-          }
-        ],
-        "value": "(346) 555-7812"
+        "ranges": null,
+        "value": null
       },
       "mailing_address": {
         "ranges": [
           {
-            "end": 3142,
-            "start": 3107
+            "end": 3092,
+            "start": 3059
           }
         ],
-        "value": "7910 Memorial Dr, Houston, TX 77024"
+        "value": "9810 Bissonet St Houston TX 77074"
       },
       "name": {
         "ranges": [
           {
-            "end": 234,
-            "start": 218
+            "end": 237,
+            "start": 223
           }
         ],
-        "value": "Stephanie Carter"
+        "value": "Marcus Johnson"
       },
       "social_security_number": {
         "ranges": [
           {
-            "end": 276,
-            "start": 265
+            "end": 279,
+            "start": 268
           }
         ],
-        "value": "522-90-1149"
+        "value": "601 88 2241"
       }
     },
     "co_borrower": {
       "date_of_birth": {
-        "ranges": [
-          {
-            "end": 592,
-            "start": 561
-          }
-        ],
-        "value": "1990-01-10"
+        "ranges": null,
+        "value": null
       },
       "home_phone_number": {
         "ranges": null,
         "value": null
       },
       "name": {
-        "ranges": [
-          {
-            "end": 518,
-            "start": 504
-          }
-        ],
-        "value": "Michael Carter"
+        "ranges": null,
+        "value": null
       },
       "social_security_number": {
-        "ranges": [
-          {
-            "end": 560,
-            "start": 549
-          }
-        ],
-        "value": "500-11-2290"
+        "ranges": null,
+        "value": null
       }
     },
     "insurance_details": {
       "insurance_company_name": {
-        "ranges": null,
-        "value": null
+        "ranges": [
+          {
+            "end": 4408,
+            "start": 4400
+          }
+        ],
+        "value": "Allstate"
       },
       "insurance_company_phone_number": {
         "ranges": null,
@@ -135,8 +120,8 @@
       "insurance_payer": {
         "ranges": [
           {
-            "end": 4363,
-            "start": 4352
+            "end": 4282,
+            "start": 4271
           }
         ],
         "value": "Lender does"
@@ -144,97 +129,132 @@
       "is_policy_current": {
         "ranges": [
           {
-            "end": 4444,
-            "start": 4434
+            "end": 4352,
+            "start": 4341
+          },
+          {
+            "end": 4340,
+            "start": 4312
           }
         ],
-        "value": false
+        "value": true
       }
     },
     "loan_number": {
       "ranges": [
         {
-          "end": 169,
+          "end": 170,
           "start": 160
         }
       ],
-      "value": "44398122O"
+      "value": "99213 4875"
     },
     "mortgage_assistance_history": {
       "had_hamp_permanent_modification_other_property": {
-        "ranges": null,
-        "value": null
+        "ranges": [
+          {
+            "end": 2570,
+            "start": 2431
+          }
+        ],
+        "value": true
       },
       "had_hamp_trial_or_permanent_modification_principal": {
-        "ranges": null,
-        "value": null
+        "ranges": [
+          {
+            "end": 2430,
+            "start": 2277
+          }
+        ],
+        "value": true
       },
       "other_single_family_properties_owned": {
-        "ranges": null,
-        "value": null
+        "ranges": [
+          {
+            "end": 2276,
+            "start": 2275
+          }
+        ],
+        "value": 2
       },
       "previously_requested_assistance": {
-        "ranges": null,
-        "value": null
+        "ranges": [
+          {
+            "end": 2126,
+            "start": 2037
+          }
+        ],
+        "value": false
       }
     },
     "property_details": {
       "is_property_listed_for_sale": {
         "ranges": [
           {
-            "end": 3281,
-            "start": 3271
+            "end": 3221,
+            "start": 3210
+          },
+          {
+            "end": 3209,
+            "start": 3171
           }
         ],
-        "value": false
+        "value": true
       },
       "property_address": {
         "ranges": [
           {
-            "end": 3142,
-            "start": 3107
+            "end": 3092,
+            "start": 3059
           },
           {
-            "end": 3219,
-            "start": 3143
+            "end": 3169,
+            "start": 3093
           }
         ],
-        "value": "7910 Memorial Dr, Houston, TX 77024"
+        "value": "9810 Bissonet St Houston TX 77074"
       },
       "property_occupancy_status": {
         "ranges": [
           {
-            "end": 2043,
-            "start": 2029
+            "end": 1996,
+            "start": 1982
+          },
+          {
+            "end": 1973,
+            "start": 1951
           }
         ],
         "value": "Owner Occupied"
       },
       "property_type": {
-        "ranges": [
-          {
-            "end": 1958,
-            "start": 1941
-          }
-        ],
-        "value": "Primary Residence"
+        "ranges": null,
+        "value": null
       }
     },
     "real_estate_tax_details": {
       "is_real_estate_tax_current": {
         "ranges": [
           {
-            "end": 3776,
-            "start": 3766
+            "end": 3737,
+            "start": 3726
+          },
+          {
+            "end": 3725,
+            "start": 3697
           }
         ],
-        "value": false
+        "value": true
       },
       "real_estate_tax_payer": {
         "ranges": [
           {
-            "end": 3695,
-            "start": 3684
+            "end": 3667,
+            "start": 3656
+          },
+          {
+            "end": 3627,
+            "start": 3570
           }
         ],
         "value": "Lender does"
@@ -242,40 +262,62 @@
     },
     "servicemember_status": {
       "is_active_duty_post_9_11": {
-        "ranges": null,
-        "value": null
+        "ranges": [
+          {
+            "end": 1420,
+            "start": 1290
+          },
+          {
+            "end": 1432,
+            "start": 1421
+          }
+        ],
+        "value": true
       },
       "is_any_borrower_servicemember": {
         "ranges": [
           {
-            "end": 1333,
-            "start": 1323
+            "end": 1289,
+            "start": 1279
+          },
+          {
+            "end": 1266,
+            "start": 1228
           }
         ],
         "value": false
       },
       "is_deployed_or_PCS": {
-        "ranges": null,
-        "value": null
+        "ranges": [
+          {
+            "end": 1592,
+            "start": 1581
+          },
+          {
+            "end": 1580,
+            "start": 1444
+          }
+        ],
+        "value": true
       }
     }
   },
-  "markdown": "# REQUEST FOR MORTGAGE ASSISTANCE FORM\n\n[logo: CHASE]\n\n**Important!** To avoid delays, please make sure all pages are complete and accurate\n\n- **Loan Number**: 44398122O\n\n**Section A** BORROWER\n\n- **Borrower's Name**: Stephanie Carter\n- **Social Security Number**: 522-90-1149\n- **Date of Birth**: 09/25/72\n- **Home Phone Number With Area Code**: (346) 555-7812\n- **Cell or Work Number With Area Code**: [blank]\n- **Email Address**: stephanie.carter@gmail.com\n\n**CO-BORROWER**\n\n- **Co-Borrower's Name**: Michael Carter\n- **Social Security Number**: 500-11-2290\n- **Date of Birth**: 01/10/1990\n- **Home Phone Number With Area Code**: [blank]\n- **Cell or Work Number With Area Code**: (346) 555-7813\n- **Email Address**: michael.carter@email.com\n\nWhen you give us your mobile phone number, we have your permission to contact you at that number about all your Chase or J.P. Morgan accounts. Your consent allows us to use text messaging, artificial or prerecorded voice messages and automatic dialing technology for informational and account service calls, but not for telemarketing or sales calls. It may include contact from companies working on our behalf to service your accounts. Message and data rates may apply. You may contact us anytime to change these preferences.\n\n- **Is any borrower a Servicemember?**\n  - [ ] Yes\n  - [x] No\n- **If yes, since 9/11/01 has the Servicemember been on or is the Servicemember currently serving on active duty with the Military?**\n  - [ ] Yes\n  - [ ] No\n- **Have you recently been deployed away from your principal residence or recently received a Permanent Change of Station (PCS) order?**\n  - [ ] Yes\n  - [ ] No\n- **If yes, I intend to occupy this property as my primary residence some time in the future.**\n  - [x] Yes\n  - [ ] No\n- **Is any borrower the surviving spouse of a deceased Servicemember who was on active duty at the time of death?**\n  - [ ] Yes\n  - [ ] No\n\n- **The property is**:\n  - [x] Primary Residence\n  - [ ] Second Home\n  - [ ] Investment\n- **The property is**:\n  - [x] Owner Occupied\n  - [ ] Renter Occupied\n  - [ ] Vacant\n\n- Have you previously requested mortgage payment assistance through Chase? [ ] Yes [ ] No\n- How many single family properties other than your principal residence do you and/or any co-borrower(s) own individually, jointly, or with others? [blank]\n- Have you ever made a Home Affordable Modification Program (HAMP) Trial Period Plan or permanent modification on your principal residence? [ ] Yes [ ] No\n- Have you or any co-borrower had a permanent HAMP modification on any other property you own? [ ] Yes [ ] No If \"Yes,\" how many? [blank]\n- Are you or any co-borrower currently not being considered for a HAMP Trial Period Plan on a property other than your principal residence? [ ] Yes [ ] No\n\n**Complete this section ONLY if you are requesting mortgage assistance for a property that is not your principal residence.**\n\n- Is the mortgage on your principal residence paid? [ ] Yes [x] No If \"No,\" number of months your payment is past due (if known). [blank]\n\n- **Number of People in Household**: 2\n- **Mailing Address**: 7910 Memorial Dr, Houston, TX 77024\n- **Property Address (if same as mailing address, just write \"same\")**: Same\n- **Is the property listed for sale?**\n  - [ ] Yes\n  - [x] No\n- **If yes, what was the listing date?**: [blank]\n- **Have you received an offer on the property?**\n  - [ ] Yes\n  - [ ] No\n- **Date of Offer**: [blank]\n- **Amount of Offer**: [blank]\n- **Closing Date**: [blank]\n- **Agent's Name**: [blank]\n- **Agent's Phone Number**: [blank]\n- **For Sale by Owner?**\n  - [ ] Yes\n  - [ ] No\n- **Who pays the real estate tax bill on your property?**\n  - [ ] I do\n  - [x] Lender does\n  - [ ] Paid by condo or HOA\n- **Are the taxes current?**\n  - [ ] Yes\n  - [x] No\n- **Condominium or HOA Fees?**\n  - [x] Yes\n  - [ ] No\n  - $ 300 per month\n- **Are the fees paid current?**\n  - [ ] Yes\n  - [x] No\n- **Name and address that fees are paid to**: [blank]\n- **Have you contacted a credit counseling agency for help?**\n  - [x] Yes\n  - [ ] No\n- **If yes, please complete the following**:\n- **Counselor's Name**: David Morales\n- **Agency Name**: Clear Path Financial Solutions\n- **Counselor's Phone Number**: 888-355-9021\n- **Counselor's Email**: dmorales@clearpathfs.com\n- **Who pays the insurance premiums for your property?**\n  - [ ] I do\n  - [x] Lender does\n  - [ ] Paid by condo or HOA\n- **Is the policy current?**\n  - [ ] Yes\n  - [x] No\n- **Name(s) of Insurance Company**: [blank]\n- **Insurance Company Phone Number(s)**: [blank]\n\nPage 1\n\nD19693 RMA 09`3\n\n<!-- doc_id=parse-01mad61caytmhfj0qtkkdetgp1 -->",
+  "markdown": "# REQUEST FOR MORTGAGE ASSISTANCE FORM\n\n[logo: CHASE]\n\n**Important!** To avoid delays, please make sure all pages are complete and accurate\n\n- **Loan Number**: 99213 4875\n\n**Section A** **BORROWER**\n\n- **Borrower's Name**: Marcus Johnson\n- **Social Security Number**: 601 88 2241\n- **Date of Birth**: 2/18/1980\n- **Home Phone Number With Area Code**: [blank]\n- **Cell or Work Number With Area Code**: [blank]\n- **Email Address**: Marcus.Johnson@gmail.com\n\n## CO-BORROWER\n\n- **Co-Borrower's Name**: N/A\n- **Social Security Number**: [blank]\n- **Date of Birth**: [blank]\n- **Home Phone Number With Area Code**: [blank]\n- **Cell or Work Number With Area Code**: [blank]\n- **Email Address**: [signature]\n\nWhen you give us your mobile phone number, we have your permission to contact you at that number about all your Chase or J.P. Morgan accounts. Your consent allows us to use text messaging, artificial or prerecorded voice messages and automatic dialing technology for informational and account service calls, but not for telemarketing or sales calls. It may include contact from companies working on our behalf to service your accounts. Message and data rates may apply. You may contact us anytime to change these preferences.\n\n- **Is any borrower a Servicemember?**\n  - [ ] Yes\n  - [x] No\n- **If yes, since 9/11/01 has the Servicemember been or is the Servicemember currently serving on active duty with the Military?**\n  - [x] Yes\n  - [ ] No\n- **Have you recently been deployed away from your principal residence or recently received a Permanent Change of Station (PCS) order?**\n  - [x] Yes\n  - [ ] No\n- **If yes, intend to occupy this property as my primary residence some time in the future**\n  - [ ] Yes\n  - [x] No\n- **Is any borrower the surviving spouse of a deceased Servicemember who was on active duty at the time of death?**\n  - [ ] Yes\n  - [x] No\n\n- **The property is my**:\n  - [ ] Primary Residence\n  - [ ] Second Home\n  - [ ] Investment\n- **The property is**:\n  - [x] Owner Occupied\n  - [ ] Renter Occupied\n  - [ ] Vacant\n\n- Have you previously requested mortgage payment assistance through Chase? [ ] Yes [x] No\n- How many single family properties other than your principal residence do you and/or any co-borrower(s) own individually, jointly, or with others? 2\n- Have you ever had a Home Affordable Modification Program (HAMP) Trial Period Plan or permanent modification on your principal residence? [x] Yes [ ] No\n- Have you or any co-borrower had a permanent HAMP modification on any other property you own? [x] Yes [ ] No - If \"Yes,\" how many? [blank]\n- Are you or any co-borrower currently in or being considered for a HAMP Trial Period Plan on a property other than your principal residence? [ ] Yes [x] No\n\nComplete this section ONLY if you are requesting mortgage assistance for a property that is not your principal residence.\n\n- **Is the mortgage on your principal residence paid?**:\n  - [x] Yes\n  - [ ] No\n\nIf \"No,\" number of months your payment is past due (if known).\n\n- **Number of People in Household**: 4\n- **Mailing Address**: 9810 Bissonet St Houston TX 77074\n- **Property Address (if same as mailing address, just write \"same\")**: Same\n\n- **Is the property listed for sale?**\n  - [x] Yes\n  - [ ] No\n- **If yes, what was the listing date?**: 1/15/26\n- **Have you received an offer on the property?**\n  - [x] Yes\n  - [ ] No\n- **Date of Offer**: 1/15/26\n- **Amount of Offer**: 285,000\n- **Closing Date**: 4/30/26\n- **Agent's Name**: Keller Williams\n- **Agent's Phone Number**: 713-555-8899\n- **For Sale by Owner?**\n  - [ ] Yes\n  - [ ] No\n\n- **Who pays the real estate tax bill on your property?**\n  - [ ] Lender does\n  - [x] Lender does\n  - [ ] Paid by condo or HOA\n- **Are the taxes current?**\n  - [x] Yes\n  - [ ] No\n- **Condominium or HOA Fees?**\n  - [ ] Yes\n  - [x] No $ ___ per month\n- **Are the fees paid current?**\n  - [x] Yes\n  - [ ] No\n- **Name and address that fees are paid to**: [blank]\n\n- **Have you contacted a credit counseling agency for help?**\n  - [ ] Yes\n  - [x] No\n- **If yes, please complete the following:**\n- **Counselor's Name**: [blank]\n- **Agency Name**: [blank]\n- **Counselor's Phone Number**: [blank]\n- **Counselor's Email**: [blank]\n\n- **Who pays the insurance premiums for your property?**\n  - [ ] Self\n  - [x] Lender does\n  - [ ] Paid by condo or HOA\n- **Is the policy current?**\n  - [x] Yes\n  - [ ] No\n- **Name(s) of Insurance Company**: Allstate\n- **Insurance Company Phone Number(s)**: [blank]\n\nPage 1\n\nD19693 RMA 093\n\n<!-- doc_id=parse-01madk6dre7j3jcnkdknw9n8fa -->",
   "metadata": {
-    "job_id": "extract-01mad61thqvtxf9njcq4bn1eke",
+    "job_id": "extract-01madk6vw8g1vbqkxnhctz97eb",
     "version": null,
     "model_version": "extract-20261111",
-    "duration_ms": 41242,
-    "doc_id": "parse-01mad61caytmhfj0qtkkdetgp1",
+    "duration_ms": 31879,
+    "doc_id": "parse-01madk6dre7j3jcnkdknw9n8fa",
     "credit_usage": 0.0,
     "billing": {
       "service_tier": "standard",
-      "total_credits": 2.1,
+      "total_credits": 2.0,
       "input_markdown_chars": null,
       "output_extraction_chars": null
     },
-    "input_markdown_chars": 4612,
-    "output_extraction_chars": 1152,
+    "input_markdown_chars": 4531,
+    "output_extraction_chars": 1092,
     "range_units": "unicode_codepoints",
     "openapi_spec": "https://api.ade.landing.ai/openapi.json",
     "filename": "inline_markdown.md",

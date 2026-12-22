@@ -8,80 +8,80 @@
   ],
   "fields": [
     {
+      "path": "loan_number",
+      "label": "Loan number (handwritten)",
+      "value": "99213 4875",
+      "page": 1,
+      "box": {
+        "xmin": 0.62651,
+        "ymin": 0.10107,
+        "xmax": 0.73263,
+        "ymax": 0.12125
+      },
+      "range": {
+        "end": 170,
+        "start": 160
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "loan_number.png"
+    },
+    {
+      "path": "borrower.name",
+      "label": "Borrower (handwritten)",
+      "value": "Marcus Johnson",
+      "page": 1,
+      "box": {
+        "xmin": 0.27512,
+        "ymin": 0.15992,
+        "xmax": 0.40269,
+        "ymax": 0.18141
+      },
+      "range": {
+        "end": 237,
+        "start": 223
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "borrower-name.png"
+    },
+    {
+      "path": "borrower.mailing_address",
+      "label": "Mailing address (handwritten)",
+      "value": "9810 Bissonet St Houston TX 77074",
+      "page": 1,
+      "box": {
+        "xmin": 0.27278,
+        "ymin": 0.59603,
+        "xmax": 0.83764,
+        "ymax": 0.62246
+      },
+      "range": {
+        "end": 3092,
+        "start": 3059
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "borrower-mailing_address.png"
+    },
+    {
       "path": "servicemember_status.is_any_borrower_servicemember",
-      "label": "Any borrower a servicemember",
+      "label": "Servicemember (No ticked)",
       "value": false,
       "page": 1,
       "box": {
-        "xmin": 0.05453,
-        "ymin": 0.34417,
-        "xmax": 0.91575,
-        "ymax": 0.4143
+        "xmin": 0.34113,
+        "ymin": 0.34906,
+        "xmax": 0.35787,
+        "ymax": 0.35801
       },
       "range": {
-        "end": 1333,
-        "start": 1323
+        "end": 1289,
+        "start": 1279
       },
       "occurrence": 0,
       "matched": true,
       "image": "servicemember_status-is_any_borrower_servicemember.png"
-    },
-    {
-      "path": "property_details.property_occupancy_status",
-      "label": "Occupancy",
-      "value": "Owner Occupied",
-      "page": 1,
-      "box": {
-        "xmin": 0.25532,
-        "ymin": 0.43583,
-        "xmax": 0.3438,
-        "ymax": 0.4465
-      },
-      "range": {
-        "end": 2043,
-        "start": 2029
-      },
-      "occurrence": 0,
-      "matched": true,
-      "image": "property_details-property_occupancy_status.png"
-    },
-    {
-      "path": "insurance_details.insurance_payer",
-      "label": "Insurance paid by",
-      "value": "Lender does",
-      "page": 1,
-      "box": {
-        "xmin": 0.59006,
-        "ymin": 0.7925,
-        "xmax": 0.61858,
-        "ymax": 0.79873
-      },
-      "range": {
-        "end": 4363,
-        "start": 4352
-      },
-      "occurrence": 0,
-      "matched": true,
-      "image": "insurance_details-insurance_payer.png"
-    },
-    {
-      "path": "real_estate_tax_details.real_estate_tax_payer",
-      "label": "Property tax paid by",
-      "value": "Lender does",
-      "page": 1,
-      "box": {
-        "xmin": 0.10687,
-        "ymin": 0.79152,
-        "xmax": 0.27714,
-        "ymax": 0.79866
-      },
-      "range": {
-        "end": 3695,
-        "start": 3684
-      },
-      "occurrence": 0,
-      "matched": true,
-      "image": "real_estate_tax_details-real_estate_tax_payer.png"
     }
   ]
 }
