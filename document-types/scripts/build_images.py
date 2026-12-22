@@ -145,6 +145,10 @@ def value_appears_in(value: Any, source: str) -> bool:
     2025" and 3099.67 to "$ 3,099.67"."""
     if value is None:
         return True
+    # A boolean is read from a checkbox, a mark or a phrase, never printed as
+    # "true"/"false", so there is no text to compare. Check its box by eye.
+    if isinstance(value, bool):
+        return True
     text = source.lower()
     text_digits = "".join(c for c in text if c.isdigit())
     # Numbers: compare by value, not by repr. Extraction returns 1215.0 for "$1,215" and
