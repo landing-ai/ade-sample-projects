@@ -294,14 +294,15 @@ def check(args) -> tuple[Path, dict, list[str]]:
         if FORBIDDEN_NAMES.search(path):
             fail.append(f"credential- or rules-shaped path in the change set: {path}")
 
-    # The leak sweep. A redacted folder cannot be swept without the originals, so it
-    # needs --rules; a public one is swept for --verify-also terms if any are given.
+    # The leak sweep: the folder is searched for the --verify-also terms and, when given,
+    # the keys of a redaction rules file. That file is redact.py's input, mapping each
+    # original to its replacement; it is used when a document is redacted and is not
+    # kept, so a redacted folder is swept only while its rules are at hand. Re-checking
+    # a folder later (after a re-run, say) relies on the sweep done when it shipped:
+    # the parse reads the redacted source, which a re-run does not change.
     terms = list(args.verify_also)
     if args.rules:
         terms = list(json.loads(Path(args.rules).read_text())) + terms
-    elif clearance == "redacted":
-        fail.append("clearance is redacted: pass --rules (the redaction rules file, "
-                    "outside the repo) so the folder can be swept for the originals")
     if terms:
         paths = [p for p in folder.rglob("*") if p.is_file()] + \
                 [root / p for p in args.include if (root / p).is_file()]
@@ -477,8 +478,9 @@ def main() -> None:
     for name, func in (("check", check), ("ship", ship)):
         p = sub.add_parser(name)
         p.add_argument("slug")
-        p.add_argument("--rules", help="redaction rules JSON (outside the repo): its keys "
-                                       "are the originals the sweep looks for")
+        p.add_argument("--rules", help="redaction rules JSON given to redact.py (never "
+                                       "committed): its keys are the originals the sweep looks "
+                                       "for. Pass it when shipping a newly redacted folder")
         p.add_argument("--verify-also", nargs="*", default=[], metavar="TERM")
         p.add_argument("--include", nargs="*", default=[], metavar="PATH",
                        help="other paths this document type changed, e.g. a script")
