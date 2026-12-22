@@ -27,17 +27,17 @@
       "occurrence": 0
     },
     {
-      "path": "borrower.mailing_address",
-      "label": "Mailing address (handwritten)",
-      "occurrence": 0
-    },
-    {
       "path": "servicemember_status.is_any_borrower_servicemember",
       "label": "Servicemember (No ticked)",
       "occurrence": 0
+    },
+    {
+      "path": "property_details.property_occupancy_status",
+      "label": "Property is (ticked)",
+      "occurrence": 0
     }
   ],
-  "notes": "The request supplied the schema (doc_35_chase_mortgage_assistance_handwritten_form_schema.json, used unchanged) and named no feature page or fields. In December 2026 the source was switched from the Carter specimen to the Johnson specimen, at the reviewer's request, because dpt-3-pro-20261111 misread the Carter loan number (443781220 as '44398122O') and the reviewer wanted a handwritten value featured. On the Johnson scan Pro reads the handwriting correctly: the loan number 99213 4875, the borrower Marcus Johnson and the mailing address 9810 Bissonet St Houston TX 77074 are featured, with the servicemember question (No ticked). Pro places handwritten words poorly: the words of a handwritten value share one box, which sits on part of it, so the loan number's box covers '99213', the name's covers 'Johnson', and the address's leaves out '9810'. The values themselves are exact. Not featured: the date of birth is read correctly (1980-02-18) but the printed '2/18/1980' does not pad the month, so the value check cannot match it; 'other single-family properties owned' is read correctly (2) but its box lands on an empty checkbox; the insurance company (Allstate) is correct but boxes the whole lower right quarter of the page. The SSN is invented but is not featured. Pro only: the form is not a Verity document.",
+  "notes": "The request supplied the schema (doc_35_chase_mortgage_assistance_handwritten_form_schema.json, used unchanged) and named no feature page or fields. In December 2026 the source was switched from the Carter specimen to the Johnson specimen, at the reviewer's request, because dpt-3-pro-20261111 misread the Carter loan number (443781220 as '44398122O') and the reviewer wanted a handwritten value featured. On the Johnson scan Pro reads the handwriting correctly: the loan number 99213 4875 and the borrower Marcus Johnson are featured, with two hand-ticked answers: the servicemember question (No) and the property's occupancy (Owner Occupied). Pro places handwritten words poorly: the words of a handwritten value share one box, which sits on part of it, so the loan number's box covers '99213' and the name's covers 'Johnson'. The values themselves are exact. Not featured: the mailing address is read as '9810 Bissonet St', but the reviewer reads the house number as 8810 (the first digit's loop is open), so it is left out; 'Primary Residence' is ticked, but one hand-drawn loop spans the Primary Residence and Owner Occupied boxes and Pro marks only Owner Occupied, so property_type is null; the date of birth is read correctly (1980-02-18) but the printed '2/18/1980' does not pad the month, so the value check cannot match it; 'other single-family properties owned' is read correctly (2) but its box lands on an empty checkbox; the insurance company (Allstate) is correct but boxes the whole lower right quarter of the page. The SSN is invented but is not featured. Pro only: the form is not a Verity document.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20261111",

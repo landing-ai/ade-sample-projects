@@ -46,25 +46,6 @@
       "image": "borrower-name.png"
     },
     {
-      "path": "borrower.mailing_address",
-      "label": "Mailing address (handwritten)",
-      "value": "9810 Bissonet St Houston TX 77074",
-      "page": 1,
-      "box": {
-        "xmin": 0.27278,
-        "ymin": 0.59603,
-        "xmax": 0.83764,
-        "ymax": 0.62246
-      },
-      "range": {
-        "end": 3092,
-        "start": 3059
-      },
-      "occurrence": 0,
-      "matched": true,
-      "image": "borrower-mailing_address.png"
-    },
-    {
       "path": "servicemember_status.is_any_borrower_servicemember",
       "label": "Servicemember (No ticked)",
       "value": false,
@@ -82,6 +63,25 @@
       "occurrence": 0,
       "matched": true,
       "image": "servicemember_status-is_any_borrower_servicemember.png"
+    },
+    {
+      "path": "property_details.property_occupancy_status",
+      "label": "Property is (ticked)",
+      "value": "Owner Occupied",
+      "page": 1,
+      "box": {
+        "xmin": 0.25427,
+        "ymin": 0.43466,
+        "xmax": 0.32853,
+        "ymax": 0.44517
+      },
+      "range": {
+        "end": 1996,
+        "start": 1982
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "property_details-property_occupancy_status.png"
     }
   ]
 }
