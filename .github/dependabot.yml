@@ -1,0 +1,35 @@
+# Dependabot security updates for the sample projects.
+#
+# Security updates are switched on in the repository settings; this file only
+# changes how they arrive. Each sample project gets at most one security PR per
+# package ecosystem, holding every fix due for that project, instead of one PR
+# per vulnerable package.
+#
+# open-pull-requests-limit: 0 turns off routine version updates ("a newer
+# version exists"), so only security fixes open PRs. The schedule is required by
+# the file format but does not delay security updates.
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directories:
+      - "/**/*"
+    schedule:
+      interval: "monthly"
+    open-pull-requests-limit: 0
+    groups:
+      python-security:
+        applies-to: security-updates
+        patterns:
+          - "*"
+
+  - package-ecosystem: "npm"
+    directories:
+      - "/**/*"
+    schedule:
+      interval: "monthly"
+    open-pull-requests-limit: 0
+    groups:
+      npm-security:
+        applies-to: security-updates
+        patterns:
+          - "*"
