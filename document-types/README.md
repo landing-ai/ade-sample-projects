@@ -135,7 +135,7 @@ response's `metadata.model_version`:
 ```
 collection/<slug>/runs/dpt-3-pro-20261111/parse.json, parse.md
                                          extract-20261111/extract.json, grounding.json, images/
-                  runs/dpt-3-verity-20261111/...
+                  runs/dpt-3-verity-20261125/...
 ```
 
 The extraction sits inside the parse it came from, because it only means anything against
