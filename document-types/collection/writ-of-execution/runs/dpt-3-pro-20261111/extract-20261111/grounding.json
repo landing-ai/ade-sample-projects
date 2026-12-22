@@ -28,25 +28,6 @@
       "image": "amount_to_satisfy.png"
     },
     {
-      "path": "per_diem_interest",
-      "label": "Per-diem interest",
-      "value": 110.96,
-      "page": 2,
-      "box": {
-        "xmin": 0.23659,
-        "ymin": 0.18976,
-        "xmax": 0.30633,
-        "ymax": 0.20585
-      },
-      "range": {
-        "end": 1905,
-        "start": 1899
-      },
-      "occurrence": 0,
-      "matched": true,
-      "image": "per_diem_interest.png"
-    },
-    {
       "path": "post_judgment_interest_rate_percent",
       "label": "Post-judgment interest rate",
       "value": 9.0,
@@ -83,6 +64,44 @@
       "occurrence": 0,
       "matched": true,
       "image": "judgment_creditor.png"
+    },
+    {
+      "path": "court_seal_text",
+      "label": "Court seal",
+      "value": "Fourth Judicial District, State of Oregon MULTNOMAH COUNTY",
+      "page": 2,
+      "box": {
+        "xmin": 0.3337,
+        "ymin": 0.39144,
+        "xmax": 0.94476,
+        "ymax": 0.57271
+      },
+      "range": {
+        "end": 2346,
+        "start": 2288
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "court_seal_text.png"
+    },
+    {
+      "path": "marked_attorney",
+      "label": "Marked attorney",
+      "value": "James A. Craft #090146",
+      "page": 2,
+      "box": {
+        "xmin": 0.11521,
+        "ymin": 0.63438,
+        "xmax": 0.62422,
+        "ymax": 0.78375
+      },
+      "range": {
+        "end": 2496,
+        "start": 2474
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "marked_attorney.png"
     }
   ]
 }

@@ -28,24 +28,12 @@
       "occurrence": 0
     },
     {
-      "path": "sender.closing",
-      "label": "Closing",
-      "occurrence": 0,
-      "large_box": "Handwritten letter: grounded to the lines that hold the text"
-    },
-    {
-      "path": "sender.name",
-      "label": "Signature",
-      "occurrence": 0,
-      "large_box": "Handwritten letter: grounded to the lines that hold the text"
-    },
-    {
-      "path": "delivery_note.signed_by",
-      "label": "Delivered by",
+      "path": "printer_imprint",
+      "label": "Printer's imprint",
       "occurrence": 0
     }
   ],
-  "notes": "Requested as 'Treaty (Historical)'. The document is not a treaty: it is William Penn's 1682 letter to the Lenape, printed beneath an engraving of Benjamin West's painting of Penn's treaty. The operator renamed the type to 'Letter (Historical)' after that was pointed out. No feature page or fields were requested. The overlay follows the letter as a letter: how it opens, where and when it was written, how it closes and who signed it, and the note recording its delivery. place_written (England) shares the dateline's box and is not featured separately; the delivery note's date shares Holme's line. The promises are paraphrased into modern English by the schema's instruction and ground OFF, as paraphrase should.",
+  "notes": "Requested as 'Treaty (Historical)'. The document is not a treaty: it is William Penn's 1682 letter to the Lenape, printed beneath an engraving of Benjamin West's painting of Penn's treaty. The operator renamed the type to 'Letter (Historical)' after that was pointed out. No feature page or fields were requested. At the reviewer's request the overlay was reduced to how the letter opens and when it was written (salutation_opening and date_written). ship.py requires at least three featured fields, so the lithographer's imprint at the foot of the sheet ('Lith by J.C.Weber & Co. Baltimore'), a small typeset line outside the letter, is kept as the third. The date_written box covers '2: 1682' of the dateline 'England 25: 2: 1682'; place_written (England) is in the same dateline. An earlier version also featured the closing, the signature and Thomas Holme's delivery note; the signature is extracted as 'J.M.O.', a misreading of Penn's 'Wm Penn'. The promises are paraphrased into modern English by the schema's instruction and ground OFF, as paraphrase should.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",

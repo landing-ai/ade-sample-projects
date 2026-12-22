@@ -14,6 +14,15 @@
         "domestic_registration"
       ]
     },
+    "document_title": {
+      "description": "The title printed at the top of the document that names the kind of filing, such as 'Certificate of Organization' or 'Articles of Incorporation', without any entity-type subtitle beneath it.",
+      "x-alternativeNames": [
+        "Document Title",
+        "Form Title",
+        "Filing Name"
+      ],
+      "type": "string"
+    },
     "business_name": {
       "description": "The official legal name of the business or entity.",
       "x-alternativeNames": [
@@ -61,7 +70,7 @@
       "type": "string"
     },
     "filing_date": {
-      "description": "The date on which the document or application was submitted to the relevant authority.",
+      "description": "The date on which the document was filed with the relevant authority. When the filing office's 'FILED EFFECTIVE' stamp is present, read the date from that stamp.",
       "format": "YYYY-MM-DD",
       "x-alternativeNames": [
         "Filing Date",
@@ -450,6 +459,7 @@
   },
   "required": [
     "document_type",
+    "document_title",
     "business_name",
     "business_type",
     "country_of_jurisdiction",

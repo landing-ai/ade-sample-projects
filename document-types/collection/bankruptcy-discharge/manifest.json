@@ -62,13 +62,13 @@
       "occurrence": 0
     },
     {
-      "path": "chapter",
-      "label": "Chapter",
+      "path": "case_number",
+      "label": "Case number",
       "occurrence": 0
     },
     {
-      "path": "order_titles[0]",
-      "label": "Order",
+      "path": "chapter",
+      "label": "Chapter",
       "occurrence": 0
     },
     {
@@ -82,7 +82,7 @@
       "occurrence": 0
     }
   ],
-  "notes": "The request suggested the chapter, the court, the discharge or entry date and the statute cited, as suggestions rather than a fields list. The court, the chapter (pinned to the 'Chapter: 7' line, occurrence 1, not the ECF header's 'Desc Ch 7'), the statute and the first order title ('DISCHARGE OF DEBTOR') ship. The entry, filed and signed dates come back as ISO dates (2009-11-30) from '11/30/09' and 'November 30, 2009', so they read OFF and cannot be featured; the ECF header's printed entry timestamp, which grounds ok, stands in for the date. No person is featured. The source URL is a Scribd page: the website shows it as plain text, not as a link. Body minus signs in the case number and masked SSN became ASCII hyphens, because the replacement font cannot draw U+2212.",
+  "notes": "The request suggested the chapter, the court, the discharge or entry date and the statute cited, as suggestions rather than a fields list. The court, the case number, the chapter, the statute and the ECF header's printed entry timestamp ship. The case number is the redaction stand-in (09-30789-dd), not the original; it was added at review in place of the first order title, which the two models read differently (DPT-3 Pro returns 'ORDER', Verity 'DISCHARGE OF DEBTOR'). The entry, filed and signed dates come back as ISO dates (2009-11-30) from '11/30/09' and 'November 30, 2009', so they read OFF and cannot be featured; the ECF timestamp, which grounds ok, stands in for the date. No person is featured. The source URL is a Scribd page: the website shows it as plain text, not as a link. Body minus signs in the case number and masked SSN became ASCII hyphens, because the replacement font cannot draw U+2212.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",

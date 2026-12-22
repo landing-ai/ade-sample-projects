@@ -32,15 +32,17 @@
       "occurrence": 0
     },
     {
-      "path": "principal.representative_name",
-      "label": "Principal representative"
+      "path": "principal_signature.signer_name",
+      "label": "Signed for the principal by",
+      "occurrence": 0
     },
     {
       "path": "agent.address",
-      "label": "Agent address"
+      "label": "Agent address",
+      "occurrence": 0
     }
   ],
-  "notes": "The request named no page or fields; its notes suggested the principal, the agent, the execution date, the notary's state, county and acknowledgment date, the commission expiry, and a signed or notarized flag. Featured are five of those that tell the document's story top to bottom: who grants the power, to whom, when it was executed, when it was acknowledged before a notary, and how long that notary's commission runs. Both parties are companies, so no person is featured. The two dates are assembled from split blanks ('01 day of 01, 20 25' and '01, 15, 2025') and both ground to their lines. Notary state and county also ground ok but were left out to keep to five. The signed and notarized flags are correct but ground OFF (to the 'By:' line and a '[SIGNED]' tag), so they cannot be featured. The side-by-side signature blocks, which cross-paired on the bailee letter, were read in the right order here: see README.",
+  "notes": "The request named no page or fields; its notes suggested the principal, the agent, the execution date, the notary's state, county and acknowledgment date, the commission expiry, and a signed or notarized flag. Featured: who grants the power, to whom (with the agent's address), when it was executed, and who signed it for the principal. The signature was added at review, as the key act of a power of attorney: principal_signature.signer_name (James Doe) replaced principal.representative_name, the same person named in the opening paragraph. Under DPT-3 Pro its box is the principal's signature block (the signature, name and title lines); under Verity it is the printed name beneath the signature. principal_signature.is_signed (true) was not featured: Verity returns it with no range, and Pro grounds it to the 'By: [signature]' line. Both parties are companies; the signer is a specimen name. The execution date is assembled from split blanks ('01 day of 01, 20 25') and grounds to its line. The notary's acknowledgment date and commission expiry are correct, but under DPT-3 Pro both ground to the whole notary block. The side-by-side signature blocks, which cross-paired on the bailee letter, were read in the right order here: see README.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",

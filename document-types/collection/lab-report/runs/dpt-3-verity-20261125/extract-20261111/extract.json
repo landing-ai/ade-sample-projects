@@ -1,5 +1,6 @@
 {
   "extraction": {
+    "collection_date": "2024-10-17",
     "lab_details": {
       "address_line1": null,
       "address_line2": null,
@@ -20,7 +21,7 @@
     "report_status": null,
     "test_results": [
       {
-        "category": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)",
+        "category": "COMPLETE BLOOD COUNT (CBC)",
         "datetime": "2024-10-17 16:55",
         "method": null,
         "reference_values": [
@@ -35,7 +36,7 @@
         "unit": "g/dl"
       },
       {
-        "category": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)",
+        "category": "COMPLETE BLOOD COUNT (CBC)",
         "datetime": "2024-10-17 16:55",
         "method": null,
         "reference_values": [
@@ -45,12 +46,12 @@
             "reference_units": "cumm"
           }
         ],
-        "result": "5,100",
+        "result": "5100",
         "test_name": "TOTAL LEUKOCYTE COUNT",
         "unit": "cumm"
       },
       {
-        "category": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)",
+        "category": "COMPLETE BLOOD COUNT (CBC)",
         "datetime": "2024-10-17 16:55",
         "method": null,
         "reference_values": [
@@ -65,7 +66,7 @@
         "unit": "%"
       },
       {
-        "category": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)",
+        "category": "COMPLETE BLOOD COUNT (CBC)",
         "datetime": "2024-10-17 16:55",
         "method": null,
         "reference_values": [
@@ -75,12 +76,12 @@
             "reference_units": "%"
           }
         ],
-        "result": "L 18",
+        "result": "18",
         "test_name": "LYMPHOCYTE",
         "unit": "%"
       },
       {
-        "category": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)",
+        "category": "COMPLETE BLOOD COUNT (CBC)",
         "datetime": "2024-10-17 16:55",
         "method": null,
         "reference_values": [
@@ -95,7 +96,7 @@
         "unit": "%"
       },
       {
-        "category": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)",
+        "category": "COMPLETE BLOOD COUNT (CBC)",
         "datetime": "2024-10-17 16:55",
         "method": null,
         "reference_values": [
@@ -105,17 +106,17 @@
             "reference_units": "%"
           }
         ],
-        "result": "L 1",
+        "result": "1",
         "test_name": "MONOCYTES",
         "unit": "%"
       },
       {
-        "category": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)",
+        "category": "COMPLETE BLOOD COUNT (CBC)",
         "datetime": "2024-10-17 16:55",
         "method": null,
         "reference_values": [
           {
-            "referecne_high": 2.0,
+            "referecne_high": null,
             "reference_low": null,
             "reference_units": "%"
           }
@@ -125,7 +126,7 @@
         "unit": "%"
       },
       {
-        "category": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)",
+        "category": "COMPLETE BLOOD COUNT (CBC)",
         "datetime": "2024-10-17 16:55",
         "method": null,
         "reference_values": [
@@ -140,7 +141,7 @@
         "unit": "lakhs/cumm"
       },
       {
-        "category": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)",
+        "category": "COMPLETE BLOOD COUNT (CBC)",
         "datetime": "2024-10-17 16:55",
         "method": null,
         "reference_values": [
@@ -155,7 +156,7 @@
         "unit": "million/cumm"
       },
       {
-        "category": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)",
+        "category": "COMPLETE BLOOD COUNT (CBC)",
         "datetime": "2024-10-17 16:55",
         "method": null,
         "reference_values": [
@@ -170,7 +171,7 @@
         "unit": "%"
       },
       {
-        "category": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)",
+        "category": "COMPLETE BLOOD COUNT (CBC)",
         "datetime": "2024-10-17 16:55",
         "method": null,
         "reference_values": [
@@ -185,7 +186,7 @@
         "unit": "fL"
       },
       {
-        "category": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)",
+        "category": "COMPLETE BLOOD COUNT (CBC)",
         "datetime": "2024-10-17 16:55",
         "method": null,
         "reference_values": [
@@ -200,7 +201,7 @@
         "unit": "Pg"
       },
       {
-        "category": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)",
+        "category": "COMPLETE BLOOD COUNT (CBC)",
         "datetime": "2024-10-17 16:55",
         "method": null,
         "reference_values": [
@@ -210,13 +211,22 @@
             "reference_units": "%"
           }
         ],
-        "result": "H 35.7",
+        "result": "35.7",
         "test_name": "MEAN CELL HAEMOGLOBIN CON, MCHC",
         "unit": "%"
       }
     ]
   },
   "extraction_metadata": {
+    "collection_date": {
+      "ranges": [
+        {
+          "end": 290,
+          "start": 265
+        }
+      ],
+      "value": "2024-10-17"
+    },
     "lab_details": {
       "address_line1": {
         "ranges": null,
@@ -264,8 +274,8 @@
           "start": 217
         },
         {
-          "end": 213,
-          "start": 205
+          "end": 227,
+          "start": 223
         }
       ],
       "value": "1001"
@@ -300,8 +310,8 @@
             "start": 217
           },
           {
-            "end": 213,
-            "start": 205
+            "end": 227,
+            "start": 223
           }
         ],
         "value": "1001"
@@ -325,15 +335,11 @@
         "category": {
           "ranges": [
             {
-              "end": 392,
-              "start": 381
-            },
-            {
               "end": 419,
               "start": 393
             }
           ],
-          "value": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)"
+          "value": "COMPLETE BLOOD COUNT (CBC)"
         },
         "datetime": {
           "ranges": [
@@ -411,15 +417,11 @@
         "category": {
           "ranges": [
             {
-              "end": 392,
-              "start": 381
-            },
-            {
               "end": 419,
               "start": 393
             }
           ],
-          "value": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)"
+          "value": "COMPLETE BLOOD COUNT (CBC)"
         },
         "datetime": {
           "ranges": [
@@ -472,7 +474,7 @@
               "start": 601
             }
           ],
-          "value": "5,100"
+          "value": "5100"
         },
         "test_name": {
           "ranges": [
@@ -497,15 +499,11 @@
         "category": {
           "ranges": [
             {
-              "end": 392,
-              "start": 381
-            },
-            {
               "end": 419,
               "start": 393
             }
           ],
-          "value": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)"
+          "value": "COMPLETE BLOOD COUNT (CBC)"
         },
         "datetime": {
           "ranges": [
@@ -583,15 +581,11 @@
         "category": {
           "ranges": [
             {
-              "end": 392,
-              "start": 381
-            },
-            {
               "end": 419,
               "start": 393
             }
           ],
-          "value": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)"
+          "value": "COMPLETE BLOOD COUNT (CBC)"
         },
         "datetime": {
           "ranges": [
@@ -641,10 +635,10 @@
           "ranges": [
             {
               "end": 822,
-              "start": 818
+              "start": 820
             }
           ],
-          "value": "L 18"
+          "value": "18"
         },
         "test_name": {
           "ranges": [
@@ -669,15 +663,11 @@
         "category": {
           "ranges": [
             {
-              "end": 392,
-              "start": 381
-            },
-            {
               "end": 419,
               "start": 393
             }
           ],
-          "value": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)"
+          "value": "COMPLETE BLOOD COUNT (CBC)"
         },
         "datetime": {
           "ranges": [
@@ -755,15 +745,11 @@
         "category": {
           "ranges": [
             {
-              "end": 392,
-              "start": 381
-            },
-            {
               "end": 419,
               "start": 393
             }
           ],
-          "value": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)"
+          "value": "COMPLETE BLOOD COUNT (CBC)"
         },
         "datetime": {
           "ranges": [
@@ -813,10 +799,10 @@
           "ranges": [
             {
               "end": 950,
-              "start": 947
+              "start": 949
             }
           ],
-          "value": "L 1"
+          "value": "1"
         },
         "test_name": {
           "ranges": [
@@ -841,15 +827,11 @@
         "category": {
           "ranges": [
             {
-              "end": 392,
-              "start": 381
-            },
-            {
               "end": 419,
               "start": 393
             }
           ],
-          "value": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)"
+          "value": "COMPLETE BLOOD COUNT (CBC)"
         },
         "datetime": {
           "ranges": [
@@ -867,13 +849,8 @@
         "reference_values": [
           {
             "referecne_high": {
-              "ranges": [
-                {
-                  "end": 1037,
-                  "start": 1031
-                }
-              ],
-              "value": 2.0
+              "ranges": null,
+              "value": null
             },
             "reference_low": {
               "ranges": null,
@@ -922,15 +899,11 @@
         "category": {
           "ranges": [
             {
-              "end": 392,
-              "start": 381
-            },
-            {
               "end": 419,
               "start": 393
             }
           ],
-          "value": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)"
+          "value": "COMPLETE BLOOD COUNT (CBC)"
         },
         "datetime": {
           "ranges": [
@@ -1008,15 +981,11 @@
         "category": {
           "ranges": [
             {
-              "end": 392,
-              "start": 381
-            },
-            {
               "end": 419,
               "start": 393
             }
           ],
-          "value": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)"
+          "value": "COMPLETE BLOOD COUNT (CBC)"
         },
         "datetime": {
           "ranges": [
@@ -1094,15 +1063,11 @@
         "category": {
           "ranges": [
             {
-              "end": 392,
-              "start": 381
-            },
-            {
               "end": 419,
               "start": 393
             }
           ],
-          "value": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)"
+          "value": "COMPLETE BLOOD COUNT (CBC)"
         },
         "datetime": {
           "ranges": [
@@ -1180,15 +1145,11 @@
         "category": {
           "ranges": [
             {
-              "end": 392,
-              "start": 381
-            },
-            {
               "end": 419,
               "start": 393
             }
           ],
-          "value": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)"
+          "value": "COMPLETE BLOOD COUNT (CBC)"
         },
         "datetime": {
           "ranges": [
@@ -1266,15 +1227,11 @@
         "category": {
           "ranges": [
             {
-              "end": 392,
-              "start": 381
-            },
-            {
               "end": 419,
               "start": 393
             }
           ],
-          "value": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)"
+          "value": "COMPLETE BLOOD COUNT (CBC)"
         },
         "datetime": {
           "ranges": [
@@ -1352,15 +1309,11 @@
         "category": {
           "ranges": [
             {
-              "end": 392,
-              "start": 381
-            },
-            {
               "end": 419,
               "start": 393
             }
           ],
-          "value": "HAEMATOLOGY - COMPLETE BLOOD COUNT (CBC)"
+          "value": "COMPLETE BLOOD COUNT (CBC)"
         },
         "datetime": {
           "ranges": [
@@ -1410,10 +1363,10 @@
           "ranges": [
             {
               "end": 1511,
-              "start": 1505
+              "start": 1507
             }
           ],
-          "value": "H 35.7"
+          "value": "35.7"
         },
         "test_name": {
           "ranges": [
@@ -1438,20 +1391,20 @@
   },
   "markdown": "Regd. No.: XXXX54826XX\n\n[logo: Labsmart Software Sample Letterhead]\n\n+91 12345 67890\n\nyourlabname@gmail.com\n\nhttps://www.yourlabname.in/\n\nMr. Saubhik Bhaumik\n\nAge / Sex\n\n: 27 YRS / M\n\nReferred by\n\n: Self\n\nReg. no.\n\n: 1001\n\n1001\n\nRegistered on : 17/10/2024 04:55 PM\nCollected on : 17/10/2024\nReceived on : 17/10/2024\nReported on\n\n: 17/10/2024 04:55 PM\n\n[scancode]\nScan to download\n\nHAEMATOLOGY\nCOMPLETE BLOOD COUNT (CBC)\n\n<table><tr><td>TEST</td><td>VALUE</td><td>UNIT</td><td>REFERENCE</td></tr><tr><td>HEMOGLOBIN</td><td>15</td><td>g/dl</td><td>13 - 17</td></tr><tr><td>TOTAL LEUKOCYTE COUNT</td><td>5,100</td><td>cumm</td><td>4,800 - 10,800</td></tr><tr><td>DIFFERENTIAL LEUCOCYTE COUNT</td><td></td><td></td><td></td></tr><tr><td>NEUTROPHILS</td><td>79</td><td>%</td><td>40 - 80</td></tr><tr><td>LYMPHOCYTE</td><td>L 18</td><td>%</td><td>20 - 40</td></tr><tr><td>EOSINOPHILS</td><td>1</td><td>%</td><td>1 - 6</td></tr><tr><td>MONOCYTES</td><td>L 1</td><td>%</td><td>2 - 10</td></tr><tr><td>BASOPHILS</td><td>1</td><td>%</td><td>&lt; 2</td></tr><tr><td>PLATELET COUNT</td><td>3.5</td><td>lakhs/cumm</td><td>1.5 - 4.1</td></tr><tr><td>TOTAL RBC COUNT</td><td>5</td><td>million/cumm</td><td>4.5 - 5.5</td></tr><tr><td>HEMATOCRIT VALUE, HCT</td><td>42</td><td>%</td><td>40 - 50</td></tr><tr><td>MEAN CORPUSCULAR VOLUME, MCV</td><td>84.0</td><td>fL</td><td>83 - 101</td></tr><tr><td>MEAN CELL HAEMOGLOBIN, MCH</td><td>30.0</td><td>Pg</td><td>27 - 32</td></tr><tr><td>MEAN CELL HAEMOGLOBIN CON, MCHC</td><td>H 35.7</td><td>%</td><td>31.5 - 34.5</td></tr></table>\n\nClinical Notes:\nA complete blood count (CBC) is used to evaluate overall health and detect a wide range of disorders, including anemia,\ninfection, and leukemia. There have been some reports of WBC and platelet counts being lower in venous blood than in\ncapillary blood samples, although still within these reference ranges.\n\nPossible causes of abnormal parameters:\n\n<table><tr><td></td><td>High</td><td>Low</td></tr><tr><td>RBC, Hb, or HCT</td><td>Dehydration, polycythemia, shock, chronic hypoxia</td><td>Anemia, thalassemia, and other hemoglobinopathies</td></tr><tr><td>MCV</td><td>Macrocytic anemia, liver disease</td><td>Microcytic anemia</td></tr><tr><td>WBC</td><td>Acute stress, infection, malignancies</td><td>Sepsis, marrow hypoplasia</td></tr><tr><td>Platelets</td><td>Risk of thrombosis</td><td>Risk of bleeding</td></tr></table>\n\n[signature]\n\nSAMPLE\n\n**Mr. Sachin Sharma**\n\nDMLT, Lab Incharge\n\n[signature]\n\nPage 1 of 2\n\nNOT VALID FOR MEDICO LEGAL PURPOSE\nWork timings: Monday to Sunday, 8 am to 8 pm\n\nPlease correlate clinically. Although the test results are checked thoroughly, in case of any unexpected test results which\ncould be due to machine error or typing error or any other reason please contact the lab immediately for a free evaluation.\n\n<!-- PAGE BREAK -->\n\nRegd. No.: XXXX54826XX\n\n[logo: Labsmart Software Sample Letterhead]\n\n+91 12345 67890\n\nyourlabname@gmail.com\n\nhttps://www.yourlabname.in/\n\nMr. Saubhik Bhaumik\n\nAge / Sex\n\n: 27 YRS / M\n\nReferred by\n\n: Self\n\nReg. no.\n\n: 1001\n\n1001\n\nRegistered on : 17/10/2024 04:55 PM\nCollected on : 17/10/2024\nReceived on : 17/10/2024\nReported on\n\n: 17/10/2024 04:55 PM\n\n[scancode]\nScan to download\n\n~~~ End of report ~~~\n\n[signature]\n\n**Mr. Sachin Sharma**\nDMLT, Lab Incharge\n\nPage 2 of 2\n\n[signature]\n\n**Dr. A. K. Asthana**\n\nMBBS, MD Pathologist\n\nNOT VALID FOR MEDICO LEGAL PURPOSE\nWork timings: Monday to Sunday, 8 am to 8 pm\n\nPlease correlate clinically. Although the test results are checked thoroughly, in case of any unexpected test results which\ncould be due to machine error or typing error or any other reason please contact the lab immediately for a free evaluation.\n\n<!-- doc_id=parse-01mad83bjwcev7jtvryf3z5a3t -->",
   "metadata": {
-    "job_id": "extract-01mad83meyr0dkbmbk0dtx5152",
+    "job_id": "extract-01madhp0v134dq95crmx40gfnf",
     "version": null,
     "model_version": "extract-20261111",
-    "duration_ms": 94703,
+    "duration_ms": 73319,
     "doc_id": "parse-01mad83bjwcev7jtvryf3z5a3t",
     "credit_usage": 0.0,
     "billing": {
       "service_tier": "standard",
-      "total_credits": 4.4,
+      "total_credits": 4.2,
       "input_markdown_chars": null,
       "output_extraction_chars": null
     },
     "input_markdown_chars": 3753,
-    "output_extraction_chars": 3572,
+    "output_extraction_chars": 3415,
     "range_units": "unicode_codepoints",
     "openapi_spec": "https://api.ade.landing.ai/openapi.json",
     "filename": "inline_markdown.md",

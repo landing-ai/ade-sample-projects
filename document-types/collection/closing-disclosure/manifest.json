@@ -17,6 +17,16 @@
   "feature_page": 1,
   "fields": [
     {
+      "path": "loan_information.loan_type",
+      "label": "Loan type (checked)",
+      "occurrence": 0
+    },
+    {
+      "path": "loan_information.loan_id",
+      "label": "Loan ID",
+      "occurrence": 0
+    },
+    {
       "path": "loan_terms.interest_rate_percent",
       "label": "Interest rate",
       "occurrence": 0
@@ -30,19 +40,9 @@
       "path": "projected_payments[0].estimated_total_monthly_payment",
       "label": "Estimated total monthly payment (years 1-7)",
       "occurrence": 0
-    },
-    {
-      "path": "costs_at_closing.closing_costs",
-      "label": "Closing costs",
-      "occurrence": 0
-    },
-    {
-      "path": "costs_at_closing.cash_to_close",
-      "label": "Cash to close",
-      "occurrence": 0
     }
   ],
-  "notes": "The request named no fields; its notes suggested loan amount, interest rate, monthly P&I, prepayment penalty and cash to close, and asked to avoid the three-column page 1 header and its dates. The featured set follows those suggestions where the grounding allows and tells page 1 the way a borrower reads it: the rate, the monthly payment it produces, the all-in monthly payment while mortgage insurance applies, and what is due at closing. Loan amount was not featured: inspect_fields.py marks it OFF (the number 162000 against the printed '$162,000'). The prepayment penalty maximum ($3,240) is OFF too, because it grounds to the whole YES bullet rather than the amount, and the YES/NO booleans ground to their YES or NO cell. The header dates are extracted as ISO dates against '4/15/2013' and are OFF as well, which matches the request's advice to avoid them.",
+  "notes": "The request named no fields; its notes suggested loan amount, interest rate, monthly P&I, prepayment penalty and cash to close, and asked to avoid the three-column page 1 header and its dates. At review the closing costs and cash to close were dropped and the loan type and loan ID were added. The featured set reads page 1 the way a borrower does: which loan this is (the checked loan type, Conventional, returned as the checked option's label, and the loan ID from the header's Loan Information column), the rate, the monthly payment it produces, and the all-in monthly payment while mortgage insurance applies. Loan amount was not featured: inspect_fields.py marks it OFF (the number 162000 against the printed '$162,000'). The prepayment penalty maximum ($3,240) is OFF too, because it grounds to the whole YES bullet rather than the amount, and the YES/NO booleans ground to their YES or NO cell. The header dates are extracted as ISO dates against '4/15/2013' and are OFF as well, which matches the request's advice to avoid them.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",

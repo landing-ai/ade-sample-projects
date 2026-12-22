@@ -65,21 +65,29 @@
       "large_box": "Grounded to the clause that states it; the box spans the clause"
     },
     {
-      "path": "per_diem_interest",
-      "label": "Per-diem interest",
-      "occurrence": 0
-    },
-    {
       "path": "post_judgment_interest_rate_percent",
-      "label": "Post-judgment interest rate"
+      "label": "Post-judgment interest rate",
+      "occurrence": 0
     },
     {
       "path": "judgment_creditor",
       "label": "Judgment creditor",
       "occurrence": 0
+    },
+    {
+      "path": "court_seal_text",
+      "label": "Court seal",
+      "occurrence": 0,
+      "large_box": "The parse reads the seal and the court's signature as one attestation block with no finer boxes, so the box covers the stamp and signature."
+    },
+    {
+      "path": "marked_attorney",
+      "label": "Marked attorney",
+      "occurrence": 0,
+      "large_box": "The parse reads the firm's signature block and attorney list as one attestation block with no finer boxes, so the box covers the whole block."
     }
   ],
-  "notes": "The request asked for pages 1-2 of the packet on their own and named no fields. Features page 2, what the sheriff is ordered to collect and for whom: the sum, the daily interest on it, the property, and the judgment creditor (occurrence 1, the creditor sentence on page 2; occurrence 0 is the caption on page 1). The interest rate and the return deadline are correct but print on the same lines as the sum and the per-diem interest, so they would repeat those crops. No person is featured. has_court_seal and is_signed are correct and ground to the parse's [STAMPED][SIGNED] attestation over the seal; they read OFF, as booleans do. The caption's 'AKA' splits one defendant in two: defendants[0] ends '... SAMPLE. AKA' and the alias comes back as a separate defendant.",
+  "notes": "The request asked for pages 1-2 of the packet on their own and named no fields. Features page 2: what the sheriff is ordered to collect and for whom (the sum, the post-judgment interest rate and the judgment creditor), what the court's seal stamp says, and which of the three attorneys listed under 'Submitted by' is marked (James A. Craft, ticked [X]). Fields chosen at review: the per-diem interest was dropped and the seal and the marked attorney added. Two schema fields were added for them, court_seal_text and marked_attorney. Both are correct, and each grounds to an attestation block the parse gives no finer boxes for: the seal with the court's signature, and the firm's signature block with the attorney list. No private person is featured; the attorneys and the court appear in a professional or official capacity. has_court_seal and is_signed are correct and ground to the parse's seal attestation; they read OFF, as booleans do. issued_date (2024-12-12) is correct but is written 12/12/24 beside the signature, which the value check cannot match. In the current run the caption's 'AKA' alias stays with the first defendant: defendants[0] is the unknown heirs of John Q Sample, AKA John Quincy Sample.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",
@@ -97,7 +105,7 @@
       "pages": 2,
       "service_tier": "standard",
       "parse_credits": 1.8,
-      "extract_credits": 1.6
+      "extract_credits": 1.7
     }
   ]
 }

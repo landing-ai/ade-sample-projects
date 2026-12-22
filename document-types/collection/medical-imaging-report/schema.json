@@ -103,6 +103,12 @@
           "description": "The name and credentials of the referring physician.",
           "type": "string",
           "nullable": true
+        },
+        "report_fax_date": {
+          "title": "Report Page Fax Date",
+          "description": "The date in the fax header line printed at the top of the radiology report page (the page with the MRN, referring doctor and study details, not the cover sheet), as printed, e.g. MM/DD/YYYY.",
+          "type": "string",
+          "nullable": true
         }
       },
       "required": [
@@ -110,7 +116,8 @@
         "medical_record_number",
         "date_of_birth",
         "sex",
-        "referring_doctor"
+        "referring_doctor",
+        "report_fax_date"
       ]
     },
     "study_details": {

@@ -29,13 +29,15 @@
       "work_related": false
     },
     "patient": {
-      "date_of_birth": "1900-01-01",
+      "date_of_birth": "1990-01-01",
       "electronic_receipt_number": null,
       "file_number": "69-642-38",
       "name": "Sample Claimant"
     },
     "practitioner": {
       "address": "269 Commerce, Anywhere, CA 72694",
+      "first_name": "Geoff",
+      "last_name": "Booker",
       "license_issuing_state": "CA",
       "license_number": "634-027930",
       "license_type": "MD",
@@ -66,10 +68,6 @@
           {
             "end": 6614,
             "start": 6590
-          },
-          {
-            "end": 6704,
-            "start": 6691
           }
         ],
         "value": true
@@ -103,10 +101,6 @@
           {
             "end": 4418,
             "start": 4384
-          },
-          {
-            "end": 4317,
-            "start": 4241
           }
         ],
         "value": false
@@ -207,10 +201,6 @@
       "alcohol_or_drug_facility_referral": {
         "ranges": [
           {
-            "end": 5832,
-            "start": 5821
-          },
-          {
             "end": 5843,
             "start": 5833
           }
@@ -222,10 +212,6 @@
           {
             "end": 4943,
             "start": 4941
-          },
-          {
-            "end": 4932,
-            "start": 4921
           }
         ],
         "value": "No"
@@ -236,10 +222,6 @@
       },
       "work_related": {
         "ranges": [
-          {
-            "end": 5608,
-            "start": 5597
-          },
           {
             "end": 5619,
             "start": 5609
@@ -256,7 +238,7 @@
             "start": 476
           }
         ],
-        "value": "1900-01-01"
+        "value": "1990-01-01"
       },
       "electronic_receipt_number": {
         "ranges": null,
@@ -303,11 +285,29 @@
         ],
         "value": "269 Commerce, Anywhere, CA 72694"
       },
+      "first_name": {
+        "ranges": [
+          {
+            "end": 954,
+            "start": 949
+          }
+        ],
+        "value": "Geoff"
+      },
+      "last_name": {
+        "ranges": [
+          {
+            "end": 995,
+            "start": 989
+          }
+        ],
+        "value": "Booker"
+      },
       "license_issuing_state": {
         "ranges": [
           {
-            "end": 759,
-            "start": 743
+            "end": 1171,
+            "start": 1169
           }
         ],
         "value": "CA"
@@ -393,20 +393,20 @@
   },
   "markdown": "**SAMPLE,** this page for reference only\n\n**Application for Disability Insurance (DI) Benefits - Physician or Practitioner's Certificate**\n\n**Print with black ink.**\n\n\n**Part B - Physician or Practitioner's Certificate**\n\n- **B1. Patient's Social Security Number**: 0 0 0 0 0 0 0 0 0\n- **B2. Patient's file number**: 6 9 - 6 4 2 - 3 8\n\n**B3.** If you know the patient's electronic receipt number, enter it here:\n\n**R** [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]\n\n- **B4. Patient's date of birth**: 0 1 0 1 1 9 0 0\n\n- **B5. Patient's name** (First) (MI) (Last): Sample Claimant\n\n- **B6. Physician or Practitioner's license number**: 634-027930\n\n**B7.** State **or** country (if not U.S.A.) that issued license number entered in B6\n- **State**: C A\n- **Country**: [blank]\n\n- **B8. Physician or Practitioner license type**: MD\n- **B9. Specialty (if any)**: [blank]\n\n- **B10. Physician or Practitioner's name as shown on license (First)**: Geoff\n- **(MI)**: [blank]\n- **(Last)**: Booker\n- **Suffix**: [blank]\n\n**B11. Physician or Practitioner's address**\n\n- **Mailing Address, PO Box or Number, Street, Suite#**: 269 Commerce\n- **City**: Anywhere\n- **State**: CA\n- **Zip or Postal Code**: 72694\n- **Country (If Not U.S.A.)**: [blank]\n\n**County Hospital or Government Facility address**\n\n- **Facility Name (if applicable)**: [blank]\n- **Number, Street, Suite#**: [blank]\n- **City**: [blank]\n- **State**: [blank]\n- **Zip or Postal Code**: [blank]\n- **Country (If Not U.S.A.)**: [blank]\n\n- **B12.  This patient has been under my care and treatment for this medical problem**\n- **From**: 01252025\n- **To**: [blank]\n  - [x] Check here to indicate you are still treating the patient\n- **At Intervals Of:**\n  - [ ] Daily\n  - [ ] Weekly\n  - [x] Monthly\n  - [ ] As Needed\n  - [ ] Other\n\n- **B13.** At any time during your attendance for this medical problem, has the patient been incapable of performing their regular or customary work?\n  - [x] Yes - enter date disability began 01252025\n  - [ ] No - skip to B33\n- **Was the disability caused by an accident or trauma?**\n  - [ ] Yes\n  - [ ] No\n- **If yes, indicate the date the accident or trauma occurred.**: [blank]\n\n**B14.** Date you released or anticipate releasing patient to return to their regular or customary work (\"unknown\", \"indefinite\", etc., not acceptable.)\n\nM M D D Y Y Y Y\n\n- [ ] Check here to indicate patient's disability is permanent and you never anticipate releasing patient to return to their regular or customary work\n\n**B15.** If patient is now pregnant or has been pregnant, please check the appropriate box and enter the following:\n\n- [ ] Estimated delivery date: M M D D Y Y Y Y\n- [ ] Date pregnancy ended: M M D D Y Y Y Y\n\nType of delivery, if patient has delivered:\n\n  - [ ] Vaginal\n  - [ ] Cesarean\n\nDE 2501 Rev. 82 (10-24) **(INTERNET)**\n\nPage 11 of 13\n\n<!-- PAGE BREAK -->\n\n**SAMPLE,** this page for reference only\n\n**Part B - Physician or Practitioner's Certificate - continued**\n- **B16. Enter patient's Social Security Number**: 0 0 0 0 0 0 0 0 0\n\n- **B17.** If the patient has not delivered and you do not anticipate releasing the patient to return to regular or customary work prior to the estimated delivery date, enter the\n**number of days** that the patient will be disabled postpartum, for each delivery type:\n  - Vaginal Delivery [blank]\n  - Cesarean Delivery [blank]\n\n- **B18. In case of an abnormal pregnancy or delivery, state the complication(s) causing maternal disability**: [blank]\n\n- **B19**: ICD diagnosis code(s) for disabling condition that prevent the patient from performing their regular or customary work (required)\n\n- **Example of how to complete ICD codes**:\n  - **ICD-9**: 3 2 0 . 1\n  - **ICD-10**: G 0 0 . 1\n\n- [ ] ICD-9\n- [x] ICD-10\n\n- **Primary**: 5 5 2 . 9 2 X A\n- **Secondary**: . \n- **Secondary**: . \n- **Secondary**: .\n\n- **B20. Diagnosis (required) - if no diagnosis has been determined, enter a detailed statement of symptoms**: Broken left forearm closed fracture\n\n- **B21. Findings - state nature, severity, and extent of the incapacitating disease or injury, include any other disabling conditions**: Unable to use left arm and hand\n\n- **B22. Type of treatment or medication rendered to patient**: Cast immobilize arm\n\n- **B23.** If patient was hospitalized, provide dates of entry and discharge\n  - [ ] Check here to indicate the patient is still hospitalized\n\nM M D D Y Y Y Y To M M D D Y Y Y Y\n\n- **B24.** - [ ] Check here if patient is deceased, provide date of death\n\n- City\n- County\n- State\n\nDE 2501 Rev. 82 (10-24) **(INTERNET)**\n\nPage 12 of 13\n\n<!-- PAGE BREAK -->\n\n**SAMPLE,** this page for reference only\n\n**Part B - Physician or Practitioner's Certificate - continued**\n\n- **B25. Enter patient's Social Security Number**: 0 0 0 0 0 0 0 0 0\n\n- **B26.** Was the patient seen previously by another Physician or Practitioner or medical facility for the current disability, illness or injury?\n  - [ ] Yes\n  - [x] No\n  - [ ] Unknown\n- **If Yes, What Was The Date Of First Treatment?**: [blank]\n\n**B27.** Date and type of surgery or procedure most recently performed or to be performed\n\nM M D D Y Y Y Y [blank]\n\n- **Was the patient unable to work immediately prior to the surgery or procedure?**:\n  - [ ] Yes\n  - [ ] No\n\n- **If yes, provide the first date the patient was unable to work before the surgery or procedure**: M M D D Y Y Y Y\n\n- **B28. ICD Procedure Code(S)**: [blank]\n  - [ ] ICD-9\n  - [ ] ICD-10\n- **CPT code(s)** (do not include modifiers): [blank]\n\n- **B29. Was this disabling condition caused or aggravated by the patient's regular or customary work?**:\n  - [ ] Yes\n  - [x] No\n\n- **B30.** Are you completing this form for the sole purpose of referral or recommendation to an alcoholic recovery home\nor drug-free residential facility as indicated by the patient in question A30?\n  - [ ] Yes\n  - [x] No\n\n- **B31. Date your patient became a resident of a drug or alcohol facility** (if known): [blank]\n\n- M M D D Y Y Y Y\n\n- **B32. Would disclosure of the information on this form be medically or psychologically detrimental to your patient?**:\n  - [ ] Yes\n  - [ ] No\n\nB33. **Physician or Practitioner's:** I certify under penalty of perjury that the patient is unable to perform their regular or customary work because of the listed disabling condition(s). I have performed a physical examination or treated the patient. I am authorized to certify a patient disability or serious health condition pursuant to California Unemployment Insurance Code section 2708.\n\n\n- **Physician or Practitioner's original signature - rubber stamp is not acceptable**\n[signature] Geoff Booker\n- **Date Signed**: 01252025\n- **Area Code and Phone Number**: 423 002 4693\n\n[e-signature]\nGeoff Booker\n\nUnder sections 2116 and 2122 of the California Unemployment Insurance Code, it is a violation for any individual who, with intent to defraud, falsely certifies the medical condition of any person in order to obtain disability insurance benefits, whether for the maker or for any other person, and is punishable by imprisonment or a fine not exceeding $20,000. Section 1143 requires additional administrative penalties.\n\nDE 2501 Rev. 82 (10-24) **(INTERNET)**\n\nPage 13 of 13\n\n<!-- doc_id=parse-01mad4cpe88fpt6tsb7187b759 -->",
   "metadata": {
-    "job_id": "extract-01mad4dcdrqcq98dkvea1fwy58",
+    "job_id": "extract-01madhq4f0agqvptgcax120k1d",
     "version": null,
     "model_version": "extract-20261111",
-    "duration_ms": 49632,
+    "duration_ms": 47639,
     "doc_id": "parse-01mad4cpe88fpt6tsb7187b759",
     "credit_usage": 0.0,
     "billing": {
       "service_tier": "standard",
-      "total_credits": 2.6,
+      "total_credits": 2.7,
       "input_markdown_chars": null,
       "output_extraction_chars": null
     },
     "input_markdown_chars": 7242,
-    "output_extraction_chars": 1145,
+    "output_extraction_chars": 1187,
     "range_units": "unicode_codepoints",
     "openapi_spec": "https://api.ade.landing.ai/openapi.json",
     "filename": "inline_markdown.md",

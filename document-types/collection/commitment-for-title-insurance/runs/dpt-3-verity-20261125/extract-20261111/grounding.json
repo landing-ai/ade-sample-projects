@@ -49,23 +49,61 @@
       "image": "underwriter-name.png"
     },
     {
-      "path": "underwriter.state_of_incorporation",
-      "label": "State of incorporation",
-      "value": "South Carolina",
+      "path": "attestation.signatory_titles[0]",
+      "label": "Signatory title (By)",
+      "value": "President",
       "page": 1,
       "box": {
-        "xmin": 0.54406,
-        "ymin": 0.43386,
-        "xmax": 0.65179,
-        "ymax": 0.44461
+        "xmin": 0.57693,
+        "ymin": 0.58784,
+        "xmax": 0.9254,
+        "ymax": 0.70572
       },
       "range": {
-        "end": 1416,
-        "start": 1402
+        "end": 2456,
+        "start": 2447
       },
       "occurrence": 0,
       "matched": true,
-      "image": "underwriter-state_of_incorporation.png"
+      "image": "attestation-signatory_titles-0.png"
+    },
+    {
+      "path": "attestation.signatory_titles[1]",
+      "label": "Signatory title (Attest)",
+      "value": "Secretary",
+      "page": 1,
+      "box": {
+        "xmin": 0.57693,
+        "ymin": 0.58784,
+        "xmax": 0.9254,
+        "ymax": 0.70572
+      },
+      "range": {
+        "end": 2486,
+        "start": 2477
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "attestation-signatory_titles-1.png"
+    },
+    {
+      "path": "attestation.is_signed",
+      "label": "Signed",
+      "value": true,
+      "page": 1,
+      "box": {
+        "xmin": 0.57693,
+        "ymin": 0.58784,
+        "xmax": 0.9254,
+        "ymax": 0.70572
+      },
+      "range": {
+        "end": 2446,
+        "start": 2431
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "attestation-is_signed.png"
     }
   ]
 }

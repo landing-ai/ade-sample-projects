@@ -18,6 +18,7 @@
       "type": "object",
       "description": "The Summary section on the first page of the report.",
       "properties": {
+        "subject_address": { "type": "string", "description": "The subject property's full address as printed under the report title on the first page, e.g. 123 MAIN ST, CITY, ST 12345." },
         "opinion_of_market_value": { "type": "number", "description": "Opinion of Market Value in dollars, as a number." },
         "market_value_condition": { "type": "string", "description": "Market Value Condition, e.g. As Is or Subject to Repair." },
         "effective_date": { "type": "string", "description": "Effective Date of Appraisal, as printed (MM/DD/YYYY)." },
@@ -26,7 +27,9 @@
         "property_valuation_method": { "type": "string", "description": "Property Valuation Method, e.g. Traditional Appraisal." },
         "overall_quality": { "type": "string", "description": "Overall Quality rating (Q1-Q6)." },
         "overall_condition": { "type": "string", "description": "Overall Condition rating (C1-C6) on which the market value is based." },
-        "as_is_overall_condition": { "type": ["string", "null"], "description": "As Is Overall Condition Rating (C1-C6), if reported separately." }
+        "as_is_overall_condition": { "type": ["string", "null"], "description": "As Is Overall Condition Rating (C1-C6), if reported separately." },
+        "planned_unit_development": { "type": ["boolean", "null"], "description": "Planned Unit Development (PUD) in the Summary's Property Description on the first page (not the Subject Property section on page 2): true if its Yes box is checked, false if No is checked." },
+        "units_excluding_adus": { "type": ["integer", "null"], "description": "Units Excluding ADUs in the Summary's Property Description on the first page (not the Subject Property section on page 2)." }
       },
       "required": ["opinion_of_market_value", "effective_date"]
     },

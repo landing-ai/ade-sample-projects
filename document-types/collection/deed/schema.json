@@ -47,6 +47,7 @@
       }
     },
     "reservations": {"type": "array", "description": "Rights the grantor excepts and reserves, e.g. mineral rights, each as one sentence.", "items": {"type": "string"}},
+    "mineral_reservation_depth_feet": {"type": ["number", "null"], "description": "Depth below the surface, in feet, stated in the grantor's own reservation of oil, gas, water and mineral rights in the deed (above which the surface may not be used for extraction), as a number."},
     "conditions": {"type": "array", "description": "Each SUBJECT TO condition or notice the conveyance is made subject to, summarized in one sentence each.", "items": {"type": "string"}},
     "recording_requested_by": {"type": ["string", "null"], "description": "Party requesting recording, if named."},
     "mail_to": {

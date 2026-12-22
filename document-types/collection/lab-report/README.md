@@ -10,7 +10,7 @@ values flagged L or H, a clinical-notes panel and two signature blocks.
 | | |
 |---|---|
 | Pages | 2 |
-| Fields in the extraction schema | 23 |
+| Fields in the extraction schema | 24 |
 
 Both models ran at standard tier through the jobs API, and both extractions used
 `extract-20261111`.
@@ -65,15 +65,15 @@ six.
 |---|---|---|
 | Snapshot | `extract-20261111` | `extract-20261111` |
 | Output | [`runs/dpt-3-verity-20261125/extract-20261111/`](runs/dpt-3-verity-20261125/extract-20261111/) | [`runs/dpt-3-pro-20261111/extract-20261111/`](runs/dpt-3-pro-20261111/extract-20261111/) |
-| Processed (UTC) | 2026-12-21 21:28 | 2026-12-21 20:48 |
+| Processed (UTC) | 2026-12-22 00:16 | 2026-12-22 00:14 |
 | Region | US | US |
 
 ### Extract accuracy
 
 | | Verity markdown | Pro markdown |
 |---|---|---|
-| Fields requested | 23 | 23 |
-| Non-null fields returned | 15 | 16 |
+| Fields requested | 24 | 24 |
+| Non-null fields returned | 16 | 17 |
 | Accuracy | To come | To come |
 
 ### Extract speed
@@ -83,17 +83,17 @@ server load, so treat small differences between models as noise.
 
 | | Verity markdown | Pro markdown |
 |---|---|---|
-| Total | 94.7 s | 66.0 s |
-| Per schema field (23) | 4.12 s | 2.87 s |
-| Per value returned | 0.86 s | 0.59 s |
+| Total | 73.3 s | 87.5 s |
+| Per schema field (24) | 3.05 s | 3.64 s |
+| Per value returned | 0.67 s | 0.78 s |
 
 ### Extract cost
 
 | | Verity markdown | Pro markdown |
 |---|---|---|
-| Total | 4.4 credits | 4.2 credits |
-| Per schema field (23) | 0.191 credits | 0.183 credits |
-| Per value returned | 0.040 credits | 0.038 credits |
+| Total | 4.2 credits | 4.3 credits |
+| Per schema field (24) | 0.175 credits | 0.179 credits |
+| Per value returned | 0.038 credits | 0.038 credits |
 
 ## Origin
 

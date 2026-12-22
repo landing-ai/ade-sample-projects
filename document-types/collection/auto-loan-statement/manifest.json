@@ -32,17 +32,17 @@
       "occurrence": 0
     },
     {
-      "path": "current_due[0].amount",
-      "label": "Current payment",
+      "path": "due_date",
+      "label": "Payment due date",
       "occurrence": 0
     },
     {
-      "path": "payments_received[0].amount",
-      "label": "Last payment received",
+      "path": "current_principal_balance",
+      "label": "Current principal balance",
       "occurrence": 0
     }
   ],
-  "notes": "The request named no page or fields; its notes suggested the vehicle, total amount due, principal balance, term and account number as suggestions only, and asked to avoid the payment coupon, the lorem ipsum block and any date. Featured on page 1: the financed vehicle (model year and make/model), the total amount due in the statement header (occurrence 1; occurrence 0 is the same $496.31 on the payment coupon), the current payment in the transaction summary and the last payment received. Together they read as what is owed on which car this month, and that the last payment was made. Three suggested fields could not be featured. The Account Details panel (account number, account opened, current principal balance, terms) was parsed as a CHART figure with a reconstructed two-column table, so its values carry no cell-level grounding: account_number grounds to the 'Account Opened' label and current_principal_balance to 'Terms' (both OFF), and term_months has no ranges at all (SYNTH). The values themselves extract correctly. Dates are avoided as asked: the template's dates disagree (header and transactions 2022, coupon due date October 15, 2020, page-2 payment allocation 8/21/20 against 8/21/22 on page 1), and extraction returns each as printed. dealer_name extracts as 'Chevrolet Buick GMC' without 'Cadillac': the parse paired each dealer-name line with an address line as key-value text, so the third line became a key. There is no APR on the statement.",
+  "notes": "The request named no page or fields; its notes suggested the vehicle, total amount due, principal balance, term and account number as suggestions only, and asked to avoid the payment coupon and the lorem ipsum block. Featured on page 1: the financed vehicle (model year and make/model), the total amount due and its due date (DUE ON October 15, 2022) in the statement header, and the current principal balance ($42,328.50) in Account Details. Revised at review: the current payment and last payment received were dropped, and the payment due date and current principal balance added, both already in the schema, so extraction was not re-run. The due date is the header's, not the coupon's: the template's coupon prints October 15, 2020, and extraction returns each date as printed. dealer_name extracts as 'Chevrolet Buick GMC' without 'Cadillac': the parse paired each dealer-name line with an address line as key-value text, so the third line became a key. There is no APR on the statement.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",

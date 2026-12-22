@@ -20,6 +20,17 @@
       ],
       "type": "string"
     },
+    "collection_date": {
+      "description": "The date the patient's sample (specimen) was collected, as printed beside 'Collected on' or 'Collection Date'. Not the registration, received or reported date.",
+      "format": "YYYY-MM-DD",
+      "x-alternativeNames": [
+        "Collected on",
+        "Collection Date",
+        "Sample Collected",
+        "Specimen Collection Date"
+      ],
+      "type": "string"
+    },
     "patient_details": {
       "description": "Contains detailed information about the patient.",
       "x-alternativeNames": [

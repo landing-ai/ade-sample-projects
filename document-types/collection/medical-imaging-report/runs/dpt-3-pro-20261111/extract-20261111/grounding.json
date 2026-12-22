@@ -9,6 +9,44 @@
   ],
   "fields": [
     {
+      "path": "patient_report.report_fax_date",
+      "label": "Fax date",
+      "value": "03/12/2019",
+      "page": 2,
+      "box": {
+        "xmin": 0.05032,
+        "ymin": 0.00032,
+        "xmax": 0.16129,
+        "ymax": 0.01079
+      },
+      "range": {
+        "end": 2917,
+        "start": 2907
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "patient_report-report_fax_date.png"
+    },
+    {
+      "path": "patient_report.referring_doctor",
+      "label": "Referring doctor",
+      "value": "MARK R COLVILLE, MD",
+      "page": 2,
+      "box": {
+        "xmin": 0.36196,
+        "ymin": 0.13941,
+        "xmax": 0.56732,
+        "ymax": 0.15368
+      },
+      "range": {
+        "end": 3057,
+        "start": 3038
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "patient_report-referring_doctor.png"
+    },
+    {
       "path": "study_details.exam_description",
       "label": "Exam",
       "value": "MR UPPER EXT WO CONTRAST SHOULDER RIGHT",
@@ -64,25 +102,6 @@
       "occurrence": 0,
       "matched": true,
       "image": "study_details-comparison.png"
-    },
-    {
-      "path": "report_findings.technique",
-      "label": "Technique",
-      "value": "Coronal oblique, sagittal oblique on axial imaging.",
-      "page": 2,
-      "box": {
-        "xmin": 0.15569,
-        "ymin": 0.32924,
-        "xmax": 0.56465,
-        "ymax": 0.34415
-      },
-      "range": {
-        "end": 3365,
-        "start": 3314
-      },
-      "occurrence": 0,
-      "matched": true,
-      "image": "report_findings-technique.png"
     }
   ]
 }

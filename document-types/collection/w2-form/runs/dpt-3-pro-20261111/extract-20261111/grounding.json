@@ -46,61 +46,61 @@
       "image": "federal-social_security_wages.png"
     },
     {
-      "path": "box_12[0].amount",
-      "label": "Amount",
-      "value": 220.0,
+      "path": "box_13.statutory_employee",
+      "label": "Statutory employee (box 13)",
+      "value": true,
       "page": 1,
       "box": {
-        "xmin": 0.8352,
-        "ymin": 0.43367,
-        "xmax": 0.88914,
-        "ymax": 0.45426
+        "xmin": 0.56947,
+        "ymin": 0.46762,
+        "xmax": 0.60827,
+        "ymax": 0.49479
       },
       "range": {
-        "end": 881,
-        "start": 876
+        "end": 981,
+        "start": 955
       },
       "occurrence": 0,
       "matched": true,
-      "image": "box_12-0-amount.png"
+      "image": "box_13-statutory_employee.png"
     },
     {
-      "path": "box_14_other",
-      "label": "Other (box 14 write-in)",
-      "value": "Other Income $100",
+      "path": "box_13.retirement_plan",
+      "label": "Retirement plan (box 13)",
+      "value": true,
       "page": 1,
       "box": {
-        "xmin": 0.67185,
-        "ymin": 0.56564,
-        "xmax": 0.71083,
-        "ymax": 0.58892
+        "xmin": 0.63315,
+        "ymin": 0.46779,
+        "xmax": 0.67703,
+        "ymax": 0.49272
       },
       "range": {
-        "end": 1068,
-        "start": 1051
+        "end": 1005,
+        "start": 982
       },
       "occurrence": 0,
       "matched": true,
-      "image": "box_14_other.png"
+      "image": "box_13-retirement_plan.png"
     },
     {
-      "path": "state_and_local.local_income_tax",
-      "label": "Local income tax (box 19)",
-      "value": 675.0,
+      "path": "box_13.third_party_sick_pay",
+      "label": "Third-party sick pay (box 13)",
+      "value": true,
       "page": 1,
       "box": {
-        "xmin": 0.76031,
-        "ymin": 0.71416,
-        "xmax": 0.81399,
-        "ymax": 0.7349
+        "xmin": 0.69614,
+        "ymin": 0.46744,
+        "xmax": 0.7412,
+        "ymax": 0.49437
       },
       "range": {
-        "end": 1372,
-        "start": 1367
+        "end": 1034,
+        "start": 1006
       },
       "occurrence": 0,
       "matched": true,
-      "image": "state_and_local-local_income_tax.png"
+      "image": "box_13-third_party_sick_pay.png"
     }
   ]
 }

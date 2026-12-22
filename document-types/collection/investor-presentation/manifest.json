@@ -27,6 +27,24 @@
       "large_box": "Read from the slide chart; the box is the chart"
     },
     {
+      "path": "fee_income.revenue_by_year[4].non_interest_income",
+      "label": "2025 non-interest income ($MM)",
+      "occurrence": {
+        "pro": 1,
+        "verity": 0
+      },
+      "large_box": "Read from the slide chart; the box is the chart"
+    },
+    {
+      "path": "fee_income.revenue_by_year[4].net_interest_income",
+      "label": "2025 net interest income ($MM)",
+      "occurrence": {
+        "pro": 1,
+        "verity": 0
+      },
+      "large_box": "Read from the slide chart; the box is the chart"
+    },
+    {
       "path": "fee_income.income_sources[0].source",
       "label": "Largest income source",
       "occurrence": 0,
@@ -42,7 +60,7 @@
       }
     }
   ],
-  "notes": "Featured fields all resolve to page 20 (Diverse Fee Income) and cover all four regions of the slide: overview bullet, bar chart, pie chart and footnotes. The ratio is featured twice on purpose, from the bullet and from the chart, showing the same figure grounded in two representations. Chosen with inspect_fields.py --page 20 --good. Two things that ruled candidates out: the bar chart's series values are either synthesized or ground to page 18, and both pie fields ground to the whole figure block, so featuring source and share produced identical images.",
+  "notes": "Featured fields all resolve to page 20 (Diverse Fee Income) and cover the bar chart, the pie chart and the footnotes. At the reviewer's request the bar chart now shows all three values for 2025: net interest income $437.3MM, non-interest income $119.9MM and the 21.5% non-interest income to operating revenue ratio (the ratio is also stated in the overview bullet, but on the current runs it grounds to the chart). All three come from fee_income.revenue_by_year[4] or the ratio field and box the whole bar-chart figure, since the parse grounds chart values to the figure block; Pro's first range for each points to page 18, so Pro uses the second. Both pie fields ground to the whole pie-chart figure, so only the largest source is featured. The field named bullet-ratio keeps its earlier image name although it is now boxed on the chart. Chosen with inspect_fields.py --page 20 --good.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",

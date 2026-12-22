@@ -11,6 +11,25 @@
   ],
   "fields": [
     {
+      "path": "vehicle.vin",
+      "label": "Vehicle ID",
+      "value": "2HGFE2F59SH687480",
+      "page": 1,
+      "box": {
+        "xmin": 0.53789,
+        "ymin": 0.28583,
+        "xmax": 0.65276,
+        "ymax": 0.29167
+      },
+      "range": {
+        "end": 2141,
+        "start": 2124
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "vehicle-vin.png"
+    },
+    {
       "path": "payment_calculation.base_scheduled_payment",
       "label": "Base scheduled payment",
       "value": 406.58,
@@ -49,44 +68,6 @@
       "image": "amount_due_itemization-capitalized_cost_reduction_cash.png"
     },
     {
-      "path": "payment_calculation.adjusted_capitalized_cost",
-      "label": "Adjusted capitalized cost",
-      "value": 28437.71,
-      "page": 1,
-      "box": {
-        "xmin": 0.80006,
-        "ymin": 0.69755,
-        "xmax": 0.88737,
-        "ymax": 0.70683
-      },
-      "range": {
-        "end": 5726,
-        "start": 5713
-      },
-      "occurrence": 0,
-      "matched": true,
-      "image": "payment_calculation-adjusted_capitalized_cost.png"
-    },
-    {
-      "path": "payment_calculation.residual_value",
-      "label": "Residual value",
-      "value": 18070.0,
-      "page": 1,
-      "box": {
-        "xmin": 0.04747,
-        "ymin": 0.71001,
-        "xmax": 0.8893,
-        "ymax": 0.73157
-      },
-      "range": {
-        "end": 5972,
-        "start": 5854
-      },
-      "occurrence": 0,
-      "matched": true,
-      "image": "payment_calculation-residual_value.png"
-    },
-    {
       "path": "payment_calculation.total_scheduled_payment",
       "label": "Total monthly payment",
       "value": 435.04,
@@ -104,6 +85,25 @@
       "occurrence": 0,
       "matched": true,
       "image": "payment_calculation-total_scheduled_payment.png"
+    },
+    {
+      "path": "disclosures.total_of_payments",
+      "label": "Total of payments",
+      "value": 16576.4,
+      "page": 1,
+      "box": {
+        "xmin": 0.82431,
+        "ymin": 0.4002,
+        "xmax": 0.88728,
+        "ymax": 0.40928
+      },
+      "range": {
+        "end": 3299,
+        "start": 3288
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "disclosures-total_of_payments.png"
     }
   ]
 }

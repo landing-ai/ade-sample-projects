@@ -49,6 +49,25 @@
       "image": "policies-1-claims-1-claim_number.png"
     },
     {
+      "path": "policies[1].claims[1].loss_date",
+      "label": "Loss date",
+      "value": "Aug 22, 2012",
+      "page": 1,
+      "box": {
+        "xmin": 0.32894,
+        "ymin": 0.85656,
+        "xmax": 0.37445,
+        "ymax": 0.86656
+      },
+      "range": {
+        "end": 5764,
+        "start": 5752
+      },
+      "occurrence": 0,
+      "matched": true,
+      "image": "policies-1-claims-1-loss_date.png"
+    },
+    {
       "path": "policies[1].claims[1].cause_of_loss",
       "label": "Cause of loss",
       "value": "BACKED INTO VEHICLE OR OBJECT",
@@ -85,25 +104,6 @@
       "occurrence": 0,
       "matched": true,
       "image": "policies-1-claims-1-claimant.png"
-    },
-    {
-      "path": "policies[1].claims[0].cause_of_loss",
-      "label": "Cause of loss",
-      "value": "STRUCK AN OBJECT",
-      "page": 1,
-      "box": {
-        "xmin": 0.74681,
-        "ymin": 0.84009,
-        "xmax": 0.82428,
-        "ymax": 0.85009
-      },
-      "range": {
-        "end": 5687,
-        "start": 5671
-      },
-      "occurrence": 0,
-      "matched": true,
-      "image": "policies-1-claims-0-cause_of_loss.png"
     }
   ]
 }

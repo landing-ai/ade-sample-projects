@@ -30,9 +30,15 @@
       "path": "release.release_date",
       "label": "Approved for release",
       "occurrence": 0
+    },
+    {
+      "path": "no_change_in_class",
+      "label": "No change in class (checked)",
+      "occurrence": 0,
+      "large_box": "The value grounds to the whole document-control block, which holds the checked line."
     }
   ],
-  "notes": "No feature page or fields were requested. The cover tells the document's whole life: a Top Secret bulletin of 25 January 1957, copy 131 of a numbered distribution, approved for public release on 2019-12-04. release.document_id (C03161983) grounds to the same release-stamp line as the date, so only the date is featured. The cover title and issuing office ground OFF: each is stacked across three or two lines and no single line holds the whole value. The contents list's 'redacted' flags are unreliable (see README). Changed for the website page: Classification was dropped from the featured fields because its box on the 20261111 run covers the struck-through marking, the border and the release stamp.",
+  "notes": "No feature page or fields were requested. The cover tells the document's whole life: a Top Secret bulletin of 25 January 1957, copy 131 of a numbered distribution, approved for public release on 2019-12-04. release.document_id (C03161983) grounds to the same release-stamp line as the date, so only the date is featured. The cover title and issuing office ground OFF: each is stacked across three or two lines and no single line holds the whole value. The contents list's 'redacted' flags are unreliable (see README). Changed for the website page: Classification was dropped from the featured fields because its box on the 20261111 run covers the struck-through marking, the border and the release stamp. A no_change_in_class boolean was added to the schema at review for the cover's hand-checked 'NO CHANGE IN CLASS.' box; it extracts true, which is correct, and is featured. It grounds to the whole document-control block (about 5% of the page), hence its large_box reason.",
   "runs": [
     {
       "parse_model": "dpt-3-pro-20260710",
@@ -50,7 +56,7 @@
       "pages": 14,
       "service_tier": "standard",
       "parse_credits": 11.8,
-      "extract_credits": 8.4
+      "extract_credits": 8.5
     }
   ]
 }
