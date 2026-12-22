@@ -11,99 +11,99 @@
   ],
   "fields": [
     {
-      "path": "roof_findings[5].category",
-      "label": "Recommendation category (item 3.2)",
-      "value": "IMPROVE",
+      "path": "roof.condition",
+      "label": "Roof condition",
+      "value": "acceptable condition with wear consistent with its age except where noted",
       "page": 4,
       "box": {
-        "xmin": 0.09815,
-        "ymin": 0.78646,
-        "xmax": 0.16432,
-        "ymax": 0.79571
+        "xmin": 0.28306,
+        "ymin": 0.43943,
+        "xmax": 0.78393,
+        "ymax": 0.45096
       },
       "range": {
-        "end": 9480,
-        "start": 9473
+        "end": 8352,
+        "start": 8279
       },
       "occurrence": 0,
       "matched": true,
-      "image": "roof_findings-5-category.png"
+      "image": "roof-condition.png"
     },
     {
-      "path": "roof_findings[1].category",
-      "label": "Recommendation category (item 2.2)",
-      "value": "IMPROVE",
+      "path": "roof.issues_found[1]",
+      "label": "Issue found",
+      "value": "moss/lichen growth at various location on the roof",
       "page": 4,
       "box": {
-        "xmin": 0.09806,
-        "ymin": 0.45224,
-        "xmax": 0.16424,
-        "ymax": 0.46175
+        "xmin": 0.27854,
+        "ymin": 0.47694,
+        "xmax": 0.61778,
+        "ymax": 0.48867
       },
       "range": {
-        "end": 8367,
-        "start": 8360
+        "end": 8681,
+        "start": 8631
       },
       "occurrence": 0,
       "matched": true,
-      "image": "roof_findings-1-category.png"
+      "image": "roof-issues_found-1.png"
     },
     {
-      "path": "roof_findings[2].category",
-      "label": "Recommendation category (item 2.3)",
-      "value": "MAINTENANCE",
+      "path": "roof.issues_found[2]",
+      "label": "Issue found",
+      "value": "damaged shingles at the roof",
       "page": 4,
       "box": {
-        "xmin": 0.09821,
-        "ymin": 0.47721,
-        "xmax": 0.20206,
-        "ymax": 0.48691
+        "xmin": 0.17634,
+        "ymin": 0.50201,
+        "xmax": 0.37336,
+        "ymax": 0.5138
       },
       "range": {
-        "end": 8619,
-        "start": 8608
+        "end": 8887,
+        "start": 8859
       },
       "occurrence": 0,
       "matched": true,
-      "image": "roof_findings-2-category.png"
+      "image": "roof-issues_found-2.png"
     },
     {
-      "path": "roof_findings[3].item_number",
-      "label": "Damaged shingles item",
-      "value": "2.4",
+      "path": "roof.recommended_actions[1]",
+      "label": "Recommended action",
+      "value": "have these areas cleaned of growth without damaging the roof surface",
       "page": 4,
       "box": {
-        "xmin": 0.06883,
-        "ymin": 0.50264,
-        "xmax": 0.09319,
-        "ymax": 0.51192
+        "xmin": 0.36721,
+        "ymin": 0.48952,
+        "xmax": 0.84024,
+        "ymax": 0.50124
       },
       "range": {
-        "end": 8846,
-        "start": 8843
+        "end": 8840,
+        "start": 8772
       },
       "occurrence": 0,
       "matched": true,
-      "image": "roof_findings-3-item_number.png"
+      "image": "roof-recommended_actions-1.png"
     },
     {
-      "path": "roof_findings[3].location",
-      "label": "Damaged shingles location",
-      "value": "front upper left side",
+      "path": "roof.recommended_actions[2]",
+      "label": "Recommended action",
+      "value": "have all damaged shingles replaced",
       "page": 4,
       "box": {
-        "xmin": 0.43226,
-        "ymin": 0.5146,
-        "xmax": 0.56545,
-        "ymax": 0.52645
+        "xmin": 0.11689,
+        "ymin": 0.51456,
+        "xmax": 0.4285,
+        "ymax": 0.52654
       },
       "range": {
-        "end": 9043,
-        "start": 9022
+        "end": 9011,
+        "start": 8977
       },
       "occurrence": 0,
       "matched": true,
-      "image": "roof_findings-3-location.png"
+      "image": "roof-recommended_actions-2.png"
     }
   ]
 }
